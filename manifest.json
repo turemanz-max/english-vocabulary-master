@@ -1,0 +1,24 @@
+{
+  "name": "교대근무표 & 뮤직",
+  "short_name": "교대근무표",
+  "description": "주주휴휴야야휴휴 4조2교대 근무표 및 자동 알람",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,3399 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="교대근무표" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ccircle cx='32' cy='34' r='16' fill='none' stroke='white' stroke-width='4'/%3E%3Cpath d='M32 25v9l6 4' fill='none' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M16 15l5-4M48 15l-5-4' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>교대근무표 &amp; 음악 플레이어</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { color-scheme: light only; }
+    html.dark { color-scheme: dark; }
+    body {
+      font-family: 'Inter', 'Noto Sans KR', 'Hiragino Sans', 'Yu Gothic', 'Meiryo', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+    /* Dark Mode Support */
+    html.dark body { background-color: #020617; color: #f1f5f9; }
+    html.dark header,
+    html.dark #bottomNavBar { background-color: rgba(15, 23, 42, 0.94) !important; border-color: #1e293b !important; }
+    html.dark .bg-white,
+    html.dark .bg-white\/95 { background-color: #0f172a !important; }
+    html.dark .bg-slate-50,
+    html.dark .bg-slate-50\/80,
+    html.dark .bg-slate-50\/70,
+    html.dark .bg-slate-50\/50,
+    html.dark .bg-slate-100 { background-color: #1e293b !important; }
+    html.dark .text-slate-900,
+    html.dark .text-slate-800 { color: #f8fafc !important; }
+    html.dark .text-slate-700,
+    html.dark .text-slate-600 { color: #cbd5e1 !important; }
+    html.dark .text-slate-500,
+    html.dark .text-slate-400 { color: #94a3b8 !important; }
+    html.dark .border-slate-200,
+    html.dark .border-slate-100 { border-color: #334155 !important; }
+    html.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]) { border-color: #1e293b !important; }
+    html.dark input:not([type="range"]),
+    html.dark textarea,
+    html.dark select { background-color: #1e293b !important; color: #f8fafc !important; border-color: #334155 !important; }
+    html.dark input::placeholder { color: #64748b !important; }
+    html.dark .cal-day-btn:hover { background-color: #1e293b !important; }
+    html.dark .holiday-header-bar { background-color: rgba(136, 19, 55, 0.45) !important; }
+    html.dark .holiday-header-text { color: #fda4af !important; }
+    html.dark .shift-night-circle { background-color: #334155 !important; border: 1.5px solid #64748b !important; color: #ffffff !important; }
+    html.dark .shift-off-text { color: #fb7185 !important; }
+    html.dark .bg-indigo-50\/70,
+    html.dark .bg-indigo-50\/60,
+    html.dark .bg-indigo-50\/20,
+    html.dark .bg-indigo-50 { background-color: rgba(49, 46, 129, 0.35) !important; }
+    html.dark .border-indigo-200,
+    html.dark .border-indigo-100 { border-color: rgba(99, 102, 241, 0.4) !important; }
+    html.dark .text-indigo-900,
+    html.dark .text-indigo-800,
+    html.dark .text-indigo-700,
+    html.dark .text-indigo-600 { color: #a5b4fc !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Top App Bar -->
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-3 sm:px-4 py-2 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button id="langCycleBtn" type="button" class="whitespace-nowrap inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors" aria-label="Language">
+          🌐 <span id="langCycleLabel">한</span>
+        </button>
+        <button id="themeToggleBtn" type="button" class="whitespace-nowrap inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors" aria-label="다크모드 전환">
+          <i data-lucide="moon" class="w-3.5 h-3.5"></i>
+        </button>
+      </div>
+
+      <div class="flex items-center justify-center">
+        <button id="openSettingsBtn" type="button" class="whitespace-nowrap inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors">
+          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+          <span id="settingsBtnText">근무 설정</span>
+        </button>
+        <button id="openEqModalBtn" type="button" class="hidden whitespace-nowrap items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white transition-colors shadow-sm">
+          <i data-lucide="sliders" class="w-3.5 h-3.5"></i>
+          <span>이퀄라이저</span>
+        </button>
+      </div>
+
+      <div class="flex justify-end shrink-0">
+        <button id="directInstallBtn" type="button" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold bg-emerald-600 text-white hover:bg-emerald-700 transition-colors shadow-sm">
+          <i data-lucide="download" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>
+          <span>앱 설치</span>
+        </button>
+        <button id="musicDeleteModeBtn" type="button" class="hidden shrink-0 whitespace-nowrap items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold bg-rose-50 text-rose-600 border border-rose-200 hover:bg-rose-100 transition-colors">
+          <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+          <span id="musicDeleteModeBtnTxt">음악 삭제</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-3 sm:px-4 pt-3 pb-20 space-y-3">
+    <section class="space-y-3">
+
+      <!-- Tab 1: Monthly Shift Calendar (Top) -->
+      <div id="tabCalendarSection" class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="p-2.5 sm:p-3.5 border-b border-slate-100 space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-1 sm:gap-2 min-w-0">
+              <button id="prevMonthBtn" type="button" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-600 transition-colors shrink-0" aria-label="이전 달">
+                <i data-lucide="chevron-left" class="w-5 h-5"></i>
+              </button>
+              <h2 id="calendarMonthTitle" class="text-sm sm:text-lg font-bold text-slate-900 min-w-[92px] sm:min-w-[115px] text-center whitespace-nowrap">2026년 11월</h2>
+              <button id="nextMonthBtn" type="button" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-600 transition-colors shrink-0" aria-label="다음 달">
+                <i data-lucide="chevron-right" class="w-5 h-5"></i>
+              </button>
+              <button id="goTodayBtn" type="button" class="ml-0.5 px-2 py-1 rounded-lg text-[11px] sm:text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors shrink-0">오늘</button>
+            </div>
+            <button id="calTodayMiniPill" type="button" class="shrink-0 bg-gradient-to-b from-blue-800 to-slate-950 text-white rounded-xl px-3 py-1.5 flex items-center gap-2 shadow-md border border-blue-500/35 hover:opacity-95 transition-opacity" title="오늘 날짜로 이동">
+              <span id="calTodayMiniDate" class="text-xs sm:text-sm font-extrabold text-blue-100 tabular-nums leading-none">12/02</span>
+              <span id="calTodayMiniBadge" class="w-7 h-7 rounded-full flex items-center justify-center text-xs font-extrabold bg-zinc-900 text-white border border-white/25 shadow-sm leading-none">야</span>
+            </button>
+          </div>
+
+          <!-- Legend -->
+          <div id="calendarLegendBar" class="flex flex-wrap items-center gap-2 text-xs font-medium">
+            <span class="inline-flex items-center gap-1"><span class="w-5 h-5 rounded-full bg-amber-400 text-slate-950 font-bold text-[10px] inline-flex items-center justify-center">주</span>주간</span>
+            <span id="legendAfternoonBadge" class="hidden items-center gap-1"><span class="w-5 h-5 rounded-full bg-teal-600 text-white font-bold text-[10px] inline-flex items-center justify-center">오</span>오후</span>
+            <span class="inline-flex items-center gap-1"><span class="shift-night-circle w-5 h-5 rounded-full bg-zinc-800 text-white font-bold text-[10px] inline-flex items-center justify-center">야</span>야간</span>
+            <span class="shift-off-text inline-flex items-center gap-1 font-bold text-rose-600">휴</span>
+            <span class="inline-flex items-center gap-1"><span class="px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 font-bold text-[10px]">주특</span><span class="shift-night-circle px-2 py-0.5 rounded-full bg-zinc-800 text-white font-bold text-[10px]">야특</span></span>
+            <span class="inline-flex items-center justify-center px-2.5 py-0.5 rounded-full bg-orange-600 text-white font-bold text-[11px]">휴가</span>
+          </div>
+        </div>
+
+        <!-- Weekday Headers -->
+        <div class="grid grid-cols-7 text-center text-[11px] sm:text-xs font-semibold text-slate-500 bg-slate-50/80 border-b border-slate-100 py-1.5">
+          <div class="text-rose-500">일</div>
+          <div>월</div>
+          <div>화</div>
+          <div>수</div>
+          <div>목</div>
+          <div>금</div>
+          <div class="text-blue-500">토</div>
+        </div>
+
+        <!-- Calendar Days Grid -->
+        <div id="calendarGrid" class="grid grid-cols-7 divide-x divide-y divide-slate-100">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Monthly Summary Footer -->
+        <div id="monthlySummaryBar" class="px-3 py-2 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-1 text-[11px] sm:text-xs text-slate-600">
+          <!-- Populated by JS -->
+        </div>
+        <!-- Monthly Memo -->
+        <div class="px-3 py-2 bg-white border-t border-slate-100 flex items-center gap-2">
+          <span class="text-xs font-semibold text-slate-500 shrink-0">월별 메모</span>
+          <input id="monthlyMemoInput" type="text" placeholder="이번 달 메모를 입력하세요..." class="flex-1 text-xs rounded-lg border border-slate-200 px-2.5 py-1.5 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <button id="saveMonthlyMemoBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white hover:bg-slate-900 transition-colors shrink-0">저장</button>
+        </div>
+      </div>
+
+      <!-- Current Status Card (Below Calendar on Tab 1) -->
+      <div id="heroStatusCard" class="bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-950 text-white rounded-2xl p-3 shadow-md flex flex-col justify-between gap-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="text-xs text-slate-300">오늘 내 근무 (<span id="myTeamBadgeLabel">B조</span>)</span>
+            <button id="openAlarmBtn" type="button" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[11px] font-bold bg-amber-400/20 text-amber-300 border border-amber-400/40 hover:bg-amber-400/30 transition-colors">
+              <span>⏰</span>
+              <span id="openAlarmBtnTxt">알람</span>
+            </button>
+          </div>
+          <span id="todayShiftBadge" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-sm font-bold bg-emerald-400 text-slate-950 shadow-sm">
+            휴무 (종일 휴무)
+          </span>
+        </div>
+
+        <!-- Team Quick Switcher -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-white/10">
+          <div class="flex items-center gap-1.5">
+            <span class="text-xs text-slate-300 mr-1">내 근무조:</span>
+            <div id="teamSelectorGroup" class="inline-flex rounded-lg bg-white/10 p-0.5">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+          <div id="todayAllTeamsSummary" class="flex flex-wrap items-center gap-1.5 text-xs">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Selected Date Inspector (틀고정 sticky panel above bottom nav) -->
+      <div id="tabDetailSection" class="hidden sticky bottom-16 z-20">
+        <div class="bg-white/95 backdrop-blur rounded-2xl border border-slate-200 shadow-[0_-8px_24px_rgba(15,23,42,0.12)] p-3.5 sm:p-4 space-y-2.5 max-h-[46vh] overflow-y-auto">
+          <div class="flex items-center justify-between">
+            <div>
+              <span id="selDetailBadgeTitle" class="text-xs font-semibold text-indigo-600">선택한 날짜 상세</span>
+              <h3 id="selectedDateTitle" class="text-base font-bold text-slate-900">2026년 11월 27일 (금)</h3>
+            </div>
+            <span id="selectedDateMyShift" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-100 text-emerald-800">휴무</span>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <span id="selDetailHintText" class="text-[11px] text-slate-500">조 카드를 누르면 해당 조를 개별 변경할 수 있습니다.</span>
+            </div>
+            <div id="selectedDateTeamsGrid" class="grid grid-cols-4 gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <div class="pt-2 border-t border-slate-100 space-y-2.5">
+            <div>
+              <span id="quickOverrideTitle" class="block text-xs font-semibold text-slate-600 mb-1.5">빠른 근무 변경 (<span id="editingTeamBadge" class="text-indigo-600 font-bold">B조</span> 개별 적용)</span>
+              <div id="quickOverrideGroup" class="flex flex-wrap gap-1.5">
+                <button type="button" data-override="" class="override-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors">기본</button>
+                <button type="button" data-override="주" class="override-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors">주간</button>
+                <button id="overrideAfternoonBtn" type="button" data-override="오" class="override-btn hidden px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors">오후</button>
+                <button type="button" data-override="야" class="override-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors">야간</button>
+                <button type="button" data-override="휴" class="override-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors">휴무</button>
+                <button type="button" data-override="휴가" class="override-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors">휴가</button>
+                <button type="button" data-override="특주" class="override-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors">주특</button>
+                <button type="button" data-override="특야" class="override-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors">야특</button>
+              </div>
+            </div>
+            <div class="flex gap-2">
+              <input id="dayMemoInput" type="text" placeholder="이 날의 메모 (예: 반차, B조 대근, 병원)" class="flex-1 text-xs rounded-lg border border-slate-200 px-2.5 py-1.5 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              <button id="saveDayDetailBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white hover:bg-slate-900 transition-colors">메모 저장</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Music Player -->
+      <div id="tabMusicSection" class="hidden space-y-5">
+        <!-- Local MP3 Player Panel -->
+        <div id="localMusicPanel" class="space-y-3">
+        <!-- Now Playing Card (Sticky & Compact) -->
+        <div class="sticky top-[52px] z-20 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white rounded-2xl p-3.5 shadow-lg space-y-2.5">
+          <div class="flex items-center justify-between gap-2.5">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-9 h-9 rounded-xl bg-indigo-500/30 border border-indigo-400/30 flex items-center justify-center shrink-0">
+                <i data-lucide="disc-3" id="musicDiscIcon" class="w-5 h-5 text-indigo-300"></i>
+              </div>
+              <div class="min-w-0">
+                <h2 id="musicNowTitle" class="text-sm sm:text-base font-bold truncate">재생할 음악을 추가해 주세요</h2>
+                <p id="musicNowMeta" class="text-[11px] text-slate-300 truncate">MP3 · M4A · WAV 파일 지원 (기기 내 자동 저장)</p>
+              </div>
+            </div>
+            <button id="addMusicFilesBtn" type="button" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-bold bg-indigo-500 hover:bg-indigo-600 text-white transition-colors shadow-sm">
+              <i data-lucide="folder-plus" class="w-3.5 h-3.5"></i>
+              <span>음악 추가</span>
+            </button>
+            <input id="musicFileInput" type="file" accept="audio/*,.lrc,.srt,.txt" multiple class="hidden" />
+            <input id="musicFolderInput" type="file" webkitdirectory directory multiple class="hidden" />
+          </div>
+
+          <!-- Progress / Seek Bar -->
+          <div class="space-y-0.5">
+            <input id="musicSeekBar" type="range" min="0" max="100" value="0" class="w-full accent-indigo-400 cursor-pointer h-1.5 rounded-lg" />
+            <div class="flex items-center justify-between text-[10px] text-slate-300 tabular-nums">
+              <span id="musicCurrentTime">00:00</span>
+              <span id="musicTotalTime">00:00</span>
+            </div>
+          </div>
+
+          <!-- Playback Controls -->
+          <div class="flex items-center justify-between gap-2">
+            <button id="musicShuffleBtn" type="button" class="p-1.5 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors" aria-label="셔플">
+              <i data-lucide="shuffle" class="w-4 h-4"></i>
+            </button>
+            <div class="flex items-center gap-2.5">
+              <button id="musicPrevBtn" type="button" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors" aria-label="이전 곡">
+                <i data-lucide="skip-back" class="w-4 h-4"></i>
+              </button>
+              <button id="musicPlayPauseBtn" type="button" class="w-10 h-10 rounded-full bg-white text-slate-900 hover:bg-indigo-50 flex items-center justify-center shadow-md transition-transform active:scale-95" aria-label="재생/일시정지">
+                <i data-lucide="play" class="w-5 h-5 ml-0.5"></i>
+              </button>
+              <button id="musicNextBtn" type="button" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors" aria-label="다음 곡">
+                <i data-lucide="skip-forward" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <button id="musicRepeatBtn" type="button" class="px-2 py-1 rounded-xl text-[11px] font-bold text-indigo-300 bg-white/10 hover:bg-white/20 transition-colors" aria-label="반복 모드">
+              전체반복
+            </button>
+          </div>
+
+          <!-- Bluetooth Auto-Play Toggle (Android Native Bridge) -->
+          <div id="btAutoPlayRow" class="hidden flex items-center justify-between gap-2 pt-1.5 border-t border-white/10 text-[11px] text-indigo-200">
+            <label for="btAutoPlayChk" class="flex items-center gap-1.5 cursor-pointer font-semibold">
+              <span>🚗</span>
+              <span id="btAutoPlayLbl">자동차 블루투스 연결 시 자동 재생</span>
+            </label>
+            <input id="btAutoPlayChk" type="checkbox" checked class="w-4 h-4 accent-emerald-400 cursor-pointer" />
+          </div>
+
+          <!-- Volume Slider -->
+          <div class="flex items-center gap-2 pt-1.5 border-t border-white/10">
+            <i data-lucide="volume-2" class="w-3.5 h-3.5 text-slate-300 shrink-0"></i>
+            <input id="musicVolumeSlider" type="range" min="0" max="1" step="0.02" value="0.85" class="flex-1 accent-indigo-400 cursor-pointer h-1.5 rounded-lg" />
+            <span id="musicVolumeLabel" class="text-[10px] text-slate-300 tabular-nums w-8 text-right">85%</span>
+          </div>
+        </div>
+
+        <!-- Playlist Card -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="px-4 py-3 border-b border-slate-100 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <h3 class="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-1.5">
+                  <i data-lucide="list-music" class="w-4 h-4 text-indigo-600"></i>
+                  <span id="playlistTitleText">재생 목록</span> (<span id="musicPlaylistCount">0</span>)
+                </h3>
+              </div>
+              <button id="musicReorderModeBtn" type="button" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors">
+                <i data-lucide="arrow-up-down" class="w-3.5 h-3.5"></i>
+                <span id="musicReorderModeTxt">순서 이동</span>
+              </button>
+            </div>
+            <div id="musicReorderHintBar" class="hidden fixed bottom-16 inset-x-0 z-30 mx-auto max-w-6xl px-4 py-2.5 bg-indigo-50/95 backdrop-blur border-t border-indigo-200 shadow-[0_-6px_20px_rgba(15,23,42,0.12)] flex flex-wrap items-center justify-between gap-2">
+              <span id="musicReorderHintTxt" class="text-[11px] font-semibold text-indigo-800">이동할 곡을 선택(다중 가능) 후 ▲▼·TOP을 누르세요. (<span id="reorderSelCount">0</span>)</span>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <button id="reorderMoveUpBtn" type="button" class="w-11 h-10 rounded-xl bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-700 text-base font-extrabold flex items-center justify-center shadow-sm active:scale-95 transition-transform" title="위로">▲</button>
+                <button id="reorderMoveDownBtn" type="button" class="w-11 h-10 rounded-xl bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-700 text-base font-extrabold flex items-center justify-center shadow-sm active:scale-95 transition-transform" title="아래로">▼</button>
+                <button id="reorderMoveTopBtn" type="button" class="px-3 h-10 rounded-xl bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-700 text-xs font-extrabold flex items-center justify-center shadow-sm active:scale-95 transition-transform" title="맨 위로">TOP</button>
+                <button id="doneReorderModeBtn" type="button" class="px-3.5 h-10 rounded-xl text-xs font-extrabold bg-indigo-600 text-white hover:bg-indigo-700 shadow-sm active:scale-95 transition-transform">완료</button>
+              </div>
+            </div>
+            <div class="relative">
+              <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+              <input id="musicSearchInput" type="search" placeholder="내 음악 파일 이름 검색..." class="w-full pl-8 pr-3 py-1.5 text-xs rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+          </div>
+          <div id="musicDeleteBar" class="hidden fixed bottom-16 inset-x-0 z-30 mx-auto max-w-6xl px-4 py-2.5 bg-rose-50/95 backdrop-blur border-t border-rose-200 shadow-[0_-6px_20px_rgba(15,23,42,0.12)] flex flex-wrap items-center justify-between gap-2">
+            <span id="musicDeleteHintTxt" class="text-xs font-semibold text-rose-700">삭제할 곡을 선택하거나 휴지통을 누르세요.</span>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button id="deleteSelectedTracksBtn" type="button" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-rose-600 text-white hover:bg-rose-700 transition-colors">선택 삭제</button>
+              <button id="deleteAllTracksBtn" type="button" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-white text-rose-600 border border-rose-200 hover:bg-rose-100 transition-colors">전체 삭제</button>
+              <button id="doneDeleteModeBtn" type="button" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 text-white hover:bg-slate-900 transition-colors">완료</button>
+            </div>
+          </div>
+          <div id="musicPlaylistContainer" class="divide-y divide-slate-100">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Bottom Navigation Bar -->
+  <nav id="bottomNavBar" class="fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur border-t border-slate-200 shadow-lg">
+    <div class="max-w-3xl mx-auto grid grid-cols-3 h-16">
+      <button type="button" data-tab="calendar" class="bottom-tab-btn flex flex-col items-center justify-center gap-1 text-indigo-600 font-bold text-xs transition-colors">
+        <i data-lucide="calendar-days" class="w-5 h-5"></i>
+        <span>근무표 달력</span>
+      </button>
+      <button type="button" data-tab="detail" class="bottom-tab-btn flex flex-col items-center justify-center gap-1 text-slate-500 font-semibold text-xs transition-colors">
+        <i data-lucide="calendar-check-2" class="w-5 h-5"></i>
+        <span>근무 변경·상세</span>
+      </button>
+      <button type="button" data-tab="music" class="bottom-tab-btn flex flex-col items-center justify-center gap-1 text-slate-500 font-semibold text-xs transition-colors">
+        <i data-lucide="music" class="w-5 h-5"></i>
+        <span>음악 플레이어</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Rename Track Modal -->
+  <div id="renameTrackModal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full shadow-xl border border-slate-200 overflow-hidden p-4 space-y-3">
+      <div class="flex items-center justify-between">
+        <h3 id="renameTrackTitle" class="text-sm font-bold text-slate-900">곡 이름 변경</h3>
+        <button id="closeRenameTrackBtn" type="button" class="p-1 rounded-lg hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <input id="renameTrackInput" type="text" placeholder="표시할 곡 이름을 입력하세요" class="w-full text-xs sm:text-sm rounded-xl border border-slate-200 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white text-slate-900" />
+      <div class="flex justify-end gap-2">
+        <button id="cancelRenameTrackBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200">취소</button>
+        <button id="saveRenameTrackBtn" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 text-white hover:bg-indigo-700">저장</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Music Add Choice Modal -->
+  <div id="musicAddChoiceModal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-xs w-full shadow-xl border border-slate-200 overflow-hidden p-4 space-y-3">
+      <div class="flex items-center justify-between">
+        <h3 id="musicAddChoiceTitle" class="text-sm font-bold text-slate-900">음악 추가 방식 선택</h3>
+        <button id="closeMusicAddChoiceBtn" type="button" class="p-1 rounded-lg hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="grid grid-cols-1 gap-2">
+        <button id="pickMusicFilesOptBtn" type="button" class="w-full py-2.5 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition-colors">
+          <i data-lucide="file-audio" class="w-4 h-4"></i>
+          <span id="pickMusicFilesOptTxt">음악 파일 선택 (여러 곡)</span>
+        </button>
+        <button id="pickMusicAutoScanOptBtn" type="button" class="w-full py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition-colors">
+          <i data-lucide="radar" class="w-4 h-4"></i>
+          <span id="pickMusicAutoScanOptTxt">자동 스캔 (내 폰 음악)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pro 10-Band Equalizer Modal -->
+  <div id="eqModal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-3 sm:p-4">
+    <div class="bg-gradient-to-b from-slate-900 via-slate-950 to-indigo-950 text-white rounded-3xl max-w-lg w-full shadow-2xl border border-indigo-500/30 overflow-hidden">
+      <div class="px-4 py-3.5 border-b border-white/10 flex items-center justify-between">
+        <h3 class="text-sm sm:text-base font-extrabold text-white flex items-center gap-2">
+          <span class="w-7 h-7 rounded-lg bg-indigo-500/30 border border-indigo-400/40 flex items-center justify-center"><i data-lucide="sliders" class="w-4 h-4 text-cyan-300"></i></span>
+          <span id="eqModalTitleTxt">10밴드 프로 이퀄라이저 (EQ)</span>
+        </h3>
+        <button id="closeEqModalBtn" type="button" class="p-1.5 rounded-lg hover:bg-white/10 text-slate-300">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-4 space-y-3.5">
+        <div id="eqPresetGroup" class="flex flex-wrap gap-1.5">
+          <button type="button" data-eq="flat" class="eq-preset-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all">기본</button>
+          <button type="button" data-eq="deepbass" class="eq-preset-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all">초저음</button>
+          <button type="button" data-eq="bass" class="eq-preset-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all">베이스</button>
+          <button type="button" data-eq="vocal" class="eq-preset-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all">보컬</button>
+          <button type="button" data-eq="pop" class="eq-preset-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all">팝</button>
+          <button type="button" data-eq="rock" class="eq-preset-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all">록</button>
+          <button type="button" data-eq="jazz" class="eq-preset-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all">재즈</button>
+          <button type="button" data-eq="club" class="eq-preset-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all">클럽 EDM</button>
+          <button type="button" data-eq="classic" class="eq-preset-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all">클래식</button>
+        </div>
+
+        <div class="rounded-2xl bg-slate-950/90 p-2 border border-cyan-500/20 shadow-inner">
+          <canvas id="eqVisualizerCanvas" class="w-full h-20 block"></canvas>
+        </div>
+
+        <div id="eqSlidersGrid" class="grid grid-cols-10 gap-1 text-center pt-1">
+          <div class="flex flex-col items-center gap-1.5 bg-white/5 rounded-xl py-2 px-0.5 border border-white/5">
+            <span id="eqVal0" class="text-[9px] font-extrabold text-cyan-300 tabular-nums leading-none">0</span>
+            <div class="h-24 flex items-center justify-center">
+              <input type="range" data-band="0" min="-12" max="12" step="1" value="0" style="writing-mode: vertical-lr; direction: rtl; width: 18px; height: 92px;" class="eq-band-slider accent-cyan-400 cursor-pointer" />
+            </div>
+            <span class="text-[9px] font-bold text-slate-400 leading-none">31Hz</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 bg-white/5 rounded-xl py-2 px-0.5 border border-white/5">
+            <span id="eqVal1" class="text-[9px] font-extrabold text-cyan-300 tabular-nums leading-none">0</span>
+            <div class="h-24 flex items-center justify-center">
+              <input type="range" data-band="1" min="-12" max="12" step="1" value="0" style="writing-mode: vertical-lr; direction: rtl; width: 18px; height: 92px;" class="eq-band-slider accent-cyan-400 cursor-pointer" />
+            </div>
+            <span class="text-[9px] font-bold text-slate-400 leading-none">62Hz</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 bg-white/5 rounded-xl py-2 px-0.5 border border-white/5">
+            <span id="eqVal2" class="text-[9px] font-extrabold text-cyan-300 tabular-nums leading-none">0</span>
+            <div class="h-24 flex items-center justify-center">
+              <input type="range" data-band="2" min="-12" max="12" step="1" value="0" style="writing-mode: vertical-lr; direction: rtl; width: 18px; height: 92px;" class="eq-band-slider accent-cyan-400 cursor-pointer" />
+            </div>
+            <span class="text-[9px] font-bold text-slate-400 leading-none">125Hz</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 bg-white/5 rounded-xl py-2 px-0.5 border border-white/5">
+            <span id="eqVal3" class="text-[9px] font-extrabold text-cyan-300 tabular-nums leading-none">0</span>
+            <div class="h-24 flex items-center justify-center">
+              <input type="range" data-band="3" min="-12" max="12" step="1" value="0" style="writing-mode: vertical-lr; direction: rtl; width: 18px; height: 92px;" class="eq-band-slider accent-cyan-400 cursor-pointer" />
+            </div>
+            <span class="text-[9px] font-bold text-slate-400 leading-none">250Hz</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 bg-white/5 rounded-xl py-2 px-0.5 border border-white/5">
+            <span id="eqVal4" class="text-[9px] font-extrabold text-cyan-300 tabular-nums leading-none">0</span>
+            <div class="h-24 flex items-center justify-center">
+              <input type="range" data-band="4" min="-12" max="12" step="1" value="0" style="writing-mode: vertical-lr; direction: rtl; width: 18px; height: 92px;" class="eq-band-slider accent-cyan-400 cursor-pointer" />
+            </div>
+            <span class="text-[9px] font-bold text-slate-400 leading-none">500Hz</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 bg-white/5 rounded-xl py-2 px-0.5 border border-white/5">
+            <span id="eqVal5" class="text-[9px] font-extrabold text-cyan-300 tabular-nums leading-none">0</span>
+            <div class="h-24 flex items-center justify-center">
+              <input type="range" data-band="5" min="-12" max="12" step="1" value="0" style="writing-mode: vertical-lr; direction: rtl; width: 18px; height: 92px;" class="eq-band-slider accent-cyan-400 cursor-pointer" />
+            </div>
+            <span class="text-[9px] font-bold text-slate-400 leading-none">1k</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 bg-white/5 rounded-xl py-2 px-0.5 border border-white/5">
+            <span id="eqVal6" class="text-[9px] font-extrabold text-cyan-300 tabular-nums leading-none">0</span>
+            <div class="h-24 flex items-center justify-center">
+              <input type="range" data-band="6" min="-12" max="12" step="1" value="0" style="writing-mode: vertical-lr; direction: rtl; width: 18px; height: 92px;" class="eq-band-slider accent-cyan-400 cursor-pointer" />
+            </div>
+            <span class="text-[9px] font-bold text-slate-400 leading-none">2k</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 bg-white/5 rounded-xl py-2 px-0.5 border border-white/5">
+            <span id="eqVal7" class="text-[9px] font-extrabold text-cyan-300 tabular-nums leading-none">0</span>
+            <div class="h-24 flex items-center justify-center">
+              <input type="range" data-band="7" min="-12" max="12" step="1" value="0" style="writing-mode: vertical-lr; direction: rtl; width: 18px; height: 92px;" class="eq-band-slider accent-cyan-400 cursor-pointer" />
+            </div>
+            <span class="text-[9px] font-bold text-slate-400 leading-none">4k</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 bg-white/5 rounded-xl py-2 px-0.5 border border-white/5">
+            <span id="eqVal8" class="text-[9px] font-extrabold text-cyan-300 tabular-nums leading-none">0</span>
+            <div class="h-24 flex items-center justify-center">
+              <input type="range" data-band="8" min="-12" max="12" step="1" value="0" style="writing-mode: vertical-lr; direction: rtl; width: 18px; height: 92px;" class="eq-band-slider accent-cyan-400 cursor-pointer" />
+            </div>
+            <span class="text-[9px] font-bold text-slate-400 leading-none">8k</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 bg-white/5 rounded-xl py-2 px-0.5 border border-white/5">
+            <span id="eqVal9" class="text-[9px] font-extrabold text-cyan-300 tabular-nums leading-none">0</span>
+            <div class="h-24 flex items-center justify-center">
+              <input type="range" data-band="9" min="-12" max="12" step="1" value="0" style="writing-mode: vertical-lr; direction: rtl; width: 18px; height: 92px;" class="eq-band-slider accent-cyan-400 cursor-pointer" />
+            </div>
+            <span class="text-[9px] font-bold text-slate-400 leading-none">16k</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Standalone Shift Alarm Modal -->
+  <div id="alarmModal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full shadow-xl border border-slate-200 overflow-hidden">
+      <div class="p-4 border-b border-slate-100 flex items-center justify-between">
+        <h3 id="lblAlarmTitle" class="text-base font-bold text-slate-900 flex items-center gap-1.5">
+          <span>⏰</span>
+          <span>교대 알람 설정</span>
+        </h3>
+        <button id="closeAlarmModalBtn" type="button" class="p-1 rounded-lg hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-4 space-y-3.5">
+        <div class="flex items-center justify-between p-3 rounded-xl bg-amber-50 border border-amber-200">
+          <label for="alarmEnabledChk" id="lblAlarmEnableTxt" class="text-xs font-bold text-amber-900 cursor-pointer">교대 알람 사용하기</label>
+          <input id="alarmEnabledChk" type="checkbox" checked class="w-4 h-4 accent-amber-600 cursor-pointer" />
+        </div>
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input id="dayAlarmChk" type="checkbox" checked class="w-4 h-4 accent-amber-600 cursor-pointer" />
+              <span id="lblDayAlarm" class="text-xs font-semibold text-slate-700">주간 출근 알람</span>
+            </label>
+            <input id="dayAlarmTimeInput" type="time" value="05:20" class="w-32 rounded-xl border border-slate-200 px-2.5 py-1.5 text-xs bg-white" />
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input id="nightAlarmChk" type="checkbox" checked class="w-4 h-4 accent-amber-600 cursor-pointer" />
+              <span id="lblNightAlarm" class="text-xs font-semibold text-slate-700">야간 출근 알람</span>
+            </label>
+            <input id="nightAlarmTimeInput" type="time" value="17:00" class="w-32 rounded-xl border border-slate-200 px-2.5 py-1.5 text-xs bg-white" />
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input id="eveAlarmChk" type="checkbox" checked class="w-4 h-4 accent-amber-600 cursor-pointer" />
+              <span id="lblEveAlarm" class="text-xs font-semibold text-slate-700">출근 전날 알림</span>
+            </label>
+            <input id="eveAlarmTimeInput" type="time" value="21:00" class="w-32 rounded-xl border border-slate-200 px-2.5 py-1.5 text-xs bg-white" />
+          </div>
+        </div>
+        <div class="pt-1 border-t border-slate-100 space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <label for="alarmSoundSelect" id="lblAlarmSound" class="text-xs font-semibold text-slate-700">알람 음악</label>
+            <button id="pickSystemRingtoneBtn" type="button" class="text-[11px] font-bold text-indigo-600 hover:underline">폰 알람음 고르기</button>
+          </div>
+          <select id="alarmSoundSelect" class="w-full rounded-xl border border-slate-200 px-2.5 py-2 text-xs bg-white text-slate-800">
+            <option value="">기본 알람음 (시스템)</option>
+          </select>
+        </div>
+        <p id="lblAlarmNote" class="text-[11px] text-slate-500">※ 안드로이드 APK 앱에서 화면이 꺼져 있어도 정해진 시간에 울립니다.</p>
+      </div>
+      <div class="p-3.5 border-t border-slate-100 bg-slate-50 flex justify-end gap-2">
+        <button id="cancelAlarmModalBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-slate-300">취소</button>
+        <button id="saveAlarmModalBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold bg-amber-600 text-white hover:bg-amber-700">알람 저장</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-xl border border-slate-200 overflow-hidden">
+      <div class="p-4 border-b border-slate-100 flex items-center justify-between">
+        <h3 id="settingsModalTitle" class="text-base font-bold text-slate-900">교대 형태 및 근무 패턴 설정</h3>
+        <button id="closeSettingsBtn" type="button" class="p-1 rounded-lg hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-4 space-y-4 max-h-[75vh] overflow-y-auto text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <div>
+            <span id="lblSettingsLang" class="block text-xs font-semibold text-slate-700 mb-1.5">언어 (Language / 言語)</span>
+            <div id="settingsLangGroup" class="grid grid-cols-3 gap-1.5">
+              <button type="button" data-lang="ko" class="lang-opt-btn py-1.5 rounded-lg text-xs font-bold border">한국어</button>
+              <button type="button" data-lang="en" class="lang-opt-btn py-1.5 rounded-lg text-xs font-bold border">English</button>
+              <button type="button" data-lang="ja" class="lang-opt-btn py-1.5 rounded-lg text-xs font-bold border">日本語</button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between sm:justify-end gap-2 pt-1">
+            <label for="showKrExtrasChk" id="lblShowKrExtras" class="text-xs font-semibold text-slate-700 cursor-pointer">한국 공휴일 · 음력 표시</label>
+            <input id="showKrExtrasChk" type="checkbox" class="w-4 h-4 accent-indigo-600 cursor-pointer" />
+          </div>
+        </div>
+        <div>
+          <span id="lblShiftMode" class="block text-xs font-semibold text-slate-700 mb-1.5">교대 형태</span>
+          <div id="shiftModeGroup" class="grid grid-cols-3 gap-2">
+            <button type="button" data-mode="4x2" class="mode-btn py-2 px-2 rounded-xl text-xs font-bold border transition-colors">4조 2교대</button>
+            <button type="button" data-mode="3x3" class="mode-btn py-2 px-2 rounded-xl text-xs font-bold border transition-colors">3조 3교대</button>
+            <button type="button" data-mode="2x2" class="mode-btn py-2 px-2 rounded-xl text-xs font-bold border transition-colors">2조 2교대</button>
+          </div>
+        </div>
+        <div>
+          <label for="patternPresetSelect" id="lblPatternPreset" class="block text-xs font-semibold text-slate-700 mb-1">교대 패턴 선택</label>
+          <select id="patternPresetSelect" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="주주휴휴야야휴휴">주주휴휴야야휴휴 (8일 주기 · 주2·휴2·야2·휴2)</option>
+            <option value="custom">사용자 지정 패턴</option>
+          </select>
+        </div>
+
+        <div id="customPatternBox" class="hidden space-y-2.5 p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <label for="customPatternInput" id="lblCustomPattern" class="block text-xs font-semibold text-slate-700">패턴 직접 만들기 (버튼을 누르거나 직접 입력)</label>
+          <input id="customPatternInput" type="text" placeholder="예: 주주휴휴야야휴휴" class="w-full rounded-lg border border-slate-200 px-3 py-1.5 text-sm font-bold tracking-wider bg-white" />
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" data-pat="주" class="pat-add-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200 hover:bg-amber-200">+ 주</button>
+            <button type="button" data-pat="오" class="pat-add-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-teal-100 text-teal-800 border border-teal-200 hover:bg-teal-200">+ 오</button>
+            <button type="button" data-pat="야" class="pat-add-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-100 text-indigo-800 border border-indigo-200 hover:bg-indigo-200">+ 야</button>
+            <button type="button" data-pat="휴" class="pat-add-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200 hover:bg-emerald-200">+ 휴</button>
+            <button type="button" id="patBackspaceBtn" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100">← 지우기</button>
+            <button type="button" id="patClearBtn" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-white text-rose-600 border border-slate-200 hover:bg-rose-50">전체 비우기</button>
+          </div>
+          <p class="text-[11px] text-slate-500">예: 주주휴휴야야휴휴, 주주주야야야휴휴휴, 주야휴휴</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="baseDateInput" id="lblBaseDate" class="block text-xs font-semibold text-slate-700 mb-1">기준일 (패턴 첫날)</label>
+            <input id="baseDateInput" type="date" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div>
+            <label for="baseTeamSelect" id="lblBaseTeam" class="block text-xs font-semibold text-slate-700 mb-1">기준일에 첫날(주간) 시작 조</label>
+            <select id="baseTeamSelect" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <option value="0">A조</option>
+              <option value="1">B조</option>
+              <option value="2">C조</option>
+              <option value="3">D조</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+          <div class="flex items-center justify-between">
+            <span id="lblTeamOffsets" class="text-xs font-semibold text-slate-700">조별 시작 위치 개별 설정 (선택)</span>
+            <button id="resetTeamOffsetsBtn" type="button" class="text-[11px] font-semibold text-indigo-600 hover:underline">자동 순환으로 맞추기</button>
+          </div>
+          <div id="customTeamOffsetsGrid" class="grid grid-cols-4 gap-2">
+            <div>
+              <label for="teamOffset0" class="block text-[11px] text-slate-500 mb-0.5">A조</label>
+              <select id="teamOffset0" class="team-offset-select w-full rounded-lg border border-slate-200 px-1.5 py-1 text-xs bg-white"></select>
+            </div>
+            <div>
+              <label for="teamOffset1" class="block text-[11px] text-slate-500 mb-0.5">B조</label>
+              <select id="teamOffset1" class="team-offset-select w-full rounded-lg border border-slate-200 px-1.5 py-1 text-xs bg-white"></select>
+            </div>
+            <div>
+              <label for="teamOffset2" class="block text-[11px] text-slate-500 mb-0.5">C조</label>
+              <select id="teamOffset2" class="team-offset-select w-full rounded-lg border border-slate-200 px-1.5 py-1 text-xs bg-white"></select>
+            </div>
+            <div>
+              <label for="teamOffset3" class="block text-[11px] text-slate-500 mb-0.5">D조</label>
+              <select id="teamOffset3" class="team-offset-select w-full rounded-lg border border-slate-200 px-1.5 py-1 text-xs bg-white"></select>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="dayShiftStartInput" id="lblDayStart" class="block text-xs font-semibold text-slate-700 mb-1">주간 시작</label>
+            <input id="dayShiftStartInput" type="time" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="dayShiftEndInput" id="lblDayEnd" class="block text-xs font-semibold text-slate-700 mb-1">주간 종료</label>
+            <input id="dayShiftEndInput" type="time" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="nightShiftStartInput" id="lblNightStart" class="block text-xs font-semibold text-slate-700 mb-1">야간 시작</label>
+            <input id="nightShiftStartInput" type="time" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="nightShiftEndInput" id="lblNightEnd" class="block text-xs font-semibold text-slate-700 mb-1">야간 종료 (익일)</label>
+            <input id="nightShiftEndInput" type="time" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm" />
+          </div>
+          <div id="afternoonStartBox" class="hidden">
+            <label for="afternoonShiftStartInput" id="lblAfternoonStart" class="block text-xs font-semibold text-slate-700 mb-1">오후 시작 (3교대)</label>
+            <input id="afternoonShiftStartInput" type="time" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm" />
+          </div>
+          <div id="afternoonEndBox" class="hidden">
+            <label for="afternoonShiftEndInput" id="lblAfternoonEnd" class="block text-xs font-semibold text-slate-700 mb-1">오후 종료 (3교대)</label>
+            <input id="afternoonShiftEndInput" type="time" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm" />
+          </div>
+        </div>
+
+
+      </div>
+      <div class="p-4 border-t border-slate-100 bg-slate-50 flex justify-end gap-2">
+        <button id="resetDefaultBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-200 transition-colors">기본값 초기화</button>
+        <button id="saveSettingsBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition-colors">설정 적용</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Install & Share Modal -->
+  <div id="installShareModal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full shadow-xl border border-slate-200 overflow-hidden">
+      <div class="p-4 border-b border-slate-100 flex items-center justify-between">
+        <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
+          <i data-lucide="smartphone" class="w-4 h-4 text-indigo-600"></i>
+          앱 설치 및 동료 공유
+        </h3>
+        <button id="closeInstallShareBtn" type="button" class="p-1 rounded-lg hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-4 space-y-4 text-xs text-slate-600">
+        <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-100 space-y-2">
+          <p class="font-bold text-indigo-900">동료에게 링크 공유하기</p>
+          <p class="text-indigo-800 leading-relaxed">아래 버튼으로 주소를 복사해 카톡으로 보내세요. 각자 본인 조(A·B·C·D조)를 눌러 쓸 수 있습니다.</p>
+          <p class="text-rose-600 font-bold leading-relaxed">※ 카톡에서 열었을 때는 하단 점 세 개(⋮) → '다른 브라우저로 열기'를 해야 앱 설치가 가능합니다.</p>
+          <div class="flex gap-2 pt-1">
+            <button id="copyShareUrlBtn" type="button" class="flex-1 py-2 px-3 rounded-lg bg-indigo-600 text-white font-semibold hover:bg-indigo-700 transition-colors">현재 주소 복사</button>
+            <button id="nativeShareBtn" type="button" class="py-2 px-3 rounded-lg bg-white text-indigo-700 border border-indigo-200 font-semibold hover:bg-indigo-50 transition-colors">공유하기</button>
+          </div>
+        </div>
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between">
+            <p class="font-bold text-slate-900">스마트폰 바탕화면에 앱으로 추가</p>
+            <button id="modalInstallBtn" type="button" class="hidden px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-semibold hover:bg-emerald-700">지금 바로 설치</button>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+            <p class="font-semibold text-slate-800">아이폰 (Safari)</p>
+            <p>하단 <strong>공유(□↑)</strong> 버튼 → <strong>홈 화면에 추가</strong></p>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+            <p class="font-semibold text-slate-800">안드로이드 (Chrome)</p>
+            <p>우측 상단 <strong>⋮(메뉴)</strong> → <strong>홈 화면에 추가</strong> 또는 <strong>앱 설치</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBox" class="fixed bottom-20 right-4 z-50 pointer-events-none opacity-0 transition-opacity duration-300">
+    <div id="toastContent" class="bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2"></div>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'shift4x2_alarm_app_v4';
+      // ================= I18N (KO / EN / ZH) =================
+      const LANG_KEY = 'shift4x2_lang_v1';
+      function detectDefaultLang() {
+        try {
+          const saved = localStorage.getItem(LANG_KEY);
+          if (saved && ['ko', 'en', 'ja'].includes(saved)) return saved;
+        } catch (e) {}
+        const nav = (navigator.language || 'ko').toLowerCase();
+        if (nav.startsWith('ja')) return 'ja';
+        if (nav.startsWith('ko')) return 'ko';
+        return 'en';
+      }
+      let currentLang = detectDefaultLang();
+
+      const I18N = {
+        ko: {
+          langBadge: '한',
+          settings: '근무 설정',
+          install: '앱 설치',
+          todayBtn: '오늘',
+          dows: ['일', '월', '화', '수', '목', '금', '토'],
+          teamSuffix: '조',
+          shiftShort: { '주': '주', '오': '오', '야': '야', '비': '비', '휴': '휴', '특주': '주특', '특야': '야특', '휴가': '휴가' },
+          shiftFull: { '주': '주간', '오': '오후', '야': '야간', '비': '비번', '휴': '휴무', '특주': '주간특근', '특야': '야간특근', '휴가': '휴가' },
+          myShiftToday: '오늘 내 근무',
+          myTeamLabel: '내 근무조:',
+          monthlyMemo: '월별 메모',
+          monthlyMemoPh: '이번 달 메모를 입력하세요...',
+          save: '저장',
+          tabCal: '근무표 달력',
+          tabDetail: '근무 변경·상세',
+          tabMusic: '음악 플레이어',
+          dayMemoPh: '이 날의 메모 (예: 반차, B조 대근, 병원)',
+          saveMemo: '메모 저장',
+          eqBtn: '이퀄라이저',
+          addMusic: '음악 추가',
+          addFolder: '폴더',
+          clearAll: '전체 비우기',
+          dayCount: '일',
+          estHours: '예상 근무',
+          hoursUnit: '시간',
+          shiftHourUnit: '시간 교대',
+          selDetailTitle: '선택한 날짜 상세',
+          selDetailHint: '조 카드를 누르면 해당 조를 개별 변경할 수 있습니다.',
+          quickChange: '빠른 근무 변경',
+          quickChangeApply: '개별 적용',
+          musicHeader: '내 음악 플레이어',
+          musicEmptyTitle: '재생할 음악을 추가해 주세요',
+          musicEmptyMeta: 'MP3 · M4A · WAV 파일 지원 (기기 내 자동 저장)',
+          playlistTitle: '재생 목록',
+          playlistSub: '곡을 꾹 누르면 위아래로 순서를 이동할 수 있습니다.',
+          emptyPlaylistHtml: '저장된 음악이 없습니다. 위 <strong>음악 추가</strong> 버튼을 눌러 MP3 파일을 담아보세요.',
+          repeatAll: '전체반복',
+          repeatOne: '한곡반복',
+          repeatOff: '반복끔',
+          showKrExtras: '한국 공휴일 · 음력 표시'
+        },
+        en: {
+          langBadge: 'EN',
+          settings: 'Settings',
+          install: 'Install',
+          todayBtn: 'Today',
+          dows: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+          teamSuffix: '',
+          shiftShort: { '주': 'D', '오': 'E', '야': 'N', '비': 'R', '휴': 'Off', '특주': 'OT-D', '특야': 'OT-N', '휴가': 'Vac' },
+          shiftFull: { '주': 'Day', '오': 'Evening', '야': 'Night', '비': 'Rest', '휴': 'Off', '특주': 'OT Day', '특야': 'OT Night', '휴가': 'Vacation' },
+          myShiftToday: "Today's Shift",
+          myTeamLabel: 'My Team:',
+          monthlyMemo: 'Month Note',
+          monthlyMemoPh: 'Add a note for this month...',
+          save: 'Save',
+          tabCal: 'Calendar',
+          tabDetail: 'Edit & Detail',
+          tabMusic: 'Music',
+          dayMemoPh: 'Note for this day (e.g., PTO, swap)',
+          saveMemo: 'Save Note',
+          eqBtn: 'Equalizer',
+          addMusic: 'Add Music',
+          addFolder: 'Folder',
+          clearAll: 'Clear All',
+          dayCount: 'd',
+          estHours: 'Est. Hours',
+          hoursUnit: 'h',
+          shiftHourUnit: 'h shift',
+          selDetailTitle: 'Selected Date Detail',
+          selDetailHint: 'Tap a team card to override that team.',
+          quickChange: 'Quick Shift Edit',
+          quickChangeApply: 'Selected',
+          musicHeader: 'My Music Player',
+          musicEmptyTitle: 'Add audio files to play',
+          musicEmptyMeta: 'MP3 · M4A · WAV supported (saved locally)',
+          playlistTitle: 'Playlist',
+          playlistSub: 'Long-press any track to drag and reorder.',
+          emptyPlaylistHtml: 'No saved music yet. Tap <strong>Add Music</strong> above to add MP3 files.',
+          repeatAll: 'Repeat All',
+          repeatOne: 'Repeat 1',
+          repeatOff: 'Repeat Off',
+          showKrExtras: 'Show KR Holidays & Lunar'
+        },
+        ja: {
+          langBadge: '日',
+          settings: '勤務設定',
+          install: 'アプリ導入',
+          todayBtn: '今日',
+          dows: ['日', '月', '火', '水', '木', '金', '土'],
+          teamSuffix: '班',
+          shiftShort: { '주': '日', '오': '夕', '야': '夜', '비': '休', '휴': '休', '특주': '日残', '특야': '夜残', '휴가': '有給' },
+          shiftFull: { '주': '日勤', '오': '準夜', '야': '夜勤', '비': '休み', '휴': '公休', '특주': '日勤残業', '특야': '夜勤残業', '휴가': '有給休暇' },
+          myShiftToday: '本日の勤務',
+          myTeamLabel: '自分の班:',
+          monthlyMemo: '今月のメモ',
+          monthlyMemoPh: '今月のメモを入力...',
+          save: '保存',
+          tabCal: 'シフト表',
+          tabDetail: '変更・詳細',
+          tabMusic: '音楽再生',
+          dayMemoPh: 'この日のメモ (例: 有給、交代)',
+          saveMemo: 'メモ保存',
+          eqBtn: 'イコライザー',
+          addMusic: '音楽追加',
+          addFolder: 'フォルダ',
+          clearAll: 'すべて削除',
+          dayCount: '日',
+          estHours: '予定時間',
+          hoursUnit: '時間',
+          shiftHourUnit: '時間制',
+          selDetailTitle: '選択日の詳細',
+          selDetailHint: '班カードをタップして個別に変更できます。',
+          quickChange: 'シフト変更',
+          quickChangeApply: '個別適用',
+          musicHeader: '音楽プレーヤー',
+          musicEmptyTitle: '再生する音楽を追加してください',
+          musicEmptyMeta: 'MP3 · M4A · WAV 対応 (端末に自動保存)',
+          playlistTitle: 'プレイリスト',
+          playlistSub: '並替ボタンで簡単に順番を変更できます。',
+          emptyPlaylistHtml: '保存された音楽がありません。上の <strong>音楽追加</strong> から MP3 を追加してください。',
+          repeatAll: '全曲リピート',
+          repeatOne: '1曲リピート',
+          repeatOff: 'リピートOFF',
+          showKrExtras: '韓国の祝日・旧暦を表示'
+        }
+      };
+
+      const I18N_EXTRA = {
+        ko: {
+          settingsTitle: '교대 형태 및 근무 패턴 설정',
+          shiftMode: '교대 형태',
+          modes: { '4x2': '4조 2교대', '3x3': '3조 3교대', '2x2': '2조 2교대' },
+          patternSelect: '교대 패턴 선택',
+          customPatternOpt: '사용자 지정 패턴',
+          customPatternLbl: '패턴 직접 만들기 (버튼을 누르거나 직접 입력)',
+          baseDate: '기준일 (패턴 첫날)',
+          baseTeam: '기준일에 첫날(주간) 시작 조',
+          teamOffsets: '조별 시작 위치 개별 설정 (선택)',
+          autoRotate: '자동 순환으로 맞추기',
+          dayStart: '주간 시작', dayEnd: '주간 종료',
+          nightStart: '야간 시작', nightEnd: '야간 종료 (익일)',
+          aftStart: '오후 시작 (3교대)', aftEnd: '오후 종료 (3교대)',
+          resetDefault: '기본값 초기화', saveApply: '설정 적용',
+          dayUnit: '일',
+          overrides: { '': '기본', '주': '주간', '오': '오후', '야': '야간', '휴': '휴무', '휴가': '휴가', '주특': '주특', '야특': '야특', '특주': '주특', '특야': '야특' },
+          meTag: '(나)', eqTitle: '10밴드 프로 이퀄라이저 (EQ)',
+          eqPresets: { flat: '기본', deepbass: '초저음', bass: '베이스', vocal: '보컬', pop: '팝', rock: '록', jazz: '재즈', club: '클럽 EDM', classic: '클래식' },
+          repeatAll: '전체반복', repeatOne: '한곡반복', repeatOff: '반복끔',
+          presetsLabel: {
+            '주주휴휴야야휴휴': '주주휴휴야야휴휴 (한국 4조 2교대 · 8일)',
+            '주주야야휴휴': '주주야야휴휴 (중국/글로벌 6일 순환)',
+            '주주주주휴휴휴휴': '주주주주휴휴휴휴 (4-On-4-Off · 8일)',
+            '주주휴휴주주주휴휴주주휴휴휴': 'Panama 2-2-3 (미국/유럽 · 14일)',
+            '주야휴휴': '주야휴휴 (4일 주기 · 맞교대형)',
+            '주주주오오오야야야휴휴휴': '주주주오오오야야야휴휴휴 (3조 3교대 · 12일)',
+            '주주주야야야오오오휴휴휴': '주주주야야야오오오휴휴휴 (역순환 3교대)',
+            '주오야휴': '주오야휴 (4일 단기 순환)',
+            '주주휴휴': '주주휴휴 (4일 주기 · 주간 2교대)'
+          }
+        },
+        en: {
+          settingsTitle: 'Shift Mode & Pattern Settings',
+          shiftMode: 'Shift System',
+          modes: { '4x2': '4-Team 2-Shift', '3x3': '3-Team 3-Shift', '2x2': '2-Team 2-Shift' },
+          patternSelect: 'Select Pattern',
+          customPatternOpt: 'Custom Pattern',
+          customPatternLbl: 'Build Custom Pattern (tap buttons or type)',
+          baseDate: 'Reference Date (Day 1)',
+          baseTeam: 'Starting Team on Reference Date',
+          teamOffsets: 'Per-Team Start Offset (Optional)',
+          autoRotate: 'Auto Align',
+          dayStart: 'Day Start', dayEnd: 'Day End',
+          nightStart: 'Night Start', nightEnd: 'Night End (+1d)',
+          aftStart: 'Evening Start', aftEnd: 'Evening End',
+          resetDefault: 'Reset Default', saveApply: 'Apply Settings',
+          dayUnit: 'd',
+          overrides: { '': 'Default', '주': 'Day', '오': 'Eve', '야': 'Night', '휴': 'Off', '휴가': 'Vac', '주특': 'OT-D', '야특': 'OT-N', '특주': 'OT-D', '특야': 'OT-N' },
+          meTag: '(Me)', eqTitle: '10-Band Pro Equalizer (EQ)',
+          eqPresets: { flat: 'Flat', deepbass: 'Deep Bass', bass: 'Bass', vocal: 'Vocal', pop: 'Pop', rock: 'Rock', jazz: 'Jazz', club: 'Club EDM', classic: 'Classic' },
+          repeatAll: 'Repeat All', repeatOne: 'Repeat 1', repeatOff: 'Repeat Off',
+          presetsLabel: {
+            '주주휴휴야야휴휴': 'D-D-Off-Off-N-N-Off-Off (8d Cycle)',
+            '주주야야휴휴': 'D-D-N-N-Off-Off (6d Cycle)',
+            '주주주주휴휴휴휴': '4-On-4-Off (8d Cycle)',
+            '주주휴휴주주주휴휴주주휴휴휴': 'Panama 2-2-3 (14d Cycle)',
+            '주야휴휴': 'D-N-Off-Off (4d Cycle)',
+            '주주주오오오야야야휴휴휴': '3xD-3xE-3xN-3xOff (12d 3-Shift)',
+            '주주주야야야오오오휴휴휴': '3xD-3xN-3xE-3xOff (12d Reverse)',
+            '주오야휴': 'D-E-N-Off (4d Cycle)',
+            '주주휴휴': 'D-D-Off-Off (4d 2-Team)'
+          }
+        },
+        ja: {
+          settingsTitle: '交代制・シフトパターン設定',
+          shiftMode: '交代形態',
+          modes: { '4x2': '4班2交代', '3x3': '3班3交代', '2x2': '2班2交代' },
+          patternSelect: 'シフトパターン選択',
+          customPatternOpt: 'カスタムパターン',
+          customPatternLbl: 'パターン作成 (ボタンまたは直接入力)',
+          baseDate: '基準日 (パターン1日目)',
+          baseTeam: '基準日の日勤開始班',
+          teamOffsets: '班ごとの開始位置調整 (任意)',
+          autoRotate: '自動ローテーション',
+          dayStart: '日勤開始', dayEnd: '日勤終了',
+          nightStart: '夜勤開始', nightEnd: '夜勤終了 (翌日)',
+          aftStart: '準夜開始', aftEnd: '準夜終了',
+          resetDefault: '初期化', saveApply: '設定を適用',
+          dayUnit: '日目',
+          overrides: { '': '基本', '주': '日勤', '오': '準夜', '야': '夜勤', '휴': '公休', '휴가': '有給', '주특': '日残', '야특': '夜残', '특주': '日残', '특야': '夜残' },
+          meTag: '(自分)', eqTitle: '10バンド プロEQ',
+          eqPresets: { flat: 'フラット', deepbass: '重低音', bass: 'ベース', vocal: 'ボーカル', pop: 'ポップ', rock: 'ロック', jazz: 'ジャズ', club: 'クラブ', classic: 'クラシック' },
+          repeatAll: '全曲リピート', repeatOne: '1曲リピート', repeatOff: 'リピートOFF',
+          presetsLabel: {
+            '주주휴휴야야휴휴': '日日休休夜夜休休 (8日 4班2交代)',
+            '주주야야휴휴': '日日夜夜休休 (6日サイクル)',
+            '주주주주휴휴휴휴': '4勤4休 (8日サイクル)',
+            '주주휴휴주주주휴휴주주휴휴휴': 'Panama 2-2-3 (14日サイクル)',
+            '주야휴휴': '日夜休休 (4日サイクル)',
+            '주주주오오오야야야휴휴휴': '3日3夕3夜3休 (12日 3班3交代)',
+            '주주주야야야오오오휴휴휴': '3日3夜3夕3休 (12日逆順)',
+            '주오야휴': '日夕夜休 (4日サイクル)',
+            '주주휴휴': '日日休休 (4日 2班交代)'
+          }
+        }
+      };
+      function tre(key) {
+        return (I18N_EXTRA[currentLang] && I18N_EXTRA[currentLang][key] !== undefined) ? I18N_EXTRA[currentLang][key] : I18N_EXTRA.ko[key];
+      }
+
+      function tr(key) {
+        return (I18N[currentLang] && I18N[currentLang][key] !== undefined) ? I18N[currentLang][key] : I18N.ko[key];
+      }
+      function getTeamLabel(idx) {
+        const letters = ['A', 'B', 'C', 'D'];
+        return letters[idx] + tr('teamSuffix');
+      }
+      function getShiftBadgeShort(sh) {
+        return (tr('shiftShort')[sh]) || sh;
+      }
+      function getShiftFullLabel(sh) {
+        return (tr('shiftFull')[sh]) || sh;
+      }
+      function getShowKrExtras() {
+        if (typeof state.showKrExtras === 'boolean') return state.showKrExtras;
+        return currentLang === 'ko';
+      }
+
+      const TEAM_NAMES = ['A조', 'B조', 'C조', 'D조'];
+
+      const MODE_CONFIGS = {
+        '4x2': {
+          title: '교대근무표 & 뮤직',
+          teamCount: 4,
+          hoursPerShift: 12,
+          defaultPattern: '주주휴휴야야휴휴',
+          presets: [
+            { value: '주주휴휴야야휴휴', label: '주주휴휴야야휴휴 (한국 4조 2교대 · 8일)' },
+            { value: '주주야야휴휴', label: '주주야야휴휴 (중국/글로벌 6일 순환)' },
+            { value: '주주주주휴휴휴휴', label: '주주주주휴휴휴휴 (4-On-4-Off · 8일)' },
+            { value: '주주휴휴주주주휴휴주주휴휴휴', label: 'Panama 2-2-3 (미국/유럽 · 14일)' },
+            { value: '주야휴휴', label: '주야휴휴 (4일 주기 · 맞교대형)' }
+          ]
+        },
+        '3x3': {
+          title: '교대근무표 & 뮤직',
+          teamCount: 3,
+          hoursPerShift: 8,
+          defaultPattern: '주주주오오오야야야휴휴휴',
+          presets: [
+            { value: '주주주오오오야야야휴휴휴', label: '주주주오오오야야야휴휴휴 (12일 주기 · 3일 순환)' },
+            { value: '주주오오야야휴휴휴', label: '주주오오야야휴휴휴 (9일 주기 · 2근 3휴형)' },
+            { value: '주주오오야야', label: '주주오오야야 (6일 주기 · 무휴형)' }
+          ]
+        },
+        '2x2': {
+          title: '교대근무표 & 뮤직',
+          teamCount: 2,
+          hoursPerShift: 12,
+          defaultPattern: '주주야야휴휴',
+          presets: [
+            { value: '주주야야휴휴', label: '주주야야휴휴 (6일 주기 · 주2·야2·휴2)' },
+            { value: '주주야야', label: '주주야야 (4일 주기 · 주2·야2)' },
+            { value: '주야휴휴', label: '주야휴휴 (4일 주기 · 주1·야1·휴2)' }
+          ]
+        }
+      };
+
+      const KR_HOLIDAYS = {
+        '2026-01-01': '신정',
+        '2026-02-16': '설날 연휴',
+        '2026-02-17': '설날',
+        '2026-02-18': '설날 연휴',
+        '2026-03-01': '삼일절',
+        '2026-03-02': '대체공휴일',
+        '2026-05-01': '노동절',
+        '2026-05-05': '어린이날',
+        '2026-05-24': '부처님오신날',
+        '2026-05-25': '대체공휴일',
+        '2026-06-03': '지방선거',
+        '2026-06-06': '현충일',
+        '2026-07-17': '제헌절',
+        '2026-08-15': '광복절',
+        '2026-08-17': '대체공휴일',
+        '2026-09-24': '추석 연휴',
+        '2026-09-25': '추석',
+        '2026-09-26': '추석 연휴',
+        '2026-10-03': '개천절',
+        '2026-10-05': '대체공휴일',
+        '2026-10-09': '한글날',
+        '2026-12-25': '성탄절',
+        '2027-01-01': '신정',
+        '2027-02-06': '설날 연휴',
+        '2027-02-07': '설날',
+        '2027-02-08': '설날 연휴',
+        '2027-02-09': '대체공휴일',
+        '2027-03-01': '삼일절',
+        '2027-05-01': '노동절',
+        '2027-05-03': '대체공휴일',
+        '2027-05-05': '어린이날',
+        '2027-05-13': '부처님오신날',
+        '2027-06-06': '현충일',
+        '2027-07-17': '제헌절',
+        '2027-07-19': '대체공휴일',
+        '2027-08-15': '광복절',
+        '2027-08-16': '대체공휴일',
+        '2027-09-14': '추석 연휴',
+        '2027-09-15': '추석',
+        '2027-09-16': '추석 연휴',
+        '2027-10-03': '개천절',
+        '2027-10-04': '대체공휴일',
+        '2027-10-09': '한글날',
+        '2027-10-11': '대체공휴일',
+        '2027-12-25': '성탄절',
+        '2027-12-27': '대체공휴일'
+      };
+
+      const FIXED_SOLAR_HOLIDAYS = {
+        '01-01': '신정', '03-01': '삼일절', '05-01': '노동절', '05-05': '어린이날',
+        '06-06': '현충일', '07-17': '제헌절', '08-15': '광복절', '10-03': '개천절',
+        '10-09': '한글날', '12-25': '성탄절'
+      };
+
+      function getHolidayName(dateStr) {
+        if (!getShowKrExtras()) return '';
+        if (KR_HOLIDAYS[dateStr]) return KR_HOLIDAYS[dateStr];
+        const year = Number(dateStr.slice(0, 4));
+        if (year !== 2026 && year !== 2027) return FIXED_SOLAR_HOLIDAYS[dateStr.slice(5)] || '';
+        return '';
+      }
+
+      const SHIFT_META = {
+        '주': { label: '주간', badgeClass: 'bg-amber-100 text-amber-800 border-amber-200', heroClass: 'bg-amber-400 text-slate-950' },
+        '오': { label: '오후', badgeClass: 'bg-teal-100 text-teal-800 border-teal-200', heroClass: 'bg-teal-500 text-white' },
+        '야': { label: '야간', badgeClass: 'bg-indigo-100 text-indigo-800 border-indigo-200', heroClass: 'bg-indigo-500 text-white' },
+        '비': { label: '비번', badgeClass: 'bg-sky-100 text-sky-800 border-sky-200', heroClass: 'bg-sky-400 text-slate-950' },
+        '휴': { label: '휴무', badgeClass: 'bg-emerald-100 text-emerald-800 border-emerald-200', heroClass: 'bg-emerald-400 text-slate-950' },
+        '특주': { label: '주특', shortLabel: '주특', badgeClass: 'bg-amber-400 text-slate-950 border-amber-500', heroClass: 'bg-amber-400 text-slate-950' },
+        '특야': { label: '야특', shortLabel: '야특', badgeClass: 'bg-zinc-800 text-white border-zinc-700', heroClass: 'bg-zinc-800 text-white' },
+        '휴가': { label: '휴가', badgeClass: 'bg-orange-600 text-white border-orange-700 rounded-full font-extrabold', heroClass: 'bg-orange-600 text-white', isCircle: true }
+      };
+
+      const DEFAULT_STATE = {
+        myTeam: 1,
+        shiftMode: '4x2',
+        pattern: '주주휴휴야야휴휴',
+        baseDate: '2026-11-24',
+        baseTeam: 3,
+        customTeamOffsets: null,
+        dayStart: '06:30',
+        dayEnd: '18:30',
+        afternoonStart: '14:00',
+        afternoonEnd: '22:00',
+        nightStart: '18:30',
+        nightEnd: '06:30',
+        overrides: {},
+        memos: {},
+        teamOverrides: { 0: {}, 1: {}, 2: {}, 3: {} },
+        teamMemos: { 0: {}, 1: {}, 2: {}, 3: {} },
+        monthlyMemos: {}
+      };
+
+      let state = loadState();
+      const nowInit = new Date();
+      let viewYear = nowInit.getFullYear();
+      let viewMonth = nowInit.getMonth();
+      let selectedDateStr = formatDateISO(nowInit);
+      let editingTeamIdx = state.myTeam;
+
+      const $ = (id) => document.getElementById(id);
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            return {
+              ...DEFAULT_STATE,
+              ...parsed,
+              overrides: parsed.overrides || {},
+              memos: parsed.memos || {},
+              teamOverrides: parsed.teamOverrides || { 0: {}, 1: {}, 2: {}, 3: {} },
+              teamMemos: parsed.teamMemos || { 0: {}, 1: {}, 2: {}, 3: {} },
+              monthlyMemos: parsed.monthlyMemos || {}
+            };
+          }
+        } catch (e) {}
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      function formatDateISO(d) {
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      }
+
+      function parseDateISO(str) {
+        const [y, m, d] = str.split('-').map(Number);
+        return new Date(y, m - 1, d);
+      }
+
+      function formatKoreanDate(d) {
+        const days = tr('dows');
+        if (currentLang === 'en') {
+          const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+          return `${months[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()} (${days[d.getDay()]})`;
+        }
+        if (currentLang === 'ja') {
+          return `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日 (${days[d.getDay()]})`;
+        }
+        return `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일 (${days[d.getDay()]})`;
+      }
+
+      function getLunarDateLabel(dateObj) {
+        if (!getShowKrExtras()) return '';
+        try {
+          const fmt = new Intl.DateTimeFormat('ko-KR-u-ca-chinese', { month: 'numeric', day: 'numeric' });
+          const parts = fmt.formatToParts(dateObj);
+          let m = '', d = '';
+          for (const p of parts) {
+            if (p.type === 'month') m = p.value.replace(/월/g, '').trim();
+            if (p.type === 'day') d = p.value.replace(/일/g, '').trim();
+          }
+          if (m && d) {
+            if (currentLang === 'ja') return `旧暦 ${m}月${d}日`;
+            if (currentLang === 'en') return `Lunar ${m}/${d}`;
+            return `음력 ${m}월 ${d}일`;
+          }
+        } catch (e) {}
+        return '';
+      }
+
+      function diffDays(dateA, dateB) {
+        const utcA = Date.UTC(dateA.getFullYear(), dateA.getMonth(), dateA.getDate());
+        const utcB = Date.UTC(dateB.getFullYear(), dateB.getMonth(), dateB.getDate());
+        return Math.floor((utcA - utcB) / 86400000);
+      }
+
+      function getTeamOverride(teamIdx, dateStr) {
+        if (state.teamOverrides && state.teamOverrides[teamIdx] && state.teamOverrides[teamIdx][dateStr]) {
+          return state.teamOverrides[teamIdx][dateStr];
+        }
+        if (teamIdx === state.myTeam && state.overrides && state.overrides[dateStr]) {
+          return state.overrides[dateStr];
+        }
+        return '';
+      }
+
+      function setTeamOverride(teamIdx, dateStr, val) {
+        if (!state.teamOverrides) state.teamOverrides = { 0: {}, 1: {}, 2: {}, 3: {} };
+        if (!state.teamOverrides[teamIdx]) state.teamOverrides[teamIdx] = {};
+        if (val) state.teamOverrides[teamIdx][dateStr] = val;
+        else delete state.teamOverrides[teamIdx][dateStr];
+        if (teamIdx === state.myTeam && state.overrides) delete state.overrides[dateStr];
+      }
+
+      function getTeamMemo(teamIdx, dateStr) {
+        if (state.teamMemos && state.teamMemos[teamIdx] && state.teamMemos[teamIdx][dateStr]) {
+          return state.teamMemos[teamIdx][dateStr];
+        }
+        if (teamIdx === state.myTeam && state.memos && state.memos[dateStr]) {
+          return state.memos[dateStr];
+        }
+        return '';
+      }
+
+      function setTeamMemo(teamIdx, dateStr, val) {
+        if (!state.teamMemos) state.teamMemos = { 0: {}, 1: {}, 2: {}, 3: {} };
+        if (!state.teamMemos[teamIdx]) state.teamMemos[teamIdx] = {};
+        if (val) state.teamMemos[teamIdx][dateStr] = val;
+        else delete state.teamMemos[teamIdx][dateStr];
+        if (teamIdx === state.myTeam && state.memos) delete state.memos[dateStr];
+      }
+
+      function getTeamCount(mode = state.shiftMode) {
+        return (MODE_CONFIGS[mode] || MODE_CONFIGS['4x2']).teamCount;
+      }
+
+      function getAutoOffset(teamIdx, cycleLen, baseTeam, teamCount = getTeamCount()) {
+        const step = cycleLen / teamCount;
+        const stepsFromBase = ((baseTeam - teamIdx) % teamCount + teamCount) % teamCount;
+        return Math.round(step * stepsFromBase);
+      }
+
+      function getShiftForTeamOnDate(teamIdx, dateObj) {
+        const dateStr = formatDateISO(dateObj);
+        const ov = getTeamOverride(teamIdx, dateStr);
+        if (ov) return ov;
+
+        const patternArr = Array.from(state.pattern || '주주휴휴야야휴휴');
+        const cycleLen = patternArr.length || 8;
+        const base = parseDateISO(state.baseDate);
+        const daysPassed = diffDays(dateObj, base);
+
+        const teamCount = getTeamCount();
+        let offset = 0;
+        if (Array.isArray(state.customTeamOffsets) && state.customTeamOffsets.length >= teamCount) {
+          offset = Number(state.customTeamOffsets[teamIdx]) || 0;
+        } else {
+          const baseTeam = (typeof state.baseTeam === 'number' ? state.baseTeam : 0) % teamCount;
+          offset = getAutoOffset(teamIdx, cycleLen, baseTeam, teamCount);
+        }
+
+        const idx = (((daysPassed + offset) % cycleLen) + cycleLen) % cycleLen;
+        return patternArr[idx] || '휴';
+      }
+
+      function getShiftTimeLabel(shiftChar) {
+        if (shiftChar === '주' || shiftChar === '특주') return `${state.dayStart}~${state.dayEnd}`;
+        if (shiftChar === '오') return `${state.afternoonStart || '14:00'}~${state.afternoonEnd || '22:00'}`;
+        if (shiftChar === '야' || shiftChar === '특야') return `${state.nightStart}~${state.nightEnd}`;
+        if (shiftChar === '비') return '야간 퇴근 후 휴식';
+        if (shiftChar === '휴가') return '종일 휴가';
+        return '종일 휴무';
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const box = $('toastBox');
+        $('toastContent').textContent = msg;
+        box.classList.remove('opacity-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => box.classList.add('opacity-0'), 2800);
+      }
+
+      function renderTeamButtons() {
+        const cfg = MODE_CONFIGS[state.shiftMode] || MODE_CONFIGS['4x2'];
+        if (state.myTeam >= cfg.teamCount) state.myTeam = 0;
+        if (editingTeamIdx >= cfg.teamCount) editingTeamIdx = state.myTeam;
+
+        if ($('appHeaderTitle')) $('appHeaderTitle').textContent = cfg.title;
+        $('myTeamBadgeLabel').textContent = getTeamLabel(state.myTeam);
+
+        const is3x3 = state.shiftMode === '3x3';
+        $('legendAfternoonBadge').classList.toggle('hidden', !is3x3);
+        $('legendAfternoonBadge').classList.toggle('inline-flex', is3x3);
+        $('overrideAfternoonBtn').classList.toggle('hidden', !is3x3);
+
+        $('teamSelectorGroup').innerHTML = Array.from({ length: cfg.teamCount }, (_, t) => {
+          const active = t === state.myTeam;
+          return `<button type="button" data-team="${t}" class="team-btn px-2.5 py-1 rounded-md text-xs ${active ? 'font-bold bg-white text-slate-900 shadow-sm' : 'font-semibold text-slate-200 hover:text-white'} transition-colors">${getTeamLabel(t)}</button>`;
+        }).join('');
+      }
+
+      function renderHeroToday(now) {
+        const todayShift = getShiftForTeamOnDate(state.myTeam, now);
+        const meta = SHIFT_META[todayShift] || SHIFT_META['휴'];
+        const badge = $('todayShiftBadge');
+        badge.className = `inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-sm font-bold shadow-sm ${meta.heroClass}`;
+        badge.textContent = `${getShiftFullLabel(todayShift)} (${getShiftTimeLabel(todayShift)})`;
+
+        if ($('calTodayMiniDate') && $('calTodayMiniBadge')) {
+          const mm = String(now.getMonth() + 1).padStart(2, '0');
+          const dd = String(now.getDate()).padStart(2, '0');
+          $('calTodayMiniDate').textContent = `${mm}/${dd}`;
+          const miniShort = (sh) => getShiftBadgeShort(sh);
+          const miniStyle = (sh) => {
+            if (sh === '주' || sh === '특주') return 'bg-amber-400 text-slate-950';
+            if (sh === '오') return 'bg-teal-500 text-white';
+            if (sh === '야' || sh === '특야') return 'bg-zinc-900 text-white border border-white/25';
+            if (sh === '휴가') return 'bg-orange-600 text-white';
+            return 'bg-emerald-500 text-slate-950';
+          };
+          const miniText = miniShort(todayShift);
+          $('calTodayMiniBadge').textContent = miniText;
+          $('calTodayMiniBadge').className = `${miniText.length > 1 ? 'px-2 h-7 rounded-full' : 'w-7 h-7 rounded-full'} flex items-center justify-center text-xs font-extrabold shadow-sm leading-none ${miniStyle(todayShift)}`;
+        }
+
+        const teamCount = getTeamCount();
+        $('todayAllTeamsSummary').innerHTML = Array.from({ length: teamCount }, (_, t) => {
+          const s = getShiftForTeamOnDate(t, now);
+          const isMe = t === state.myTeam;
+          return `<span class="px-2 py-0.5 rounded-md ${isMe ? 'bg-white text-slate-900 font-bold' : 'bg-white/10 text-slate-200'}">${getTeamLabel(t)}:${getShiftBadgeShort(s)}</span>`;
+        }).join('');
+      }
+
+      function renderCalendar() {
+        if (currentLang === 'en') {
+          const ms = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+          $('calendarMonthTitle').textContent = `${ms[viewMonth]} ${viewYear}`;
+        } else if (currentLang === 'ja') {
+          $('calendarMonthTitle').textContent = `${viewYear}年 ${viewMonth + 1}月`;
+        } else {
+          $('calendarMonthTitle').textContent = `${viewYear}년 ${viewMonth + 1}월`;
+        }
+        const grid = $('calendarGrid');
+        const firstDay = new Date(viewYear, viewMonth, 1);
+        const startWeekday = firstDay.getDay();
+        const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+        const todayStr = formatDateISO(new Date());
+
+        const renderShiftBadge = (shift) => {
+          const txt = getShiftBadgeShort(shift);
+          if (shift === '주') return `<span class="inline-flex items-center justify-center w-[30px] h-[30px] sm:w-9 sm:h-9 rounded-full text-xs sm:text-sm font-extrabold bg-amber-400 text-slate-950 shadow-sm">${txt}</span>`;
+          if (shift === '오') return `<span class="inline-flex items-center justify-center w-[30px] h-[30px] sm:w-9 sm:h-9 rounded-full text-xs sm:text-sm font-extrabold bg-teal-600 text-white shadow-sm">${txt}</span>`;
+          if (shift === '야') return `<span class="shift-night-circle inline-flex items-center justify-center w-[30px] h-[30px] sm:w-9 sm:h-9 rounded-full text-xs sm:text-sm font-extrabold bg-zinc-800 text-white shadow-sm">${txt}</span>`;
+          if (shift === '휴가') return `<span class="inline-flex items-center justify-center px-2 h-[30px] sm:h-9 rounded-full text-[11px] sm:text-xs font-extrabold bg-orange-600 text-white shadow-sm">${txt}</span>`;
+          if (shift === '특주') return `<span class="inline-flex items-center justify-center px-2 h-[30px] sm:h-9 rounded-full text-[11px] sm:text-xs font-extrabold bg-amber-400 text-slate-950 shadow-sm">${txt}</span>`;
+          if (shift === '특야') return `<span class="shift-night-circle inline-flex items-center justify-center px-2 h-[30px] sm:h-9 rounded-full text-[11px] sm:text-xs font-extrabold bg-zinc-800 text-white shadow-sm">${txt}</span>`;
+          return `<span class="shift-off-text inline-flex items-center justify-center w-[30px] h-[30px] sm:w-9 sm:h-9 text-xs sm:text-sm font-extrabold text-rose-600">${txt}</span>`;
+        };
+
+        const cells = [];
+        const prevMonthLastDate = new Date(viewYear, viewMonth, 0).getDate();
+        for (let i = startWeekday - 1; i >= 0; i--) {
+          const dNum = prevMonthLastDate - i;
+          const dObj = new Date(viewYear, viewMonth - 1, dNum);
+          const shift = getShiftForTeamOnDate(state.myTeam, dObj);
+          cells.push(`
+            <div class="min-h-[68px] sm:min-h-[84px] p-1 bg-white flex flex-col justify-between opacity-30 select-none">
+              <div class="text-[13px] sm:text-sm font-semibold text-slate-500 px-0.5">${dNum}</div>
+              <div class="flex justify-center pb-1.5">${renderShiftBadge(shift)}</div>
+            </div>
+          `);
+        }
+
+        const counts = { '주': 0, '오': 0, '야': 0, '비': 0, '휴': 0, '특': 0, '휴가': 0 };
+
+        for (let day = 1; day <= daysInMonth; day++) {
+          const dObj = new Date(viewYear, viewMonth, day);
+          const dStr = formatDateISO(dObj);
+          const shift = getShiftForTeamOnDate(state.myTeam, dObj);
+          if (shift === '특주' || shift === '특야') counts['특'] += 1;
+          else if (shift === '휴가') counts['휴가'] += 1;
+          else counts[shift] = (counts[shift] || 0) + 1;
+
+          const isToday = dStr === todayStr;
+          const isSelected = dStr === selectedDateStr;
+          const hasMemo = Boolean(getTeamMemo(state.myTeam, dStr));
+          const hasOverride = Boolean(getTeamOverride(state.myTeam, dStr));
+          const weekday = dObj.getDay();
+          const holidayName = getHolidayName(dStr);
+          const dayNumColor = (weekday === 0 || holidayName) ? 'text-rose-600' : weekday === 6 ? 'text-blue-600' : 'text-slate-800';
+
+          cells.push(`
+            <button type="button" data-date="${dStr}" class="cal-day-btn text-left min-h-[68px] sm:min-h-[84px] flex flex-col justify-between transition-colors hover:bg-slate-50 focus:outline-none ${isSelected ? 'ring-2 ring-inset ring-blue-500 bg-sky-50/80' : 'bg-white'}">
+              <div class="w-full ${holidayName ? 'holiday-header-bar bg-rose-100/90 px-1 py-0.5' : 'px-1.5 pt-1'}">
+                <div class="flex items-center justify-between gap-0.5 w-full">
+                  <span class="text-[13px] sm:text-sm font-bold shrink-0 leading-none ${isToday ? (holidayName ? 'w-5 h-5 rounded-full bg-rose-600 text-white flex items-center justify-center' : 'w-5 h-5 rounded-full bg-indigo-600 text-white flex items-center justify-center') : dayNumColor}">${day}</span>
+                  ${holidayName
+                    ? `<span class="holiday-header-text text-[9px] font-bold text-rose-600 truncate">${holidayName}</span>`
+                    : `<div class="flex items-center gap-0.5">${hasOverride ? '<span class="w-1.5 h-1.5 rounded-full bg-rose-500" title="개인 근무 변경됨"></span>' : ''}${hasMemo ? '<span class="w-1.5 h-1.5 rounded-full bg-slate-500" title="메모 있음"></span>' : ''}</div>`
+                  }
+                </div>
+              </div>
+              <div class="w-full flex justify-center pb-1.5 pt-1">
+                ${renderShiftBadge(shift)}
+              </div>
+            </button>
+          `);
+        }
+
+        const totalRendered = startWeekday + daysInMonth;
+        const remainder = totalRendered % 7;
+        if (remainder !== 0) {
+          for (let i = 1; i <= 7 - remainder; i++) {
+            const dObj = new Date(viewYear, viewMonth + 1, i);
+            const dStr = formatDateISO(dObj);
+            const holidayName = getHolidayName(dStr);
+            const shift = getShiftForTeamOnDate(state.myTeam, dObj);
+            cells.push(`
+              <div class="min-h-[68px] sm:min-h-[84px] bg-white flex flex-col justify-between opacity-30 select-none">
+                <div class="${holidayName ? 'holiday-header-bar bg-rose-100 px-1 py-0.5' : 'px-1.5 pt-1'} flex items-center justify-between">
+                  <span class="text-[13px] sm:text-sm font-semibold ${holidayName ? 'text-rose-600' : 'text-slate-500'}">${i}</span>
+                  ${holidayName ? `<span class="holiday-header-text text-[9px] font-bold text-rose-600 truncate">${holidayName}</span>` : ''}
+                </div>
+                <div class="flex justify-center pb-1.5">${renderShiftBadge(shift)}</div>
+              </div>
+            `);
+          }
+        }
+
+        grid.innerHTML = cells.join('');
+
+        const ymKey = `${viewYear}-${String(viewMonth + 1).padStart(2, '0')}`;
+        const mInput = $('monthlyMemoInput');
+        if (mInput) mInput.value = (state.monthlyMemos && state.monthlyMemos[ymKey]) || '';
+
+        const hrsPerShift = (MODE_CONFIGS[state.shiftMode] || MODE_CONFIGS['4x2']).hoursPerShift;
+        const totalHours = (counts['주'] + counts['오'] + counts['야'] + counts['특']) * hrsPerShift;
+        const selObj = parseDateISO(selectedDateStr);
+        const lunarStr = getLunarDateLabel(selObj);
+        const du = tr('dayCount');
+        const sf = tr('shiftFull');
+        $('monthlySummaryBar').innerHTML = `
+          <div class="flex flex-wrap items-center gap-3">
+            <span>${sf['주']} <strong class="text-amber-700">${counts['주']}${du}</strong></span>
+            ${(state.shiftMode === '3x3' || counts['오'] > 0) ? `<span>${sf['오']} <strong class="text-teal-700">${counts['오']}${du}</strong></span>` : ''}
+            <span>${sf['야']} <strong class="text-indigo-700">${counts['야']}${du}</strong></span>
+            <span>${sf['휴']} <strong class="text-emerald-700">${counts['휴']}${du}</strong></span>
+            ${counts['특'] > 0 ? `<span>OT <strong class="text-rose-700">${counts['특']}${du}</strong></span>` : ''}
+            ${counts['휴가'] > 0 ? `<span>${sf['휴가']} <strong class="text-rose-600">${counts['휴가']}${du}</strong></span>` : ''}
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span>${tr('estHours')}: <strong class="text-slate-900">${totalHours}${tr('hoursUnit')}</strong> (${hrsPerShift}${tr('shiftHourUnit')})</span>
+            ${lunarStr ? `<span class="px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold">${selObj.getMonth() + 1}/${selObj.getDate()} (${lunarStr})</span>` : ''}
+          </div>
+        `;
+      }
+
+      function renderSelectedDatePanel() {
+        const dObj = parseDateISO(selectedDateStr);
+        const holidayName = getHolidayName(selectedDateStr);
+        $('selectedDateTitle').innerHTML = holidayName
+          ? `${formatKoreanDate(dObj)} <span class="ml-1.5 inline-block px-1.5 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 align-middle">${holidayName}</span>`
+          : formatKoreanDate(dObj);
+
+        const myShift = getShiftForTeamOnDate(state.myTeam, dObj);
+        const myMeta = SHIFT_META[myShift];
+        const badge = $('selectedDateMyShift');
+        badge.className = `px-2.5 py-1 rounded-lg text-xs font-bold border ${myMeta.badgeClass}`;
+        badge.textContent = `${getShiftFullLabel(myShift)} (${getShiftTimeLabel(myShift)})`;
+
+        const teamCount = getTeamCount();
+        const teamsGrid = $('selectedDateTeamsGrid');
+        teamsGrid.className = `grid gap-2 ${teamCount === 2 ? 'grid-cols-2' : teamCount === 3 ? 'grid-cols-3' : 'grid-cols-4'}`;
+        teamsGrid.innerHTML = Array.from({ length: teamCount }, (_, t) => {
+          const s = getShiftForTeamOnDate(t, dObj);
+          const m = SHIFT_META[s];
+          const isMe = t === state.myTeam;
+          const isEditing = t === editingTeamIdx;
+          const hasOv = Boolean(getTeamOverride(t, selectedDateStr));
+          return `
+            <button type="button" data-edit-team="${t}" class="edit-team-card p-2 rounded-xl border text-center transition-all ${isEditing ? 'border-indigo-600 ring-2 ring-indigo-200 bg-indigo-50/60' : 'border-slate-200 bg-slate-50/50 hover:bg-slate-100'}">
+              <div class="text-[11px] font-semibold ${isEditing ? 'text-indigo-700' : 'text-slate-500'}">${getTeamLabel(t)}${isMe ? tre('meTag') : ''}${hasOv ? '•' : ''}</div>
+              <div class="mt-1 inline-block px-2 py-0.5 rounded-md text-xs font-bold border ${m.badgeClass}">${getShiftFullLabel(s)}</div>
+            </button>
+          `;
+        }).join('');
+
+        $('editingTeamBadge').textContent = getTeamLabel(editingTeamIdx);
+        const currentOverride = getTeamOverride(editingTeamIdx, selectedDateStr);
+        document.querySelectorAll('.override-btn').forEach((btn) => {
+          const val = btn.dataset.override;
+          const hideClass = (val === '오' && state.shiftMode !== '3x3') ? ' hidden' : '';
+          if (val === currentOverride) {
+            btn.className = 'override-btn px-2.5 py-1.5 rounded-lg text-xs font-bold border border-indigo-600 bg-indigo-600 text-white shadow-sm transition-colors' + hideClass;
+          } else {
+            btn.className = 'override-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition-colors' + hideClass;
+          }
+        });
+        $('dayMemoInput').value = getTeamMemo(editingTeamIdx, selectedDateStr);
+      }
+
+      // ================= MUSIC PLAYER (IndexedDB + Audio Element) =================
+      const MUSIC_DB_NAME = 'shift4x2_music_db';
+      const MUSIC_STORE = 'songs';
+      let musicTracks = []; // [{ id, name, size, type, blob }]
+      let currentTrackIdx = -1;
+      let isPlaying = false;
+      let isShuffle = false;
+      let repeatMode = 'all'; // 'all' | 'one' | 'none'
+      let currentAudioUrl = null;
+      const playerAudio = new Audio();
+      playerAudio.volume = 0.85;
+
+      // 10-Band Pro Equalizer & Visualizer (Web Audio API)
+      const EQ_PRESETS = {
+        flat:     [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        deepbass: [11, 10, 8, 4, 0, -1, 0, 2, 3, 4],
+        bass:     [8, 7, 5, 2, 0, 0, 1, 2, 3, 3],
+        vocal:    [-4, -3, -1, 1, 4, 7, 7, 5, 2, 1],
+        pop:      [4, 3, 1, -1, 0, 2, 4, 5, 5, 4],
+        rock:     [7, 5, 2, -2, -3, 0, 3, 6, 7, 7],
+        jazz:     [4, 3, 1, 2, -2, -2, 0, 2, 4, 5],
+        club:     [10, 8, 5, 1, -2, 0, 3, 5, 7, 8],
+        classic:  [5, 4, 2, 0, -1, -1, 0, 3, 5, 6]
+      };
+      const EQ_KEY = 'shift4x2_eq_settings_10b';
+      let eqCtx = null;
+      let eqSourceConnected = false;
+      let eqFilters = [];
+      let eqAnalyser = null;
+      let eqAnimId = null;
+      let eqState = loadEQState();
+
+      function loadEQState() {
+        try {
+          const raw = localStorage.getItem(EQ_KEY);
+          if (raw) {
+            const p = JSON.parse(raw);
+            if (Array.isArray(p.gains) && p.gains.length === 10) return p;
+          }
+        } catch (e) {}
+        return { preset: 'flat', gains: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] };
+      }
+
+      function saveEQState() {
+        try { localStorage.setItem(EQ_KEY, JSON.stringify(eqState)); } catch (e) {}
+      }
+
+      function initAudioEQ() {
+        try {
+          if (!eqCtx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (!AudioCtx) return;
+            eqCtx = new AudioCtx();
+          }
+          if (eqCtx.state === 'suspended') eqCtx.resume().catch(() => {});
+          if (eqSourceConnected) return;
+
+          const src = eqCtx.createMediaElementSource(playerAudio);
+          const freqs = [31, 62, 125, 250, 500, 1000, 2000, 4000, 8000, 16000];
+          eqFilters = freqs.map((f, idx) => {
+            const flt = eqCtx.createBiquadFilter();
+            flt.type = idx === 0 ? 'lowshelf' : idx === freqs.length - 1 ? 'highshelf' : 'peaking';
+            flt.frequency.value = f;
+            flt.Q.value = 1.4;
+            flt.gain.value = Number(eqState.gains[idx]) || 0;
+            return flt;
+          });
+
+          eqAnalyser = eqCtx.createAnalyser();
+          eqAnalyser.fftSize = 64;
+
+          let node = src;
+          for (const flt of eqFilters) {
+            node.connect(flt);
+            node = flt;
+          }
+          node.connect(eqAnalyser);
+          eqAnalyser.connect(eqCtx.destination);
+          eqSourceConnected = true;
+        } catch (e) {
+          // Safe fallback: playerAudio still plays normally
+        }
+      }
+
+      function applyEQGains() {
+        if (hasAndroidBridge() && window.ShiftAndroid.setNativeEq) {
+          try { window.ShiftAndroid.setNativeEq((eqState.gains || []).join(',')); } catch (e) {}
+        }
+        eqFilters.forEach((flt, i) => {
+          try { flt.gain.value = Number(eqState.gains[i]) || 0; } catch (e) {}
+        });
+        document.querySelectorAll('.eq-band-slider').forEach((sl) => {
+          const idx = Number(sl.dataset.band);
+          const v = Number(eqState.gains[idx]) || 0;
+          sl.value = String(v);
+          const lbl = $('eqVal' + idx);
+          if (lbl) lbl.textContent = (v > 0 ? '+' : '') + v;
+        });
+        document.querySelectorAll('.eq-preset-btn').forEach((btn) => {
+          const active = btn.dataset.eq === eqState.preset;
+          btn.className = `eq-preset-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all ${active ? 'border-cyan-400 bg-cyan-500 text-slate-950 shadow-[0_0_12px_rgba(34,211,238,0.5)]' : 'border-white/15 bg-white/10 text-slate-200 hover:bg-white/20'}`;
+        });
+      }
+
+      function drawVisualizer() {
+        if (eqAnimId) cancelAnimationFrame(eqAnimId);
+        const canvas = $('eqVisualizerCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        const renderFrame = () => {
+          const w = canvas.width = canvas.clientWidth || 300;
+          const h = canvas.height = canvas.clientHeight || 64;
+          ctx.clearRect(0, 0, w, h);
+
+          const bars = 24;
+          const gap = 3;
+          const barW = Math.max(3, (w - gap * (bars - 1)) / bars);
+          let dataArr = null;
+          if (eqAnalyser && isPlaying) {
+            dataArr = new Uint8Array(eqAnalyser.frequencyBinCount);
+            eqAnalyser.getByteFrequencyData(dataArr);
+          }
+
+          for (let i = 0; i < bars; i++) {
+            const val = dataArr ? dataArr[i % dataArr.length] / 255 : 0.08;
+            const barH = Math.max(4, val * (h - 6));
+            const x = i * (barW + gap);
+            const y = h - barH;
+            ctx.fillStyle = isPlaying ? `hsl(${235 + i * 2}, 85%, 65%)` : '#334155';
+            ctx.beginPath();
+            ctx.roundRect ? ctx.roundRect(x, y, barW, barH, 3) : ctx.fillRect(x, y, barW, barH);
+            ctx.fill();
+          }
+
+          if (isPlaying && activeTab === 'music') {
+            eqAnimId = requestAnimationFrame(renderFrame);
+          } else {
+            eqAnimId = null;
+          }
+        };
+        renderFrame();
+      }
+
+      function openMusicDB() {
+        return new Promise((resolve, reject) => {
+          try {
+            if (!('indexedDB' in window)) return reject(new Error('No IndexedDB'));
+            const req = indexedDB.open(MUSIC_DB_NAME, 1);
+            req.onupgradeneeded = (e) => {
+              const db = e.target.result;
+              if (!db.objectStoreNames.contains(MUSIC_STORE)) {
+                db.createObjectStore(MUSIC_STORE, { keyPath: 'id' });
+              }
+            };
+            req.onsuccess = (e) => resolve(e.target.result);
+            req.onerror = () => reject(req.error);
+          } catch (err) { reject(err); }
+        });
+      }
+
+      async function loadMusicFromDB() {
+        try {
+          const db = await openMusicDB();
+          const items = await new Promise((resolve, reject) => {
+            const tx = db.transaction(MUSIC_STORE, 'readonly');
+            const req = tx.objectStore(MUSIC_STORE).getAll();
+            req.onsuccess = () => resolve(req.result || []);
+            req.onerror = () => reject(req.error);
+          });
+          musicTracks = items.sort((a, b) => a.addedAt - b.addedAt);
+        } catch (e) {
+          musicTracks = [];
+        }
+        loadCurrentTrackLyrics();
+        applySavedMusicOrder();
+          saveMusicOrder();
+        syncPlaylistToAndroid();
+        renderPlaylist();
+      }
+
+      async function saveMusicTrackToDB(track) {
+        try {
+          const db = await openMusicDB();
+          await new Promise((resolve, reject) => {
+            const tx = db.transaction(MUSIC_STORE, 'readwrite');
+            tx.objectStore(MUSIC_STORE).put(track);
+            tx.oncomplete = resolve;
+            tx.onerror = () => reject(tx.error);
+          });
+        } catch (e) {}
+      }
+
+      async function deleteMusicTrackFromDB(id) {
+        try {
+          const db = await openMusicDB();
+          await new Promise((resolve) => {
+            const tx = db.transaction(MUSIC_STORE, 'readwrite');
+            tx.objectStore(MUSIC_STORE).delete(id);
+            tx.oncomplete = resolve;
+            tx.onerror = resolve;
+          });
+        } catch (e) {}
+      }
+
+      async function clearMusicDB() {
+        try {
+          const db = await openMusicDB();
+          await new Promise((resolve) => {
+            const tx = db.transaction(MUSIC_STORE, 'readwrite');
+            tx.objectStore(MUSIC_STORE).clear();
+            tx.oncomplete = resolve;
+            tx.onerror = resolve;
+          });
+        } catch (e) {}
+      }
+
+      function formatTrackSec(sec) {
+        if (!isFinite(sec) || sec < 0) return '00:00';
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      }
+
+      function updatePlayPauseUI() {
+        const btn = $('musicPlayPauseBtn');
+        const disc = $('musicDiscIcon');
+        if (isPlaying) {
+          btn.innerHTML = '<i data-lucide="pause" class="w-6 h-6"></i>';
+          if (disc) disc.classList.add('animate-spin');
+        } else {
+          btn.innerHTML = '<i data-lucide="play" class="w-6 h-6 ml-0.5"></i>';
+          if (disc) disc.classList.remove('animate-spin');
+        }
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function updateMediaSession(trackName) {
+        try {
+          if ('mediaSession' in navigator) {
+            navigator.mediaSession.metadata = new MediaMetadata({
+              title: trackName || '',
+              artist: ''
+            });
+            navigator.mediaSession.setActionHandler('play', () => playCurrentOrFirst());
+            navigator.mediaSession.setActionHandler('pause', () => pauseMusic());
+            navigator.mediaSession.setActionHandler('previoustrack', () => playPrevTrack());
+            navigator.mediaSession.setActionHandler('nexttrack', () => playNextTrack());
+            navigator.mediaSession.setActionHandler('seekto', (details) => {
+              if (details && typeof details.seekTime === 'number' && !isNaN(playerAudio.duration)) {
+                playerAudio.currentTime = Math.max(0, Math.min(playerAudio.duration, details.seekTime));
+              }
+            });
+          }
+        } catch (e) {}
+      }
+
+      function playTrackAt(idx) {
+        if (idx < 0 || idx >= musicTracks.length) return;
+        const track = musicTracks[idx];
+        currentTrackIdx = idx;
+        if (track.androidUri && hasAndroidBridge() && window.ShiftAndroid.playUri) {
+          try { playerAudio.pause(); } catch (e) {}
+          try {
+            window.ShiftAndroid.playUri(track.androidUri, track.name, idx);
+            isPlaying = true;
+            updatePlayPauseUI();
+          } catch (e) {
+            isPlaying = false;
+            updatePlayPauseUI();
+          }
+        } else if (track.blob) {
+          if (hasAndroidBridge() && window.ShiftAndroid.pauseNative) {
+            try { window.ShiftAndroid.pauseNative(); } catch (e) {}
+          }
+          if (currentAudioUrl) {
+            try { URL.revokeObjectURL(currentAudioUrl); } catch (e) {}
+          }
+          currentAudioUrl = URL.createObjectURL(track.blob);
+          playerAudio.src = currentAudioUrl;
+          initAudioEQ();
+          playerAudio.play().then(() => {
+            isPlaying = true;
+            updatePlayPauseUI();
+            updateMediaSession(track.name);
+            drawVisualizer();
+          }).catch(() => {
+            isPlaying = false;
+            updatePlayPauseUI();
+            showToast('재생을 시작하려면 재생 버튼을 한 번 더 눌러주세요.');
+          });
+        } else {
+          showToast('안드로이드 앱에서 재생할 수 있는 곡입니다.');
+          return;
+        }
+        $('musicNowTitle').textContent = track.name;
+        $('musicNowMeta').textContent = `${idx + 1} / ${musicTracks.length}곡 재생 중`;
+        loadCurrentTrackLyrics();
+        saveMusicOrder();
+        syncPlaylistToAndroid();
+        renderPlaylist();
+      }
+
+      function playCurrentOrFirst() {
+        if (musicTracks.length === 0) {
+          showToast('먼저 음악 추가 버튼을 눌러 곡을 추가해 주세요.');
+          return;
+        }
+        if (currentTrackIdx < 0 || currentTrackIdx >= musicTracks.length) {
+          playTrackAt(0);
+        } else {
+          const curTr = musicTracks[currentTrackIdx];
+          if (curTr && curTr.androidUri && hasAndroidBridge() && window.ShiftAndroid.resumeNative) {
+            try {
+              window.ShiftAndroid.resumeNative();
+              isPlaying = true;
+              updatePlayPauseUI();
+            } catch (e) {}
+            return;
+          }
+          initAudioEQ();
+          playerAudio.play().then(() => {
+            isPlaying = true;
+            updatePlayPauseUI();
+          }).catch(() => {});
+        }
+      }
+
+      function pauseMusic() {
+        playerAudio.pause();
+        if (hasAndroidBridge() && window.ShiftAndroid.pauseNative) {
+          try { window.ShiftAndroid.pauseNative(); } catch (e) {}
+        }
+        isPlaying = false;
+        updatePlayPauseUI();
+        drawVisualizer();
+      }
+
+      function playNextTrack() {
+        if (musicTracks.length === 0) return;
+        if (isShuffle && musicTracks.length > 1) {
+          let next = currentTrackIdx;
+          while (next === currentTrackIdx) next = Math.floor(Math.random() * musicTracks.length);
+          playTrackAt(next);
+          return;
+        }
+        const nextIdx = currentTrackIdx + 1;
+        if (nextIdx < musicTracks.length) playTrackAt(nextIdx);
+        else if (repeatMode === 'all') playTrackAt(0);
+        else { pauseMusic(); }
+      }
+
+      function playPrevTrack() {
+        if (musicTracks.length === 0) return;
+        if (playerAudio.currentTime > 3) {
+          playerAudio.currentTime = 0;
+          return;
+        }
+        const prevIdx = currentTrackIdx - 1;
+        if (prevIdx >= 0) playTrackAt(prevIdx);
+        else playTrackAt(musicTracks.length - 1);
+      }
+
+      const MUSIC_ORDER_KEY = 'shift4x2_music_order_v1';
+      let isMusicDeleteMode = false;
+      let selectedDeleteIds = new Set();
+
+      function saveMusicOrder() {
+        try {
+          localStorage.setItem(MUSIC_ORDER_KEY, JSON.stringify(musicTracks.map((t) => t.id)));
+        } catch (e) {}
+      }
+
+      function applySavedMusicOrder() {
+        try {
+          const raw = localStorage.getItem(MUSIC_ORDER_KEY);
+          if (!raw) return;
+          const order = JSON.parse(raw);
+          if (!Array.isArray(order)) return;
+          const rank = new Map(order.map((id, idx) => [id, idx]));
+          musicTracks.sort((a, b) => {
+            const ra = rank.has(a.id) ? rank.get(a.id) : 999999;
+            const rb = rank.has(b.id) ? rank.get(b.id) : 999999;
+            return ra - rb;
+          });
+        } catch (e) {}
+      }
+
+      function toggleMusicDeleteMode(forceVal) {
+        isMusicDeleteMode = typeof forceVal === 'boolean' ? forceVal : !isMusicDeleteMode;
+        if (!isMusicDeleteMode) selectedDeleteIds.clear();
+        if ($('musicDeleteBar')) $('musicDeleteBar').classList.toggle('hidden', !isMusicDeleteMode);
+        if ($('musicSearchInput')) {
+        $('musicSearchInput').addEventListener('input', (e) => {
+          musicSearchQuery = e.target.value || '';
+          renderPlaylist();
+        });
+      }
+      if ($('musicDeleteModeBtn')) {
+          $('musicDeleteModeBtn').className = isMusicDeleteMode
+            ? 'shrink-0 whitespace-nowrap inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold bg-rose-600 text-white hover:bg-rose-700 transition-colors shadow-sm'
+            : 'shrink-0 whitespace-nowrap inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold bg-rose-50 text-rose-600 border border-rose-200 hover:bg-rose-100 transition-colors';
+        }
+        saveMusicOrder();
+        syncPlaylistToAndroid();
+        renderPlaylist();
+      }
+
+      let isMusicReorderMode = false;
+      let reorderSelectedIds = new Set();
+
+      let renamingTrackId = null;
+      function openRenameTrackModal(id) {
+        const trk = musicTracks.find((t) => t.id === id);
+        if (!trk) return;
+        renamingTrackId = id;
+        $('renameTrackInput').value = trk.name || '';
+        $('renameTrackModal').classList.remove('hidden');
+        $('renameTrackModal').classList.add('flex');
+        setTimeout(() => { $('renameTrackInput').focus(); $('renameTrackInput').select(); }, 50);
+      }
+      function closeRenameTrackModal() {
+        renamingTrackId = null;
+        $('renameTrackModal').classList.add('hidden');
+        $('renameTrackModal').classList.remove('flex');
+      }
+      async function saveRenamedTrack() {
+        const newName = ($('renameTrackInput').value || '').trim();
+        if (!newName || !renamingTrackId) return;
+        const idx = musicTracks.findIndex((t) => t.id === renamingTrackId);
+        if (idx === -1) { closeRenameTrackModal(); return; }
+        musicTracks[idx].name = newName;
+        await saveMusicTrackToDB(musicTracks[idx]);
+        if (idx === currentTrackIdx) {
+          $('musicNowTitle').textContent = newName;
+          if ('mediaSession' in navigator) {
+            try { navigator.mediaSession.metadata = new MediaMetadata({ title: newName || '', artist: '' }); } catch (e) {}
+          }
+        }
+        closeRenameTrackModal();
+        renderPlaylist();
+        showToast(currentLang === 'en' ? 'Track name updated.' : currentLang === 'ja' ? '曲名を変更しました。' : '곡 이름이 변경되었습니다.');
+      }
+      $('closeRenameTrackBtn').addEventListener('click', closeRenameTrackModal);
+      $('cancelRenameTrackBtn').addEventListener('click', closeRenameTrackModal);
+      $('saveRenameTrackBtn').addEventListener('click', saveRenamedTrack);
+      $('renameTrackInput').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') { e.preventDefault(); saveRenamedTrack(); }
+      });
+      $('renameTrackModal').addEventListener('click', (e) => {
+        if (e.target === $('renameTrackModal')) closeRenameTrackModal();
+      });
+
+      function toggleMusicReorderMode(forceVal) {
+        isMusicReorderMode = typeof forceVal === 'boolean' ? forceVal : !isMusicReorderMode;
+        if (!isMusicReorderMode) reorderSelectedIds.clear();
+        if (isMusicReorderMode && isMusicDeleteMode) toggleMusicDeleteMode(false);
+        if ($('musicReorderHintBar')) $('musicReorderHintBar').classList.toggle('hidden', !isMusicReorderMode);
+        if ($('musicReorderModeBtn')) {
+          $('musicReorderModeBtn').className = isMusicReorderMode
+            ? 'shrink-0 whitespace-nowrap inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-600 text-white shadow-sm transition-colors'
+            : 'shrink-0 whitespace-nowrap inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors';
+        }
+        renderPlaylist();
+      }
+
+      function moveSelectedTracks(dir) {
+        if (reorderSelectedIds.size === 0) {
+          showToast(currentLang === 'en' ? 'Select tracks to move first.' : currentLang === 'ja' ? '移動する曲を選択してください。' : '이동할 곡을 먼저 선택해 주세요.');
+          return;
+        }
+        const playingId = (currentTrackIdx >= 0 && musicTracks[currentTrackIdx]) ? musicTracks[currentTrackIdx].id : null;
+        if (dir === 'up') {
+          for (let i = 1; i < musicTracks.length; i++) {
+            if (reorderSelectedIds.has(musicTracks[i].id) && !reorderSelectedIds.has(musicTracks[i - 1].id)) {
+              const tmp = musicTracks[i - 1];
+              musicTracks[i - 1] = musicTracks[i];
+              musicTracks[i] = tmp;
+            }
+          }
+        } else if (dir === 'down') {
+          for (let i = musicTracks.length - 2; i >= 0; i--) {
+            if (reorderSelectedIds.has(musicTracks[i].id) && !reorderSelectedIds.has(musicTracks[i + 1].id)) {
+              const tmp = musicTracks[i + 1];
+              musicTracks[i + 1] = musicTracks[i];
+              musicTracks[i] = tmp;
+            }
+          }
+        } else if (dir === 'top') {
+          const picked = musicTracks.filter((t) => reorderSelectedIds.has(t.id));
+          const rest = musicTracks.filter((t) => !reorderSelectedIds.has(t.id));
+          musicTracks = picked.concat(rest);
+        }
+        if (playingId) currentTrackIdx = musicTracks.findIndex((t) => t.id === playingId);
+        saveMusicOrder();
+        syncPlaylistToAndroid();
+        renderPlaylist();
+      }
+
+      let musicSearchQuery = '';
+      function renderPlaylist() {
+        $('musicPlaylistCount').textContent = String(musicTracks.length);
+        const container = $('musicPlaylistContainer');
+        if (musicTracks.length === 0) {
+          container.innerHTML = `<div class="p-8 text-center text-xs text-slate-400">${tr('emptyPlaylistHtml')}</div>`;
+          return;
+        }
+        const q = musicSearchQuery.trim().toLowerCase();
+        const filtered = musicTracks
+          .map((trk, i) => ({ trk, i }))
+          .filter(({ trk }) => !q || (trk.name || '').toLowerCase().includes(q));
+        if (filtered.length === 0) {
+          const noRes = currentLang === 'en' ? 'No matching tracks found.' : currentLang === 'ja' ? '一致する曲が見つかりません。' : '검색된 음악 파일이 없습니다.';
+          container.innerHTML = `<div class="p-8 text-center text-xs text-slate-400">${noRes}</div>`;
+          return;
+        }
+        if ($('reorderSelCount')) $('reorderSelCount').textContent = String(reorderSelectedIds.size);
+        container.innerHTML = filtered.map(({ trk, i }) => {
+          const active = i === currentTrackIdx;
+          const isPicked = isMusicReorderMode && reorderSelectedIds.has(trk.id);
+          const sizeMB = trk.size ? (trk.size / (1024 * 1024)).toFixed(1) + ' MB' : '';
+          const checked = selectedDeleteIds.has(trk.id);
+          return `
+            <div data-track-idx="${i}" data-track-id="${trk.id}" class="music-track-row px-3.5 py-2.5 flex items-center justify-between gap-2 transition-colors ${isPicked ? 'bg-indigo-100 ring-2 ring-inset ring-indigo-500' : active ? 'bg-indigo-50/70' : 'hover:bg-slate-50'}">
+              ${isMusicDeleteMode ? `<input type="checkbox" data-chk-id="${trk.id}" class="track-del-chk w-4 h-4 accent-rose-600 shrink-0 cursor-pointer" ${checked ? 'checked' : ''} />` : ''}
+              ${isMusicReorderMode ? `<input type="checkbox" data-rchk-id="${trk.id}" class="track-reorder-chk w-4 h-4 accent-indigo-600 shrink-0 cursor-pointer" ${isPicked ? 'checked' : ''} />` : ''}
+              <button type="button" data-play-idx="${i}" data-track-id="${trk.id}" class="play-track-btn flex items-center gap-2.5 min-w-0 flex-1 text-left">
+                <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold shrink-0 ${isPicked ? 'bg-indigo-700 text-white' : active ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600'}">${isPicked ? '✓' : (active && isPlaying ? '▶' : i + 1)}</span>
+                <div class="min-w-0 flex-1">
+                  <div class="text-xs sm:text-sm font-bold truncate ${active ? 'text-indigo-700' : 'text-slate-900'}">${trk.name}</div>
+                  <div class="text-[11px] text-slate-400">${sizeMB}</div>
+                </div>
+              </button>
+              ${isMusicDeleteMode ? `
+                <button type="button" data-del-id="${trk.id}" class="del-track-btn p-1.5 rounded-lg text-rose-500 hover:text-rose-700 hover:bg-rose-100 shrink-0" aria-label="곡 삭제">
+                  <i data-lucide="trash-2" class="w-4 h-4"></i>
+                </button>
+              ` : `
+                <button type="button" data-rename-id="${trk.id}" class="rename-track-btn p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-indigo-50 shrink-0" aria-label="이름 변경">
+                  <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                </button>
+              `}
+            </div>
+          `;
+        }).join('');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      playerAudio.addEventListener('timeupdate', () => {
+        const cur = playerAudio.currentTime || 0;
+        const dur = playerAudio.duration || 0;
+        $('musicCurrentTime').textContent = formatTrackSec(cur);
+        $('musicTotalTime').textContent = formatTrackSec(dur);
+        $('musicSeekBar').value = dur > 0 ? String(Math.round((cur / dur) * 100)) : '0';
+        syncLyricsToTime(cur);
+        try {
+          if ('mediaSession' in navigator) {
+            navigator.mediaSession.playbackState = playerAudio.paused ? 'paused' : 'playing';
+            if (dur > 0 && navigator.mediaSession.setPositionState) {
+              navigator.mediaSession.setPositionState({ duration: dur, playbackRate: 1, position: Math.min(dur, cur) });
+            }
+          }
+        } catch (e) {}
+      });
+
+      playerAudio.addEventListener('ended', () => {
+        if (repeatMode === 'one') {
+          playerAudio.currentTime = 0;
+          playerAudio.play().catch(() => {});
+        } else {
+          playNextTrack();
+        }
+      });
+
+      $('addMusicFilesBtn').addEventListener('click', () => {
+        $('musicAddChoiceModal').classList.remove('hidden');
+        $('musicAddChoiceModal').classList.add('flex');
+        if (window.lucide) lucide.createIcons();
+      });
+      $('closeMusicAddChoiceBtn').addEventListener('click', () => {
+        $('musicAddChoiceModal').classList.add('hidden');
+        $('musicAddChoiceModal').classList.remove('flex');
+      });
+      $('musicAddChoiceModal').addEventListener('click', (e) => {
+        if (e.target === $('musicAddChoiceModal')) {
+          $('musicAddChoiceModal').classList.add('hidden');
+          $('musicAddChoiceModal').classList.remove('flex');
+        }
+      });
+      $('pickMusicFilesOptBtn').addEventListener('click', () => {
+        $('musicAddChoiceModal').classList.add('hidden');
+        $('musicAddChoiceModal').classList.remove('flex');
+        $('musicFileInput').click();
+      });
+      function hasAndroidBridge() {
+        return typeof window.ShiftAndroid !== 'undefined' && window.ShiftAndroid !== null;
+      }
+
+      function syncPlaylistToAndroid() {
+        if (!hasAndroidBridge() || !window.ShiftAndroid.syncPlaylist) return;
+        try {
+          const payload = musicTracks
+            .filter((t) => t.androidUri)
+            .map((t) => ({ id: t.id, name: t.name, uri: t.androidUri, size: t.size || 0 }));
+          window.ShiftAndroid.syncPlaylist(JSON.stringify(payload));
+        } catch (e) {}
+      }
+
+      if (hasAndroidBridge()) {
+        if ($('btAutoPlayRow')) {
+          $('btAutoPlayRow').classList.remove('hidden');
+          $('btAutoPlayRow').classList.add('flex');
+        }
+        if ($('btAutoPlayChk') && window.ShiftAndroid.getBtAutoPlay) {
+          try { $('btAutoPlayChk').checked = Boolean(window.ShiftAndroid.getBtAutoPlay()); } catch (e) {}
+        }
+      }
+      if ($('btAutoPlayChk')) {
+        $('btAutoPlayChk').addEventListener('change', (e) => {
+          if (hasAndroidBridge() && window.ShiftAndroid.setBtAutoPlay) {
+            try { window.ShiftAndroid.setBtAutoPlay(Boolean(e.target.checked)); } catch (err) {}
+          }
+        });
+      }
+
+      $('pickMusicAutoScanOptBtn').addEventListener('click', async () => {
+        $('musicAddChoiceModal').classList.add('hidden');
+        $('musicAddChoiceModal').classList.remove('flex');
+        if (hasAndroidBridge() && window.ShiftAndroid.scanDeviceMusic) {
+          try {
+            const raw = window.ShiftAndroid.scanDeviceMusic();
+            const scanned = JSON.parse(raw || '[]');
+            if (!Array.isArray(scanned) || scanned.length === 0) {
+              showToast(currentLang === 'en' ? 'No music files found.' : currentLang === 'ja' ? '音楽ファイルが見つかりません。' : '스캔된 음악 파일이 없습니다. (권한을 확인해 주세요)');
+              return;
+            }
+            const existingUris = new Set(musicTracks.map((t) => t.androidUri).filter(Boolean));
+            let added = 0;
+            for (const item of scanned) {
+              if (!item.uri || existingUris.has(item.uri)) continue;
+              const trk = {
+                id: 'and_' + item.id,
+                name: item.title || 'Unknown',
+                size: Number(item.size) || 0,
+                type: 'audio/mpeg',
+                androidUri: item.uri,
+                blob: null,
+                lyrics: ''
+              };
+              await saveMusicTrackToDB(trk);
+              musicTracks.push(trk);
+              existingUris.add(item.uri);
+              added++;
+            }
+            saveMusicOrder();
+            syncPlaylistToAndroid();
+            renderPlaylist();
+            showToast(currentLang === 'en' ? `Added ${added} tracks.` : currentLang === 'ja' ? `${added}曲を追加しました。` : `폰에서 ${added}곡을 자동 불러왔습니다.`);
+          } catch (e) {
+            showToast('자동 스캔 중 오류가 발생했습니다.');
+          }
+        } else {
+          showToast(currentLang === 'en' ? 'Auto scan works in the installed Android APK.' : currentLang === 'ja' ? '自動スキャンはAndroidアプリで利用できます。' : '자동 스캔은 안드로이드 APK 앱에서 지원됩니다. 웹에서는 음악 파일 선택을 이용해 주세요.');
+        }
+      });
+      if ($('musicFolderInput')) {
+        $('musicFolderInput').addEventListener('change', async (e) => {
+          const allFiles = Array.from(e.target.files || []);
+          const audioOnly = allFiles
+            .filter((f) => f.type.startsWith('audio/') || /\.(mp3|m4a|wav|ogg|flac|aac|opus|wma)$/i.test(f.name))
+            .sort((a, b) => a.name.localeCompare(b.name));
+          if (audioOnly.length === 0) {
+            showToast('선택한 폴더에 재생 가능한 음악 파일이 없습니다.');
+            e.target.value = '';
+            return;
+          }
+          await processAddedMusicFiles(audioOnly);
+          e.target.value = '';
+        });
+      }
+      $('musicFileInput').addEventListener('change', async (e) => {
+        await processAddedMusicFiles(Array.from(e.target.files || []));
+        e.target.value = '';
+      });
+      async function processAddedMusicFiles(files) {
+        if (files.length === 0) return;
+        const audioFiles = files.filter((f) => !/\.(lrc|srt|txt)$/i.test(f.name));
+        const subFiles = files.filter((f) => /\.(lrc|srt|txt)$/i.test(f.name));
+
+        const subMap = {};
+        for (const sf of subFiles) {
+          const key = sf.name.replace(/\.[^/.]+$/, '').toLowerCase();
+          try { subMap[key] = await sf.text(); } catch (err) {}
+        }
+
+        const wasEmpty = musicTracks.length === 0;
+        let autoMatchedCount = 0;
+        for (let i = 0; i < audioFiles.length; i++) {
+          const f = audioFiles[i];
+          const cleanName = f.name.replace(/\.[^/.]+$/, '');
+          let lyrics = subMap[cleanName.toLowerCase()] || '';
+          if (!lyrics) {
+            lyrics = await extractID3Lyrics(f);
+          }
+          if (lyrics) autoMatchedCount++;
+
+          const track = {
+            id: 'trk_' + Date.now() + '_' + i,
+            name: cleanName,
+            size: f.size,
+            type: f.type || 'audio/mpeg',
+            addedAt: Date.now() + i,
+            lyrics,
+            blob: f
+          };
+          musicTracks.push(track);
+          await saveMusicTrackToDB(track);
+        }
+
+        // Also match uploaded subtitle files to existing tracks with same name
+        for (const [k, txt] of Object.entries(subMap)) {
+          const existing = musicTracks.find((t) => t.name.toLowerCase() === k);
+          if (existing && !existing.lyrics) {
+            existing.lyrics = txt;
+            await saveMusicTrackToDB(existing);
+            autoMatchedCount++;
+          }
+        }
+
+        loadCurrentTrackLyrics();
+        saveMusicOrder();
+        syncPlaylistToAndroid();
+        renderPlaylist();
+        if (audioFiles.length > 0) {
+          showToast(`${audioFiles.length}곡 추가${autoMatchedCount > 0 ? ` (자막 ${autoMatchedCount}곡 자동 연결!)` : ''}`);
+          if (wasEmpty) playTrackAt(0);
+        } else if (subFiles.length > 0) {
+          showToast(`같은 이름의 곡에 자막 ${autoMatchedCount}개를 자동 연결했습니다.`);
+        }
+      }
+
+      $('musicPlayPauseBtn').addEventListener('click', () => {
+        if (isPlaying) pauseMusic();
+        else playCurrentOrFirst();
+      });
+      $('musicPrevBtn').addEventListener('click', playPrevTrack);
+      $('musicNextBtn').addEventListener('click', playNextTrack);
+
+      let nativeDurationMs = 0;
+      $('musicSeekBar').addEventListener('input', (e) => {
+        const curTr = (currentTrackIdx >= 0 && musicTracks[currentTrackIdx]) ? musicTracks[currentTrackIdx] : null;
+        if (curTr && curTr.androidUri && hasAndroidBridge() && window.ShiftAndroid.seekToMs && nativeDurationMs > 0) {
+          const targetMs = Math.floor((Number(e.target.value) / 100) * nativeDurationMs);
+          try { window.ShiftAndroid.seekToMs(targetMs); } catch (err) {}
+          return;
+        }
+        const dur = playerAudio.duration || 0;
+        if (dur > 0) playerAudio.currentTime = (Number(e.target.value) / 100) * dur;
+      });
+
+      if (hasAndroidBridge() && window.ShiftAndroid.getPlaybackStatus) {
+        setInterval(() => {
+          try {
+            const st = JSON.parse(window.ShiftAndroid.getPlaybackStatus() || '{}');
+            if (typeof st.index === 'number' && st.index >= 0 && st.index < musicTracks.length) {
+              const curTr = musicTracks[st.index];
+              if (curTr && curTr.androidUri) {
+                const changed = (st.index !== currentTrackIdx) || (Boolean(st.playing) !== isPlaying);
+                currentTrackIdx = st.index;
+                isPlaying = Boolean(st.playing);
+                nativeDurationMs = Number(st.durationMs) || 0;
+                const posMs = Number(st.positionMs) || 0;
+                if (nativeDurationMs > 0) {
+                  $('musicSeekBar').value = String(Math.min(100, Math.round((posMs / nativeDurationMs) * 100)));
+                  $('musicCurrentTime').textContent = formatTrackSec(posMs / 1000);
+                  $('musicTotalTime').textContent = formatTrackSec(nativeDurationMs / 1000);
+                }
+                if (changed) {
+                  $('musicNowTitle').textContent = curTr.name;
+                  $('musicNowMeta').textContent = `${st.index + 1} / ${musicTracks.length} · ${curTr.size ? (curTr.size / (1024 * 1024)).toFixed(1) + ' MB' : ''}`;
+                  updatePlayPauseUI();
+                  renderPlaylist();
+                }
+              }
+            }
+          } catch (e) {}
+        }, 500);
+      }
+
+      $('musicVolumeSlider').addEventListener('input', (e) => {
+        const v = Number(e.target.value);
+        if (hasAndroidBridge() && window.ShiftAndroid.setNativeVolume) { try { window.ShiftAndroid.setNativeVolume(v); } catch (err) {} }
+        playerAudio.volume = v;
+        $('musicVolumeLabel').textContent = `${Math.round(v * 100)}%`;
+      });
+
+      $('musicShuffleBtn').addEventListener('click', () => {
+        isShuffle = !isShuffle;
+        $('musicShuffleBtn').className = `p-2 rounded-xl transition-colors ${isShuffle ? 'text-indigo-300 bg-white/20' : 'text-slate-300 hover:text-white hover:bg-white/10'}`;
+        showToast(isShuffle ? '랜덤 재생이 켜졌습니다.' : '순서대로 재생합니다.');
+      });
+
+      function updateRepeatBtnUI() {
+        if (!$('musicRepeatBtn')) return;
+        $('musicRepeatBtn').textContent = repeatMode === 'one' ? tr('repeatOne') : repeatMode === 'none' ? tr('repeatOff') : tr('repeatAll');
+      }
+      $('musicRepeatBtn').addEventListener('click', () => {
+        if (repeatMode === 'all') repeatMode = 'one';
+        else if (repeatMode === 'one') repeatMode = 'none';
+        else repeatMode = 'all';
+        updateRepeatBtnUI();
+      });
+
+      $('musicPlaylistContainer').addEventListener('click', async (e) => {
+        const renameBtn = e.target.closest('.rename-track-btn');
+        if (renameBtn) {
+          e.stopPropagation();
+          openRenameTrackModal(renameBtn.dataset.renameId);
+          return;
+        }
+        const playBtn = e.target.closest('.play-track-btn');
+        if (playBtn) {
+          const idx = Number(playBtn.dataset.playIdx);
+          if (isMusicReorderMode) {
+            const tid = playBtn.dataset.trackId;
+            if (tid) {
+              if (reorderSelectedIds.has(tid)) reorderSelectedIds.delete(tid);
+              else reorderSelectedIds.add(tid);
+              renderPlaylist();
+            }
+            return;
+          }
+          playTrackAt(idx);
+          return;
+        }
+        const delBtn = e.target.closest('.del-track-btn');
+        if (delBtn) {
+          const delId = delBtn.dataset.delId;
+          const idx = musicTracks.findIndex((t) => t.id === delId);
+          if (idx === -1) return;
+          await deleteMusicTrackFromDB(delId);
+          musicTracks.splice(idx, 1);
+          if (idx === currentTrackIdx) {
+            pauseMusic();
+            currentTrackIdx = -1;
+            $('musicNowTitle').textContent = musicTracks.length ? '곡을 선택해 재생하세요' : '재생할 음악을 추가해 주세요';
+            $('musicNowMeta').textContent = 'MP3 · M4A · WAV 파일 지원';
+          } else if (idx < currentTrackIdx) {
+            currentTrackIdx -= 1;
+          }
+          saveMusicOrder();
+        syncPlaylistToAndroid();
+        renderPlaylist();
+          showToast('곡이 삭제되었습니다.');
+        }
+      });
+
+      if ($('musicDeleteModeBtn')) {
+        $('musicDeleteModeBtn').addEventListener('click', () => toggleMusicDeleteMode());
+      }
+      if ($('doneDeleteModeBtn')) {
+        $('doneDeleteModeBtn').addEventListener('click', () => toggleMusicDeleteMode(false));
+      }
+      $('musicPlaylistContainer').addEventListener('change', (e) => {
+        const chk = e.target.closest('.track-del-chk');
+        if (!chk) return;
+        const id = chk.dataset.chkId;
+        if (chk.checked) selectedDeleteIds.add(id);
+        else selectedDeleteIds.delete(id);
+      });
+      if ($('deleteSelectedTracksBtn')) {
+        $('deleteSelectedTracksBtn').addEventListener('click', async () => {
+          if (selectedDeleteIds.size === 0) {
+            showToast(currentLang === 'en' ? 'Select tracks to delete.' : currentLang === 'ja' ? '削除する曲を選択してください。' : '삭제할 곡을 먼저 선택해 주세요.');
+            return;
+          }
+          const playingId = (currentTrackIdx >= 0 && musicTracks[currentTrackIdx]) ? musicTracks[currentTrackIdx].id : null;
+          for (const id of selectedDeleteIds) {
+            await deleteMusicTrackFromDB(id);
+          }
+          musicTracks = musicTracks.filter((t) => !selectedDeleteIds.has(t.id));
+          saveMusicOrder();
+          if (playingId && selectedDeleteIds.has(playingId)) {
+            pauseMusic();
+            currentTrackIdx = -1;
+            $('musicNowTitle').textContent = tr('musicEmptyTitle');
+            $('musicNowMeta').textContent = tr('musicEmptyMeta');
+          } else if (playingId) {
+            currentTrackIdx = musicTracks.findIndex((t) => t.id === playingId);
+          }
+          selectedDeleteIds.clear();
+          saveMusicOrder();
+        syncPlaylistToAndroid();
+        renderPlaylist();
+          showToast(currentLang === 'en' ? 'Selected tracks deleted.' : currentLang === 'ja' ? '選択した曲を削除しました。' : '선택한 곡을 삭제했습니다.');
+        });
+      }
+      if ($('deleteAllTracksBtn')) {
+        $('deleteAllTracksBtn').addEventListener('click', async () => {
+          if (musicTracks.length === 0) return;
+          pauseMusic();
+          musicTracks = [];
+          currentTrackIdx = -1;
+          selectedDeleteIds.clear();
+          await clearMusicDB();
+          saveMusicOrder();
+          $('musicNowTitle').textContent = tr('musicEmptyTitle');
+          $('musicNowMeta').textContent = tr('musicEmptyMeta');
+          $('musicSeekBar').value = 0;
+          $('musicCurrentTime').textContent = '00:00';
+          $('musicTotalTime').textContent = '00:00';
+          toggleMusicDeleteMode(false);
+          showToast(currentLang === 'en' ? 'All tracks deleted.' : currentLang === 'ja' ? 'すべての曲を削除しました。' : '전체 음악을 삭제했습니다.');
+        });
+      }
+
+      if ($('musicReorderModeBtn')) {
+        $('musicReorderModeBtn').addEventListener('click', () => toggleMusicReorderMode());
+      }
+      if ($('doneReorderModeBtn')) {
+        $('doneReorderModeBtn').addEventListener('click', () => toggleMusicReorderMode(false));
+      }
+      if ($('reorderMoveUpBtn')) $('reorderMoveUpBtn').addEventListener('click', () => moveSelectedTracks('up'));
+      if ($('reorderMoveDownBtn')) $('reorderMoveDownBtn').addEventListener('click', () => moveSelectedTracks('down'));
+      if ($('reorderMoveTopBtn')) $('reorderMoveTopBtn').addEventListener('click', () => moveSelectedTracks('top'));
+      $('musicPlaylistContainer').addEventListener('change', (e) => {
+        const rchk = e.target.closest('.track-reorder-chk');
+        if (!rchk) return;
+        const id = rchk.dataset.rchkId;
+        if (rchk.checked) reorderSelectedIds.add(id);
+        else reorderSelectedIds.delete(id);
+        renderPlaylist();
+      });
+
+      // ================= LYRICS / SUBTITLES (ID3 Auto-Extract + .LRC/.SRT + Auto-Sync) =================
+      let parsedLyrics = []; // [{ time: number | null, text: string }]
+      let activeLyricIdx = -1;
+      let autoSyncEnabled = true;
+
+      function decodeID3Text(bytes, encodingByte) {
+        try {
+          if (encodingByte === 1 || encodingByte === 2) {
+            return new TextDecoder(encodingByte === 1 ? 'utf-16' : 'utf-16be').decode(bytes).replace(/\u0000/g, '').trim();
+          }
+          if (encodingByte === 3) {
+            return new TextDecoder('utf-8').decode(bytes).replace(/\u0000/g, '').trim();
+          }
+          return new TextDecoder('euc-kr').decode(bytes).replace(/\u0000/g, '').trim();
+        } catch (e) {
+          try { return new TextDecoder('utf-8').decode(bytes).replace(/\u0000/g, '').trim(); } catch (e2) { return ''; }
+        }
+      }
+
+      async function extractID3Lyrics(blob) {
+        try {
+          const headBuf = await blob.slice(0, Math.min(blob.size, 524288)).arrayBuffer();
+          const u8 = new Uint8Array(headBuf);
+          if (u8.length < 10 || u8[0] !== 0x49 || u8[1] !== 0x44 || u8[2] !== 0x33) return '';
+          const verMajor = u8[3];
+          const tagSize = ((u8[6] & 0x7f) << 21) | ((u8[7] & 0x7f) << 14) | ((u8[8] & 0x7f) << 7) | (u8[9] & 0x7f);
+          let pos = 10;
+          const end = Math.min(u8.length, 10 + tagSize);
+
+          while (pos + 10 < end) {
+            const frameId = String.fromCharCode(u8[pos], u8[pos + 1], u8[pos + 2], u8[pos + 3]);
+            if (!/^[A-Z0-9]{4}$/.test(frameId)) break;
+            const frameSize = verMajor === 4
+              ? (((u8[pos + 4] & 0x7f) << 21) | ((u8[pos + 5] & 0x7f) << 14) | ((u8[pos + 6] & 0x7f) << 7) | (u8[pos + 7] & 0x7f))
+              : ((u8[pos + 4] << 24) | (u8[pos + 5] << 16) | (u8[pos + 6] << 8) | u8[pos + 7]);
+            pos += 10;
+            if (frameSize <= 0 || pos + frameSize > end) break;
+
+            if (frameId === 'USLT' && frameSize > 5) {
+              const enc = u8[pos];
+              let idx = pos + 4; // skip encoding + 3-byte language
+              if (enc === 1 || enc === 2) {
+                while (idx + 1 < pos + frameSize && !(u8[idx] === 0 && u8[idx + 1] === 0)) idx += 2;
+                idx += 2;
+              } else {
+                while (idx < pos + frameSize && u8[idx] !== 0) idx += 1;
+                idx += 1;
+              }
+              if (idx < pos + frameSize) {
+                const txt = decodeID3Text(u8.slice(idx, pos + frameSize), enc);
+                if (txt) return txt;
+              }
+            }
+            pos += frameSize;
+          }
+        } catch (e) {}
+        return '';
+      }
+
+      function parseLyricsText(raw) {
+        if (!raw || !raw.trim()) return [];
+        const lines = raw.replace(/\r\n/g, '\n').split('\n');
+
+        // Check SRT format
+        const srtRe = /(\d{2}):(\d{2}):(\d{2})[,.](\d{3})\s*-->\s*(\d{2}):(\d{2}):(\d{2})[,.](\d{3})/;
+        if (srtRe.test(raw)) {
+          const result = [];
+          const blocks = raw.replace(/\r\n/g, '\n').trim().split(/\n\s*\n/);
+          for (const b of blocks) {
+            const blines = b.split('\n');
+            const mLineIdx = blines.findIndex((l) => srtRe.test(l));
+            if (mLineIdx !== -1) {
+              const m = blines[mLineIdx].match(srtRe);
+              const tSec = Number(m[1]) * 3600 + Number(m[2]) * 60 + Number(m[3]) + Number(m[4]) / 1000;
+              const txt = blines.slice(mLineIdx + 1).join(' ').replace(/<[^>]+>/g, '').trim();
+              if (txt) result.push({ time: tSec, text: txt });
+            }
+          }
+          if (result.length > 0) return result.sort((a, b) => a.time - b.time);
+        }
+
+        // Check LRC format [mm:ss.xx]
+        const lrcTagRe = /\[(\d{1,3}):(\d{2})(?:[.:](\d{1,3}))?\]/g;
+        const lrcResult = [];
+        let hasLrc = false;
+        for (const line of lines) {
+          const tags = [...line.matchAll(lrcTagRe)];
+          if (tags.length > 0) {
+            hasLrc = true;
+            const txt = line.replace(lrcTagRe, '').trim();
+            if (!txt) continue;
+            for (const t of tags) {
+              const frac = t[3] ? Number(t[3].padEnd(3, '0').slice(0, 3)) / 1000 : 0;
+              const sec = Number(t[1]) * 60 + Number(t[2]) + frac;
+              lrcResult.push({ time: sec, text: txt });
+            }
+          }
+        }
+        if (hasLrc && lrcResult.length > 0) {
+          return lrcResult.sort((a, b) => a.time - b.time);
+        }
+
+        // Plain text lyrics fallback
+        return lines.map((l) => l.trim()).filter(Boolean).map((txt) => ({ time: null, text: txt }));
+      }
+
+      function renderLyricsBox() {
+        const box = $('lyricsDisplayBox');
+        if (!box) return;
+        if (!box) return;
+        if (currentTrackIdx < 0 || !musicTracks[currentTrackIdx]) {
+          box.innerHTML = '<p class="text-xs text-slate-400 pt-14">곡을 선택한 뒤 자막(.lrc, .srt)이나 가사를 불러오세요.</p>';
+          return;
+        }
+        if (parsedLyrics.length === 0) {
+          box.innerHTML = '<p class="text-xs text-slate-400 pt-14">이 곡에 등록된 자막이 없습니다. 위 버튼으로 자막을 추가해 보세요.</p>';
+          return;
+        }
+        box.innerHTML = parsedLyrics.map((item, i) => {
+          const isAct = i === activeLyricIdx;
+          const clickable = item.time !== null ? 'cursor-pointer hover:text-indigo-500' : '';
+          return `<div data-lyric-idx="${i}" class="lyric-line text-xs sm:text-sm py-1 px-2 rounded-lg transition-all ${clickable} ${isAct ? 'font-extrabold text-indigo-600 bg-indigo-50 scale-[1.02]' : 'text-slate-600'}">${item.text}</div>`;
+        }).join('');
+      }
+
+      function syncLyricsToTime(curSec) {
+        if (parsedLyrics.length === 0) return;
+        let nextIdx = -1;
+        if (parsedLyrics[0].time !== null) {
+          for (let i = 0; i < parsedLyrics.length; i++) {
+            if (parsedLyrics[i].time !== null && parsedLyrics[i].time <= curSec + 0.15) {
+              nextIdx = i;
+            } else if (parsedLyrics[i].time !== null && parsedLyrics[i].time > curSec + 0.15) {
+              break;
+            }
+          }
+        } else if (autoSyncEnabled && isFinite(playerAudio.duration) && playerAudio.duration > 0) {
+          const ratio = Math.min(0.999, Math.max(0, curSec / playerAudio.duration));
+          nextIdx = Math.floor(ratio * parsedLyrics.length);
+        } else {
+          return;
+        }
+        if (nextIdx !== activeLyricIdx) {
+          activeLyricIdx = nextIdx;
+          renderLyricsBox();
+          if (activeLyricIdx >= 0) {
+            const box = $('lyricsDisplayBox');
+            const activeEl = box && box.querySelector(`[data-lyric-idx="${activeLyricIdx}"]`);
+            if (activeEl && box) {
+              const targetTop = activeEl.offsetTop - box.offsetTop - box.clientHeight / 2 + activeEl.clientHeight / 2;
+              box.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+            }
+          }
+        }
+      }
+
+      function loadCurrentTrackLyrics() {
+        activeLyricIdx = -1;
+        parsedLyrics = [];
+      }
+
+
+
+      // ================= RENDER & NAVIGATION =================
+      function renderAll() {
+        const now = new Date();
+        renderTeamButtons();
+        renderHeroToday(now);
+        renderCalendar();
+        renderSelectedDatePanel();
+        if (window.lucide) lucide.createIcons();
+      }
+
+      let activeTab = 'calendar';
+      function switchTab(tabName) {
+        activeTab = tabName;
+        const isCal = tabName === 'calendar';
+        const isDetail = tabName === 'detail';
+        const isMusic = tabName === 'music';
+
+        $('heroStatusCard').classList.toggle('hidden', !isCal);
+        $('tabCalendarSection').classList.toggle('hidden', !(isCal || isDetail));
+        $('tabDetailSection').classList.toggle('hidden', !isDetail);
+        $('tabMusicSection').classList.toggle('hidden', !isMusic);
+
+        if ($('openSettingsBtn')) $('openSettingsBtn').classList.toggle('hidden', isMusic);
+        if ($('directInstallBtn')) $('directInstallBtn').classList.toggle('hidden', isMusic);
+        if ($('openEqModalBtn')) {
+          $('openEqModalBtn').classList.toggle('hidden', !isMusic);
+          $('openEqModalBtn').classList.toggle('inline-flex', isMusic);
+        }
+        if ($('musicDeleteModeBtn')) {
+          $('musicDeleteModeBtn').classList.toggle('hidden', !isMusic);
+          $('musicDeleteModeBtn').classList.toggle('inline-flex', isMusic);
+        }
+        if (!isMusic && isMusicDeleteMode) toggleMusicDeleteMode(false);
+
+        document.querySelectorAll('.bottom-tab-btn').forEach((btn) => {
+          const active = btn.dataset.tab === tabName;
+          btn.className = `bottom-tab-btn flex flex-col items-center justify-center gap-1 text-xs transition-colors ${active ? 'text-indigo-600 font-bold border-t-2 border-indigo-600' : 'text-slate-500 font-semibold hover:text-slate-800'}`;
+        });
+        if (isMusic) drawVisualizer();
+        if (!isDetail) window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      document.querySelectorAll('.bottom-tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      $('teamSelectorGroup').addEventListener('click', (e) => {
+        const btn = e.target.closest('.team-btn');
+        if (!btn) return;
+        state.myTeam = Number(btn.dataset.team);
+        editingTeamIdx = state.myTeam;
+        saveState();
+        renderAll();
+        showToast(`${TEAM_NAMES[state.myTeam]} 근무표로 전환되었습니다.`);
+      });
+
+      $('selectedDateTeamsGrid').addEventListener('click', (e) => {
+        const card = e.target.closest('.edit-team-card');
+        if (!card) return;
+        editingTeamIdx = Number(card.dataset.editTeam);
+        renderSelectedDatePanel();
+      });
+
+      $('calendarGrid').addEventListener('click', (e) => {
+        const btn = e.target.closest('.cal-day-btn');
+        if (!btn) return;
+        selectedDateStr = btn.dataset.date;
+        renderCalendar();
+        renderSelectedDatePanel();
+      });
+
+      $('prevMonthBtn').addEventListener('click', () => {
+        viewMonth -= 1;
+        if (viewMonth < 0) { viewMonth = 11; viewYear -= 1; }
+        renderCalendar();
+      });
+
+      $('nextMonthBtn').addEventListener('click', () => {
+        viewMonth += 1;
+        if (viewMonth > 11) { viewMonth = 0; viewYear += 1; }
+        renderCalendar();
+      });
+
+      if ($('calTodayMiniPill')) {
+        $('calTodayMiniPill').addEventListener('click', () => $('goTodayBtn').click());
+      }
+      $('goTodayBtn').addEventListener('click', () => {
+        const today = new Date();
+        viewYear = today.getFullYear();
+        viewMonth = today.getMonth();
+        selectedDateStr = formatDateISO(today);
+        renderCalendar();
+        renderSelectedDatePanel();
+      });
+
+      $('quickOverrideGroup').addEventListener('click', (e) => {
+        const btn = e.target.closest('.override-btn');
+        if (!btn) return;
+        const val = btn.dataset.override;
+        setTeamOverride(editingTeamIdx, selectedDateStr, val);
+        saveState();
+        renderAll();
+        const labelMap = { '': '기본 패턴', '주': '주간', '오': '오후', '야': '야간', '휴': '휴무', '휴가': '휴가', '특주': '주특', '특야': '야특' };
+        showToast(`${selectedDateStr} ${TEAM_NAMES[editingTeamIdx]} 근무가 '${labelMap[val]}'(으)로 변경되었습니다.`);
+      });
+
+      $('saveMonthlyMemoBtn').addEventListener('click', () => {
+        const ymKey = `${viewYear}-${String(viewMonth + 1).padStart(2, '0')}`;
+        if (!state.monthlyMemos) state.monthlyMemos = {};
+        const val = $('monthlyMemoInput').value.trim();
+        if (val) state.monthlyMemos[ymKey] = val;
+        else delete state.monthlyMemos[ymKey];
+        saveState();
+        showToast(`${viewYear}년 ${viewMonth + 1}월 메모가 저장되었습니다.`);
+      });
+
+      $('saveDayDetailBtn').addEventListener('click', () => {
+        const memoVal = $('dayMemoInput').value.trim();
+        setTeamMemo(editingTeamIdx, selectedDateStr, memoVal);
+        saveState();
+        renderAll();
+        showToast(`${TEAM_NAMES[editingTeamIdx]} 메모가 저장되었습니다.`);
+      });
+
+      // ================= SETTINGS MODAL =================
+      let draftShiftMode = state.shiftMode || '4x2';
+
+      function getDraftPattern() {
+        const presetVal = $('patternPresetSelect').value;
+        if (presetVal === 'custom') {
+          const raw = $('customPatternInput').value.replace(/[^주오야비휴]/g, '');
+          return raw.length >= 1 ? raw : state.pattern;
+        }
+        return presetVal;
+      }
+
+      function renderSettingsModeUI(mode, activePattern) {
+        draftShiftMode = mode;
+        const cfg = MODE_CONFIGS[mode] || MODE_CONFIGS['4x2'];
+        document.querySelectorAll('.mode-btn').forEach((btn) => {
+          const active = btn.dataset.mode === mode;
+          btn.className = `mode-btn py-2 px-2 rounded-xl text-xs font-bold border transition-colors ${active ? 'border-indigo-600 bg-indigo-600 text-white shadow-sm' : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'}`;
+        });
+
+        const patToUse = activePattern || cfg.defaultPattern;
+        const presetSel = $('patternPresetSelect');
+        const pl = tre('presetsLabel'); presetSel.innerHTML = cfg.presets.map((p) => `<option value="${p.value}">${pl[p.value] || p.label}</option>`).join('') + `<option value="custom">${tre('customPatternOpt')}</option>`;
+        if (cfg.presets.some((p) => p.value === patToUse)) {
+          presetSel.value = patToUse;
+          $('customPatternBox').classList.add('hidden');
+        } else {
+          presetSel.value = 'custom';
+          $('customPatternBox').classList.remove('hidden');
+          $('customPatternInput').value = patToUse;
+        }
+
+        const prevBase = Number($('baseTeamSelect').value || state.baseTeam || 0) % cfg.teamCount;
+        $('baseTeamSelect').innerHTML = Array.from({ length: cfg.teamCount }, (_, t) => `<option value="${t}">${getTeamLabel(t)}</option>`).join('');
+        $('baseTeamSelect').value = String(prevBase);
+
+        $('customTeamOffsetsGrid').className = `grid gap-2 ${cfg.teamCount === 2 ? 'grid-cols-2' : cfg.teamCount === 3 ? 'grid-cols-3' : 'grid-cols-4'}`;
+        for (let t = 0; t < 4; t++) {
+          const sel = $('teamOffset' + t);
+          if (sel && sel.parentElement) sel.parentElement.classList.toggle('hidden', t >= cfg.teamCount);
+        }
+
+        const is3x3 = mode === '3x3';
+        $('afternoonStartBox').classList.toggle('hidden', !is3x3);
+        $('afternoonEndBox').classList.toggle('hidden', !is3x3);
+      }
+
+      function populateTeamOffsetSelects(useAuto = false) {
+        const cfg = MODE_CONFIGS[draftShiftMode] || MODE_CONFIGS['4x2'];
+        const pat = getDraftPattern();
+        const patArr = Array.from(pat);
+        const len = patArr.length || 8;
+        const baseTeam = Number($('baseTeamSelect').value) % cfg.teamCount;
+        for (let t = 0; t < cfg.teamCount; t++) {
+          const sel = $('teamOffset' + t);
+          if (!sel) continue;
+          const autoVal = getAutoOffset(t, len, baseTeam, cfg.teamCount);
+          const curVal = (!useAuto && Array.isArray(state.customTeamOffsets) && state.customTeamOffsets.length >= cfg.teamCount)
+            ? (Number(state.customTeamOffsets[t]) % len) : autoVal;
+          sel.innerHTML = patArr.map((ch, idx) => `<option value="${idx}">${idx + 1}${tre('dayUnit')}(${getShiftBadgeShort(ch)})</option>`).join('');
+          sel.value = String(curVal);
+        }
+      }
+
+      function openSettings() {
+        const mode = state.shiftMode || '4x2';
+        renderSettingsModeUI(mode, state.pattern);
+        $('baseDateInput').value = state.baseDate;
+        const cfg = MODE_CONFIGS[mode] || MODE_CONFIGS['4x2'];
+        $('baseTeamSelect').value = String((typeof state.baseTeam === 'number' ? state.baseTeam : 3) % cfg.teamCount);
+        populateTeamOffsetSelects(false);
+        $('dayShiftStartInput').value = state.dayStart;
+        $('dayShiftEndInput').value = state.dayEnd;
+        $('afternoonShiftStartInput').value = state.afternoonStart || '14:00';
+        $('afternoonShiftEndInput').value = state.afternoonEnd || '22:00';
+        $('nightShiftStartInput').value = state.nightStart;
+        $('nightShiftEndInput').value = state.nightEnd;
+        if ($('alarmEnabledChk')) $('alarmEnabledChk').checked = state.alarmEnabled !== false;
+        if ($('dayAlarmTimeInput')) $('dayAlarmTimeInput').value = state.dayAlarmTime || '05:20';
+        if ($('nightAlarmTimeInput')) $('nightAlarmTimeInput').value = state.nightAlarmTime || '17:00';
+        if ($('eveAlarmTimeInput')) $('eveAlarmTimeInput').value = state.eveAlarmTime || '21:00';
+        $('settingsModal').classList.remove('hidden');
+        $('settingsModal').classList.add('flex');
+      }
+
+      function closeSettings() {
+        $('settingsModal').classList.add('hidden');
+        $('settingsModal').classList.remove('flex');
+      }
+
+      $('openSettingsBtn').addEventListener('click', openSettings);
+      function syncAlarmInputDisables() {
+        if ($('dayAlarmTimeInput') && $('dayAlarmChk')) $('dayAlarmTimeInput').disabled = !$('dayAlarmChk').checked;
+        if ($('nightAlarmTimeInput') && $('nightAlarmChk')) $('nightAlarmTimeInput').disabled = !$('nightAlarmChk').checked;
+        if ($('eveAlarmTimeInput') && $('eveAlarmChk')) $('eveAlarmTimeInput').disabled = !$('eveAlarmChk').checked;
+      }
+      ['dayAlarmChk', 'nightAlarmChk', 'eveAlarmChk'].forEach((id) => {
+        if ($(id)) $(id).addEventListener('change', syncAlarmInputDisables);
+      });
+      function populateAlarmSoundSelect() {
+        const sel = $('alarmSoundSelect');
+        if (!sel) return;
+        const defaultOpt = currentLang === 'en' ? 'Default Alarm Sound' : currentLang === 'ja' ? 'デフォルトアラーム音' : '기본 알람음 (시스템)';
+        let html = `<option value="">${defaultOpt}</option>`;
+        if (state.alarmSoundUri && state.alarmSoundLabel && !musicTracks.some((t) => t.androidUri === state.alarmSoundUri)) {
+          html += `<option value="${state.alarmSoundUri}">🔔 ${state.alarmSoundLabel}</option>`;
+        }
+        musicTracks.forEach((t) => {
+          if (t.androidUri) {
+            html += `<option value="${t.androidUri}">🎵 ${t.name}</option>`;
+          }
+        });
+        sel.innerHTML = html;
+        sel.value = state.alarmSoundUri || '';
+      }
+      window.onAndroidRingtonePicked = function(uri, label) {
+        state.alarmSoundUri = uri || '';
+        state.alarmSoundLabel = label || '';
+        saveState();
+        populateAlarmSoundSelect();
+        showToast(label ? `알람음: ${label}` : '기본 알람음으로 설정되었습니다.');
+      };
+      if ($('pickSystemRingtoneBtn')) {
+        $('pickSystemRingtoneBtn').addEventListener('click', () => {
+          if (hasAndroidBridge() && window.ShiftAndroid.pickAlarmRingtone) {
+            try { window.ShiftAndroid.pickAlarmRingtone(state.alarmSoundUri || ''); } catch (e) {}
+          } else {
+            showToast('폰 알람음 고르기는 안드로이드 APK에서 지원됩니다.');
+          }
+        });
+      }
+      function openAlarmModal() {
+        populateAlarmSoundSelect();
+        if ($('alarmEnabledChk')) $('alarmEnabledChk').checked = state.alarmEnabled !== false;
+        if ($('dayAlarmChk')) $('dayAlarmChk').checked = state.dayAlarmEnabled !== false;
+        if ($('nightAlarmChk')) $('nightAlarmChk').checked = state.nightAlarmEnabled !== false;
+        if ($('eveAlarmChk')) $('eveAlarmChk').checked = state.eveAlarmEnabled !== false;
+        if ($('dayAlarmTimeInput')) $('dayAlarmTimeInput').value = state.dayAlarmTime || '05:20';
+        if ($('nightAlarmTimeInput')) $('nightAlarmTimeInput').value = state.nightAlarmTime || '17:00';
+        if ($('eveAlarmTimeInput')) $('eveAlarmTimeInput').value = state.eveAlarmTime || '21:00';
+        syncAlarmInputDisables();
+        $('alarmModal').classList.remove('hidden');
+        $('alarmModal').classList.add('flex');
+      }
+      function closeAlarmModal() {
+        $('alarmModal').classList.add('hidden');
+        $('alarmModal').classList.remove('flex');
+      }
+      if ($('openAlarmBtn')) $('openAlarmBtn').addEventListener('click', openAlarmModal);
+      if ($('closeAlarmModalBtn')) $('closeAlarmModalBtn').addEventListener('click', closeAlarmModal);
+      if ($('cancelAlarmModalBtn')) $('cancelAlarmModalBtn').addEventListener('click', closeAlarmModal);
+      if ($('alarmModal')) {
+        $('alarmModal').addEventListener('click', (e) => {
+          if (e.target === $('alarmModal')) closeAlarmModal();
+        });
+      }
+      if ($('saveAlarmModalBtn')) {
+        $('saveAlarmModalBtn').addEventListener('click', () => {
+          state.alarmEnabled = $('alarmEnabledChk') ? Boolean($('alarmEnabledChk').checked) : true;
+          state.dayAlarmEnabled = $('dayAlarmChk') ? Boolean($('dayAlarmChk').checked) : true;
+          state.nightAlarmEnabled = $('nightAlarmChk') ? Boolean($('nightAlarmChk').checked) : true;
+          state.eveAlarmEnabled = $('eveAlarmChk') ? Boolean($('eveAlarmChk').checked) : true;
+          state.dayAlarmTime = ($('dayAlarmTimeInput') && $('dayAlarmTimeInput').value) || '05:20';
+          state.nightAlarmTime = ($('nightAlarmTimeInput') && $('nightAlarmTimeInput').value) || '17:00';
+          state.eveAlarmTime = ($('eveAlarmTimeInput') && $('eveAlarmTimeInput').value) || '21:00';
+          if ($('alarmSoundSelect')) {
+            state.alarmSoundUri = $('alarmSoundSelect').value || '';
+            const opt = $('alarmSoundSelect').options[$('alarmSoundSelect').selectedIndex];
+            state.alarmSoundLabel = opt ? opt.textContent : '';
+          }
+          saveState();
+          if (hasAndroidBridge() && window.ShiftAndroid.saveAlarmSound) {
+            try { window.ShiftAndroid.saveAlarmSound(state.alarmSoundUri || ''); } catch (e) {}
+          }
+          if (hasAndroidBridge() && window.ShiftAndroid.saveAlarmConfig) {
+            try {
+              window.ShiftAndroid.saveAlarmConfig(
+                state.alarmEnabled,
+                state.dayAlarmEnabled ? state.dayAlarmTime : '',
+                state.nightAlarmEnabled ? state.nightAlarmTime : '',
+                state.eveAlarmEnabled ? state.eveAlarmTime : ''
+              );
+            } catch (e) {}
+          }
+          applyI18n();
+          closeAlarmModal();
+          showToast(currentLang === 'en' ? 'Alarm settings saved.' : currentLang === 'ja' ? 'アラーム設定を保存しました。' : '교대 알람 설정이 저장되었습니다.');
+        });
+      }
+      $('closeSettingsBtn').addEventListener('click', closeSettings);
+
+      $('shiftModeGroup').addEventListener('click', (e) => {
+        const btn = e.target.closest('.mode-btn');
+        if (!btn) return;
+        const nextMode = btn.dataset.mode;
+        const cfg = MODE_CONFIGS[nextMode];
+        renderSettingsModeUI(nextMode, cfg.defaultPattern);
+        if (nextMode === '3x3') {
+          $('dayShiftStartInput').value = '06:00';
+          $('dayShiftEndInput').value = '14:00';
+          $('afternoonShiftStartInput').value = '14:00';
+          $('afternoonShiftEndInput').value = '22:00';
+          $('nightShiftStartInput').value = '22:00';
+          $('nightShiftEndInput').value = '06:00';
+        } else {
+          $('dayShiftStartInput').value = '06:30';
+          $('dayShiftEndInput').value = '18:30';
+          $('nightShiftStartInput').value = '18:30';
+          $('nightShiftEndInput').value = '06:30';
+        }
+        populateTeamOffsetSelects(true);
+      });
+
+      $('patternPresetSelect').addEventListener('change', (e) => {
+        if (e.target.value === 'custom') {
+          $('customPatternBox').classList.remove('hidden');
+          $('customPatternInput').value = state.pattern;
+        } else {
+          $('customPatternBox').classList.add('hidden');
+        }
+        populateTeamOffsetSelects(true);
+      });
+
+      $('baseTeamSelect').addEventListener('change', () => populateTeamOffsetSelects(true));
+      $('customPatternInput').addEventListener('input', () => populateTeamOffsetSelects(true));
+      $('resetTeamOffsetsBtn').addEventListener('click', () => {
+        populateTeamOffsetSelects(true);
+        showToast('조별 시작 위치가 자동 순환으로 맞춰졌습니다.');
+      });
+
+      document.querySelectorAll('.pat-add-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          $('customPatternInput').value += btn.dataset.pat;
+          populateTeamOffsetSelects(true);
+        });
+      });
+      $('patBackspaceBtn').addEventListener('click', () => {
+        $('customPatternInput').value = $('customPatternInput').value.slice(0, -1);
+        populateTeamOffsetSelects(true);
+      });
+      $('patClearBtn').addEventListener('click', () => {
+        $('customPatternInput').value = '';
+        populateTeamOffsetSelects(true);
+      });
+
+      $('saveSettingsBtn').addEventListener('click', () => {
+        const presetVal = $('patternPresetSelect').value;
+        let nextPattern = presetVal;
+        if (presetVal === 'custom') {
+          const raw = $('customPatternInput').value.replace(/[^주오야비휴]/g, '');
+          if (raw.length < 2) {
+            showToast('패턴은 최소 2글자 이상 입력해야 합니다.');
+            return;
+          }
+          nextPattern = raw;
+        }
+
+        state.shiftMode = draftShiftMode;
+        const cfg = MODE_CONFIGS[state.shiftMode] || MODE_CONFIGS['4x2'];
+        if (state.myTeam >= cfg.teamCount) state.myTeam = 0;
+        editingTeamIdx = state.myTeam;
+
+        state.pattern = nextPattern;
+        state.baseDate = $('baseDateInput').value || DEFAULT_STATE.baseDate;
+        state.baseTeam = Number($('baseTeamSelect').value) % cfg.teamCount;
+        const offsets = Array.from({ length: cfg.teamCount }, (_, t) => Number($('teamOffset' + t).value) || 0);
+        const autoOffsets = Array.from({ length: cfg.teamCount }, (_, t) => getAutoOffset(t, Array.from(nextPattern).length, state.baseTeam, cfg.teamCount));
+        state.customTeamOffsets = offsets.every((v, i) => v === autoOffsets[i]) ? null : offsets;
+
+        state.dayStart = $('dayShiftStartInput').value || '06:30';
+        state.dayEnd = $('dayShiftEndInput').value || '18:30';
+        state.afternoonStart = $('afternoonShiftStartInput').value || '14:00';
+        state.afternoonEnd = $('afternoonShiftEndInput').value || '22:00';
+        state.nightStart = $('nightShiftStartInput').value || '18:30';
+        state.nightEnd = $('nightShiftEndInput').value || '06:30';
+        state.alarmEnabled = $('alarmEnabledChk') ? Boolean($('alarmEnabledChk').checked) : true;
+        state.dayAlarmTime = ($('dayAlarmTimeInput') && $('dayAlarmTimeInput').value) || '05:20';
+        state.nightAlarmTime = ($('nightAlarmTimeInput') && $('nightAlarmTimeInput').value) || '17:00';
+        state.eveAlarmTime = ($('eveAlarmTimeInput') && $('eveAlarmTimeInput').value) || '21:00';
+
+        saveState();
+        if (hasAndroidBridge() && window.ShiftAndroid.saveAlarmConfig) {
+          try {
+            window.ShiftAndroid.saveAlarmConfig(
+              state.alarmEnabled,
+              state.dayAlarmTime,
+              state.nightAlarmTime,
+              state.eveAlarmTime
+            );
+          } catch (e) {}
+        }
+        closeSettings();
+        renderAll();
+        showToast('근무 패턴 설정이 적용되었습니다.');
+      });
+
+      $('resetDefaultBtn').addEventListener('click', () => {
+        state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+        saveState();
+        closeSettings();
+        renderAll();
+        showToast('기본 설정으로 초기화되었습니다.');
+      });
+
+      // ================= PWA INSTALL & SHARE =================
+      let deferredInstallPrompt = null;
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        const modalBtn = $('modalInstallBtn');
+        if (modalBtn) modalBtn.classList.remove('hidden');
+      });
+
+      window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        showToast('앱이 성공적으로 설치되었습니다!');
+      });
+
+      async function triggerAppInstall() {
+        if (deferredInstallPrompt) {
+          deferredInstallPrompt.prompt();
+          try {
+            const { outcome } = await deferredInstallPrompt.userChoice;
+            if (outcome === 'accepted') {
+              deferredInstallPrompt = null;
+              showToast('앱 설치를 시작합니다.');
+            }
+          } catch (e) {}
+        } else {
+          $('installShareModal').classList.remove('hidden');
+          $('installShareModal').classList.add('flex');
+          showToast('브라우저 메뉴에서 홈 화면에 추가를 눌러주세요.');
+        }
+      }
+
+      $('directInstallBtn').addEventListener('click', triggerAppInstall);
+      $('modalInstallBtn').addEventListener('click', triggerAppInstall);
+
+      $('closeInstallShareBtn').addEventListener('click', () => {
+        $('installShareModal').classList.add('hidden');
+        $('installShareModal').classList.remove('flex');
+      });
+      $('copyShareUrlBtn').addEventListener('click', () => {
+        const url = window.location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(() => showToast('현재 페이지 주소가 복사되었습니다.')).catch(() => fallbackCopy(url));
+        } else fallbackCopy(url);
+      });
+      function fallbackCopy(text) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('현재 페이지 주소가 복사되었습니다.');
+        } catch (e) { showToast('주소 복사에 실패했습니다.'); }
+      }
+      $('nativeShareBtn').addEventListener('click', () => {
+        if (navigator.share) {
+          navigator.share({
+            title: '교대근무표 & 뮤직',
+            text: '교대근무표입니다. 교대 형태와 본인 조를 선택해 사용하세요!',
+            url: window.location.href
+          }).catch(() => {});
+        } else showToast('이 브라우저에서는 주소 복사를 이용해 주세요.');
+      });
+
+      // ================= THEME =================
+      const THEME_KEY = 'shift4x2_theme_pref';
+      function applyTheme(pref) {
+        let isDark = false;
+        if (pref === 'dark') isDark = true;
+        else if (pref === 'light') isDark = false;
+        else isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+        document.documentElement.classList.toggle('dark', isDark);
+        const btn = $('themeToggleBtn');
+        if (btn) {
+          btn.innerHTML = isDark ? '<i data-lucide="sun" class="w-4 h-4 text-amber-400"></i>' : '<i data-lucide="moon" class="w-4 h-4"></i>';
+          if (window.lucide) lucide.createIcons();
+        }
+      }
+
+      function initTheme() {
+        let pref = 'light';
+        try { pref = localStorage.getItem(THEME_KEY) || 'light'; } catch (e) {}
+        applyTheme(pref);
+        try {
+          const mq = window.matchMedia('(prefers-color-scheme: dark)');
+          mq.addEventListener('change', () => {
+            let cur = 'auto';
+            try { cur = localStorage.getItem(THEME_KEY) || 'auto'; } catch (e) {}
+            if (cur === 'auto') applyTheme('auto');
+          });
+        } catch (e) {}
+      }
+
+      $('themeToggleBtn').addEventListener('click', () => {
+        const isCurrentlyDark = document.documentElement.classList.contains('dark');
+        const next = isCurrentlyDark ? 'light' : 'dark';
+        try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+        applyTheme(next);
+        showToast(next === 'dark' ? '다크 모드로 전환되었습니다.' : '라이트 모드로 전환되었습니다.');
+      });
+
+      $('openEqModalBtn').addEventListener('click', () => {
+        $('eqModal').classList.remove('hidden');
+        $('eqModal').classList.add('flex');
+        if (window.lucide) lucide.createIcons();
+      });
+      $('closeEqModalBtn').addEventListener('click', () => {
+        $('eqModal').classList.add('hidden');
+        $('eqModal').classList.remove('flex');
+      });
+      $('eqModal').addEventListener('click', (e) => {
+        if (e.target === $('eqModal')) {
+          $('eqModal').classList.add('hidden');
+          $('eqModal').classList.remove('flex');
+        }
+      });
+
+      $('eqPresetGroup').addEventListener('click', (e) => {
+        const btn = e.target.closest('.eq-preset-btn');
+        if (!btn) return;
+        const p = btn.dataset.eq;
+        if (!EQ_PRESETS[p]) return;
+        eqState = { preset: p, gains: [...EQ_PRESETS[p]] };
+        saveEQState();
+        applyEQGains();
+      });
+
+      document.querySelectorAll('.eq-band-slider').forEach((sl) => {
+        sl.addEventListener('input', (e) => {
+          const idx = Number(e.target.dataset.band);
+          eqState.gains[idx] = Number(e.target.value);
+          eqState.preset = 'custom';
+          saveEQState();
+          applyEQGains();
+        });
+      });
+
+      // ================= INIT =================
+      applyEQGains();
+
+      function applyI18n() {
+        document.documentElement.lang = currentLang;
+        if ($('langCycleLabel')) $('langCycleLabel').textContent = tr('langBadge');
+        if ($('settingsBtnText')) $('settingsBtnText').textContent = tr('settings');
+        const installSpan = $('directInstallBtn') && $('directInstallBtn').querySelector('span');
+        if (installSpan) installSpan.textContent = tr('install');
+        if ($('goTodayBtn')) $('goTodayBtn').textContent = tr('todayBtn');
+
+        const dowContainer = $('calendarGrid') && $('calendarGrid').previousElementSibling;
+        if (dowContainer && dowContainer.children.length === 7) {
+          const dows = tr('dows');
+          for (let i = 0; i < 7; i++) dowContainer.children[i].textContent = dows[i];
+        }
+
+        const navBtns = document.querySelectorAll('.bottom-tab-btn span');
+        if (navBtns.length === 3) {
+          navBtns[0].textContent = tr('tabCal');
+          navBtns[1].textContent = tr('tabDetail');
+          navBtns[2].textContent = tr('tabMusic');
+        }
+
+        if ($('monthlyMemoInput')) $('monthlyMemoInput').placeholder = tr('monthlyMemoPh');
+        if ($('saveMonthlyMemoBtn')) $('saveMonthlyMemoBtn').textContent = tr('save');
+        const memoLabel = $('monthlyMemoInput') && $('monthlyMemoInput').previousElementSibling;
+        if (memoLabel) memoLabel.textContent = tr('monthlyMemo');
+
+        const heroLbl = $('myTeamBadgeLabel') && $('myTeamBadgeLabel').parentElement;
+        if (heroLbl) heroLbl.innerHTML = `${tr('myShiftToday')} (<span id="myTeamBadgeLabel">${getTeamLabel(state.myTeam)}</span>)`;
+        const myTeamPrefix = $('teamSelectorGroup') && $('teamSelectorGroup').previousElementSibling;
+        if (myTeamPrefix) myTeamPrefix.textContent = tr('myTeamLabel');
+
+        if ($('dayMemoInput')) $('dayMemoInput').placeholder = tr('dayMemoPh');
+        if ($('saveDayDetailBtn')) $('saveDayDetailBtn').textContent = tr('saveMemo');
+        if ($('lblShowKrExtras')) $('lblShowKrExtras').textContent = tr('showKrExtras');
+
+        const eqSpan = $('openEqModalBtn') && $('openEqModalBtn').querySelector('span');
+        if (eqSpan) eqSpan.textContent = tr('eqBtn');
+        const addSpan = $('addMusicFilesBtn') && $('addMusicFilesBtn').querySelector('span');
+        if (addSpan) addSpan.textContent = tr('addMusic');
+        if ($('musicAddChoiceTitle')) $('musicAddChoiceTitle').textContent = currentLang === 'en' ? 'Add Music' : currentLang === 'ja' ? '音楽の追加方法' : '음악 추가 방식 선택';
+        if ($('pickMusicFilesOptTxt')) $('pickMusicFilesOptTxt').textContent = currentLang === 'en' ? 'Select Audio Files' : currentLang === 'ja' ? '音楽ファイルを選択 (複数可)' : '음악 파일 선택 (여러 곡)';
+        if ($('pickMusicAutoScanOptTxt')) $('pickMusicAutoScanOptTxt').textContent = currentLang === 'en' ? 'Auto Scan (Device Music)' : currentLang === 'ja' ? '自動スキャン (端末の音楽)' : '자동 스캔 (내 폰 음악)';
+        if ($('btAutoPlayLbl')) $('btAutoPlayLbl').textContent = currentLang === 'en' ? 'Auto-play on Car Bluetooth' : currentLang === 'ja' ? '車Bluetooth接続時に自動再生' : '자동차 블루투스 연결 시 자동 재생';
+        if ($('musicDeleteModeBtnTxt')) $('musicDeleteModeBtnTxt').textContent = currentLang === 'en' ? 'Delete' : currentLang === 'ja' ? '曲を削除' : '음악 삭제';
+        if ($('musicDeleteHintTxt')) $('musicDeleteHintTxt').textContent = currentLang === 'en' ? 'Select tracks or tap trash icon.' : currentLang === 'ja' ? '削除する曲を選択するかゴミ箱をタップ' : '삭제할 곡을 선택하거나 휴지통을 누르세요.';
+        if ($('deleteSelectedTracksBtn')) $('deleteSelectedTracksBtn').textContent = currentLang === 'en' ? 'Delete Selected' : currentLang === 'ja' ? '選択削除' : '선택 삭제';
+        if ($('deleteAllTracksBtn')) $('deleteAllTracksBtn').textContent = currentLang === 'en' ? 'Delete All' : currentLang === 'ja' ? 'すべて削除' : '전체 삭제';
+        if ($('doneDeleteModeBtn')) $('doneDeleteModeBtn').textContent = currentLang === 'en' ? 'Done' : currentLang === 'ja' ? '完了' : '완료';
+        if ($('musicSearchInput')) $('musicSearchInput').placeholder = currentLang === 'en' ? 'Search my audio files...' : currentLang === 'ja' ? '音楽ファイル名を検索...' : '내 음악 파일 이름 검색...';
+        if ($('musicReorderModeTxt')) $('musicReorderModeTxt').textContent = currentLang === 'en' ? 'Reorder' : currentLang === 'ja' ? '並替' : '순서 이동';
+        if ($('musicReorderHintTxt')) $('musicReorderHintTxt').innerHTML = (currentLang === 'en' ? 'Select tracks (multi), then tap ▲▼/TOP.' : currentLang === 'ja' ? '曲を選択(複数可)して ▲▼・TOP を押してください。' : '이동할 곡을 선택(다중 가능) 후 ▲▼·TOP을 누르세요.') + ` (<span id="reorderSelCount">${reorderSelectedIds.size}</span>)`;
+        if ($('doneReorderModeBtn')) $('doneReorderModeBtn').textContent = currentLang === 'en' ? 'Done' : currentLang === 'ja' ? '完了' : '완료';
+        if ($('renameTrackTitle')) $('renameTrackTitle').textContent = currentLang === 'en' ? 'Rename Track' : currentLang === 'ja' ? '曲名の変更' : '곡 이름 변경';
+        if ($('renameTrackInput')) $('renameTrackInput').placeholder = currentLang === 'en' ? 'Enter display name' : currentLang === 'ja' ? '表示する曲名を入力' : '표시할 곡 이름을 입력하세요';
+        if ($('cancelRenameTrackBtn')) $('cancelRenameTrackBtn').textContent = currentLang === 'en' ? 'Cancel' : currentLang === 'ja' ? 'キャンセル' : '취소';
+        if ($('saveRenameTrackBtn')) $('saveRenameTrackBtn').textContent = tr('save');
+        updateRepeatBtnUI();
+
+        document.querySelectorAll('.lang-opt-btn').forEach((b) => {
+          const active = b.dataset.lang === currentLang;
+          b.className = `lang-opt-btn py-1.5 rounded-lg text-xs font-bold border transition-colors ${active ? 'border-indigo-600 bg-indigo-600 text-white' : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'}`;
+        });
+        if ($('showKrExtrasChk')) $('showKrExtrasChk').checked = getShowKrExtras();
+
+        // Calendar Legend
+        if ($('calendarLegendBar')) {
+          const sf = tr('shiftFull'), ss = tr('shiftShort');
+          const is3x3 = state.shiftMode === '3x3';
+          $('calendarLegendBar').innerHTML = `
+            <span class="inline-flex items-center gap-1"><span class="w-5 h-5 rounded-full bg-amber-400 text-slate-950 font-bold text-[10px] inline-flex items-center justify-center">${ss['주']}</span>${sf['주']}</span>
+            <span id="legendAfternoonBadge" class="${is3x3 ? 'inline-flex' : 'hidden'} items-center gap-1"><span class="w-5 h-5 rounded-full bg-teal-600 text-white font-bold text-[10px] inline-flex items-center justify-center">${ss['오']}</span>${sf['오']}</span>
+            <span class="inline-flex items-center gap-1"><span class="shift-night-circle w-5 h-5 rounded-full bg-zinc-800 text-white font-bold text-[10px] inline-flex items-center justify-center">${ss['야']}</span>${sf['야']}</span>
+            <span class="shift-off-text inline-flex items-center gap-1 font-bold text-rose-600">${ss['휴']}</span>
+            <span class="inline-flex items-center gap-1"><span class="px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 font-bold text-[10px]">${ss['특주']}</span><span class="shift-night-circle px-2 py-0.5 rounded-full bg-zinc-800 text-white font-bold text-[10px]">${ss['특야']}</span></span>
+            <span class="inline-flex items-center justify-center px-2.5 py-0.5 rounded-full bg-orange-600 text-white font-bold text-[11px]">${ss['휴가']}</span>
+          `;
+        }
+
+        // Detail panel labels & override buttons
+        if ($('selDetailBadgeTitle')) $('selDetailBadgeTitle').textContent = tr('selDetailTitle');
+        if ($('selDetailHintText')) $('selDetailHintText').textContent = tr('selDetailHint');
+        if ($('quickOverrideTitle')) $('quickOverrideTitle').innerHTML = `${tr('quickChange')} (<span id="editingTeamBadge" class="text-indigo-600 font-bold">${getTeamLabel(editingTeamIdx)}</span> ${tr('quickChangeApply')})`;
+        const ovMap = tre('overrides');
+        document.querySelectorAll('#quickOverrideGroup .override-btn').forEach((b) => {
+          const val = b.dataset.override || '';
+          if (ovMap[val]) b.textContent = ovMap[val];
+        });
+
+        // Music header & playlist & EQ modal
+        if ($('musicHeaderBadge')) $('musicHeaderBadge').textContent = tr('musicHeader');
+        if ($('musicNowTitle') && currentTrackIdx < 0) $('musicNowTitle').textContent = tr('musicEmptyTitle');
+        if ($('musicNowMeta') && currentTrackIdx < 0) $('musicNowMeta').textContent = tr('musicEmptyMeta');
+        if ($('playlistTitleText')) $('playlistTitleText').textContent = tr('playlistTitle');
+        if ($('playlistSubText')) $('playlistSubText').textContent = tr('playlistSub');
+        const eqH3 = $('eqModal') && $('eqModal').querySelector('h3');
+        if (eqH3) eqH3.innerHTML = `<i data-lucide="sliders" class="w-4 h-4 text-indigo-600"></i> ${tre('eqTitle')}`;
+        const eqP = tre('eqPresets');
+        document.querySelectorAll('#eqPresetGroup .eq-preset-btn').forEach((b) => {
+          if (eqP[b.dataset.eq]) b.textContent = eqP[b.dataset.eq];
+        });
+
+        // Settings Modal
+        if ($('settingsModalTitle')) $('settingsModalTitle').textContent = tre('settingsTitle');
+        if ($('lblShiftMode')) $('lblShiftMode').textContent = tre('shiftMode');
+        const modesMap = tre('modes');
+        document.querySelectorAll('#shiftModeGroup .mode-btn').forEach((b) => {
+          if (modesMap[b.dataset.mode]) b.textContent = modesMap[b.dataset.mode];
+        });
+        if ($('lblPatternPreset')) $('lblPatternPreset').textContent = tre('patternSelect');
+        if ($('lblCustomPattern')) $('lblCustomPattern').textContent = tre('customPatternLbl');
+        if ($('lblBaseDate')) $('lblBaseDate').textContent = tre('baseDate');
+        if ($('lblBaseTeam')) $('lblBaseTeam').textContent = tre('baseTeam');
+        if ($('lblTeamOffsets')) $('lblTeamOffsets').textContent = tre('teamOffsets');
+        if ($('resetTeamOffsetsBtn')) $('resetTeamOffsetsBtn').textContent = tre('autoRotate');
+        for (let t = 0; t < 4; t++) {
+          const lbl = document.querySelector(`label[for="teamOffset${t}"]`);
+          if (lbl) lbl.textContent = getTeamLabel(t);
+        }
+        if ($('lblDayStart')) $('lblDayStart').textContent = tre('dayStart');
+        if ($('lblDayEnd')) $('lblDayEnd').textContent = tre('dayEnd');
+        if ($('lblNightStart')) $('lblNightStart').textContent = tre('nightStart');
+        if ($('lblNightEnd')) $('lblNightEnd').textContent = tre('nightEnd');
+        if ($('lblAfternoonStart')) $('lblAfternoonStart').textContent = tre('aftStart');
+        if ($('lblAfternoonEnd')) $('lblAfternoonEnd').textContent = tre('aftEnd');
+        if ($('resetDefaultBtn')) $('resetDefaultBtn').textContent = tre('resetDefault');
+        if ($('saveSettingsBtn')) $('saveSettingsBtn').textContent = tre('saveApply');
+        if ($('openAlarmBtnTxt')) $('openAlarmBtnTxt').textContent = (state.alarmEnabled === false ? (currentLang === 'en' ? 'Alarm OFF' : currentLang === 'ja' ? 'アラームOFF' : '알람 끔') : (currentLang === 'en' ? 'Alarm' : currentLang === 'ja' ? 'アラーム' : '알람'));
+        if ($('lblAlarmTitle')) $('lblAlarmTitle').innerHTML = `<span>⏰</span><span>${currentLang === 'en' ? 'Shift Alarm Settings' : currentLang === 'ja' ? 'シフトアラーム設定' : '교대 알람 설정'}</span>`;
+        if ($('lblAlarmEnableTxt')) $('lblAlarmEnableTxt').textContent = currentLang === 'en' ? 'Enable Shift Alarms' : currentLang === 'ja' ? 'シフトアラームを有効にする' : '교대 알람 사용하기';
+        if ($('lblAlarmSound')) $('lblAlarmSound').textContent = currentLang === 'en' ? 'Alarm Sound' : currentLang === 'ja' ? 'アラーム音' : '알람 음악';
+        if ($('pickSystemRingtoneBtn')) $('pickSystemRingtoneBtn').textContent = currentLang === 'en' ? 'System Tones' : currentLang === 'ja' ? '端末の音を選択' : '폰 알람음 고르기';
+        if ($('lblAlarmNote')) $('lblAlarmNote').textContent = currentLang === 'en' ? '※ Works in background on Android APK.' : currentLang === 'ja' ? '※ Android APKでは画面オフでも鳴ります。' : '※ 안드로이드 APK 앱에서 화면이 꺼져 있어도 정해진 시간에 울립니다.';
+        if ($('cancelAlarmModalBtn')) $('cancelAlarmModalBtn').textContent = currentLang === 'en' ? 'Cancel' : currentLang === 'ja' ? 'キャンセル' : '취소';
+        if ($('saveAlarmModalBtn')) $('saveAlarmModalBtn').textContent = currentLang === 'en' ? 'Save Alarm' : currentLang === 'ja' ? '保存' : '알람 저장';
+        if ($('lblDayAlarm')) $('lblDayAlarm').textContent = currentLang === 'en' ? 'Day Alarm' : currentLang === 'ja' ? '日勤アラーム' : '주간 알람';
+        if ($('lblNightAlarm')) $('lblNightAlarm').textContent = currentLang === 'en' ? 'Night Alarm' : currentLang === 'ja' ? '夜勤アラーム' : '야간 알람';
+        if ($('lblEveAlarm')) $('lblEveAlarm').textContent = currentLang === 'en' ? 'Eve Notice' : currentLang === 'ja' ? '前日通知' : '전날 알림';
+
+        renderSettingsModeUI(draftShiftMode || state.shiftMode || '4x2', state.pattern);
+        populateTeamOffsetSelects(false);
+      }
+
+      function setLanguage(lang) {
+        if (!['ko', 'en', 'ja'].includes(lang)) return;
+        currentLang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+        applyI18n();
+        renderAll();
+        saveMusicOrder();
+        syncPlaylistToAndroid();
+        renderPlaylist();
+      }
+
+      if ($('langCycleBtn')) {
+        $('langCycleBtn').addEventListener('click', () => {
+          const order = ['ko', 'en', 'ja'];
+          const next = order[(order.indexOf(currentLang) + 1) % order.length];
+          setLanguage(next);
+        });
+      }
+      if ($('settingsLangGroup')) {
+        $('settingsLangGroup').addEventListener('click', (e) => {
+          const b = e.target.closest('.lang-opt-btn');
+          if (b) setLanguage(b.dataset.lang);
+        });
+      }
+      if ($('showKrExtrasChk')) {
+        $('showKrExtrasChk').addEventListener('change', (e) => {
+          state.showKrExtras = Boolean(e.target.checked);
+          saveState();
+          renderAll();
+        });
+      }
+
+      applyI18n();
+      initTheme();
+      if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
+      renderAll();
+      loadMusicFromDB();
+      switchTab('calendar');
+      setInterval(() => renderHeroToday(new Date()), 1000);
+    })();
+  </script>
+</body>
+</html>
