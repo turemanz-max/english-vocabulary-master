@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shift4x2-public-v1';
+const CACHE_NAME = 'shift4x2-public-v2';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {

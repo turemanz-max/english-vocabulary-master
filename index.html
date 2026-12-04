@@ -729,7 +729,7 @@
         <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-100 space-y-2">
           <p class="font-bold text-indigo-900">동료에게 링크 공유하기</p>
           <p class="text-indigo-800 leading-relaxed">아래 버튼으로 주소를 복사해 카톡으로 보내세요. 각자 본인 조(A·B·C·D조)를 눌러 쓸 수 있습니다.</p>
-          <p class="text-rose-600 font-bold leading-relaxed">※ 카톡에서 열었을 때는 하단 점 세 개(⋮) → '다른 브라우저로 열기'를 해야 앱 설치가 가능합니다.</p>
+          <p class="text-rose-600 font-bold leading-relaxed">※ 카톡이나 앱에서 설치가 안 될 때는 메뉴(⋮) → '다른 브라우저로 열기'로 열고 설치하세요.</p>
           <div class="flex gap-2 pt-1">
             <button id="copyShareUrlBtn" type="button" class="flex-1 py-2 px-3 rounded-lg bg-indigo-600 text-white font-semibold hover:bg-indigo-700 transition-colors">현재 주소 복사</button>
             <button id="nativeShareBtn" type="button" class="py-2 px-3 rounded-lg bg-white text-indigo-700 border border-indigo-200 font-semibold hover:bg-indigo-50 transition-colors">공유하기</button>
@@ -3095,7 +3095,7 @@
         } else {
           $('installShareModal').classList.remove('hidden');
           $('installShareModal').classList.add('flex');
-          showToast('브라우저 메뉴에서 홈 화면에 추가를 눌러주세요.');
+          showToast('카톡이나 앱에서 설치가 안 될 때는 다른 브라우저로 열고 설치하세요.');
         }
       }
 
