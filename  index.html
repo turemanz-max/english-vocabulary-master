@@ -1,1 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1765e9">
+<title>영단어 마스터</title>
 
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f1f5ff;
+ color:#192c50;
+}
+header{
+ background:linear-gradient(120deg,#1459db,#438aff);
+ color:white;
+ padding:24px 15px;
+ text-align:center;
+}
+header h1{margin:0;font-size:27px}
+header p{margin:9px 0 0}
+main{max-width:800px;margin:auto;padding:15px}
+select,button{
+ border:0;border-radius:12px;
+ padding:13px;font-size:16px;
+}
+select{width:100%;background:white}
+nav{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:7px;margin:15px 0;
+}
+button{cursor:pointer}
+nav button{
+ background:white;color:#2457ad;
+ font-weight:bold;padding:13px 3px;
+}
+nav button.active{background:#2465e9;color:white}
+.card{
+ background:white;border-radius:18px;
+ padding:25px 15px;margin-bottom:15px;
+ box-shadow:0 3px 15px #0000000b;
+ text-align:center;
+}
+.word{font-size:36px;font-weight:bold;color:#2164e8}
+.meaning{font-size:23px;margin:20px}
+.example{background:#edf3ff;padding:15px;border-radius:12px}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.btn{background:#2365e9;color:white}
+.green{background:#16b968;color:white}
+.orange{background:#ff9c19;color:white}
+.gray{background:#e8edfa;color:#263d69}
+.hidden{display:none!important}
+.option{
+ display:block;width:100%;margin:9px 0;
+ background:#edf3ff;color:#173c79;
+ text-align:left;
+}
+.option:disabled{opacity:1}
+.result{
+ padding:14px;border-radius:12px;
+ margin-top:12px;background:#edf3ff;
+ font-weight:bold;
+}
+.progress{height:13px;background:#e2e7f1;border-radius:20px;overflow:hidden}
+.bar{height:100%;background:#16b968;width:0}
+.stat{font-size:22px;font-weight:bold;color:#2164e8}
+.item{
+ background:#f1f5ff;padding:13px;
+ margin:8px 0;border-radius:10px;text-align:left;
+}
+footer{text-align:center;color:#8794aa;padding:20px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>📚 영단어 마스터</h1>
+<p>중등 · 고등 · 수능 영단어 완전정복</p>
+</header>
+
+<main>
+
+<select id="grade" onchange="changeGrade()">
+<option value="중1">중학교 1학년</option>
+<option value="중2">중학교 2학년</option>
+<option value="중3">중학교 3학년</option>
+<option value="고1">고등학교 1학년</option>
+<option value="고2">고등학교 2학년</option>
+<option value="고3">고등학교 3학년</option>
+<option value="수능">수능 필수 영단어</option>
+</select>
+
+<nav>
+<button class="active" onclick="page('study',this)">📖 학습</button>
+<button onclick="page('quiz',this)">✏️ 시험</button>
+<button onclick="page('wrong',this)">📝 오답</button>
+<button onclick="page('stats',this)">📊 통계</button>
+</nav>
+
+<section id="study">
+
+<div class="card">
+<p id="count">1 / 15</p>
+<div class="word" id="word">apple</div>
+<div class="meaning" id="meaning">뜻을 확인해 보세요.</div>
+
+<div class="example" id="example">
+뜻을 확인하면 예문을 볼 수 있습니다.
+</div>
+
+<div class="actions">
+<button class="btn" onclick="speak()">🔊 발음</button>
+<button class="green" onclick="reveal()">뜻 확인</button>
+<button class="orange" onclick="master()">✓ 암기 완료</button>
+</div>
+
+<div class="actions">
+<button class="gray" onclick="move(-1)">← 이전</button>
+<button class="btn" onclick="move(1)">다음 →</button>
+</div>
+</div>
+
+</section>
+
+<section id="quiz" class="hidden card">
+<h2>✏️ 영단어 시험</h2>
+<p>아래 영어 단어의 뜻을 선택하세요.</p>
+<h1 class="word" id="question"></h1>
+<div id="options"></div>
+<div id="quizResult" class="result hidden"></div>
+<button class="btn" onclick="newQuiz()">다음 문제</button>
+</section>
+
+<section id="wrong" class="hidden card">
+<h2>📝 나의 오답노트</h2>
+<div id="wrongList"></div>
+</section>
+
+<section id="stats" class="hidden card">
+<h2>📊 나의 학습 현황</h2>
+<p>암기 완료 단어</p>
+<div class="stat" id="masterCount">0개</div>
+<p>전체 학습 진행률</p>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<p id="percent">0%</p>
+<p id="wrongCount"></p>
+</section>
+
+</main>
+
+<footer>영단어 마스터 v1.0</footer>
+
+<script>
+
+const data={
+
+"중1":[
+["apple","사과"],["book","책"],["school","학교"],
+["friend","친구"],["family","가족"],["water","물"],
+["animal","동물"],["happy","행복한"],["beautiful","아름다운"],
+["morning","아침"],["student","학생"],["teacher","선생님"],
+["study","공부하다"],["read","읽다"],["write","쓰다"]
+],
+
+"중2":[
+["important","중요한"],["different","다른"],
+["travel","여행하다"],["culture","문화"],
+["healthy","건강한"],["remember","기억하다"],
+["decide","결정하다"],["invite","초대하다"],
+["arrive","도착하다"],["famous","유명한"],
+["language","언어"],["problem","문제"],
+["favorite","가장 좋아하는"],["prepare","준비하다"],
+["protect","보호하다"]
+],
+
+"중3":[
+["experience","경험"],["environment","환경"],
+["continue","계속하다"],["develop","발전시키다"],
+["information","정보"],["possible","가능한"],
+["communicate","의사소통하다"],["discover","발견하다"],
+["invention","발명"],["knowledge","지식"],
+["local","지역의"],["opinion","의견"],
+["population","인구"],["reason","이유"],
+["suggest","제안하다"]
+],
+
+"고1":[
+["achieve","성취하다"],["consider","고려하다"],
+["opportunity","기회"],["require","요구하다"],
+["include","포함하다"],["improve","향상시키다"],
+["create","창조하다"],["increase","증가하다"],
+["reduce","줄이다"],["provide","제공하다"],
+["support","지지하다"],["available","이용 가능한"],
+["common","흔한"],["effort","노력"],
+["purpose","목적"]
+],
+
+"고2":[
+["significant","중요한, 상당한"],["approach","접근하다"],
+["contribute","기여하다"],["establish","설립하다"],
+["determine","결정하다"],["benefit","이익"],
+["challenge","도전"],["claim","주장하다"],
+["contain","포함하다"],["involve","관련시키다"],
+["maintain","유지하다"],["particular","특정한"],
+["prevent","예방하다"],["recognize","인식하다"],
+["various","다양한"]
+],
+
+"고3":[
+["interpret","해석하다"],["phenomenon","현상"],
+["consequence","결과"],["perspective","관점"],
+["indicate","나타내다"],["abstract","추상적인"],
+["accurate","정확한"],["affect","영향을 미치다"],
+["analyze","분석하다"],["apparent","분명한"],
+["complex","복잡한"],["concept","개념"],
+["consist","구성되다"],["essential","필수적인"],
+["function","기능"]
+],
+
+"수능":[
+["abandon","버리다, 포기하다"],
+["acquire","얻다, 습득하다"],
+["assume","가정하다"],
+["substantial","상당한"],
+["inevitable","불가피한"],
+["retain","유지하다"],
+["adapt","적응하다"],
+["adequate","적절한"],
+["circumstance","상황"],
+["emphasize","강조하다"]
+]
+
+};
+
+let grade="중1";
+let index=0;
+let words=data[grade];
+
+let mastered=JSON.parse(localStorage.getItem("mastered")||"[]");
+let wrong=JSON.parse(localStorage.getItem("wrong")||"[]");
+
+function render(){
+let w=words[index];
+
+document.getElementById("word").textContent=w[0];
+document.getElementById("meaning").textContent="뜻을 확인해 보세요.";
+document.getElementById("example").textContent="뜻을 확인하면 예문을 볼 수 있습니다.";
+document.getElementById("count").textContent=(index+1)+" / "+words.length;
+}
+
+function changeGrade(){
+grade=document.getElementById("grade").value;
+words=data[grade];
+index=0;
+render();
+}
+
+function move(n){
+index=(index+n+words.length)%words.length;
+render();
+}
+
+function reveal(){
+document.getElementById("meaning").textContent=words[index][1];
+document.getElementById("example").textContent=
+words[index][0]+" : "+words[index][1];
+}
+
+function speak(){
+let u=new SpeechSynthesisUtterance(words[index][0]);
+u.lang="en-US";
+speechSynthesis.cancel();
+speechSynthesis.speak(u);
+}
+
+function master(){
+let key=grade+":"+words[index][0];
+
+if(!mastered.includes(key)){
+mastered.push(key);
+localStorage.setItem("mastered",JSON.stringify(mastered));
+}
+
+alert("암기 완료!");
+}
+
+function page(id,btn){
+["study","quiz","wrong","stats"].forEach(x=>{
+document.getElementById(x).classList.add("hidden");
+});
+
+document.getElementById(id).classList.remove("hidden");
+
+document.querySelectorAll("nav button").forEach(b=>b.classList.remove("active"));
+btn.classList.add("active");
+
+if(id==="quiz")newQuiz();
+if(id==="wrong")renderWrong();
+if(id==="stats")renderStats();
+}
+
+function newQuiz(){
+
+let current=words[Math.floor(Math.random()*words.length)];
+
+document.getElementById("question").textContent=current[0];
+
+let choices=[current[1]];
+
+while(choices.length<4){
+let item=words[Math.floor(Math.random()*words.length)][1];
+if(!choices.includes(item))choices.push(item);
+}
+
+choices.sort(()=>Math.random()-.5);
+
+let area=document.getElementById("options");
+area.innerHTML="";
+document.getElementById("quizResult").classList.add("hidden");
+
+choices.forEach(choice=>{
+let b=document.createElement("button");
+b.className="option";
+b.textContent=choice;
+
+b.onclick=()=>{
+area.querySelectorAll("button").forEach(x=>x.disabled=true);
+
+let result=document.getElementById("quizResult");
+result.classList.remove("hidden");
+
+if(choice===current[1]){
+result.textContent="🎉 정답입니다!";
+}else{
+result.textContent="아쉽습니다. 정답: "+current[1];
+
+let key=grade+":"+current[0];
+
+if(!wrong.some(x=>x.key===key)){
+wrong.push({
+key:key,
+word:current[0],
+meaning:current[1]
+});
+localStorage.setItem("wrong",JSON.stringify(wrong));
+}
+}
+};
+
+area.appendChild(b);
+});
+}
+
+function renderWrong(){
+
+let area=document.getElementById("wrongList");
+
+if(wrong.length===0){
+area.textContent="아직 틀린 단어가 없습니다.";
+return;
+}
+
+area.innerHTML="";
+
+wrong.forEach((w,i)=>{
+let div=document.createElement("div");
+div.className="item";
+div.textContent=w.word+" : "+w.meaning;
+
+let b=document.createElement("button");
+b.className="green";
+b.textContent="복습 완료";
+
+b.onclick=()=>{
+wrong.splice(i,1);
+localStorage.setItem("wrong",JSON.stringify(wrong));
+renderWrong();
+};
+
+div.appendChild(b);
+area.appendChild(div);
+});
+}
+
+function renderStats(){
+
+let total=Object.values(data).flat().length;
+
+let count=mastered.filter(x=>x.startsWith(grade+":")).length;
+
+let percent=Math.round(count/words.length*100);
+
+document.getElementById("masterCount").textContent=count+"개";
+document.getElementById("bar").style.width=percent+"%";
+document.getElementById("percent").textContent=percent+"%";
+document.getElementById("wrongCount").textContent=
+"전체 오답 단어: "+wrong.length+"개";
+}
+
+render();
+
+</script>
+</body>
+</html>
