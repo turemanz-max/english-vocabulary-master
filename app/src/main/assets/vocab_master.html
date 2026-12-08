@@ -46,7 +46,6 @@
     line-height: 1.45;
   }
 
-  /* Header: Title + Settings button right next to it + Level filter */
   header {
     position: sticky; top: 0; z-index: 20;
     background: var(--header-bg);
@@ -74,7 +73,6 @@
     max-width: 135px;
   }
 
-  /* Quick Toolbar (Simple/Extended + Hide EN + Hide KO) */
   .quick-bar {
     position: sticky; top: 49px; z-index: 18;
     background: var(--bg);
@@ -117,13 +115,8 @@
     font-size: 13px; font-weight: 700; cursor: pointer;
     background: var(--card-light); color: var(--text);
   }
-  .btn-primary { background: var(--primary); color: #0f172a; }
-  body.light-mode .btn-primary { color: #ffffff; }
-  .btn-accent { background: var(--accent); color: #0f172a; }
-  body.light-mode .btn-accent { color: #ffffff; }
   .btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 8px; }
 
-  /* Blind / Hide Mask */
   .blind-mask {
     display: inline-block;
     background: var(--card-light);
@@ -136,13 +129,7 @@
     cursor: pointer;
     user-select: none;
   }
-  .blind-mask.revealed {
-    background: rgba(56, 189, 248, 0.14);
-    border-color: var(--primary);
-    color: var(--text);
-  }
 
-  /* Check (Complete) Button on right end of word */
   .done-check-btn {
     flex-shrink: 0;
     width: 32px; height: 32px;
@@ -180,12 +167,19 @@
   .word-header-row {
     display: flex; justify-content: space-between; align-items: center; gap: 10px;
   }
+  .word-title-group {
+    display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px;
+    flex: 1; min-width: 0;
+  }
   .word-title {
     font-size: calc(23px * var(--font-scale));
     font-weight: 800;
     cursor: pointer;
-    flex: 1;
-    min-width: 0;
+  }
+  .word-phonetic {
+    font-size: calc(13px * var(--font-scale));
+    font-weight: 600;
+    color: var(--muted);
   }
   .meaning-list { display: flex; flex-direction: column; gap: 7px; margin-top: 9px; }
   .meaning-item {
@@ -203,7 +197,7 @@
   .ex-en { font-size: calc(13px * var(--font-scale)); color: var(--sub-text); margin-top: 4px; }
   .ex-ko { font-size: calc(12px * var(--font-scale)); color: var(--muted); }
 
-  /* Simple Mode Compact Row (Left: English, Right: (POS) Meaning + Check) */
+  /* Simple Mode Compact Row */
   .simple-row {
     background: var(--card);
     border: 1px solid var(--border);
@@ -295,7 +289,7 @@
     border: 1px solid var(--border); font-size: 15px; font-weight: 800; cursor: pointer;
   }
   .step-val {
-    min-width: 44px; text-align: center;
+    min-width: 52px; text-align: center;
     font-size: 13px; font-weight: 800; color: var(--primary);
   }
   .seg-group { display: flex; gap: 5px; }
@@ -317,7 +311,6 @@
   }
   body.light-mode .switch-btn.on { color: #ffffff; }
 
-  /* Enhanced Mini Music Player Widget Dock */
   .player-dock {
     position: fixed; bottom: 58px; left: 8px; right: 8px; z-index: 28;
     background: var(--card);
@@ -413,7 +406,6 @@
 
 <div id="toast">저장되었습니다</div>
 
-<!-- 1줄 퀵 바: 심플/확장 전환 + 영어 가리기 + 뜻 가리기 -->
 <div class="quick-bar" id="vocabQuickBar">
   <button class="q-btn" id="viewModeBtn" onclick="toggleViewMode()">📋 심플모드</button>
   <button class="q-btn" id="hideEnBtn" onclick="toggleHideEn()">🙈 영어 가리기</button>
@@ -449,7 +441,6 @@
   </section>
 </div>
 
-<!-- 통합 설정 모달 (듣기 커스텀 세팅 + 화면/다크모드 + 블루투스 자동재생) -->
 <div class="modal-backdrop" id="settingsModal" onclick="closeSettingsBackdrop(event)">
   <div class="modal-sheet">
     <div class="modal-head">
@@ -457,9 +448,9 @@
       <button class="modal-close" onclick="closeSettings()">닫기 ✕</button>
     </div>
 
-    <!-- 1. 커스텀 듣기 세팅 -->
+    <!-- 1. 커스텀 듣기 세팅 + 속도 조정 -->
     <div class="set-group">
-      <div class="set-title">🎧 커스텀 듣기 횟수 세팅</div>
+      <div class="set-title">🎧 커스텀 듣기 & 속도 세팅</div>
       <div class="set-row">
         <div>
           <div class="set-label">재생 순서</div>
@@ -468,6 +459,17 @@
         <div class="seg-group">
           <button class="seg-btn" id="ordEnKo" onclick="setPlayOrder('en_ko')">영 → 한</button>
           <button class="seg-btn" id="ordKoEn" onclick="setPlayOrder('ko_en')">한 → 영</button>
+        </div>
+      </div>
+      <div class="set-row">
+        <div>
+          <div class="set-label">읽기 속도</div>
+          <div class="set-desc">0.7x ~ 1.4x (철자는 더 천천히 또박또박)</div>
+        </div>
+        <div class="stepper">
+          <button class="step-btn" onclick="adjSpeed(-0.1)">−</button>
+          <span class="step-val" id="valSpeechSpeed">1.0x</span>
+          <button class="step-btn" onclick="adjSpeed(0.1)">+</button>
         </div>
       </div>
       <div class="set-row">
@@ -483,8 +485,8 @@
       </div>
       <div class="set-row">
         <div>
-          <div class="set-label">철자 읽기 (A-P-P-L-E)</div>
-          <div class="set-desc">0회로 두면 철자 생략</div>
+          <div class="set-label">철자 읽기 (A. P. P. L. E.)</div>
+          <div class="set-desc">0회로 두면 철자 생략 · 천천히 발음</div>
         </div>
         <div class="stepper">
           <button class="step-btn" onclick="adjSetting('spellCount', -1, 0, 5)">−</button>
@@ -522,7 +524,7 @@
         <button class="switch-btn" id="swSpeakPos" onclick="toggleBoolSetting('speakPos')">OFF</button>
       </div>
       <div style="margin-top:8px; padding:8px 10px; border-radius:8px; background:var(--card); font-size:12px; color:var(--accent); font-weight:700;" id="customPreviewText">
-        현재 패턴: 영어 1회 → 한국어 1회 (단어당 20세트)
+        현재 패턴: 영어 1회 → 한국어 1회 · 속도 1.0x (단어당 20세트)
       </div>
     </div>
 
@@ -575,7 +577,6 @@
   </div>
 </div>
 
-<!-- 앱 내 미니 음악 플레이어 위젯 -->
 <div class="player-dock">
   <div class="player-header-row">
     <div class="player-word-wrap">
@@ -627,7 +628,7 @@ let state = {
   masteredIds: loadStorage("vm_mastered", []),
   theme: loadStorage("vm_theme", "dark"),
   fontScale: loadStorage("vm_font_scale", 1.0),
-  viewMode: loadStorage("vm_view_mode", "simple"), // "simple" or "extended"
+  viewMode: loadStorage("vm_view_mode", "simple"),
   hideEn: loadStorage("vm_hide_en", false),
   hideKo: loadStorage("vm_hide_ko", false),
   hideMastered: loadStorage("vm_hide_mastered", true),
@@ -636,6 +637,7 @@ let state = {
   enCount: loadStorage("vm_en_count", 1),
   spellCount: loadStorage("vm_spell_count", 0),
   koCount: loadStorage("vm_ko_count", 1),
+  speechSpeed: loadStorage("vm_speech_speed", 1.0),
   repeatCount: loadStorage("vm_repeat_count", 20),
   loopMode: loadStorage("vm_loop_mode", "all"),
   shuffle: false,
@@ -663,6 +665,7 @@ function saveStorage() {
   localStorage.setItem("vm_en_count", JSON.stringify(state.enCount));
   localStorage.setItem("vm_spell_count", JSON.stringify(state.spellCount));
   localStorage.setItem("vm_ko_count", JSON.stringify(state.koCount));
+  localStorage.setItem("vm_speech_speed", JSON.stringify(state.speechSpeed));
   localStorage.setItem("vm_repeat_count", JSON.stringify(state.repeatCount));
   localStorage.setItem("vm_loop_mode", JSON.stringify(state.loopMode));
 
@@ -683,7 +686,6 @@ function applyVisualSettings() {
   else document.body.classList.remove("light-mode");
   document.documentElement.style.setProperty("--font-scale", String(state.fontScale));
 
-  // Quick Bar buttons
   const vmBtn = document.getElementById("viewModeBtn");
   vmBtn.textContent = state.viewMode === "simple" ? "📋 심플모드" : "📖 확장모드";
   vmBtn.classList.toggle("active", state.viewMode === "simple");
@@ -696,7 +698,6 @@ function applyVisualSettings() {
   koBtn.textContent = state.hideKo ? "👁️ 뜻 보이기" : "🙈 뜻 가리기";
   koBtn.classList.toggle("active-warn", state.hideKo);
 
-  // Loop button
   const loopBtn = document.getElementById("loopModeBtn");
   if (state.loopMode === "all") {
     loopBtn.textContent = "🔁 전체반복";
@@ -716,6 +717,8 @@ function refreshSettingsModalUi() {
   document.getElementById("ordEnKo").classList.toggle("active", state.playOrder === "en_ko");
   document.getElementById("ordKoEn").classList.toggle("active", state.playOrder === "ko_en");
 
+  const spdFixed = Number(state.speechSpeed).toFixed(1);
+  document.getElementById("valSpeechSpeed").textContent = spdFixed + "x";
   document.getElementById("valEnCount").textContent = state.enCount + "회";
   document.getElementById("valSpellCount").textContent = state.spellCount + "회";
   document.getElementById("valKoCount").textContent = state.koCount + "회";
@@ -752,7 +755,8 @@ function refreshSettingsModalUi() {
     if (state.enCount > 0) parts.push(`영어 ${state.enCount}회`);
   }
   const seqStr = parts.length ? parts.join(" → ") : "영어 1회 → 한국어 1회";
-  document.getElementById("customPreviewText").textContent = `현재 패턴: ${seqStr} (단어당 ${state.repeatCount}세트)`;
+  document.getElementById("customPreviewText").textContent =
+    `현재 패턴: ${seqStr} · 속도 ${spdFixed}x (단어당 ${state.repeatCount}세트)`;
 }
 
 function openSettings() {
@@ -770,6 +774,14 @@ function closeSettingsBackdrop(e) {
 
 function setPlayOrder(ord) {
   state.playOrder = ord;
+  saveStorage();
+  refreshSettingsModalUi();
+  syncOptionsToService();
+}
+
+function adjSpeed(delta) {
+  const next = Math.round(Math.max(0.7, Math.min(1.4, (state.speechSpeed || 1.0) + delta)) * 10) / 10;
+  state.speechSpeed = next;
   saveStorage();
   refreshSettingsModalUi();
   syncOptionsToService();
@@ -822,7 +834,7 @@ function toggleViewMode() {
   saveStorage();
   applyVisualSettings();
   renderVocabList();
-  showToast(state.viewMode === "simple" ? "심플모드 (한눈에 보기)" : "확장모드 (예문 포함)");
+  showToast(state.viewMode === "simple" ? "심플모드 (한눈에 보기)" : "확장모드 (발음기호·예문 포함)");
 }
 
 function toggleHideEn() {
@@ -856,7 +868,7 @@ function toggleRevealKo(id, event) {
 function syncOptionsToService() {
   if (window.AndroidBridge && window.AndroidBridge.updateOptions) {
     window.AndroidBridge.updateOptions(
-      state.playOrder, state.enCount, state.spellCount, state.koCount, state.repeatCount, state.loopMode
+      state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode
     );
   }
   cacheCurrentListToNative();
@@ -928,13 +940,17 @@ function formatKoSpeak(w) {
   return w.meanings.map(m => `${m.pos}, ${m.ko}`).join(". ");
 }
 
+function formatSpelledLetters(word) {
+  return word.toUpperCase().split("").join(". ") + ".";
+}
+
 function buildServicePayload(list) {
   return list.map(w => ({
     id: w.id,
     word: w.word,
     koDisplay: formatKoDisplay(w),
     koSpeak: formatKoSpeak(w),
-    letters: w.word.toUpperCase().split("").join(", ")
+    letters: formatSpelledLetters(w.word)
   }));
 }
 
@@ -944,7 +960,7 @@ function cacheCurrentListToNative() {
     if (list.length > 0) {
       window.AndroidBridge.cachePlaylist(
         JSON.stringify(buildServicePayload(list)),
-        state.playOrder, state.enCount, state.spellCount, state.koCount, state.repeatCount, state.loopMode
+        state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode
       );
     }
   }
@@ -952,7 +968,7 @@ function cacheCurrentListToNative() {
 
 function maskWordInSentence(sentence, word) {
   try {
-    const esc = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const esc = word.replace(/[.*+?^${}()|[\]\]/g, "\$&");
     return sentence.replace(new RegExp(esc, "gi"), "_____");
   } catch (e) {
     return sentence;
@@ -993,7 +1009,7 @@ function renderVocabList() {
     return;
   }
 
-  // Extended Mode
+  // Extended Mode with phonetic symbol next to word
   container.innerHTML = list.map((w, idx) => {
     const isMastered = state.masteredIds.includes(w.id);
     const enHidden = state.hideEn && !state.revealedEn[w.id];
@@ -1001,7 +1017,8 @@ function renderVocabList() {
 
     const enHtml = enHidden
       ? `<span class="blind-mask" onclick="toggleRevealEn('${w.id}', event)">영어 단어 보기 (터치)</span>`
-      : `<span onclick="${state.hideEn ? `toggleRevealEn('${w.id}', event)` : `playFromWord('${w.id}')`}">${w.word}</span>`;
+      : `<span class="word-title" onclick="${state.hideEn ? `toggleRevealEn('${w.id}', event)` : `playFromWord('${w.id}')`}">${w.word}</span>` +
+        (w.phonetic ? `<span class="word-phonetic">${w.phonetic}</span>` : "");
 
     const meaningsHtml = w.meanings.map(m => {
       const exEnDisplay = enHidden ? maskWordInSentence(m.en, w.word) : m.en;
@@ -1027,7 +1044,7 @@ function renderVocabList() {
           ${isMastered ? '<span class="tag mastered">완료</span>' : ''}
         </div>
         <div class="word-header-row">
-          <div class="word-title">${enHtml}</div>
+          <div class="word-title-group">${enHtml}</div>
           <button class="done-check-btn ${isMastered ? 'checked' : ''}" onclick="toggleMaster('${w.id}')" title="완료 체크">✓</button>
         </div>
         <div class="meaning-list">${meaningsHtml}</div>
@@ -1105,6 +1122,7 @@ function startWithList(list) {
       state.enCount,
       state.spellCount,
       state.koCount,
+      state.speechSpeed,
       state.repeatCount,
       state.loopMode
     );
@@ -1112,6 +1130,7 @@ function startWithList(list) {
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(list[0].word);
     u.lang = "en-US";
+    u.rate = state.speechSpeed;
     window.speechSynthesis.speak(u);
   }
 }

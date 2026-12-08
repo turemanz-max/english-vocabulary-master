@@ -168,17 +168,18 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         }
 
         @JavascriptInterface
-        fun speakQuick(text: String, lang: String) {
+        fun speakQuick(text: String, lang: String, speed: Float) {
             runOnUiThread {
                 if (!isQuickTtsReady || quickTts == null) return@runOnUiThread
+                val safeSpeed = speed.coerceIn(0.7f, 1.4f)
                 quickTts?.language = if (lang.startsWith("ko")) Locale.KOREAN else Locale.US
-                quickTts?.setSpeechRate(if (lang.startsWith("ko")) 1.0f else 0.92f)
+                quickTts?.setSpeechRate(if (lang.startsWith("ko")) safeSpeed else (safeSpeed * 0.94f).coerceIn(0.6f, 1.45f))
                 quickTts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "quick_${System.currentTimeMillis()}")
             }
         }
 
         @JavascriptInterface
-        fun cachePlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, repeats: Int, loopMode: String) {
+        fun cachePlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String) {
             val cachePrefs = context.getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
             cachePrefs.edit()
                 .putString("last_words", wordsJson)
@@ -186,13 +187,14 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 .putInt("last_en_count", enCount)
                 .putInt("last_spell_count", spellCount)
                 .putInt("last_ko_count", koCount)
+                .putFloat("last_speech_speed", speechSpeed)
                 .putInt("last_repeats", repeats)
                 .putString("last_loop", loopMode)
                 .apply()
         }
 
         @JavascriptInterface
-        fun startUnifiedPlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, repeats: Int, loopMode: String) {
+        fun startUnifiedPlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String) {
             val intent = Intent(context, VocabTtsService::class.java).apply {
                 action = VocabTtsService.ACTION_START_PLAYLIST
                 putExtra(VocabTtsService.EXTRA_WORDS_JSON, wordsJson)
@@ -200,6 +202,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 putExtra(VocabTtsService.EXTRA_EN_COUNT, enCount)
                 putExtra(VocabTtsService.EXTRA_SPELL_COUNT, spellCount)
                 putExtra(VocabTtsService.EXTRA_KO_COUNT, koCount)
+                putExtra(VocabTtsService.EXTRA_SPEECH_SPEED, speechSpeed)
                 putExtra(VocabTtsService.EXTRA_REPEATS, repeats)
                 putExtra(VocabTtsService.EXTRA_LOOP_MODE, loopMode)
             }
@@ -207,13 +210,14 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         }
 
         @JavascriptInterface
-        fun updateOptions(order: String, enCount: Int, spellCount: Int, koCount: Int, repeats: Int, loopMode: String) {
+        fun updateOptions(order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String) {
             val intent = Intent(context, VocabTtsService::class.java).apply {
                 action = VocabTtsService.ACTION_UPDATE_OPTIONS
                 putExtra(VocabTtsService.EXTRA_ORDER, order)
                 putExtra(VocabTtsService.EXTRA_EN_COUNT, enCount)
                 putExtra(VocabTtsService.EXTRA_SPELL_COUNT, spellCount)
                 putExtra(VocabTtsService.EXTRA_KO_COUNT, koCount)
+                putExtra(VocabTtsService.EXTRA_SPEECH_SPEED, speechSpeed)
                 putExtra(VocabTtsService.EXTRA_REPEATS, repeats)
                 putExtra(VocabTtsService.EXTRA_LOOP_MODE, loopMode)
             }

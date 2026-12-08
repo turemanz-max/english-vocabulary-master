@@ -53,11 +53,12 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
     private var currentRepeat = 1
     private var stepInRepeat = 0
 
-    // Custom playback settings
+    // Custom playback settings + speed
     private var playOrder = "en_ko" // "en_ko" or "ko_en"
     private var enCount = 1
     private var spellCount = 0
     private var koCount = 1
+    private var speechSpeed = 1.0f // 0.7f ~ 1.4f
     private var loopMode = "all" // "all", "one", "off"
 
     private var isPlaying = false
@@ -92,6 +93,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         const val EXTRA_EN_COUNT = "EXTRA_EN_COUNT"
         const val EXTRA_SPELL_COUNT = "EXTRA_SPELL_COUNT"
         const val EXTRA_KO_COUNT = "EXTRA_KO_COUNT"
+        const val EXTRA_SPEECH_SPEED = "EXTRA_SPEECH_SPEED"
         const val EXTRA_REPEATS = "EXTRA_REPEATS"
         const val EXTRA_LOOP_MODE = "EXTRA_LOOP_MODE"
 
@@ -156,6 +158,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                 enCount = intent.getIntExtra(EXTRA_EN_COUNT, 1)
                 spellCount = intent.getIntExtra(EXTRA_SPELL_COUNT, 0)
                 koCount = intent.getIntExtra(EXTRA_KO_COUNT, 1)
+                speechSpeed = intent.getFloatExtra(EXTRA_SPEECH_SPEED, 1.0f).coerceIn(0.7f, 1.4f)
                 repeatCount = intent.getIntExtra(EXTRA_REPEATS, 20)
                 loopMode = intent.getStringExtra(EXTRA_LOOP_MODE) ?: "all"
                 saveLastPlaylist(jsonStr)
@@ -183,6 +186,9 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                     enCount = intent.getIntExtra(EXTRA_EN_COUNT, enCount)
                     spellCount = intent.getIntExtra(EXTRA_SPELL_COUNT, spellCount)
                     koCount = intent.getIntExtra(EXTRA_KO_COUNT, koCount)
+                    if (intent.hasExtra(EXTRA_SPEECH_SPEED)) {
+                        speechSpeed = intent.getFloatExtra(EXTRA_SPEECH_SPEED, speechSpeed).coerceIn(0.7f, 1.4f)
+                    }
                     repeatCount = intent.getIntExtra(EXTRA_REPEATS, repeatCount)
                     loopMode = intent.getStringExtra(EXTRA_LOOP_MODE) ?: loopMode
                     saveLastPlaylist(jsonStr)
@@ -229,6 +235,9 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                 if (intent.hasExtra(EXTRA_EN_COUNT)) enCount = intent.getIntExtra(EXTRA_EN_COUNT, enCount)
                 if (intent.hasExtra(EXTRA_SPELL_COUNT)) spellCount = intent.getIntExtra(EXTRA_SPELL_COUNT, spellCount)
                 if (intent.hasExtra(EXTRA_KO_COUNT)) koCount = intent.getIntExtra(EXTRA_KO_COUNT, koCount)
+                if (intent.hasExtra(EXTRA_SPEECH_SPEED)) {
+                    speechSpeed = intent.getFloatExtra(EXTRA_SPEECH_SPEED, speechSpeed).coerceIn(0.7f, 1.4f)
+                }
                 if (intent.hasExtra(EXTRA_REPEATS)) repeatCount = intent.getIntExtra(EXTRA_REPEATS, repeatCount)
                 intent.getStringExtra(EXTRA_LOOP_MODE)?.let { loopMode = it }
                 saveOptionsOnly()
@@ -252,6 +261,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             .putInt("last_en_count", enCount)
             .putInt("last_spell_count", spellCount)
             .putInt("last_ko_count", koCount)
+            .putFloat("last_speech_speed", speechSpeed)
             .putInt("last_repeats", repeatCount)
             .putString("last_loop", loopMode)
             .apply()
@@ -264,6 +274,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             .putInt("last_en_count", enCount)
             .putInt("last_spell_count", spellCount)
             .putInt("last_ko_count", koCount)
+            .putFloat("last_speech_speed", speechSpeed)
             .putInt("last_repeats", repeatCount)
             .putString("last_loop", loopMode)
             .apply()
@@ -276,6 +287,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         enCount = prefs.getInt("last_en_count", 1)
         spellCount = prefs.getInt("last_spell_count", 0)
         koCount = prefs.getInt("last_ko_count", 1)
+        speechSpeed = prefs.getFloat("last_speech_speed", 1.0f).coerceIn(0.7f, 1.4f)
         repeatCount = prefs.getInt("last_repeats", 20)
         loopMode = prefs.getString("last_loop", "all") ?: "all"
         if (jsonStr.isNotEmpty()) {
@@ -284,7 +296,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
     }
 
     private fun defaultFallbackJson(): String {
-        return "[{\"id\":\"v1\",\"word\":\"apple\",\"koDisplay\":\"사과\",\"koSpeak\":\"사과\",\"letters\":\"A, P, P, L, E\"}]"
+        return "[{\"id\":\"v1\",\"word\":\"apple\",\"koDisplay\":\"사과\",\"koSpeak\":\"사과\",\"letters\":\"A. P. P. L. E.\"}]"
     }
 
     private fun parseWords(jsonStr: String) {
@@ -297,7 +309,8 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                 val word = obj.optString("word", "")
                 val koDisplay = obj.optString("koDisplay", "")
                 val koSpeak = obj.optString("koSpeak", koDisplay)
-                val letters = obj.optString("letters", word.uppercase().toCharArray().joinToString(", "))
+                val defaultLetters = word.uppercase().toCharArray().joinToString(". ") + "."
+                val letters = obj.optString("letters", defaultLetters)
                 if (word.isNotEmpty()) {
                     words.add(WordItem(id, word, koDisplay, koSpeak, letters))
                 }
@@ -311,19 +324,24 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         val safeSpell = spellCount.coerceIn(0, 5)
         val safeKo = koCount.coerceIn(0, 10)
 
+        // Spelling is read noticeably slower (~0.62x base) so each letter is clear
+        val spellRate = (speechSpeed * 0.62f).coerceIn(0.42f, 1.15f)
+        val enRate = (speechSpeed * 0.94f).coerceIn(0.60f, 1.45f)
+        val koRate = speechSpeed.coerceIn(0.65f, 1.50f)
+
         if (playOrder == "ko_en") {
-            repeat(safeKo) { steps.add(SpeakStep(item.koSpeak, "ko-KR", 1.0f)) }
-            repeat(safeSpell) { steps.add(SpeakStep(item.letters, "en-US", 0.85f)) }
-            repeat(safeEn) { steps.add(SpeakStep(item.word, "en-US", 0.92f)) }
+            repeat(safeKo) { steps.add(SpeakStep(item.koSpeak, "ko-KR", koRate)) }
+            repeat(safeSpell) { steps.add(SpeakStep(item.letters, "en-US", spellRate)) }
+            repeat(safeEn) { steps.add(SpeakStep(item.word, "en-US", enRate)) }
         } else {
-            repeat(safeEn) { steps.add(SpeakStep(item.word, "en-US", 0.92f)) }
-            repeat(safeSpell) { steps.add(SpeakStep(item.letters, "en-US", 0.85f)) }
-            repeat(safeKo) { steps.add(SpeakStep(item.koSpeak, "ko-KR", 1.0f)) }
+            repeat(safeEn) { steps.add(SpeakStep(item.word, "en-US", enRate)) }
+            repeat(safeSpell) { steps.add(SpeakStep(item.letters, "en-US", spellRate)) }
+            repeat(safeKo) { steps.add(SpeakStep(item.koSpeak, "ko-KR", koRate)) }
         }
 
         if (steps.isEmpty()) {
-            steps.add(SpeakStep(item.word, "en-US", 0.92f))
-            steps.add(SpeakStep(item.koSpeak, "ko-KR", 1.0f))
+            steps.add(SpeakStep(item.word, "en-US", enRate))
+            steps.add(SpeakStep(item.koSpeak, "ko-KR", koRate))
         }
         return steps
     }
