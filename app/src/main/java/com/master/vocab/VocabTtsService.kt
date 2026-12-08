@@ -7,6 +7,7 @@ import android.app.PendingIntent
 import android.app.Service
 import android.content.Context
 import android.content.Intent
+import android.media.AudioAttributes
 import android.os.Build
 import android.os.Bundle
 import android.os.IBinder
@@ -25,6 +26,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
     private val queueList = mutableListOf<Pair<String, String>>()
     private var currentIndex = 0
     private var isPlaying = false
+    private var isLoopAll = false
 
     companion object {
         const val CHANNEL_ID = "vocab_master_tts_channel"
@@ -32,6 +34,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         const val ACTION_PLAY = "ACTION_PLAY"
         const val ACTION_STOP = "ACTION_STOP"
         const val EXTRA_QUEUE = "EXTRA_QUEUE"
+        const val EXTRA_LOOP_ALL = "EXTRA_LOOP_ALL"
     }
 
     override fun onCreate() {
@@ -45,6 +48,12 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
     override fun onInit(status: Int) {
         if (status == TextToSpeech.SUCCESS) {
             isTtsReady = true
+            tts?.setAudioAttributes(
+                AudioAttributes.Builder()
+                    .setUsage(AudioAttributes.USAGE_MEDIA)
+                    .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                    .build()
+            )
             tts?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
                 override fun onStart(utteranceId: String?) {}
                 override fun onDone(utteranceId: String?) {
@@ -70,10 +79,11 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         when (intent?.action) {
             ACTION_PLAY -> {
                 val jsonStr = intent.getStringExtra(EXTRA_QUEUE) ?: "[]"
+                isLoopAll = intent.getBooleanExtra(EXTRA_LOOP_ALL, false)
                 parseQueue(jsonStr)
                 startForeground(NOTIF_ID, buildNotification("화면 꺼짐 블루투스 영단어 듣기 중"))
                 if (wakeLock?.isHeld == false) {
-                    wakeLock?.acquire(120 * 60 * 1000L)
+                    wakeLock?.acquire(180 * 60 * 1000L)
                 }
                 isPlaying = true
                 currentIndex = 0
@@ -104,16 +114,24 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
     }
 
     private fun playNext() {
-        if (!isPlaying || currentIndex >= queueList.size) {
+        if (!isPlaying || queueList.isEmpty()) {
             stopAll()
             return
+        }
+        if (currentIndex >= queueList.size) {
+            if (isLoopAll) {
+                currentIndex = 0
+            } else {
+                stopAll()
+                return
+            }
         }
         val (text, lang) = queueList[currentIndex]
         val locale = if (lang.startsWith("ko")) Locale.KOREAN else Locale.US
         tts?.language = locale
-        tts?.setSpeechRate(if (lang.startsWith("ko")) 1.0f else 0.9f)
+        tts?.setSpeechRate(if (lang.startsWith("ko")) 1.0f else 0.92f)
         val params = Bundle()
-        tts?.speak(text, TextToSpeech.QUEUE_FLUSH, params, "vocab_utt_$currentIndex")
+        tts?.speak(text, TextToSpeech.QUEUE_FLUSH, params, "vocab_bg_$currentIndex")
     }
 
     private fun stopAll() {

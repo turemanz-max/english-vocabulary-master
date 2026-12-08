@@ -4,10 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
 <title>영단어 마스터</title>
+<script src="words_data.js"></script>
 <style>
   :root {
     --bg: #0f172a;
-    --header-bg: rgba(15, 23, 42, 0.95);
+    --header-bg: rgba(15, 23, 42, 0.96);
     --nav-bg: #0b1120;
     --card: #1e293b;
     --card-light: #334155;
@@ -22,7 +23,7 @@
   }
   body.light-mode {
     --bg: #f1f5f9;
-    --header-bg: rgba(255, 255, 255, 0.95);
+    --header-bg: rgba(255, 255, 255, 0.96);
     --nav-bg: #ffffff;
     --card: #ffffff;
     --card-light: #e2e8f0;
@@ -40,7 +41,7 @@
     font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     background: var(--bg);
     color: var(--text);
-    padding-bottom: 120px;
+    padding-bottom: 185px;
     line-height: 1.5;
   }
   header {
@@ -126,18 +127,51 @@
   }
   .dictation-result { margin-top: 8px; font-size: 13px; font-weight: 700; }
 
+  .player-dock {
+    position: fixed; bottom: 58px; left: 0; right: 0; z-index: 28;
+    background: var(--card); border-top: 1px solid var(--primary);
+    padding: 8px 12px;
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.28);
+  }
+  .player-top {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 6px; gap: 8px;
+  }
+  .player-now {
+    font-size: 13px; font-weight: 800; color: var(--primary);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .player-sub {
+    font-size: 11px; color: var(--muted); font-weight: 600;
+  }
+  .player-controls {
+    display: flex; justify-content: space-between; align-items: center; gap: 6px;
+  }
+  .ctrl-btn {
+    background: var(--bg); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 700;
+    cursor: pointer;
+  }
+  .ctrl-btn.active-mode {
+    background: rgba(56, 189, 248, 0.22); border-color: var(--primary); color: var(--primary);
+  }
+  .ctrl-btn.play-main {
+    background: var(--primary); color: #0f172a; border: none; padding: 6px 14px;
+  }
+  body.light-mode .ctrl-btn.play-main { color: #ffffff; }
+
   nav.bottom-nav {
     position: fixed; bottom: 0; left: 0; right: 0; z-index: 30;
     background: var(--nav-bg); border-top: 1px solid var(--border);
-    display: flex; justify-content: space-around; padding: 8px 0 14px;
+    display: flex; justify-content: space-around; padding: 6px 0 10px; height: 58px;
   }
   .nav-btn {
     background: none; border: none; color: var(--muted);
     font-size: 12px; font-weight: 700; display: flex; flex-direction: column;
-    align-items: center; gap: 4px; cursor: pointer; padding: 4px 16px;
+    align-items: center; gap: 3px; cursor: pointer; padding: 2px 16px;
   }
   .nav-btn.active { color: var(--primary); }
-  .nav-icon { font-size: 18px; }
+  .nav-icon { font-size: 17px; }
 
   #toast {
     position: fixed; top: 60px; left: 50%; transform: translateX(-50%);
@@ -155,8 +189,8 @@
   <div class="header-right">
     <button class="theme-btn" id="themeToggleBtn" onclick="toggleTheme()">☀️</button>
     <select id="levelFilter" class="level-select" onchange="renderVocabList()">
-      <option value="all">전체 수준 (중등·고등·수능)</option>
-      <option value="1" selected>중1 기초</option>
+      <option value="all" selected>전체 수준 (중등·고등·수능)</option>
+      <option value="1">중1 기초</option>
       <option value="2">중2 기본</option>
       <option value="3">중3 실력</option>
       <option value="4">고1 필수</option>
@@ -185,6 +219,7 @@
         <div style="width:105px">
           <label>단어별 반복</label><br/>
           <select id="repeatCount" style="width:100%; margin-top:4px;">
+            <option value="3">3회</option>
             <option value="5">5회</option>
             <option value="10">10회</option>
             <option value="20" selected>20회 (기본)</option>
@@ -196,7 +231,6 @@
       <div class="row">
         <button class="btn btn-primary" style="flex:1" onclick="startListen(false, false)">▶ 연속 듣기</button>
         <button class="btn btn-accent" style="flex:1" onclick="startListen(false, true)">🎧 화면 끄고 블루투스 듣기</button>
-        <button class="btn btn-danger" onclick="stopAudio()">■ 정지</button>
       </div>
       <div class="row">
         <label style="display:flex; align-items:center; gap:6px; cursor:pointer;">
@@ -209,7 +243,6 @@
           <input type="checkbox" id="hideMastered" checked onchange="renderVocabList()" />
           마스터 완료 단어 자동 제외
         </label>
-        <span id="audioStatus" style="margin-left:auto; font-size:12px; color:var(--accent); font-weight:700;">대기 중</span>
       </div>
     </div>
 
@@ -247,6 +280,21 @@
   </section>
 </div>
 
+<div class="player-dock">
+  <div class="player-top">
+    <div class="player-now" id="playerNow">대기 중 · 단어를 선택하거나 연속 듣기를 누르세요</div>
+    <div class="player-sub" id="playerProgress">0 / 0</div>
+  </div>
+  <div class="player-controls">
+    <button class="ctrl-btn active-mode" id="loopModeBtn" onclick="cycleLoopMode()">🔁 전체반복</button>
+    <button class="ctrl-btn" id="shuffleBtn" onclick="toggleShuffle()">🔀 셔플</button>
+    <button class="ctrl-btn" onclick="prevWord()">⏮</button>
+    <button class="ctrl-btn play-main" id="playPauseBtn" onclick="togglePlayPause()">▶ 재생</button>
+    <button class="ctrl-btn" onclick="nextWord()">⏭</button>
+    <button class="ctrl-btn" style="color:var(--danger);" onclick="stopAudio()">■</button>
+  </div>
+</div>
+
 <nav class="bottom-nav">
   <button class="nav-btn active" onclick="switchTab('vocab', this)">
     <span class="nav-icon">🔤</span>
@@ -259,41 +307,7 @@
 </nav>
 
 <script>
-// 저작권 안전 자체 창작 예문 및 뜻풀이 데이터 (중등·고등·수능 수준별, 출판사 상표 미사용)
-const WORDS_DATA = [
-  {
-    id: "v1", word: "apple", level: 1, tags: ["중1 기초", "교과서 어휘"],
-    meanings: [
-      { pos: "명사", ko: "사과", en: "A crisp red apple sits on my desk.", en_ko: "아삭한 빨간 사과가 내 책상 위에 놓여 있다." }
-    ]
-  },
-  {
-    id: "v2", word: "environment", level: 2, tags: ["중2 기본", "교과서 어휘"],
-    meanings: [
-      { pos: "명사", ko: "환경, 주변 여건", en: "Clean rivers help keep the local environment healthy.", en_ko: "깨끗한 강은 지역 환경을 건강하게 유지하는 데 도움이 된다." }
-    ]
-  },
-  {
-    id: "v3", word: "address", level: 4, tags: ["고1 필수", "다의어", "수능 기출 어휘"],
-    meanings: [
-      { pos: "명사", ko: "주소", en: "Please check the shipping address before sending.", en_ko: "보내기 전에 배송 주소를 확인해 주세요." },
-      { pos: "명사", ko: "연설", en: "Her opening address inspired the entire hall.", en_ko: "그녀의 개회 연설은 홀 전체에 영감을 주었다." },
-      { pos: "동사", ko: "다루다, 해결하다", en: "The team met to address rising energy costs.", en_ko: "팀은 상승하는 에너지 비용 문제를 해결하기 위해 모였다." }
-    ]
-  },
-  {
-    id: "v4", word: "abandon", level: 6, tags: ["고3 심화", "수능 기출 어휘"],
-    meanings: [
-      { pos: "동사", ko: "포기하다, 버리다", en: "They did not abandon their plan despite bad weather.", en_ko: "그들은 악천후에도 계획을 포기하지 않았다." }
-    ]
-  },
-  {
-    id: "v5", word: "inevitable", level: 7, tags: ["수능 고난도", "수능 기출 어휘"],
-    meanings: [
-      { pos: "형용사", ko: "피할 수 없는, 필연적인", en: "Some adjustment is inevitable when learning a new skill.", en_ko: "새로운 기술을 배울 때 약간의 적응은 피할 수 없다." }
-    ]
-  }
-];
+const WORDS_DATA = window.WORDS_DATA || [];
 
 function loadStorage(key, fallback) {
   try {
@@ -311,7 +325,23 @@ let state = {
   masteredIds: loadStorage("vm_mastered", []),
   wrongIds: loadStorage("vm_wrong", []),
   theme: loadStorage("vm_theme", "dark"),
-  playToken: 0
+  loopMode: "all",
+  shuffle: false,
+  playlist: [],
+  currentIndex: 0,
+  isPlaying: false,
+  isPaused: false,
+  playToken: 0,
+  skipFlag: false
+};
+
+let nativeDoneResolver = null;
+window.onNativeTtsDone = function() {
+  if (nativeDoneResolver) {
+    const fn = nativeDoneResolver;
+    nativeDoneResolver = null;
+    fn();
+  }
 };
 
 function saveStorage() {
@@ -348,8 +378,39 @@ function showToast(msg) {
   setTimeout(() => el.classList.remove("show"), 1800);
 }
 
+function cycleLoopMode() {
+  const btn = document.getElementById("loopModeBtn");
+  if (state.loopMode === "all") {
+    state.loopMode = "one";
+    btn.textContent = "🔂 1단어반복";
+    btn.classList.add("active-mode");
+    showToast("현재 단어를 계속 반복합니다.");
+  } else if (state.loopMode === "one") {
+    state.loopMode = "off";
+    btn.textContent = "➡️ 1회완주";
+    btn.classList.remove("active-mode");
+    showToast("목록 1회 완주 후 정지합니다.");
+  } else {
+    state.loopMode = "all";
+    btn.textContent = "🔁 전체반복";
+    btn.classList.add("active-mode");
+    showToast("전체 단어 목록을 무한 반복합니다.");
+  }
+}
+
+function toggleShuffle() {
+  state.shuffle = !state.shuffle;
+  const btn = document.getElementById("shuffleBtn");
+  if (state.shuffle) {
+    btn.classList.add("active-mode");
+    showToast("셔플(랜덤) 순서 재생이 켜졌습니다.");
+  } else {
+    btn.classList.remove("active-mode");
+    showToast("순차 재생 모드로 전환되었습니다.");
+  }
+}
+
 function switchTab(name, btn) {
-  stopAudio();
   document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
   document.getElementById("view-" + name).classList.add("active");
   document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
@@ -361,12 +422,16 @@ function switchTab(name, btn) {
 function getTargetWords(onlyWrong = false) {
   const lv = document.getElementById("levelFilter").value;
   const hideMastered = document.getElementById("hideMastered").checked;
-  return WORDS_DATA.filter(w => {
+  let list = WORDS_DATA.filter(w => {
     if (onlyWrong && !state.wrongIds.includes(w.id)) return false;
     if (!onlyWrong && hideMastered && state.masteredIds.includes(w.id)) return false;
     if (lv !== "all" && String(w.level) !== lv) return false;
     return true;
   });
+  if (state.shuffle && list.length > 1) {
+    list = [...list].sort(() => Math.random() - 0.5);
+  }
+  return list;
 }
 
 function posClass(pos) {
@@ -382,7 +447,14 @@ function formatKoWithPos(w, includePos) {
 
 function renderVocabList() {
   const container = document.getElementById("vocabContainer");
-  const list = getTargetWords(false);
+  const lv = document.getElementById("levelFilter").value;
+  const hideMastered = document.getElementById("hideMastered").checked;
+  const list = WORDS_DATA.filter(w => {
+    if (hideMastered && state.masteredIds.includes(w.id)) return false;
+    if (lv !== "all" && String(w.level) !== lv) return false;
+    return true;
+  });
+
   if (list.length === 0) {
     container.innerHTML = `<div class="panel" style="text-align:center; color:var(--muted);">표시할 단어가 없습니다. 상단 수준을 '전체 수준'으로 바꾸거나 마스터 제외 체크를 풀어보세요.</div>`;
     return;
@@ -487,8 +559,20 @@ function toggleMaster(id) {
   renderReviewList();
 }
 
+function updatePlayerUi(nowText, progressText) {
+  document.getElementById("playerNow").textContent = nowText;
+  document.getElementById("playerProgress").textContent = progressText;
+  document.getElementById("playPauseBtn").textContent = (state.isPlaying && !state.isPaused) ? "⏸ 일시정지" : "▶ 재생";
+}
+
 function stopAudio() {
   state.playToken++;
+  state.isPlaying = false;
+  state.isPaused = false;
+  nativeDoneResolver = null;
+  if (window.AndroidBridge && window.AndroidBridge.stopNative) {
+    window.AndroidBridge.stopNative();
+  }
   if (window.AndroidBridge && window.AndroidBridge.stopBackgroundQueue) {
     window.AndroidBridge.stopBackgroundQueue();
   }
@@ -496,12 +580,69 @@ function stopAudio() {
     window.speechSynthesis.cancel();
   }
   document.querySelectorAll(".word-card").forEach(c => c.classList.remove("speaking"));
-  const st = document.getElementById("audioStatus");
-  if (st) st.textContent = "정지됨";
+  updatePlayerUi("정지됨", "0 / 0");
+}
+
+function togglePlayPause() {
+  if (!state.isPlaying) {
+    startListen(false, false);
+    return;
+  }
+  if (!state.isPaused) {
+    state.isPaused = true;
+    if (window.AndroidBridge && window.AndroidBridge.stopNative) {
+      window.AndroidBridge.stopNative();
+    }
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+    updatePlayerUi("일시정지됨 (▶ 재생을 누르면 이어집니다)", document.getElementById("playerProgress").textContent);
+  } else {
+    state.isPaused = false;
+    state.playToken++;
+    runPlaylistFromCurrent(state.playToken);
+  }
+}
+
+function prevWord() {
+  if (state.playlist.length === 0) return;
+  state.currentIndex = (state.currentIndex - 1 + state.playlist.length) % state.playlist.length;
+  state.isPaused = false;
+  state.playToken++;
+  if (window.AndroidBridge && window.AndroidBridge.stopNative) window.AndroidBridge.stopNative();
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  runPlaylistFromCurrent(state.playToken);
+}
+
+function nextWord() {
+  if (state.playlist.length === 0) return;
+  state.currentIndex = (state.currentIndex + 1) % state.playlist.length;
+  state.isPaused = false;
+  state.playToken++;
+  if (window.AndroidBridge && window.AndroidBridge.stopNative) window.AndroidBridge.stopNative();
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  runPlaylistFromCurrent(state.playToken);
 }
 
 function speakText(text, lang, rate = 0.92) {
   return new Promise(resolve => {
+    if (window.AndroidBridge && window.AndroidBridge.speakNative) {
+      let finished = false;
+      const done = () => {
+        if (finished) return;
+        finished = true;
+        clearTimeout(safetyTimer);
+        setTimeout(resolve, 200);
+      };
+      const safetyTimer = setTimeout(() => {
+        if (nativeDoneResolver === done) nativeDoneResolver = null;
+        done();
+      }, Math.max(2500, text.length * 220));
+      nativeDoneResolver = done;
+      window.AndroidBridge.speakNative(text, lang, rate);
+      return;
+    }
+
     if (!("speechSynthesis" in window)) {
       setTimeout(resolve, 750);
       return;
@@ -509,8 +650,8 @@ function speakText(text, lang, rate = 0.92) {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = lang;
     u.rate = rate;
-    u.onend = () => setTimeout(resolve, 220);
-    u.onerror = () => setTimeout(resolve, 220);
+    u.onend = () => setTimeout(resolve, 200);
+    u.onerror = () => setTimeout(resolve, 200);
     window.speechSynthesis.speak(u);
   });
 }
@@ -545,7 +686,8 @@ function buildQueue(list, mode, repeats, includePos) {
   return queue;
 }
 
-async function runWordLoop(w, mode, repeats, includePos, token) {
+async function runWordLoop(w, mode, repeats, includePos, token, idx, total) {
+  document.querySelectorAll(".word-card").forEach(c => c.classList.remove("speaking"));
   const card = document.getElementById("card-" + w.id);
   if (card) {
     card.classList.add("speaking");
@@ -553,47 +695,71 @@ async function runWordLoop(w, mode, repeats, includePos, token) {
   }
   const koText = formatKoWithPos(w, includePos);
   const letters = spellLetters(w.word);
+  const posSummary = w.meanings.map(m => `[${m.pos}] ${m.ko}`).join(" · ");
 
   for (let r = 1; r <= repeats; r++) {
-    if (token !== state.playToken) break;
-    document.getElementById("audioStatus").textContent = `${w.word} (${r}/${repeats}회)`;
+    if (token !== state.playToken || state.isPaused) break;
+    updatePlayerUi(`🔊 ${w.word} — ${posSummary}`, `${idx + 1}/${total}단어 (${r}/${repeats}회)`);
 
     if (mode === "1") {
       await speakText(w.word, "en-US");
-      if (token !== state.playToken) break;
+      if (token !== state.playToken || state.isPaused) break;
       await speakText(koText, "ko-KR");
     } else if (mode === "2") {
       await speakText(koText, "ko-KR");
-      if (token !== state.playToken) break;
+      if (token !== state.playToken || state.isPaused) break;
       await speakText(w.word, "en-US");
     } else if (mode === "3") {
       await speakText(w.word, "en-US");
-      if (token !== state.playToken) break;
+      if (token !== state.playToken || state.isPaused) break;
       await speakText(letters, "en-US", 0.85);
-      if (token !== state.playToken) break;
+      if (token !== state.playToken || state.isPaused) break;
       await speakText(koText, "ko-KR");
     } else if (mode === "4") {
       await speakText(koText, "ko-KR");
-      if (token !== state.playToken) break;
+      if (token !== state.playToken || state.isPaused) break;
       await speakText(letters, "en-US", 0.85);
-      if (token !== state.playToken) break;
+      if (token !== state.playToken || state.isPaused) break;
       await speakText(w.word, "en-US");
     }
   }
   if (card) card.classList.remove("speaking");
 }
 
-async function playSingle(id) {
-  stopAudio();
-  const w = WORDS_DATA.find(item => item.id === id);
+async function runPlaylistFromCurrent(token) {
+  state.isPlaying = true;
+  state.isPaused = false;
   const mode = document.getElementById("listenMode").value;
   const repeats = parseInt(document.getElementById("repeatCount").value, 10);
   const includePos = document.getElementById("speakPosCheck").checked;
-  const token = state.playToken;
-  await runWordLoop(w, mode, repeats, includePos, token);
-  if (token === state.playToken) {
-    document.getElementById("audioStatus").textContent = "완료";
+
+  while (token === state.playToken && !state.isPaused && state.playlist.length > 0) {
+    const w = state.playlist[state.currentIndex];
+    await runWordLoop(w, mode, repeats, includePos, token, state.currentIndex, state.playlist.length);
+    if (token !== state.playToken || state.isPaused) break;
+
+    if (state.loopMode === "one") {
+      continue;
+    } else if (state.currentIndex + 1 < state.playlist.length) {
+      state.currentIndex++;
+    } else if (state.loopMode === "all") {
+      state.currentIndex = 0;
+    } else {
+      state.isPlaying = false;
+      updatePlayerUi("전체 반복 재생 완료", `${state.playlist.length} / ${state.playlist.length}`);
+      break;
+    }
   }
+}
+
+async function playSingle(id) {
+  stopAudio();
+  const w = WORDS_DATA.find(item => item.id === id);
+  if (!w) return;
+  state.playlist = [w];
+  state.currentIndex = 0;
+  state.playToken++;
+  runPlaylistFromCurrent(state.playToken);
 }
 
 async function startListen(onlyWrong, useBackground) {
@@ -603,26 +769,24 @@ async function startListen(onlyWrong, useBackground) {
     showToast("재생할 단어가 없습니다.");
     return;
   }
-  const mode = document.getElementById("listenMode").value;
-  const repeats = parseInt(document.getElementById("repeatCount").value, 10);
-  const includePos = document.getElementById("speakPosCheck").checked;
+  state.playlist = list;
+  state.currentIndex = 0;
 
   if (useBackground && window.AndroidBridge && window.AndroidBridge.playBackgroundQueue) {
+    const mode = document.getElementById("listenMode").value;
+    const repeats = parseInt(document.getElementById("repeatCount").value, 10);
+    const includePos = document.getElementById("speakPosCheck").checked;
     const queue = buildQueue(list, mode, repeats, includePos);
-    window.AndroidBridge.playBackgroundQueue(JSON.stringify(queue));
-    document.getElementById("audioStatus").textContent = "화면 꺼짐 블루투스 재생 중";
+    const loopAll = (state.loopMode === "all" || state.loopMode === "one");
+    window.AndroidBridge.playBackgroundQueue(JSON.stringify(queue), loopAll);
+    state.isPlaying = true;
+    updatePlayerUi("🎧 화면 꺼짐 블루투스 연속 재생 중", `${list.length}단어`);
     showToast("화면을 꺼도 블루투스 이어폰으로 계속 재생됩니다.");
     return;
   }
 
-  const token = state.playToken;
-  for (const w of list) {
-    if (token !== state.playToken) break;
-    await runWordLoop(w, mode, repeats, includePos, token);
-  }
-  if (token === state.playToken) {
-    document.getElementById("audioStatus").textContent = "반복 재생 완료";
-  }
+  state.playToken++;
+  runPlaylistFromCurrent(state.playToken);
 }
 
 function renderReviewList() {
