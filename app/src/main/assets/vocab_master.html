@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>영단어 마스터</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --header-bg: rgba(15, 23, 42, 0.95);
+    --nav-bg: #0b1120;
+    --card: #1e293b;
+    --card-light: #334155;
+    --primary: #38bdf8;
+    --accent: #34d399;
+    --warn: #fbbf24;
+    --danger: #f87171;
+    --text: #f8fafc;
+    --sub-text: #cbd5e1;
+    --muted: #94a3b8;
+    --border: #334155;
+  }
+  body.light-mode {
+    --bg: #f1f5f9;
+    --header-bg: rgba(255, 255, 255, 0.95);
+    --nav-bg: #ffffff;
+    --card: #ffffff;
+    --card-light: #e2e8f0;
+    --primary: #0284c7;
+    --accent: #059669;
+    --warn: #d97706;
+    --danger: #dc2626;
+    --text: #0f172a;
+    --sub-text: #334155;
+    --muted: #64748b;
+    --border: #cbd5e1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding-bottom: 120px;
+    line-height: 1.5;
+  }
+  header {
+    position: sticky; top: 0; z-index: 20;
+    background: var(--header-bg);
+    backdrop-filter: blur(8px);
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  }
+  header h1 { font-size: 17px; font-weight: 800; color: var(--primary); }
+  .header-right { display: flex; align-items: center; gap: 6px; }
+  .theme-btn {
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    padding: 6px 9px; border-radius: 8px; font-size: 13px; cursor: pointer;
+  }
+  .level-select {
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    padding: 6px 8px; border-radius: 8px; font-size: 12px; font-weight: 700;
+  }
+  .container { padding: 14px; max-width: 640px; margin: 0 auto; }
+  .view { display: none; }
+  .view.active { display: block; }
+
+  .panel {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 14px; margin-bottom: 14px;
+  }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+  .row:last-child { margin-bottom: 0; }
+  label { font-size: 12px; color: var(--muted); font-weight: 600; }
+  select, input[type="text"] {
+    background: var(--bg); color: var(--text); border: 1px solid var(--border);
+    padding: 8px 10px; border-radius: 8px; font-size: 13px;
+  }
+  input[type="text"] { flex: 1; }
+  .btn {
+    border: none; border-radius: 10px; padding: 10px 12px;
+    font-size: 13px; font-weight: 700; cursor: pointer;
+    background: var(--card-light); color: var(--text);
+  }
+  .btn-primary { background: var(--primary); color: #0f172a; }
+  body.light-mode .btn-primary { color: #ffffff; }
+  .btn-accent { background: var(--accent); color: #0f172a; }
+  body.light-mode .btn-accent { color: #ffffff; }
+  .btn-warn { background: var(--warn); color: #0f172a; }
+  .btn-danger { background: var(--danger); color: #ffffff; }
+  .btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 8px; }
+
+  .word-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; padding: 16px; margin-bottom: 14px;
+  }
+  .word-card.speaking { border-color: var(--primary); box-shadow: 0 0 0 2px var(--primary); }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .tag {
+    font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+    background: rgba(56, 189, 248, 0.15); color: var(--primary);
+  }
+  .tag.suneung { background: rgba(251, 191, 36, 0.2); color: var(--warn); }
+  .tag.mastered { background: rgba(52, 211, 153, 0.2); color: var(--accent); }
+  .word-title { font-size: 26px; font-weight: 800; }
+  .meaning-list { display: flex; flex-direction: column; gap: 8px; margin: 10px 0 14px; }
+  .meaning-item {
+    background: var(--bg); padding: 10px 12px; border-radius: 10px;
+    border-left: 3px solid var(--primary);
+  }
+  .pos-badge {
+    display: inline-block; font-size: 11px; font-weight: 800;
+    padding: 1px 7px; border-radius: 5px; margin-right: 6px;
+    background: rgba(56, 189, 248, 0.2); color: var(--primary);
+  }
+  .pos-badge.verb { background: rgba(52, 211, 153, 0.2); color: var(--accent); }
+  .pos-badge.adj { background: rgba(251, 191, 36, 0.22); color: var(--warn); }
+  .meaning-ko { font-size: 15px; font-weight: 700; }
+  .ex-en { font-size: 13px; color: var(--sub-text); margin-top: 4px; }
+  .ex-ko { font-size: 12px; color: var(--muted); }
+  .card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+  .dictation-box {
+    background: var(--bg); border: 1px dashed var(--primary);
+    border-radius: 12px; padding: 12px; margin-top: 12px;
+  }
+  .dictation-result { margin-top: 8px; font-size: 13px; font-weight: 700; }
+
+  nav.bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 30;
+    background: var(--nav-bg); border-top: 1px solid var(--border);
+    display: flex; justify-content: space-around; padding: 8px 0 14px;
+  }
+  .nav-btn {
+    background: none; border: none; color: var(--muted);
+    font-size: 12px; font-weight: 700; display: flex; flex-direction: column;
+    align-items: center; gap: 4px; cursor: pointer; padding: 4px 16px;
+  }
+  .nav-btn.active { color: var(--primary); }
+  .nav-icon { font-size: 18px; }
+
+  #toast {
+    position: fixed; top: 60px; left: 50%; transform: translateX(-50%);
+    background: var(--accent); color: #0f172a; font-weight: 800; font-size: 13px;
+    padding: 8px 16px; border-radius: 999px; opacity: 0; pointer-events: none;
+    transition: opacity 0.25s; z-index: 50; white-space: nowrap;
+  }
+  #toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>영단어 마스터</h1>
+  <div class="header-right">
+    <button class="theme-btn" id="themeToggleBtn" onclick="toggleTheme()">☀️</button>
+    <select id="levelFilter" class="level-select" onchange="renderVocabList()">
+      <option value="all">전체 수준 (중등·고등·수능)</option>
+      <option value="1" selected>중1 기초</option>
+      <option value="2">중2 기본</option>
+      <option value="3">중3 실력</option>
+      <option value="4">고1 필수</option>
+      <option value="5">고2 실력</option>
+      <option value="6">고3 심화</option>
+      <option value="7">수능 고난도</option>
+    </select>
+  </div>
+</header>
+
+<div id="toast">저장되었습니다</div>
+
+<div class="container">
+  <section id="view-vocab" class="view active">
+    <div class="panel">
+      <div class="row">
+        <div style="flex:1">
+          <label>듣기 모드 (4가지)</label><br/>
+          <select id="listenMode" style="width:100%; margin-top:4px;">
+            <option value="1">1번: 영어 단어 → 한국어 뜻</option>
+            <option value="2">2번: 한국어 뜻 → 영어 단어</option>
+            <option value="3" selected>3번: 영어 → 철자(A-P-P-L-E) → 한국어</option>
+            <option value="4">4번: 한국어 → 철자(A-P-P-L-E) → 영어</option>
+          </select>
+        </div>
+        <div style="width:105px">
+          <label>단어별 반복</label><br/>
+          <select id="repeatCount" style="width:100%; margin-top:4px;">
+            <option value="5">5회</option>
+            <option value="10">10회</option>
+            <option value="20" selected>20회 (기본)</option>
+            <option value="30">30회</option>
+            <option value="50">50회</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <button class="btn btn-primary" style="flex:1" onclick="startListen(false, false)">▶ 연속 듣기</button>
+        <button class="btn btn-accent" style="flex:1" onclick="startListen(false, true)">🎧 화면 끄고 블루투스 듣기</button>
+        <button class="btn btn-danger" onclick="stopAudio()">■ 정지</button>
+      </div>
+      <div class="row">
+        <label style="display:flex; align-items:center; gap:6px; cursor:pointer;">
+          <input type="checkbox" id="speakPosCheck" checked />
+          음성 재생 시 품사(명사·동사·형용사) 함께 읽기
+        </label>
+      </div>
+      <div class="row">
+        <label style="display:flex; align-items:center; gap:6px; cursor:pointer;">
+          <input type="checkbox" id="hideMastered" checked onchange="renderVocabList()" />
+          마스터 완료 단어 자동 제외
+        </label>
+        <span id="audioStatus" style="margin-left:auto; font-size:12px; color:var(--accent); font-weight:700;">대기 중</span>
+      </div>
+    </div>
+
+    <div id="vocabContainer"></div>
+  </section>
+
+  <section id="view-review" class="view">
+    <div class="panel">
+      <h2 style="font-size:16px; margin-bottom:8px;">📊 모르는 단어 & 마스터 관리</h2>
+      <div class="row" style="justify-content:space-between; text-align:center;">
+        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px;">
+          <div style="font-size:11px; color:var(--muted);">전체 단어</div>
+          <div id="statTotal" style="font-size:20px; font-weight:800;">0</div>
+        </div>
+        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px;">
+          <div style="font-size:11px; color:var(--accent);">마스터 완료</div>
+          <div id="statMastered" style="font-size:20px; font-weight:800; color:var(--accent);">0</div>
+        </div>
+        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px;">
+          <div style="font-size:11px; color:var(--danger);">모르는·오답 단어</div>
+          <div id="statWrong" style="font-size:20px; font-weight:800; color:var(--danger);">0</div>
+        </div>
+      </div>
+      <div class="row" style="margin-top:10px;">
+        <button class="btn btn-warn" style="flex:1" onclick="startListen(true, false)">🔥 모르는 단어 반복 듣기</button>
+        <button class="btn btn-accent" style="flex:1" onclick="startListen(true, true)">🎧 모르는 단어 잠금 듣기</button>
+      </div>
+    </div>
+
+    <h3 style="font-size:14px; color:var(--muted); margin:12px 0 8px;">모르는 단어 & 철자 오답노트</h3>
+    <div id="wrongListContainer"></div>
+
+    <h3 style="font-size:14px; color:var(--muted); margin:16px 0 8px;">마스터 완료 단어 (재학습 가능)</h3>
+    <div id="masteredListContainer"></div>
+  </section>
+</div>
+
+<nav class="bottom-nav">
+  <button class="nav-btn active" onclick="switchTab('vocab', this)">
+    <span class="nav-icon">🔤</span>
+    <span>영단어 학습</span>
+  </button>
+  <button class="nav-btn" onclick="switchTab('review', this)">
+    <span class="nav-icon">🧠</span>
+    <span>모르는 단어·마스터</span>
+  </button>
+</nav>
+
+<script>
+// 저작권 안전 자체 창작 예문 및 뜻풀이 데이터 (중등·고등·수능 수준별, 출판사 상표 미사용)
+const WORDS_DATA = [
+  {
+    id: "v1", word: "apple", level: 1, tags: ["중1 기초", "교과서 어휘"],
+    meanings: [
+      { pos: "명사", ko: "사과", en: "A crisp red apple sits on my desk.", en_ko: "아삭한 빨간 사과가 내 책상 위에 놓여 있다." }
+    ]
+  },
+  {
+    id: "v2", word: "environment", level: 2, tags: ["중2 기본", "교과서 어휘"],
+    meanings: [
+      { pos: "명사", ko: "환경, 주변 여건", en: "Clean rivers help keep the local environment healthy.", en_ko: "깨끗한 강은 지역 환경을 건강하게 유지하는 데 도움이 된다." }
+    ]
+  },
+  {
+    id: "v3", word: "address", level: 4, tags: ["고1 필수", "다의어", "수능 기출 어휘"],
+    meanings: [
+      { pos: "명사", ko: "주소", en: "Please check the shipping address before sending.", en_ko: "보내기 전에 배송 주소를 확인해 주세요." },
+      { pos: "명사", ko: "연설", en: "Her opening address inspired the entire hall.", en_ko: "그녀의 개회 연설은 홀 전체에 영감을 주었다." },
+      { pos: "동사", ko: "다루다, 해결하다", en: "The team met to address rising energy costs.", en_ko: "팀은 상승하는 에너지 비용 문제를 해결하기 위해 모였다." }
+    ]
+  },
+  {
+    id: "v4", word: "abandon", level: 6, tags: ["고3 심화", "수능 기출 어휘"],
+    meanings: [
+      { pos: "동사", ko: "포기하다, 버리다", en: "They did not abandon their plan despite bad weather.", en_ko: "그들은 악천후에도 계획을 포기하지 않았다." }
+    ]
+  },
+  {
+    id: "v5", word: "inevitable", level: 7, tags: ["수능 고난도", "수능 기출 어휘"],
+    meanings: [
+      { pos: "형용사", ko: "피할 수 없는, 필연적인", en: "Some adjustment is inevitable when learning a new skill.", en_ko: "새로운 기술을 배울 때 약간의 적응은 피할 수 없다." }
+    ]
+  }
+];
+
+function loadStorage(key, fallback) {
+  try {
+    const raw = localStorage.getItem(key);
+    if (raw) return JSON.parse(raw);
+    if (window.AndroidBridge && window.AndroidBridge.loadBackup) {
+      const nativeRaw = window.AndroidBridge.loadBackup(key);
+      if (nativeRaw) return JSON.parse(nativeRaw);
+    }
+  } catch (e) {}
+  return fallback;
+}
+
+let state = {
+  masteredIds: loadStorage("vm_mastered", []),
+  wrongIds: loadStorage("vm_wrong", []),
+  theme: loadStorage("vm_theme", "dark"),
+  playToken: 0
+};
+
+function saveStorage() {
+  localStorage.setItem("vm_mastered", JSON.stringify(state.masteredIds));
+  localStorage.setItem("vm_wrong", JSON.stringify(state.wrongIds));
+  localStorage.setItem("vm_theme", JSON.stringify(state.theme));
+  if (window.AndroidBridge && window.AndroidBridge.saveBackup) {
+    window.AndroidBridge.saveBackup("vm_mastered", JSON.stringify(state.masteredIds));
+    window.AndroidBridge.saveBackup("vm_wrong", JSON.stringify(state.wrongIds));
+  }
+}
+
+function applyTheme() {
+  const btn = document.getElementById("themeToggleBtn");
+  if (state.theme === "light") {
+    document.body.classList.add("light-mode");
+    btn.textContent = "🌙";
+  } else {
+    document.body.classList.remove("light-mode");
+    btn.textContent = "☀️";
+  }
+}
+
+function toggleTheme() {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  applyTheme();
+  saveStorage();
+}
+
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  setTimeout(() => el.classList.remove("show"), 1800);
+}
+
+function switchTab(name, btn) {
+  stopAudio();
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+  document.getElementById("view-" + name).classList.add("active");
+  document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  if (name === "vocab") renderVocabList();
+  if (name === "review") renderReviewList();
+}
+
+function getTargetWords(onlyWrong = false) {
+  const lv = document.getElementById("levelFilter").value;
+  const hideMastered = document.getElementById("hideMastered").checked;
+  return WORDS_DATA.filter(w => {
+    if (onlyWrong && !state.wrongIds.includes(w.id)) return false;
+    if (!onlyWrong && hideMastered && state.masteredIds.includes(w.id)) return false;
+    if (lv !== "all" && String(w.level) !== lv) return false;
+    return true;
+  });
+}
+
+function posClass(pos) {
+  if (pos.includes("동사")) return "verb";
+  if (pos.includes("형용사")) return "adj";
+  return "";
+}
+
+function formatKoWithPos(w, includePos) {
+  if (!includePos) return w.meanings.map(m => m.ko).join(", ");
+  return w.meanings.map(m => `${m.pos}, ${m.ko}`).join(". ");
+}
+
+function renderVocabList() {
+  const container = document.getElementById("vocabContainer");
+  const list = getTargetWords(false);
+  if (list.length === 0) {
+    container.innerHTML = `<div class="panel" style="text-align:center; color:var(--muted);">표시할 단어가 없습니다. 상단 수준을 '전체 수준'으로 바꾸거나 마스터 제외 체크를 풀어보세요.</div>`;
+    return;
+  }
+
+  container.innerHTML = list.map((w, idx) => {
+    const isMastered = state.masteredIds.includes(w.id);
+    const isWrong = state.wrongIds.includes(w.id);
+    const meaningsHtml = w.meanings.map(m => `
+      <div class="meaning-item">
+        <div><span class="pos-badge ${posClass(m.pos)}">${m.pos}</span><span class="meaning-ko">${m.ko}</span></div>
+        <div class="ex-en">${m.en}</div>
+        <div class="ex-ko">${m.en_ko}</div>
+      </div>
+    `).join("");
+
+    return `
+      <div class="word-card" id="card-${w.id}">
+        <div class="tags">
+          <span class="tag">#${idx + 1}</span>
+          ${w.tags.map(t => `<span class="tag ${t.includes('수능') ? 'suneung' : ''}">${t}</span>`).join("")}
+          ${isMastered ? '<span class="tag mastered">마스터 완료</span>' : ''}
+          ${isWrong ? '<span class="tag" style="background:rgba(248,113,113,0.2);color:var(--danger);">모르는 단어</span>' : ''}
+        </div>
+        <div class="word-title">${w.word}</div>
+        <div class="meaning-list">${meaningsHtml}</div>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-sm" onclick="playSingle('${w.id}')">🔊 4모드 듣기</button>
+          <button class="btn btn-sm" onclick="toggleDictation('${w.id}')">✍️ 철자 맞추기</button>
+          <button class="btn btn-warn btn-sm" onclick="markUnknown('${w.id}')">❓ 모름 저장</button>
+          <button class="btn btn-accent btn-sm" onclick="toggleMaster('${w.id}')">${isMastered ? '↩️ 마스터 해제' : '✅ 마스터 완료'}</button>
+        </div>
+        <div id="dict-${w.id}" class="dictation-box" style="display:none;">
+          <div style="font-size:12px; color:var(--primary); margin-bottom:6px;">
+            뜻: <strong>${w.meanings.map(m => `[${m.pos}] ${m.ko}`).join(" / ")}</strong>
+          </div>
+          <div class="row">
+            <input type="text" id="input-${w.id}" placeholder="영어 철자를 입력하세요..." autocomplete="off" />
+            <button class="btn btn-primary btn-sm" onclick="checkDictation('${w.id}')">채점</button>
+          </div>
+          <div id="res-${w.id}" class="dictation-result"></div>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function toggleDictation(id) {
+  const box = document.getElementById("dict-" + id);
+  const w = WORDS_DATA.find(item => item.id === id);
+  const includePos = document.getElementById("speakPosCheck").checked;
+  if (box.style.display === "none") {
+    box.style.display = "block";
+    speakText(formatKoWithPos(w, includePos), "ko-KR");
+    document.getElementById("input-" + id).focus();
+  } else {
+    box.style.display = "none";
+  }
+}
+
+function checkDictation(id) {
+  const w = WORDS_DATA.find(item => item.id === id);
+  const val = document.getElementById("input-" + id).value.trim().toLowerCase();
+  const resEl = document.getElementById("res-" + id);
+  if (!val) return;
+  if (val === w.word.toLowerCase()) {
+    resEl.style.color = "var(--accent)";
+    resEl.textContent = "⭕ 정답입니다! (" + w.word + ")";
+    speakText(w.word, "en-US");
+  } else {
+    resEl.style.color = "var(--danger)";
+    resEl.textContent = "❌ 오답! 정답은 [ " + w.word + " ] 입니다. (모르는 단어로 저장)";
+    if (!state.wrongIds.includes(id)) {
+      state.wrongIds.push(id);
+      saveStorage();
+    }
+    speakText(w.word, "en-US");
+  }
+}
+
+function markUnknown(id) {
+  if (!state.wrongIds.includes(id)) {
+    state.wrongIds.push(id);
+    state.masteredIds = state.masteredIds.filter(x => x !== id);
+    saveStorage();
+    showToast("모르는 단어로 저장되었습니다.");
+    renderVocabList();
+  }
+}
+
+function toggleMaster(id) {
+  if (state.masteredIds.includes(id)) {
+    state.masteredIds = state.masteredIds.filter(x => x !== id);
+    showToast("마스터 해제되어 학습 목록에 다시 포함됩니다.");
+  } else {
+    state.masteredIds.push(id);
+    state.wrongIds = state.wrongIds.filter(x => x !== id);
+    showToast("마스터 완료! 학습 목록에서 자동 제외됩니다.");
+  }
+  saveStorage();
+  renderVocabList();
+  renderReviewList();
+}
+
+function stopAudio() {
+  state.playToken++;
+  if (window.AndroidBridge && window.AndroidBridge.stopBackgroundQueue) {
+    window.AndroidBridge.stopBackgroundQueue();
+  }
+  if ("speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+  }
+  document.querySelectorAll(".word-card").forEach(c => c.classList.remove("speaking"));
+  const st = document.getElementById("audioStatus");
+  if (st) st.textContent = "정지됨";
+}
+
+function speakText(text, lang, rate = 0.92) {
+  return new Promise(resolve => {
+    if (!("speechSynthesis" in window)) {
+      setTimeout(resolve, 750);
+      return;
+    }
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang;
+    u.rate = rate;
+    u.onend = () => setTimeout(resolve, 220);
+    u.onerror = () => setTimeout(resolve, 220);
+    window.speechSynthesis.speak(u);
+  });
+}
+
+function spellLetters(word) {
+  return word.toUpperCase().split("").join(", ");
+}
+
+function buildQueue(list, mode, repeats, includePos) {
+  const queue = [];
+  for (const w of list) {
+    const koText = formatKoWithPos(w, includePos);
+    const letters = spellLetters(w.word);
+    for (let r = 0; r < repeats; r++) {
+      if (mode === "1") {
+        queue.push({ text: w.word, lang: "en-US" });
+        queue.push({ text: koText, lang: "ko-KR" });
+      } else if (mode === "2") {
+        queue.push({ text: koText, lang: "ko-KR" });
+        queue.push({ text: w.word, lang: "en-US" });
+      } else if (mode === "3") {
+        queue.push({ text: w.word, lang: "en-US" });
+        queue.push({ text: letters, lang: "en-US" });
+        queue.push({ text: koText, lang: "ko-KR" });
+      } else if (mode === "4") {
+        queue.push({ text: koText, lang: "ko-KR" });
+        queue.push({ text: letters, lang: "en-US" });
+        queue.push({ text: w.word, lang: "en-US" });
+      }
+    }
+  }
+  return queue;
+}
+
+async function runWordLoop(w, mode, repeats, includePos, token) {
+  const card = document.getElementById("card-" + w.id);
+  if (card) {
+    card.classList.add("speaking");
+    card.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  const koText = formatKoWithPos(w, includePos);
+  const letters = spellLetters(w.word);
+
+  for (let r = 1; r <= repeats; r++) {
+    if (token !== state.playToken) break;
+    document.getElementById("audioStatus").textContent = `${w.word} (${r}/${repeats}회)`;
+
+    if (mode === "1") {
+      await speakText(w.word, "en-US");
+      if (token !== state.playToken) break;
+      await speakText(koText, "ko-KR");
+    } else if (mode === "2") {
+      await speakText(koText, "ko-KR");
+      if (token !== state.playToken) break;
+      await speakText(w.word, "en-US");
+    } else if (mode === "3") {
+      await speakText(w.word, "en-US");
+      if (token !== state.playToken) break;
+      await speakText(letters, "en-US", 0.85);
+      if (token !== state.playToken) break;
+      await speakText(koText, "ko-KR");
+    } else if (mode === "4") {
+      await speakText(koText, "ko-KR");
+      if (token !== state.playToken) break;
+      await speakText(letters, "en-US", 0.85);
+      if (token !== state.playToken) break;
+      await speakText(w.word, "en-US");
+    }
+  }
+  if (card) card.classList.remove("speaking");
+}
+
+async function playSingle(id) {
+  stopAudio();
+  const w = WORDS_DATA.find(item => item.id === id);
+  const mode = document.getElementById("listenMode").value;
+  const repeats = parseInt(document.getElementById("repeatCount").value, 10);
+  const includePos = document.getElementById("speakPosCheck").checked;
+  const token = state.playToken;
+  await runWordLoop(w, mode, repeats, includePos, token);
+  if (token === state.playToken) {
+    document.getElementById("audioStatus").textContent = "완료";
+  }
+}
+
+async function startListen(onlyWrong, useBackground) {
+  stopAudio();
+  const list = getTargetWords(onlyWrong);
+  if (list.length === 0) {
+    showToast("재생할 단어가 없습니다.");
+    return;
+  }
+  const mode = document.getElementById("listenMode").value;
+  const repeats = parseInt(document.getElementById("repeatCount").value, 10);
+  const includePos = document.getElementById("speakPosCheck").checked;
+
+  if (useBackground && window.AndroidBridge && window.AndroidBridge.playBackgroundQueue) {
+    const queue = buildQueue(list, mode, repeats, includePos);
+    window.AndroidBridge.playBackgroundQueue(JSON.stringify(queue));
+    document.getElementById("audioStatus").textContent = "화면 꺼짐 블루투스 재생 중";
+    showToast("화면을 꺼도 블루투스 이어폰으로 계속 재생됩니다.");
+    return;
+  }
+
+  const token = state.playToken;
+  for (const w of list) {
+    if (token !== state.playToken) break;
+    await runWordLoop(w, mode, repeats, includePos, token);
+  }
+  if (token === state.playToken) {
+    document.getElementById("audioStatus").textContent = "반복 재생 완료";
+  }
+}
+
+function renderReviewList() {
+  document.getElementById("statTotal").textContent = WORDS_DATA.length;
+  document.getElementById("statMastered").textContent = state.masteredIds.length;
+  document.getElementById("statWrong").textContent = state.wrongIds.length;
+
+  const wrongWords = WORDS_DATA.filter(w => state.wrongIds.includes(w.id));
+  document.getElementById("wrongListContainer").innerHTML = wrongWords.length
+    ? wrongWords.map(w => `
+        <div class="panel" style="display:flex; justify-content:space-between; align-items:center;">
+          <div>
+            <strong>${w.word}</strong>
+            <span style="font-size:12px; color:var(--muted);">(${w.meanings.map(m => `[${m.pos}] ${m.ko}`).join(", ")})</span>
+          </div>
+          <div style="display:flex; gap:6px;">
+            <button class="btn btn-primary btn-sm" onclick="playSingle('${w.id}')">🔊</button>
+            <button class="btn btn-accent btn-sm" onclick="toggleMaster('${w.id}')">마스터</button>
+          </div>
+        </div>
+      `).join("")
+    : `<div class="panel" style="color:var(--muted); font-size:13px;">모르는 단어나 오답이 없습니다.</div>`;
+
+  const masteredWords = WORDS_DATA.filter(w => state.masteredIds.includes(w.id));
+  document.getElementById("masteredListContainer").innerHTML = masteredWords.length
+    ? masteredWords.map(w => `
+        <div class="panel" style="display:flex; justify-content:space-between; align-items:center;">
+          <div>
+            <strong>${w.word}</strong>
+            <span style="font-size:12px; color:var(--muted);">(${w.meanings.map(m => `[${m.pos}] ${m.ko}`).join(", ")})</span>
+          </div>
+          <button class="btn btn-sm" onclick="toggleMaster('${w.id}')">재학습 복귀</button>
+        </div>
+      `).join("")
+    : `<div class="panel" style="color:var(--muted); font-size:13px;">마스터 완료된 단어가 없습니다.</div>`;
+}
+
+applyTheme();
+renderVocabList();
+</script>
+</body>
+</html>
