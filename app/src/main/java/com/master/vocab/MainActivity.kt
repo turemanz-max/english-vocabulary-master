@@ -1,14 +1,17 @@
 package com.master.vocab
 
+import android.Manifest
 import android.annotation.SuppressLint
+import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.content.IntentFilter
+import android.content.pm.PackageManager
 import android.media.AudioAttributes
 import android.media.AudioManager
 import android.os.Build
 import android.os.Bundle
 import android.speech.tts.TextToSpeech
-import android.speech.tts.UtteranceProgressListener
 import android.webkit.JavascriptInterface
 import android.webkit.WebChromeClient
 import android.webkit.WebSettings
@@ -16,20 +19,44 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.app.ActivityCompat
+import androidx.core.content.ContextCompat
+import org.json.JSONObject
 import java.util.Locale
 
 class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
     private lateinit var webView: WebView
-    private var fgTts: TextToSpeech? = null
-    private var isFgTtsReady = false
+    private var quickTts: TextToSpeech? = null
+    private var isQuickTtsReady = false
+
+    private val stateReceiver = object : BroadcastReceiver() {
+        override fun onReceive(context: Context?, intent: Intent?) {
+            if (intent?.action != VocabTtsService.BROADCAST_STATE) return
+            val json = JSONObject().apply {
+                put("wordId", intent.getStringExtra("wordId") ?: "")
+                put("word", intent.getStringExtra("word") ?: "")
+                put("meaning", intent.getStringExtra("meaning") ?: "")
+                put("wordIndex", intent.getIntExtra("wordIndex", 0))
+                put("totalWords", intent.getIntExtra("totalWords", 0))
+                put("currentRepeat", intent.getIntExtra("currentRepeat", 1))
+                put("repeatCount", intent.getIntExtra("repeatCount", 20))
+                put("isPlaying", intent.getBooleanExtra("isPlaying", false))
+                put("isPaused", intent.getBooleanExtra("isPaused", false))
+                put("stopped", intent.getBooleanExtra("stopped", false))
+            }
+            val payload = json.toString()
+            webView.evaluateJavascript("if(window.onServiceStateUpdate) window.onServiceStateUpdate($payload);", null)
+        }
+    }
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
         volumeControlStream = AudioManager.STREAM_MUSIC
-        fgTts = TextToSpeech(this, this)
+        quickTts = TextToSpeech(this, this)
+        requestNotificationPermissionIfNeeded()
 
         webView = WebView(this)
         setContentView(webView)
@@ -57,36 +84,60 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         })
     }
 
+    private fun requestNotificationPermissionIfNeeded() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            if (ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS)
+                != PackageManager.PERMISSION_GRANTED
+            ) {
+                ActivityCompat.requestPermissions(
+                    this,
+                    arrayOf(Manifest.permission.POST_NOTIFICATIONS),
+                    1001
+                )
+            }
+        }
+    }
+
+    private fun requestBluetoothPermissionIfNeeded() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            if (ContextCompat.checkSelfPermission(this, Manifest.permission.BLUETOOTH_CONNECT)
+                != PackageManager.PERMISSION_GRANTED
+            ) {
+                ActivityCompat.requestPermissions(
+                    this,
+                    arrayOf(Manifest.permission.BLUETOOTH_CONNECT),
+                    1002
+                )
+            }
+        }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        val filter = IntentFilter(VocabTtsService.BROADCAST_STATE)
+        ContextCompat.registerReceiver(this, stateReceiver, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
+    }
+
+    override fun onStop() {
+        super.onStop()
+        unregisterReceiver(stateReceiver)
+    }
+
     override fun onInit(status: Int) {
         if (status == TextToSpeech.SUCCESS) {
-            isFgTtsReady = true
-            fgTts?.setAudioAttributes(
+            isQuickTtsReady = true
+            quickTts?.setAudioAttributes(
                 AudioAttributes.Builder()
                     .setUsage(AudioAttributes.USAGE_MEDIA)
                     .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
                     .build()
             )
-            fgTts?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
-                override fun onStart(utteranceId: String?) {}
-                override fun onDone(utteranceId: String?) {
-                    notifyJsTtsDone()
-                }
-                override fun onError(utteranceId: String?) {
-                    notifyJsTtsDone()
-                }
-            })
-        }
-    }
-
-    private fun notifyJsTtsDone() {
-        runOnUiThread {
-            webView.evaluateJavascript("if(window.onNativeTtsDone) window.onNativeTtsDone();", null)
         }
     }
 
     override fun onDestroy() {
-        fgTts?.stop()
-        fgTts?.shutdown()
+        quickTts?.stop()
+        quickTts?.shutdown()
         super.onDestroy()
     }
 
@@ -104,50 +155,105 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         }
 
         @JavascriptInterface
-        fun speakNative(text: String, lang: String, rate: Float) {
-            runOnUiThread {
-                if (!isFgTtsReady || fgTts == null) {
-                    notifyJsTtsDone()
-                    return@runOnUiThread
-                }
-                val locale = if (lang.startsWith("ko")) Locale.KOREAN else Locale.US
-                fgTts?.language = locale
-                fgTts?.setSpeechRate(rate)
-                val params = Bundle()
-                val res = fgTts?.speak(text, TextToSpeech.QUEUE_FLUSH, params, "fg_utt_${System.currentTimeMillis()}")
-                if (res == TextToSpeech.ERROR) {
-                    notifyJsTtsDone()
-                }
+        fun setBtAutoPlay(enabled: Boolean) {
+            prefs.edit().putBoolean("bt_auto_play", enabled).apply()
+            if (enabled) {
+                runOnUiThread { requestBluetoothPermissionIfNeeded() }
             }
         }
 
         @JavascriptInterface
-        fun stopNative() {
+        fun getBtAutoPlay(): Boolean {
+            return prefs.getBoolean("bt_auto_play", false)
+        }
+
+        @JavascriptInterface
+        fun speakQuick(text: String, lang: String) {
             runOnUiThread {
-                fgTts?.stop()
+                if (!isQuickTtsReady || quickTts == null) return@runOnUiThread
+                quickTts?.language = if (lang.startsWith("ko")) Locale.KOREAN else Locale.US
+                quickTts?.setSpeechRate(if (lang.startsWith("ko")) 1.0f else 0.92f)
+                quickTts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "quick_${System.currentTimeMillis()}")
             }
         }
 
         @JavascriptInterface
-        fun playBackgroundQueue(queueJson: String, loopAll: Boolean) {
+        fun cachePlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, repeats: Int, loopMode: String) {
+            val cachePrefs = context.getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
+            cachePrefs.edit()
+                .putString("last_words", wordsJson)
+                .putString("last_order", order)
+                .putInt("last_en_count", enCount)
+                .putInt("last_spell_count", spellCount)
+                .putInt("last_ko_count", koCount)
+                .putInt("last_repeats", repeats)
+                .putString("last_loop", loopMode)
+                .apply()
+        }
+
+        @JavascriptInterface
+        fun startUnifiedPlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, repeats: Int, loopMode: String) {
             val intent = Intent(context, VocabTtsService::class.java).apply {
-                action = VocabTtsService.ACTION_PLAY
-                putExtra(VocabTtsService.EXTRA_QUEUE, queueJson)
-                putExtra(VocabTtsService.EXTRA_LOOP_ALL, loopAll)
+                action = VocabTtsService.ACTION_START_PLAYLIST
+                putExtra(VocabTtsService.EXTRA_WORDS_JSON, wordsJson)
+                putExtra(VocabTtsService.EXTRA_ORDER, order)
+                putExtra(VocabTtsService.EXTRA_EN_COUNT, enCount)
+                putExtra(VocabTtsService.EXTRA_SPELL_COUNT, spellCount)
+                putExtra(VocabTtsService.EXTRA_KO_COUNT, koCount)
+                putExtra(VocabTtsService.EXTRA_REPEATS, repeats)
+                putExtra(VocabTtsService.EXTRA_LOOP_MODE, loopMode)
             }
+            startSvc(intent)
+        }
+
+        @JavascriptInterface
+        fun updateOptions(order: String, enCount: Int, spellCount: Int, koCount: Int, repeats: Int, loopMode: String) {
+            val intent = Intent(context, VocabTtsService::class.java).apply {
+                action = VocabTtsService.ACTION_UPDATE_OPTIONS
+                putExtra(VocabTtsService.EXTRA_ORDER, order)
+                putExtra(VocabTtsService.EXTRA_EN_COUNT, enCount)
+                putExtra(VocabTtsService.EXTRA_SPELL_COUNT, spellCount)
+                putExtra(VocabTtsService.EXTRA_KO_COUNT, koCount)
+                putExtra(VocabTtsService.EXTRA_REPEATS, repeats)
+                putExtra(VocabTtsService.EXTRA_LOOP_MODE, loopMode)
+            }
+            startSvc(intent)
+        }
+
+        @JavascriptInterface
+        fun togglePlayPause() {
+            startSvc(Intent(context, VocabTtsService::class.java).apply {
+                action = VocabTtsService.ACTION_TOGGLE_PLAY_PAUSE
+            })
+        }
+
+        @JavascriptInterface
+        fun nextWord() {
+            startSvc(Intent(context, VocabTtsService::class.java).apply {
+                action = VocabTtsService.ACTION_NEXT_WORD
+            })
+        }
+
+        @JavascriptInterface
+        fun prevWord() {
+            startSvc(Intent(context, VocabTtsService::class.java).apply {
+                action = VocabTtsService.ACTION_PREV_WORD
+            })
+        }
+
+        @JavascriptInterface
+        fun stopAll() {
+            startSvc(Intent(context, VocabTtsService::class.java).apply {
+                action = VocabTtsService.ACTION_STOP
+            })
+        }
+
+        private fun startSvc(intent: Intent) {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 context.startForegroundService(intent)
             } else {
                 context.startService(intent)
             }
-        }
-
-        @JavascriptInterface
-        fun stopBackgroundQueue() {
-            val intent = Intent(context, VocabTtsService::class.java).apply {
-                action = VocabTtsService.ACTION_STOP
-            }
-            context.startService(intent)
         }
     }
 }

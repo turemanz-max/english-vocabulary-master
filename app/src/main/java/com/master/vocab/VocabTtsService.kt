@@ -5,36 +5,97 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
+import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.content.IntentFilter
 import android.media.AudioAttributes
+import android.media.AudioManager
 import android.os.Build
 import android.os.Bundle
 import android.os.IBinder
 import android.os.PowerManager
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import android.support.v4.media.MediaMetadataCompat
+import android.support.v4.media.session.MediaSessionCompat
+import android.support.v4.media.session.PlaybackStateCompat
 import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
+import androidx.media.app.NotificationCompat.MediaStyle
 import org.json.JSONArray
 import java.util.Locale
 
 class VocabTtsService : Service(), TextToSpeech.OnInitListener {
 
+    data class WordItem(
+        val id: String,
+        val word: String,
+        val koDisplay: String,
+        val koSpeak: String,
+        val letters: String
+    )
+
+    data class SpeakStep(
+        val text: String,
+        val lang: String,
+        val rate: Float
+    )
+
     private var tts: TextToSpeech? = null
     private var isTtsReady = false
     private var wakeLock: PowerManager.WakeLock? = null
-    private val queueList = mutableListOf<Pair<String, String>>()
-    private var currentIndex = 0
+    private var mediaSession: MediaSessionCompat? = null
+
+    private val words = mutableListOf<WordItem>()
+    private var wordIndex = 0
+    private var repeatCount = 20
+    private var currentRepeat = 1
+    private var stepInRepeat = 0
+
+    // Custom playback settings
+    private var playOrder = "en_ko" // "en_ko" or "ko_en"
+    private var enCount = 1
+    private var spellCount = 0
+    private var koCount = 1
+    private var loopMode = "all" // "all", "one", "off"
+
     private var isPlaying = false
-    private var isLoopAll = false
+    private var isPaused = false
+
+    // Bluetooth / headphone disconnect -> auto pause
+    private val becomingNoisyReceiver = object : BroadcastReceiver() {
+        override fun onReceive(context: Context?, intent: Intent?) {
+            if (intent?.action == AudioManager.ACTION_AUDIO_BECOMING_NOISY) {
+                if (isPlaying && !isPaused) {
+                    pausePlayback()
+                }
+            }
+        }
+    }
 
     companion object {
-        const val CHANNEL_ID = "vocab_master_tts_channel"
+        const val CHANNEL_ID = "vocab_master_media_channel"
         const val NOTIF_ID = 2001
-        const val ACTION_PLAY = "ACTION_PLAY"
+
+        const val ACTION_START_PLAYLIST = "ACTION_START_PLAYLIST"
+        const val ACTION_TOGGLE_PLAY_PAUSE = "ACTION_TOGGLE_PLAY_PAUSE"
+        const val ACTION_AUTO_PLAY_BT = "ACTION_AUTO_PLAY_BT"
+        const val ACTION_NEXT_WORD = "ACTION_NEXT_WORD"
+        const val ACTION_PREV_WORD = "ACTION_PREV_WORD"
         const val ACTION_STOP = "ACTION_STOP"
-        const val EXTRA_QUEUE = "EXTRA_QUEUE"
-        const val EXTRA_LOOP_ALL = "EXTRA_LOOP_ALL"
+        const val ACTION_UPDATE_OPTIONS = "ACTION_UPDATE_OPTIONS"
+        const val ACTION_CACHE_PLAYLIST = "ACTION_CACHE_PLAYLIST"
+
+        const val EXTRA_WORDS_JSON = "EXTRA_WORDS_JSON"
+        const val EXTRA_ORDER = "EXTRA_ORDER"
+        const val EXTRA_EN_COUNT = "EXTRA_EN_COUNT"
+        const val EXTRA_SPELL_COUNT = "EXTRA_SPELL_COUNT"
+        const val EXTRA_KO_COUNT = "EXTRA_KO_COUNT"
+        const val EXTRA_REPEATS = "EXTRA_REPEATS"
+        const val EXTRA_LOOP_MODE = "EXTRA_LOOP_MODE"
+
+        const val BROADCAST_STATE = "com.master.vocab.PLAYBACK_STATE"
     }
 
     override fun onCreate() {
@@ -43,6 +104,20 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         tts = TextToSpeech(this, this)
         val pm = getSystemService(Context.POWER_SERVICE) as PowerManager
         wakeLock = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "VocabMaster::ScreenOffWakeLock")
+
+        val noisyFilter = IntentFilter(AudioManager.ACTION_AUDIO_BECOMING_NOISY)
+        ContextCompat.registerReceiver(this, becomingNoisyReceiver, noisyFilter, ContextCompat.RECEIVER_NOT_EXPORTED)
+
+        mediaSession = MediaSessionCompat(this, "VocabMasterSession").apply {
+            setCallback(object : MediaSessionCompat.Callback() {
+                override fun onPlay() { resumePlayback() }
+                override fun onPause() { pausePlayback() }
+                override fun onSkipToNext() { skipNext() }
+                override fun onSkipToPrevious() { skipPrev() }
+                override fun onStop() { stopAll() }
+            })
+            isActive = true
+        }
     }
 
     override fun onInit(status: Int) {
@@ -57,38 +132,109 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             tts?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
                 override fun onStart(utteranceId: String?) {}
                 override fun onDone(utteranceId: String?) {
-                    if (isPlaying) {
-                        currentIndex++
-                        playNext()
+                    if (isPlaying && !isPaused) {
+                        advanceStep()
                     }
                 }
                 override fun onError(utteranceId: String?) {
-                    if (isPlaying) {
-                        currentIndex++
-                        playNext()
+                    if (isPlaying && !isPaused) {
+                        advanceStep()
                     }
                 }
             })
-            if (isPlaying && queueList.isNotEmpty()) {
-                playNext()
+            if (isPlaying && !isPaused && words.isNotEmpty()) {
+                speakCurrentStep()
             }
         }
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         when (intent?.action) {
-            ACTION_PLAY -> {
-                val jsonStr = intent.getStringExtra(EXTRA_QUEUE) ?: "[]"
-                isLoopAll = intent.getBooleanExtra(EXTRA_LOOP_ALL, false)
-                parseQueue(jsonStr)
-                startForeground(NOTIF_ID, buildNotification("화면 꺼짐 블루투스 영단어 듣기 중"))
-                if (wakeLock?.isHeld == false) {
-                    wakeLock?.acquire(180 * 60 * 1000L)
+            ACTION_START_PLAYLIST -> {
+                val jsonStr = intent.getStringExtra(EXTRA_WORDS_JSON) ?: "[]"
+                playOrder = intent.getStringExtra(EXTRA_ORDER) ?: "en_ko"
+                enCount = intent.getIntExtra(EXTRA_EN_COUNT, 1)
+                spellCount = intent.getIntExtra(EXTRA_SPELL_COUNT, 0)
+                koCount = intent.getIntExtra(EXTRA_KO_COUNT, 1)
+                repeatCount = intent.getIntExtra(EXTRA_REPEATS, 20)
+                loopMode = intent.getStringExtra(EXTRA_LOOP_MODE) ?: "all"
+                saveLastPlaylist(jsonStr)
+                parseWords(jsonStr)
+
+                if (words.isEmpty()) {
+                    stopAll()
+                    return START_NOT_STICKY
                 }
+                wordIndex = 0
+                currentRepeat = 1
+                stepInRepeat = 0
                 isPlaying = true
-                currentIndex = 0
+                isPaused = false
+                acquireWakeLockSafe()
+                updateMediaAndUi()
                 if (isTtsReady) {
-                    playNext()
+                    speakCurrentStep()
+                }
+            }
+            ACTION_CACHE_PLAYLIST -> {
+                val jsonStr = intent.getStringExtra(EXTRA_WORDS_JSON) ?: ""
+                if (jsonStr.isNotEmpty()) {
+                    playOrder = intent.getStringExtra(EXTRA_ORDER) ?: playOrder
+                    enCount = intent.getIntExtra(EXTRA_EN_COUNT, enCount)
+                    spellCount = intent.getIntExtra(EXTRA_SPELL_COUNT, spellCount)
+                    koCount = intent.getIntExtra(EXTRA_KO_COUNT, koCount)
+                    repeatCount = intent.getIntExtra(EXTRA_REPEATS, repeatCount)
+                    loopMode = intent.getStringExtra(EXTRA_LOOP_MODE) ?: loopMode
+                    saveLastPlaylist(jsonStr)
+                }
+                if (!isPlaying) {
+                    stopSelf()
+                }
+            }
+            ACTION_AUTO_PLAY_BT -> {
+                if (isPlaying && !isPaused) return START_NOT_STICKY
+                if (words.isEmpty()) loadSavedPlaylist()
+                if (words.isEmpty()) parseWords(defaultFallbackJson())
+                isPlaying = true
+                isPaused = false
+                acquireWakeLockSafe()
+                updateMediaAndUi()
+                if (isTtsReady) speakCurrentStep()
+            }
+            ACTION_TOGGLE_PLAY_PAUSE -> {
+                if (words.isEmpty()) loadSavedPlaylist()
+                if (words.isEmpty()) parseWords(defaultFallbackJson())
+                if (!isPlaying) {
+                    isPlaying = true
+                    isPaused = false
+                    acquireWakeLockSafe()
+                    updateMediaAndUi()
+                    if (isTtsReady) speakCurrentStep()
+                } else if (!isPaused) {
+                    pausePlayback()
+                } else {
+                    resumePlayback()
+                }
+            }
+            ACTION_NEXT_WORD -> {
+                if (words.isEmpty()) loadSavedPlaylist()
+                if (words.isNotEmpty()) skipNext()
+            }
+            ACTION_PREV_WORD -> {
+                if (words.isEmpty()) loadSavedPlaylist()
+                if (words.isNotEmpty()) skipPrev()
+            }
+            ACTION_UPDATE_OPTIONS -> {
+                intent.getStringExtra(EXTRA_ORDER)?.let { playOrder = it }
+                if (intent.hasExtra(EXTRA_EN_COUNT)) enCount = intent.getIntExtra(EXTRA_EN_COUNT, enCount)
+                if (intent.hasExtra(EXTRA_SPELL_COUNT)) spellCount = intent.getIntExtra(EXTRA_SPELL_COUNT, spellCount)
+                if (intent.hasExtra(EXTRA_KO_COUNT)) koCount = intent.getIntExtra(EXTRA_KO_COUNT, koCount)
+                if (intent.hasExtra(EXTRA_REPEATS)) repeatCount = intent.getIntExtra(EXTRA_REPEATS, repeatCount)
+                intent.getStringExtra(EXTRA_LOOP_MODE)?.let { loopMode = it }
+                saveOptionsOnly()
+                if (isPlaying) {
+                    stepInRepeat = 0
+                    updateMediaAndUi()
                 }
             }
             ACTION_STOP -> {
@@ -98,89 +244,313 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         return START_NOT_STICKY
     }
 
-    private fun parseQueue(jsonStr: String) {
-        queueList.clear()
+    private fun saveLastPlaylist(jsonStr: String) {
+        getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
+            .edit()
+            .putString("last_words", jsonStr)
+            .putString("last_order", playOrder)
+            .putInt("last_en_count", enCount)
+            .putInt("last_spell_count", spellCount)
+            .putInt("last_ko_count", koCount)
+            .putInt("last_repeats", repeatCount)
+            .putString("last_loop", loopMode)
+            .apply()
+    }
+
+    private fun saveOptionsOnly() {
+        getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
+            .edit()
+            .putString("last_order", playOrder)
+            .putInt("last_en_count", enCount)
+            .putInt("last_spell_count", spellCount)
+            .putInt("last_ko_count", koCount)
+            .putInt("last_repeats", repeatCount)
+            .putString("last_loop", loopMode)
+            .apply()
+    }
+
+    private fun loadSavedPlaylist() {
+        val prefs = getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
+        val jsonStr = prefs.getString("last_words", "") ?: ""
+        playOrder = prefs.getString("last_order", "en_ko") ?: "en_ko"
+        enCount = prefs.getInt("last_en_count", 1)
+        spellCount = prefs.getInt("last_spell_count", 0)
+        koCount = prefs.getInt("last_ko_count", 1)
+        repeatCount = prefs.getInt("last_repeats", 20)
+        loopMode = prefs.getString("last_loop", "all") ?: "all"
+        if (jsonStr.isNotEmpty()) {
+            parseWords(jsonStr)
+        }
+    }
+
+    private fun defaultFallbackJson(): String {
+        return "[{\"id\":\"v1\",\"word\":\"apple\",\"koDisplay\":\"사과\",\"koSpeak\":\"사과\",\"letters\":\"A, P, P, L, E\"}]"
+    }
+
+    private fun parseWords(jsonStr: String) {
+        words.clear()
         try {
             val arr = JSONArray(jsonStr)
             for (i in 0 until arr.length()) {
                 val obj = arr.getJSONObject(i)
-                val text = obj.optString("text", "")
-                val lang = obj.optString("lang", "en-US")
-                if (text.isNotEmpty()) {
-                    queueList.add(Pair(text, lang))
+                val id = obj.optString("id", "w_$i")
+                val word = obj.optString("word", "")
+                val koDisplay = obj.optString("koDisplay", "")
+                val koSpeak = obj.optString("koSpeak", koDisplay)
+                val letters = obj.optString("letters", word.uppercase().toCharArray().joinToString(", "))
+                if (word.isNotEmpty()) {
+                    words.add(WordItem(id, word, koDisplay, koSpeak, letters))
                 }
             }
         } catch (_: Exception) {}
     }
 
-    private fun playNext() {
-        if (!isPlaying || queueList.isEmpty()) {
-            stopAll()
-            return
+    private fun buildCycleSteps(item: WordItem): List<SpeakStep> {
+        val steps = mutableListOf<SpeakStep>()
+        val safeEn = enCount.coerceIn(0, 20)
+        val safeSpell = spellCount.coerceIn(0, 5)
+        val safeKo = koCount.coerceIn(0, 10)
+
+        if (playOrder == "ko_en") {
+            repeat(safeKo) { steps.add(SpeakStep(item.koSpeak, "ko-KR", 1.0f)) }
+            repeat(safeSpell) { steps.add(SpeakStep(item.letters, "en-US", 0.85f)) }
+            repeat(safeEn) { steps.add(SpeakStep(item.word, "en-US", 0.92f)) }
+        } else {
+            repeat(safeEn) { steps.add(SpeakStep(item.word, "en-US", 0.92f)) }
+            repeat(safeSpell) { steps.add(SpeakStep(item.letters, "en-US", 0.85f)) }
+            repeat(safeKo) { steps.add(SpeakStep(item.koSpeak, "ko-KR", 1.0f)) }
         }
-        if (currentIndex >= queueList.size) {
-            if (isLoopAll) {
-                currentIndex = 0
-            } else {
-                stopAll()
-                return
+
+        if (steps.isEmpty()) {
+            steps.add(SpeakStep(item.word, "en-US", 0.92f))
+            steps.add(SpeakStep(item.koSpeak, "ko-KR", 1.0f))
+        }
+        return steps
+    }
+
+    private fun advanceStep() {
+        if (!isPlaying || isPaused || words.isEmpty()) return
+        val currentSteps = buildCycleSteps(words[wordIndex])
+        stepInRepeat++
+        if (stepInRepeat >= currentSteps.size) {
+            stepInRepeat = 0
+            currentRepeat++
+            if (currentRepeat > repeatCount) {
+                currentRepeat = 1
+                if (loopMode == "one") {
+                    // keep same wordIndex
+                } else if (wordIndex + 1 < words.size) {
+                    wordIndex++
+                } else if (loopMode == "all") {
+                    wordIndex = 0
+                } else {
+                    stopAll()
+                    return
+                }
             }
         }
-        val (text, lang) = queueList[currentIndex]
-        val locale = if (lang.startsWith("ko")) Locale.KOREAN else Locale.US
-        tts?.language = locale
-        tts?.setSpeechRate(if (lang.startsWith("ko")) 1.0f else 0.92f)
+        updateMediaAndUi()
+        speakCurrentStep()
+    }
+
+    private fun speakCurrentStep() {
+        if (!isPlaying || isPaused || words.isEmpty() || !isTtsReady) return
+        val item = words[wordIndex]
+        val steps = buildCycleSteps(item)
+        if (stepInRepeat >= steps.size) stepInRepeat = 0
+        val step = steps[stepInRepeat]
+
+        tts?.language = if (step.lang.startsWith("ko")) Locale.KOREAN else Locale.US
+        tts?.setSpeechRate(step.rate)
         val params = Bundle()
-        tts?.speak(text, TextToSpeech.QUEUE_FLUSH, params, "vocab_bg_$currentIndex")
+        tts?.speak(step.text, TextToSpeech.QUEUE_FLUSH, params, "vm_step_${wordIndex}_${currentRepeat}_${stepInRepeat}")
+    }
+
+    private fun pausePlayback() {
+        isPaused = true
+        tts?.stop()
+        updateMediaAndUi()
+    }
+
+    private fun resumePlayback() {
+        if (words.isEmpty()) return
+        isPlaying = true
+        isPaused = false
+        acquireWakeLockSafe()
+        updateMediaAndUi()
+        if (isTtsReady) speakCurrentStep()
+    }
+
+    private fun skipNext() {
+        if (words.isEmpty()) return
+        tts?.stop()
+        wordIndex = (wordIndex + 1) % words.size
+        currentRepeat = 1
+        stepInRepeat = 0
+        isPlaying = true
+        isPaused = false
+        acquireWakeLockSafe()
+        updateMediaAndUi()
+        if (isTtsReady) speakCurrentStep()
+    }
+
+    private fun skipPrev() {
+        if (words.isEmpty()) return
+        tts?.stop()
+        wordIndex = (wordIndex - 1 + words.size) % words.size
+        currentRepeat = 1
+        stepInRepeat = 0
+        isPlaying = true
+        isPaused = false
+        acquireWakeLockSafe()
+        updateMediaAndUi()
+        if (isTtsReady) speakCurrentStep()
+    }
+
+    private fun acquireWakeLockSafe() {
+        if (wakeLock?.isHeld == false) {
+            wakeLock?.acquire(180 * 60 * 1000L)
+        }
+    }
+
+    private fun updateMediaAndUi() {
+        if (words.isEmpty()) return
+        val item = words[wordIndex]
+        val activePlaying = isPlaying && !isPaused
+        val subLine = "${item.koDisplay}  (${wordIndex + 1}/${words.size} · ${currentRepeat}/${repeatCount}회)"
+
+        updateMediaSessionMetadata(item.word, subLine, activePlaying)
+        VocabWidgetProvider.updateAllWidgets(this, item.word, item.koDisplay, activePlaying)
+        startForeground(NOTIF_ID, buildMediaNotification(item.word, subLine, activePlaying))
+
+        val bIntent = Intent(BROADCAST_STATE).apply {
+            setPackage(packageName)
+            putExtra("wordId", item.id)
+            putExtra("word", item.word)
+            putExtra("meaning", item.koDisplay)
+            putExtra("wordIndex", wordIndex)
+            putExtra("totalWords", words.size)
+            putExtra("currentRepeat", currentRepeat)
+            putExtra("repeatCount", repeatCount)
+            putExtra("isPlaying", isPlaying)
+            putExtra("isPaused", isPaused)
+        }
+        sendBroadcast(bIntent)
+    }
+
+    private fun updateMediaSessionMetadata(title: String, artistSubtitle: String, activePlaying: Boolean) {
+        val stateCode = if (activePlaying) PlaybackStateCompat.STATE_PLAYING else PlaybackStateCompat.STATE_PAUSED
+        val pbState = PlaybackStateCompat.Builder()
+            .setActions(
+                PlaybackStateCompat.ACTION_PLAY or
+                PlaybackStateCompat.ACTION_PAUSE or
+                PlaybackStateCompat.ACTION_PLAY_PAUSE or
+                PlaybackStateCompat.ACTION_SKIP_TO_NEXT or
+                PlaybackStateCompat.ACTION_SKIP_TO_PREVIOUS or
+                PlaybackStateCompat.ACTION_STOP
+            )
+            .setState(stateCode, PlaybackStateCompat.PLAYBACK_POSITION_UNKNOWN, 1.0f)
+            .build()
+        mediaSession?.setPlaybackState(pbState)
+
+        val meta = MediaMetadataCompat.Builder()
+            .putString(MediaMetadataCompat.METADATA_KEY_TITLE, title)
+            .putString(MediaMetadataCompat.METADATA_KEY_ARTIST, artistSubtitle)
+            .putString(MediaMetadataCompat.METADATA_KEY_ALBUM, "영단어 마스터")
+            .build()
+        mediaSession?.setMetadata(meta)
+    }
+
+    private fun buildMediaNotification(wordTitle: String, meaningSub: String, activePlaying: Boolean): Notification {
+        val openIntent = Intent(this, MainActivity::class.java)
+        val pendingOpen = PendingIntent.getActivity(
+            this, 0, openIntent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+
+        val prevPending = servicePendingIntent(ACTION_PREV_WORD, 1)
+        val playPausePending = servicePendingIntent(ACTION_TOGGLE_PLAY_PAUSE, 2)
+        val nextPending = servicePendingIntent(ACTION_NEXT_WORD, 3)
+        val stopPending = servicePendingIntent(ACTION_STOP, 4)
+
+        val playPauseIcon = if (activePlaying) android.R.drawable.ic_media_pause else android.R.drawable.ic_media_play
+        val playPauseLabel = if (activePlaying) "일시정지" else "재생"
+
+        return NotificationCompat.Builder(this, CHANNEL_ID)
+            .setContentTitle(wordTitle)
+            .setContentText(meaningSub)
+            .setSubText("영단어 마스터")
+            .setSmallIcon(android.R.drawable.ic_btn_speak_now)
+            .setContentIntent(pendingOpen)
+            .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+            .setOnlyAlertOnce(true)
+            .setOngoing(activePlaying)
+            .addAction(android.R.drawable.ic_media_previous, "이전", prevPending)
+            .addAction(playPauseIcon, playPauseLabel, playPausePending)
+            .addAction(android.R.drawable.ic_media_next, "다음", nextPending)
+            .addAction(android.R.drawable.ic_menu_close_clear_cancel, "정지", stopPending)
+            .setStyle(
+                MediaStyle()
+                    .setMediaSession(mediaSession?.sessionToken)
+                    .setShowActionsInCompactView(0, 1, 2)
+            )
+            .build()
+    }
+
+    private fun servicePendingIntent(actionStr: String, reqCode: Int): PendingIntent {
+        val intent = Intent(this, VocabTtsService::class.java).apply {
+            action = actionStr
+        }
+        return PendingIntent.getService(
+            this, reqCode, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
     }
 
     private fun stopAll() {
         isPlaying = false
+        isPaused = false
         tts?.stop()
         if (wakeLock?.isHeld == true) {
             wakeLock?.release()
         }
+        VocabWidgetProvider.updateAllWidgets(this, "영단어 마스터", "재생 버튼을 눌러 단어 듣기 시작", false)
+
+        val bIntent = Intent(BROADCAST_STATE).apply {
+            setPackage(packageName)
+            putExtra("isPlaying", false)
+            putExtra("isPaused", false)
+            putExtra("stopped", true)
+        }
+        sendBroadcast(bIntent)
+
         stopForeground(STOP_FOREGROUND_REMOVE)
         stopSelf()
-    }
-
-    private fun buildNotification(statusText: String): Notification {
-        val openIntent = Intent(this, MainActivity::class.java)
-        val pendingOpen = PendingIntent.getActivity(
-            this, 0, openIntent, PendingIntent.FLAG_IMMUTABLE
-        )
-        val stopIntent = Intent(this, VocabTtsService::class.java).apply {
-            action = ACTION_STOP
-        }
-        val pendingStop = PendingIntent.getService(
-            this, 1, stopIntent, PendingIntent.FLAG_IMMUTABLE
-        )
-
-        return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("영단어 마스터")
-            .setContentText(statusText)
-            .setSmallIcon(android.R.drawable.ic_btn_speak_now)
-            .setContentIntent(pendingOpen)
-            .addAction(android.R.drawable.ic_media_pause, "정지", pendingStop)
-            .setOngoing(true)
-            .build()
     }
 
     private fun createNotificationChannel() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(
                 CHANNEL_ID,
-                "영단어 음성 백그라운드 재생",
+                "영단어 마스터 미디어 플레이어",
                 NotificationManager.IMPORTANCE_LOW
-            )
+            ).apply {
+                lockscreenVisibility = Notification.VISIBILITY_PUBLIC
+            }
             val manager = getSystemService(NotificationManager::class.java)
             manager.createNotificationChannel(channel)
         }
     }
 
     override fun onDestroy() {
-        stopAll()
+        try {
+            unregisterReceiver(becomingNoisyReceiver)
+        } catch (_: Exception) {}
+        isPlaying = false
+        tts?.stop()
         tts?.shutdown()
+        mediaSession?.release()
+        if (wakeLock?.isHeld == true) {
+            wakeLock?.release()
+        }
         super.onDestroy()
     }
 
