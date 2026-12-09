@@ -45,7 +45,6 @@ class BluetoothAutoPlayReceiver : BroadcastReceiver() {
                 context.startService(svcIntent)
             }
         } catch (_: Exception) {
-            // Android 12+ background start restriction fallback
         }
     }
 }

@@ -29,6 +29,8 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
     private lateinit var webView: WebView
     private var quickTts: TextToSpeech? = null
     private var isQuickTtsReady = false
+    private var isPageLoaded = false
+    private var latestStatePayload: String? = null
 
     private val stateReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context?, intent: Intent?) {
@@ -46,7 +48,18 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 put("stopped", intent.getBooleanExtra("stopped", false))
             }
             val payload = json.toString()
-            webView.evaluateJavascript("if(window.onServiceStateUpdate) window.onServiceStateUpdate($payload);", null)
+            latestStatePayload = payload
+            pushStateToWebView(payload)
+        }
+    }
+
+    private fun pushStateToWebView(payload: String?) {
+        if (payload == null || !isPageLoaded) return
+        runOnUiThread {
+            webView.evaluateJavascript(
+                "if(typeof window.onServiceStateUpdate === 'function'){ window.onServiceStateUpdate($payload); }",
+                null
+            )
         }
     }
 
@@ -67,7 +80,14 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         settings.allowFileAccess = true
         settings.mediaPlaybackRequiresUserGesture = false
 
-        webView.webViewClient = WebViewClient()
+        webView.webViewClient = object : WebViewClient() {
+            override fun onPageFinished(view: WebView?, url: String?) {
+                super.onPageFinished(view, url)
+                isPageLoaded = true
+                pushStateToWebView(latestStatePayload)
+                requestServiceState()
+            }
+        }
         webView.webChromeClient = WebChromeClient()
         webView.addJavascriptInterface(VocabBridge(this), "AndroidBridge")
 
@@ -82,6 +102,15 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 }
             }
         })
+    }
+
+    private fun requestServiceState() {
+        try {
+            val intent = Intent(this, VocabTtsService::class.java).apply {
+                action = VocabTtsService.ACTION_REQUEST_STATE
+            }
+            startService(intent)
+        } catch (_: Exception) {}
     }
 
     private fun requestNotificationPermissionIfNeeded() {
@@ -116,11 +145,16 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         super.onStart()
         val filter = IntentFilter(VocabTtsService.BROADCAST_STATE)
         ContextCompat.registerReceiver(this, stateReceiver, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
+        if (isPageLoaded) {
+            requestServiceState()
+        }
     }
 
     override fun onStop() {
         super.onStop()
-        unregisterReceiver(stateReceiver)
+        try {
+            unregisterReceiver(stateReceiver)
+        } catch (_: Exception) {}
     }
 
     override fun onInit(status: Int) {
@@ -165,6 +199,14 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         @JavascriptInterface
         fun getBtAutoPlay(): Boolean {
             return prefs.getBoolean("bt_auto_play", false)
+        }
+
+        @JavascriptInterface
+        fun requestPlaybackState() {
+            runOnUiThread {
+                pushStateToWebView(latestStatePayload)
+                requestServiceState()
+            }
         }
 
         @JavascriptInterface

@@ -53,18 +53,16 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
     private var currentRepeat = 1
     private var stepInRepeat = 0
 
-    // Custom playback settings + speed
-    private var playOrder = "en_ko" // "en_ko" or "ko_en"
+    private var playOrder = "en_ko"
     private var enCount = 1
     private var spellCount = 0
     private var koCount = 1
-    private var speechSpeed = 1.0f // 0.7f ~ 1.4f
-    private var loopMode = "all" // "all", "one", "off"
+    private var speechSpeed = 1.0f
+    private var loopMode = "all"
 
     private var isPlaying = false
     private var isPaused = false
 
-    // Bluetooth / headphone disconnect -> auto pause
     private val becomingNoisyReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context?, intent: Intent?) {
             if (intent?.action == AudioManager.ACTION_AUDIO_BECOMING_NOISY) {
@@ -87,6 +85,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         const val ACTION_STOP = "ACTION_STOP"
         const val ACTION_UPDATE_OPTIONS = "ACTION_UPDATE_OPTIONS"
         const val ACTION_CACHE_PLAYLIST = "ACTION_CACHE_PLAYLIST"
+        const val ACTION_REQUEST_STATE = "ACTION_REQUEST_STATE"
 
         const val EXTRA_WORDS_JSON = "EXTRA_WORDS_JSON"
         const val EXTRA_ORDER = "EXTRA_ORDER"
@@ -193,12 +192,25 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                     loopMode = intent.getStringExtra(EXTRA_LOOP_MODE) ?: loopMode
                     saveLastPlaylist(jsonStr)
                 }
-                if (!isPlaying) {
+                if (isPlaying) {
+                    broadcastCurrentStateOnly()
+                } else {
+                    broadcastStoppedOnly()
                     stopSelf()
                 }
             }
+            ACTION_REQUEST_STATE -> {
+                if (isPlaying && words.isNotEmpty()) {
+                    broadcastCurrentStateOnly()
+                } else {
+                    broadcastStoppedOnly()
+                }
+            }
             ACTION_AUTO_PLAY_BT -> {
-                if (isPlaying && !isPaused) return START_NOT_STICKY
+                if (isPlaying && !isPaused) {
+                    broadcastCurrentStateOnly()
+                    return START_NOT_STICKY
+                }
                 if (words.isEmpty()) loadSavedPlaylist()
                 if (words.isEmpty()) parseWords(defaultFallbackJson())
                 isPlaying = true
@@ -324,7 +336,6 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         val safeSpell = spellCount.coerceIn(0, 5)
         val safeKo = koCount.coerceIn(0, 10)
 
-        // Spelling is read noticeably slower (~0.62x base) so each letter is clear
         val spellRate = (speechSpeed * 0.62f).coerceIn(0.42f, 1.15f)
         val enRate = (speechSpeed * 0.94f).coerceIn(0.60f, 1.45f)
         val koRate = speechSpeed.coerceIn(0.65f, 1.50f)
@@ -356,7 +367,6 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             if (currentRepeat > repeatCount) {
                 currentRepeat = 1
                 if (loopMode == "one") {
-                    // keep same wordIndex
                 } else if (wordIndex + 1 < words.size) {
                     wordIndex++
                 } else if (loopMode == "all") {
@@ -431,16 +441,12 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         }
     }
 
-    private fun updateMediaAndUi() {
-        if (words.isEmpty()) return
+    private fun broadcastCurrentStateOnly() {
+        if (words.isEmpty()) {
+            broadcastStoppedOnly()
+            return
+        }
         val item = words[wordIndex]
-        val activePlaying = isPlaying && !isPaused
-        val subLine = "${item.koDisplay}  (${wordIndex + 1}/${words.size} · ${currentRepeat}/${repeatCount}회)"
-
-        updateMediaSessionMetadata(item.word, subLine, activePlaying)
-        VocabWidgetProvider.updateAllWidgets(this, item.word, item.koDisplay, activePlaying)
-        startForeground(NOTIF_ID, buildMediaNotification(item.word, subLine, activePlaying))
-
         val bIntent = Intent(BROADCAST_STATE).apply {
             setPackage(packageName)
             putExtra("wordId", item.id)
@@ -452,8 +458,31 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             putExtra("repeatCount", repeatCount)
             putExtra("isPlaying", isPlaying)
             putExtra("isPaused", isPaused)
+            putExtra("stopped", false)
         }
         sendBroadcast(bIntent)
+    }
+
+    private fun broadcastStoppedOnly() {
+        val bIntent = Intent(BROADCAST_STATE).apply {
+            setPackage(packageName)
+            putExtra("isPlaying", false)
+            putExtra("isPaused", false)
+            putExtra("stopped", true)
+        }
+        sendBroadcast(bIntent)
+    }
+
+    private fun updateMediaAndUi() {
+        if (words.isEmpty()) return
+        val item = words[wordIndex]
+        val activePlaying = isPlaying && !isPaused
+        val subLine = "${item.koDisplay}  (${wordIndex + 1}/${words.size} · ${currentRepeat}/${repeatCount}회)"
+
+        updateMediaSessionMetadata(item.word, subLine, activePlaying)
+        VocabWidgetProvider.updateAllWidgets(this, item.word, item.koDisplay, activePlaying)
+        startForeground(NOTIF_ID, buildMediaNotification(item.word, subLine, activePlaying))
+        broadcastCurrentStateOnly()
     }
 
     private fun updateMediaSessionMetadata(title: String, artistSubtitle: String, activePlaying: Boolean) {
@@ -532,13 +561,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         }
         VocabWidgetProvider.updateAllWidgets(this, "영단어 마스터", "재생 버튼을 눌러 단어 듣기 시작", false)
 
-        val bIntent = Intent(BROADCAST_STATE).apply {
-            setPackage(packageName)
-            putExtra("isPlaying", false)
-            putExtra("isPaused", false)
-            putExtra("stopped", true)
-        }
-        sendBroadcast(bIntent)
+        broadcastStoppedOnly()
 
         stopForeground(STOP_FOREGROUND_REMOVE)
         stopSelf()
