@@ -74,7 +74,7 @@
     max-width: 125px;
   }
 
-  /* 모드 전환 바 (순차적 학습모드 vs 미션학습모드) */
+  /* 모드 전환 바 (자율학습모드 vs 미션학습모드) */
   .mode-bar {
     position: fixed; top: 48px; left: 0; right: 0; z-index: 22;
     height: 44px;
@@ -572,6 +572,76 @@
     transition: opacity 0.25s; z-index: 80; white-space: nowrap;
   }
   #toast.show { opacity: 1; }
+
+  .diag-timer-track {
+    width: 100%; height: 6px; background: var(--bg);
+    border-radius: 999px; overflow: hidden; margin: 8px 0 10px;
+  }
+  .diag-timer-fill {
+    height: 100%; width: 100%; background: var(--warn);
+    transition: width 0.2s linear;
+  }
+  .level-pill {
+    display: inline-block; font-size: 11px; font-weight: 900;
+    padding: 3px 9px; border-radius: 999px;
+    background: rgba(56, 189, 248, 0.2); color: var(--primary);
+    border: 1px solid var(--primary);
+  }
+  .comeback-banner {
+    background: rgba(248, 113, 113, 0.14);
+    border: 1px solid var(--danger);
+    border-radius: 12px;
+    padding: 11px 12px;
+    margin-bottom: 12px;
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  }
+  .streak-chip {
+    font-size: 11px; font-weight: 800; color: var(--warn);
+    background: rgba(251, 191, 36, 0.16);
+    padding: 2px 8px; border-radius: 999px;
+  }
+
+
+  .visual-cue-box {
+    width: 72px; height: 72px;
+    margin: 0 auto 10px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(52, 211, 153, 0.2));
+    border: 1.5px solid var(--primary);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 36px;
+    overflow: hidden;
+  }
+  .visual-cue-box img {
+    width: 100%; height: 100%; object-fit: cover;
+  }
+  .pipeline-bar {
+    display: flex; gap: 4px; margin-bottom: 12px;
+  }
+  .pipe-step {
+    flex: 1; font-size: 10px; font-weight: 800; padding: 5px 3px;
+    border-radius: 7px; background: var(--bg); color: var(--muted);
+    border: 1px solid var(--border); text-align: center;
+  }
+  .pipe-step.active {
+    background: rgba(56, 189, 248, 0.22); color: var(--primary); border-color: var(--primary);
+  }
+  .pipe-step.done {
+    background: rgba(52, 211, 153, 0.2); color: var(--accent); border-color: var(--accent);
+  }
+  .brief-list-row {
+    display: flex; align-items: center; gap: 8px;
+    padding: 8px 10px; margin-bottom: 5px;
+    border-radius: 10px; background: var(--bg); border: 1px solid var(--border);
+    text-align: left; transition: all 0.2s;
+  }
+  .brief-list-row.active-row {
+    background: rgba(56, 189, 248, 0.2);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px var(--primary);
+    transform: scale(1.01);
+  }
+
 </style>
 </head>
 <body>
@@ -594,7 +664,7 @@
 </header>
 
 <div class="mode-bar">
-  <button class="mode-pill active-seq" id="modeSeqBtn" onclick="switchLearningMode('seq')">🧭 순차적 학습모드</button>
+  <button class="mode-pill active-seq" id="modeSeqBtn" onclick="switchLearningMode('seq')">🧭 자율학습모드</button>
   <button class="mode-pill" id="modeForcedBtn" onclick="switchLearningMode('forced')">🎯 미션학습모드</button>
 </div>
 
@@ -841,7 +911,18 @@ let state = {
     partMidPassed: {},
     partFinalPassed: {}
   }),
+  diagnostic: loadStorage("vm_diagnostic", {
+    done: false,
+    level: 2,
+    scorePct: 0,
+    date: ""
+  }),
+  habit: loadStorage("vm_habit", {
+    lastStudyDate: "",
+    streakDays: 0
+  }),
   wrongOnly: false,
+  includeExampleCourse: loadStorage("vm_include_example_course", true) !== false,
   theme: loadStorage("vm_theme", "dark"),
   fontScale: Number(loadStorage("vm_font_scale", 1.0)) || 1.0,
   viewMode: loadStorage("vm_view_mode", "simple"),
@@ -891,6 +972,9 @@ function saveStorage() {
     localStorage.setItem("vm_mastered", JSON.stringify(state.masteredIds));
     localStorage.setItem("vm_wrong_stats", JSON.stringify(state.wrongStats));
     localStorage.setItem("vm_forced_progress", JSON.stringify(state.forcedProgress));
+    localStorage.setItem("vm_diagnostic", JSON.stringify(state.diagnostic));
+    localStorage.setItem("vm_habit", JSON.stringify(state.habit));
+    localStorage.setItem("vm_include_example_course", JSON.stringify(state.includeExampleCourse));
     localStorage.setItem("vm_theme", JSON.stringify(state.theme));
     localStorage.setItem("vm_font_scale", JSON.stringify(state.fontScale));
     localStorage.setItem("vm_view_mode", JSON.stringify(state.viewMode));
@@ -912,6 +996,8 @@ function saveStorage() {
       window.AndroidBridge.saveBackup("vm_mastered", JSON.stringify(state.masteredIds));
       window.AndroidBridge.saveBackup("vm_wrong_stats", JSON.stringify(state.wrongStats));
       window.AndroidBridge.saveBackup("vm_forced_progress", JSON.stringify(state.forcedProgress));
+      window.AndroidBridge.saveBackup("vm_diagnostic", JSON.stringify(state.diagnostic));
+      window.AndroidBridge.saveBackup("vm_habit", JSON.stringify(state.habit));
     } catch (e) {}
   }
 }
@@ -958,6 +1044,330 @@ function getHighWrongWords() {
     });
 }
 
+
+const WORD_ICON_MAP = {
+  apple:"🍎", habit:"🗓️", borrow:"🤝", quiet:"🤫", neighbor:"🏘️", collect:"📦",
+  season:"🍂", minute:"⏱️", holiday:"🎉", island:"🏝️", carry:"🎒", invite:"✉️",
+  finish:"🏁", decide:"🧭", empty:"🫙", heavy:"🏋️", healthy:"🥗", famous:"⭐",
+  lesson:"📖", answer:"💡", forget:"💭", choose:"✅", useful:"🛠️", suddenly:"⚡",
+  together:"👫", morning:"🌅", afternoon:"☀️", evening:"🌆", midnight:"🌙",
+  today:"📅", tomorrow:"📆", yesterday:"⏪", weekend:"🛋️", calendar:"🗓️",
+  clock:"⏰", watch:"👀", look:"👁️", listen:"🎧", hear:"👂", speak:"🗣️",
+  talk:"💬", tell:"📢", ask:"❓", reply:"↩️", read:"📚", write:"✍️",
+  draw:"🎨", paint:"🖌️", open:"🔓", close:"🔒", start:"▶️", begin:"🚀",
+  stop:"🛑", wait:"⏳", walk:"🚶", run:"🏃", jump:"🦘", sit:"🪑",
+  stand:"🧍", sleep:"😴", wake:"⏰", eat:"🍽️", drink:"🥤", cook:"🍳",
+  wash:"🧼", clean:"✨", dirty:"🧹", bright:"☀️", dark:"🌑", warm:"🔥",
+  cool:"❄️", cold:"🥶", hot:"🥵", kind:"💖", smart:"🧠", easy:"👍",
+  hard:"💪", fast:"⚡", slow:"🐢", short:"📏", long:"📐", tall:"🦒",
+  small:"🐜", large:"🐘", young:"🌱", old:"🌳", new:"🆕", happy:"😊",
+  sad:"😢", tired:"🥱", hungry:"🍔", thirsty:"💧", afraid:"😨", angry:"😠",
+  excited:"🤩", friendly:"🤗", careful:"⚠️", noisy:"📢", safe:"🛡️",
+  dangerous:"☠️", rich:"💰", strong:"💪", sweet:"🍬", sour:"🍋", fresh:"🌿",
+  classroom:"🏫", library:"📚", playground:"⚽", station:"🚉", airport:"✈️",
+  hospital:"🏥", market:"🛒", restaurant:"🍽️", museum:"🏛️", bridge:"🌉",
+  mountain:"⛰️", valley:"🏞️", forest:"🌲", beach:"🏖️", river:"🌊", ocean:"🌊",
+  weather:"🌤️", cloud:"☁️", rain:"🌧️", snow:"❄️", wind:"💨", storm:"⛈️",
+  family:"👨‍👩‍👧‍👦", parent:"👪", friend:"🤝", teacher:"👩‍🏫", student:"🧑‍🎓",
+  doctor:"🩺", nurse:"🩹", driver:"🚌", farmer:"🌾", artist:"🎨", writer:"✍️",
+  singer:"🎤", player:"⚽", travel:"✈️", visit:"🏠", arrive:"📍", leave:"🚪",
+  return:"🔄", move:"📦", turn:"↪️", push:"👉", pull:"👈", lift:"🏋️",
+  catch:"🧤", throw:"⚾", kick:"⚽", cut:"✂️", build:"🏗️", fix:"🔧",
+  make:"🛠️", give:"🎁", send:"📤", find:"🔍", win:"🏆", save:"💾",
+  buy:"🛍️", pay:"💳", hope:"🌟", plan:"📝", idea:"💡", question:"❓",
+  problem:"🧩", mistake:"❌", word:"🔤", sentence:"📝", story:"📖", book:"📘",
+  page:"📄", paper:"📃", pencil:"✏️", notebook:"📓", bag:"🎒", desk:"🖥️",
+  chair:"🪑", door:"🚪", window:"🪟", house:"🏠", home:"🏡", city:"🏙️",
+  world:"🌍", map:"🗺️", road:"🛣️", car:"🚗", bus:"🚌", train:"🚆",
+  ship:"🚢", boat:"⛵", bike:"🚲", water:"💧", food:"🍱", fruit:"🍇",
+  bread:"🍞", rice:"🍚", milk:"🥛", tea:"🍵", coffee:"☕", juice:"🧃",
+  egg:"🥚", meat:"🥩", fish:"🐟", vegetable:"🥦", tree:"🌳", flower:"🌸",
+  grass:"🌱", leaf:"🍃", sun:"☀️", moon:"🌙", star:"⭐", sky:"🌌",
+  fire:"🔥", earth:"🌍", stone:"🪨", gold:"🥇", silver:"🥈", color:"🎨",
+  sound:"🔊", voice:"🗣️", music:"🎵", song:"🎶", picture:"🖼️", photo:"📷",
+  game:"🎮", sport:"🏅", ball:"⚽", team:"👥", goal:"🎯", rule:"📜",
+  test:"📝", school:"🏫", bird:"🐦", cow:"🐄", crab:"🦀", duck:"🦆",
+  fox:"🦊", frog:"🐸", goat:"🐐", goose:"🪿", grape:"🍇", hat:"🎩",
+  hand:"✋", eye:"👁️", ear:"👂", face:"😀", gift:"🎁", drum:"🥁"
+};
+
+function getWordVisualHtml(w) {
+  const key = (w.word || "").toLowerCase().trim();
+  const pos = (w.meanings && w.meanings[0] && w.meanings[0].pos) ? w.meanings[0].pos : "";
+  let fallbackEmoji = WORD_ICON_MAP[key];
+  if (!fallbackEmoji) {
+    if (pos.indexOf("동사") >= 0) fallbackEmoji = "⚡";
+    else if (pos.indexOf("형용사") >= 0) fallbackEmoji = "✨";
+    else if (pos.indexOf("부사") >= 0) fallbackEmoji = "🎯";
+    else fallbackEmoji = "📘";
+  }
+  const safeFile = key.replace(/[^a-z0-9]/g, "_");
+  // 추후 assets/word_img/{단어}.png 를 넣으면 자동 표시, 없으면 경량 아이콘 표시
+  return `<div class="visual-cue-box">
+    <img src="word_img/${safeFile}.png" alt="" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
+    <span style="display:none;">${fallbackEmoji}</span>
+  </div>`;
+}
+
+// 4단계 자동 완주 미션 코스 (게으른 학생도 보고 따라만 가면 80%+ 기억)
+// phase: "list_brief" (1단계 전체 리스트 강조) -> "card_drill" (2단계 1:1 영->한 & 한->영 카드) -> "blind_drill" (3단계 랜덤 가리기 인출) -> "quiz" (4단계 3종 체크)
+let autoMission = {
+  active: false,
+  phase: "list_brief",
+  words: [],
+  idx: 0,
+  subStep: 0, // card_drill: 0=영->한, 1=한->영 / blind_drill: 0=가림(생각), 1=정답공개
+  repeatRound: 1,
+  maxCardRounds: 1,
+  paused: false,
+  timer: null,
+  weakIds: []
+};
+
+
+function toggleExampleCourse() {
+  state.includeExampleCourse = !state.includeExampleCourse;
+  saveStorage();
+  renderForcedWorkspace();
+  showToast(state.includeExampleCourse
+    ? "🎓 1타 강사 풀코스 ON (예문+해석 음성 포함 · 25~30분)"
+    : "⚡ 기본 집중 코스 (단어+뜻 중심 · 15~20분)");
+}
+
+function highlightWordInExample(sentence, word) {
+  if (!sentence || !word) return sentence || "";
+  const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  try {
+    const re = new RegExp("(" + escaped + ")", "gi");
+    return sentence.replace(re, '<span style="color:var(--primary); font-weight:900; text-decoration:underline;">$1</span>');
+  } catch (e) {
+    return sentence;
+  }
+}
+
+function stopAutoMission() {
+  autoMission.active = false;
+  autoMission.paused = false;
+  if (autoMission.timer) {
+    clearTimeout(autoMission.timer);
+    autoMission.timer = null;
+  }
+}
+
+function startFullAutoMission() {
+  stopLectureAuto();
+  stopDiagTimer();
+  stopAutoMission();
+  touchStudyHabit();
+
+  const p = state.forcedProgress.selectedPart || 1;
+  const d = state.forcedProgress.selectedDayInPart || 1;
+  const list = getWordsForPartAndDay(p, d);
+  if (!list.length) {
+    showToast("학습할 단어가 없습니다.");
+    return;
+  }
+  const lv = state.diagnostic ? state.diagnostic.level : 2;
+  autoMission.active = true;
+  autoMission.phase = "list_brief";
+  autoMission.words = list;
+  autoMission.idx = 0;
+  autoMission.subStep = 0;
+  autoMission.repeatRound = 1;
+  autoMission.maxCardRounds = (lv === 1 ? 2 : 1);
+  autoMission.paused = false;
+  autoMission.weakIds = [];
+  forcedSession.stage = "auto_pipeline";
+  renderForcedWorkspace();
+  runAutoMissionTick();
+}
+
+function runAutoMissionTick() {
+  if (!autoMission.active || autoMission.paused || forcedSession.stage !== "auto_pipeline") return;
+  const meta = getLevelMeta(state.diagnostic ? state.diagnostic.level : 2);
+  const w = autoMission.words[autoMission.idx];
+
+  if (autoMission.phase === "list_brief") {
+    if (!w) {
+      // 1단계 완료 -> 2단계 1:1 집중 카드 자동 전환
+      autoMission.phase = "card_drill";
+      autoMission.idx = 0;
+      autoMission.subStep = 0;
+      autoMission.repeatRound = 1;
+      showToast("1단계 완료! 2단계 1:1 집중 카드 훈련을 시작합니다.");
+      renderForcedWorkspace();
+      autoMission.timer = setTimeout(runAutoMissionTick, 1200);
+      return;
+    }
+    const rowEl = document.getElementById("brief-row-" + autoMission.idx);
+    if (rowEl) rowEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    const koText = w.meanings.map(m => m.ko).join(", ");
+    speakOneShot(w.word, "en-US");
+    autoMission.timer = setTimeout(() => {
+      if (!autoMission.active || autoMission.paused) return;
+      speakOneShot(koText, "ko-KR");
+      autoMission.timer = setTimeout(() => {
+        if (!autoMission.active || autoMission.paused) return;
+        autoMission.idx += 1;
+        renderForcedWorkspace();
+        runAutoMissionTick();
+      }, meta.briefDelayKo);
+    }, meta.briefDelayEn);
+    return;
+  }
+
+  if (autoMission.phase === "card_drill") {
+    if (!w) {
+      if (autoMission.repeatRound < autoMission.maxCardRounds) {
+        autoMission.repeatRound += 1;
+        autoMission.idx = 0;
+        autoMission.subStep = 0;
+        showToast(`2단계 집중 카드 ${autoMission.repeatRound}회차 반복 시작!`);
+        renderForcedWorkspace();
+        autoMission.timer = setTimeout(runAutoMissionTick, 1000);
+        return;
+      }
+      // 2단계 완료 -> 3단계 랜덤 가리기 인출 훈련
+      autoMission.phase = "blind_drill";
+      autoMission.words = autoMission.words.slice().sort(() => Math.random() - 0.5);
+      autoMission.idx = 0;
+      autoMission.subStep = 0;
+      showToast("2단계 완료! 3단계 랜덤 가리기 연상 훈련을 시작합니다.");
+      renderForcedWorkspace();
+      autoMission.timer = setTimeout(runAutoMissionTick, 1200);
+      return;
+    }
+    const koText = w.meanings.map(m => m.ko).join(", ");
+    const exEn = (w.meanings && w.meanings[0] && w.meanings[0].en) ? w.meanings[0].en : "";
+    const exKo = (w.meanings && w.meanings[0] && w.meanings[0].en_ko) ? w.meanings[0].en_ko : "";
+    const useEx = Boolean(state.includeExampleCourse && exEn);
+
+    if (autoMission.subStep === 0) {
+      // 정방향: 영 -> 한
+      speakOneShot(w.word, "en-US");
+      autoMission.timer = setTimeout(() => {
+        if (!autoMission.active || autoMission.paused) return;
+        speakOneShot(koText, "ko-KR");
+        autoMission.timer = setTimeout(() => {
+          if (!autoMission.active || autoMission.paused) return;
+          autoMission.subStep = useEx ? 1 : 2;
+          renderForcedWorkspace();
+          runAutoMissionTick();
+        }, meta.briefDelayKo);
+      }, meta.briefDelayEn);
+    } else if (autoMission.subStep === 1 && useEx) {
+      // 1타 강사 풀코스: 영어 예문 -> 한국어 해석
+      const exEnMs = Math.max(2400, Math.min(4800, exEn.length * 72));
+      const exKoMs = Math.max(2200, Math.min(4400, exKo.length * 95));
+      speakOneShot(exEn, "en-US");
+      autoMission.timer = setTimeout(() => {
+        if (!autoMission.active || autoMission.paused) return;
+        if (exKo) speakOneShot(exKo, "ko-KR");
+        autoMission.timer = setTimeout(() => {
+          if (!autoMission.active || autoMission.paused) return;
+          autoMission.subStep = 2;
+          renderForcedWorkspace();
+          runAutoMissionTick();
+        }, exKo ? exKoMs : 900);
+      }, exEnMs);
+    } else {
+      // 역방향 연상: 한 -> 영
+      speakOneShot(koText, "ko-KR");
+      autoMission.timer = setTimeout(() => {
+        if (!autoMission.active || autoMission.paused) return;
+        speakOneShot(w.word, "en-US");
+        autoMission.timer = setTimeout(() => {
+          if (!autoMission.active || autoMission.paused) return;
+          autoMission.subStep = 0;
+          autoMission.idx += 1;
+          renderForcedWorkspace();
+          runAutoMissionTick();
+        }, meta.briefDelayEn + 400);
+      }, meta.briefDelayKo);
+    }
+    return;
+  }
+
+  if (autoMission.phase === "blind_drill") {
+    if (!w) {
+      // 3단계 완료 -> 4단계 3종 랜덤 체크 자동 연결
+      stopAutoMission();
+      const p = state.forcedProgress.selectedPart || 1;
+      const d = state.forcedProgress.selectedDayInPart || 1;
+      state.forcedProgress.dayBriefed[String((p - 1) * 5 + d)] = true;
+      saveStorage();
+      showToast("3단계 훈련 완료! 이제 4단계 오늘의 3종 랜덤 체크를 시작합니다.");
+      startMixedQuiz("day");
+      return;
+    }
+    const koText = w.meanings.map(m => m.ko).join(", ");
+    if (autoMission.subStep === 0) {
+      // 가림 상태: 영어만 들려주고 2.5초 생각할 시간
+      speakOneShot(w.word, "en-US");
+      autoMission.timer = setTimeout(() => {
+        if (!autoMission.active || autoMission.paused) return;
+        autoMission.subStep = 1;
+        renderForcedWorkspace();
+        runAutoMissionTick();
+      }, 2500);
+    } else {
+      // 정답 공개
+      speakOneShot(koText, "ko-KR");
+      autoMission.timer = setTimeout(() => {
+        if (!autoMission.active || autoMission.paused) return;
+        autoMission.subStep = 0;
+        autoMission.idx += 1;
+        renderForcedWorkspace();
+        runAutoMissionTick();
+      }, 1900);
+    }
+  }
+}
+
+function toggleAutoMissionPause() {
+  if (!autoMission.active) return;
+  autoMission.paused = !autoMission.paused;
+  if (autoMission.paused) {
+    if (autoMission.timer) {
+      clearTimeout(autoMission.timer);
+      autoMission.timer = null;
+    }
+  } else {
+    runAutoMissionTick();
+  }
+  renderForcedWorkspace();
+}
+
+function skipAutoMissionPhase() {
+  if (!autoMission.active) return;
+  if (autoMission.timer) {
+    clearTimeout(autoMission.timer);
+    autoMission.timer = null;
+  }
+  if (autoMission.phase === "list_brief") {
+    autoMission.phase = "card_drill";
+    autoMission.idx = 0;
+    autoMission.subStep = 0;
+  } else if (autoMission.phase === "card_drill") {
+    autoMission.phase = "blind_drill";
+    autoMission.words = autoMission.words.slice().sort(() => Math.random() - 0.5);
+    autoMission.idx = 0;
+    autoMission.subStep = 0;
+  } else {
+    stopAutoMission();
+    startMixedQuiz("day");
+    return;
+  }
+  renderForcedWorkspace();
+  if (!autoMission.paused) runAutoMissionTick();
+}
+
+function markAutoMissionWeak(wordId) {
+  recordWordResult(wordId, false);
+  if (!autoMission.weakIds.includes(wordId)) autoMission.weakIds.push(wordId);
+  showToast("🔥 약점 단어로 기록되었습니다 (오답집중에 자동 반영)");
+}
+
 function stopLectureAuto() {
   forcedSession.lectureAutoRunning = false;
   if (forcedSession.lectureTimer) {
@@ -984,8 +1394,241 @@ function speakOneShot(text, lang) {
   }
 }
 
+
+let diagSession = {
+  items: [],
+  idx: 0,
+  weightedScore: 0,
+  rawCorrect: 0,
+  passCount: 0,
+  timer: null,
+  timeLeftMs: 6000,
+  answered: false
+};
+
+function getTodayStr() {
+  const d = new Date();
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+
+function getDaysSinceLastStudy() {
+  if (!state.habit || !state.habit.lastStudyDate) return 0;
+  const last = new Date(state.habit.lastStudyDate + "T00:00:00");
+  const today = new Date(getTodayStr() + "T00:00:00");
+  const diff = Math.round((today - last) / (1000 * 60 * 60 * 24));
+  return isNaN(diff) ? 0 : Math.max(0, diff);
+}
+
+function touchStudyHabit() {
+  const today = getTodayStr();
+  if (!state.habit) state.habit = { lastStudyDate: "", streakDays: 0 };
+  if (state.habit.lastStudyDate === today) return;
+  const gap = getDaysSinceLastStudy();
+  if (gap === 1) {
+    state.habit.streakDays = (state.habit.streakDays || 0) + 1;
+  } else {
+    state.habit.streakDays = 1;
+  }
+  state.habit.lastStudyDate = today;
+  saveStorage();
+}
+
+function getLevelMeta(lv) {
+  if (lv === 1) {
+    return {
+      code: 1,
+      name: "Level 1 · 기초 집중 코스",
+      desc: "10단어씩 쪼개기 브리핑 · 천천히(0.9x) · 어제 단어 워밍업 필수",
+      speed: 0.9,
+      briefDelayEn: 1550,
+      briefDelayKo: 2150
+    };
+  }
+  if (lv === 3) {
+    return {
+      code: 3,
+      name: "Level 3 · 속성·실전 코스",
+      desc: "빠른 브리핑(1.15x) · 바로 3종 랜덤 체크 직행 가능",
+      speed: 1.15,
+      briefDelayEn: 1100,
+      briefDelayKo: 1450
+    };
+  }
+  return {
+    code: 2,
+    name: "Level 2 · 표준 커리큘럼 코스",
+    desc: "20단어 AI 자동 브리핑(1.0x) → 가리기 → 3종 랜덤 체크",
+    speed: 1.0,
+    briefDelayEn: 1350,
+    briefDelayKo: 1850
+  };
+}
+
+function stopDiagTimer() {
+  if (diagSession.timer) {
+    clearInterval(diagSession.timer);
+    diagSession.timer = null;
+  }
+}
+
+function startDiagnosticTest() {
+  stopLectureAuto();
+  stopDiagTimer();
+  const m1 = WORDS_DATA.filter(w => w.level === 1);
+  const higher = WORDS_DATA.filter(w => w.level >= 2);
+  // 철저한 선행/수준 진단: 중1 5개 파트에서 골고루 14문제 + 중2~고등 6문제 = 총 20문제
+  let picked = [];
+  for (let p = 0; p < 5; p++) {
+    const slice = m1.slice(p * 100, (p + 1) * 100).sort(() => Math.random() - 0.5);
+    picked = picked.concat(slice.slice(0, p < 4 ? 3 : 2));
+  }
+  const highPicked = higher.slice().sort(() => Math.random() - 0.5).slice(0, 6);
+  picked = picked.concat(highPicked).sort(() => Math.random() - 0.5);
+
+  const pool = WORDS_DATA;
+  diagSession.items = picked.map((w, idx) => {
+    const koCorrect = w.meanings.map(m => m.ko).join(", ");
+    const distractors = pool
+      .filter(x => x.id !== w.id)
+      .sort(() => Math.random() - 0.5)
+      .slice(0, 3)
+      .map(x => x.meanings.map(m => m.ko).join(", "));
+    const options = [koCorrect].concat(distractors).sort(() => Math.random() - 0.5);
+    return {
+      wordObj: w,
+      options: options,
+      answer: koCorrect,
+      chosen: null
+    };
+  });
+  diagSession.idx = 0;
+  diagSession.weightedScore = 0;
+  diagSession.rawCorrect = 0;
+  diagSession.passCount = 0;
+  diagSession.answered = false;
+  forcedSession.stage = "diag_quiz";
+  renderForcedWorkspace();
+  startDiagQuestionTimer();
+}
+
+function startDiagQuestionTimer() {
+  stopDiagTimer();
+  diagSession.timeLeftMs = 6000;
+  const cur = diagSession.items[diagSession.idx];
+  if (cur) speakOneShot(cur.wordObj.word, "en-US");
+  diagSession.timer = setInterval(() => {
+    diagSession.timeLeftMs -= 200;
+    const fill = document.getElementById("diagTimerFill");
+    if (fill) {
+      const pct = Math.max(0, Math.round((diagSession.timeLeftMs / 6000) * 100));
+      fill.style.width = pct + "%";
+    }
+    if (diagSession.timeLeftMs <= 0) {
+      stopDiagTimer();
+    }
+  }, 200);
+}
+
+function answerDiagnostic(optIdx) {
+  if (diagSession.answered) return;
+  stopDiagTimer();
+  diagSession.answered = true;
+  const item = diagSession.items[diagSession.idx];
+  if (!item) return;
+
+  if (optIdx === -1) {
+    // 모름(패스)
+    diagSession.passCount += 1;
+    item.chosen = "__PASS__";
+  } else {
+    const chosen = item.options[optIdx];
+    item.chosen = chosen;
+    if (chosen === item.answer) {
+      diagSession.rawCorrect += 1;
+      // 6초 내 빠른 인출 = 1.0점, 시간 초과 후 정답 = 0.7점
+      diagSession.weightedScore += (diagSession.timeLeftMs > 0 ? 1.0 : 0.7);
+    }
+  }
+  renderForcedWorkspace();
+  setTimeout(() => {
+    if (forcedSession.stage !== "diag_quiz") return;
+    if (diagSession.idx + 1 < diagSession.items.length) {
+      diagSession.idx += 1;
+      diagSession.answered = false;
+      renderForcedWorkspace();
+      startDiagQuestionTimer();
+    } else {
+      finishDiagnosticTest();
+    }
+  }, 550);
+}
+
+function finishDiagnosticTest() {
+  stopDiagTimer();
+  const total = diagSession.items.length || 20;
+  const pct = Math.round((diagSession.weightedScore / total) * 100);
+  let assignedLevel = 2;
+  if (pct < 55) assignedLevel = 1;
+  else if (pct >= 85) assignedLevel = 3;
+
+  state.diagnostic = {
+    done: true,
+    level: assignedLevel,
+    scorePct: pct,
+    date: getTodayStr()
+  };
+  const meta = getLevelMeta(assignedLevel);
+  state.speechSpeed = meta.speed;
+  touchStudyHabit();
+  saveStorage();
+  applyVisualSettings();
+  forcedSession.stage = "diag_result";
+  renderForcedWorkspace();
+}
+
+function setManualDiagnosticLevel(lv) {
+  state.diagnostic.done = true;
+  state.diagnostic.level = lv;
+  state.diagnostic.date = getTodayStr();
+  state.speechSpeed = getLevelMeta(lv).speed;
+  saveStorage();
+  applyVisualSettings();
+  forcedSession.stage = "hub";
+  renderForcedWorkspace();
+  showToast(getLevelMeta(lv).name + "로 설정되었습니다.");
+}
+
+function startYesterdayWarmup() {
+  const p = state.forcedProgress.selectedPart || 1;
+  const d = state.forcedProgress.selectedDayInPart || 1;
+  const overallDay = (p - 1) * 5 + d;
+  if (overallDay <= 1) {
+    showToast("1일차는 어제 단어가 없습니다. 오늘 20단어 브리핑을 시작하세요!");
+    return;
+  }
+  const prevOverall = overallDay - 1;
+  const prevP = Math.floor((prevOverall - 1) / 5) + 1;
+  const prevD = ((prevOverall - 1) % 5) + 1;
+  const prevWords = getWordsForPartAndDay(prevP, prevD);
+  touchStudyHabit();
+  startLectureBriefing(prevWords, `⏪ 어제 단어 복습 워밍업 (Day ${String(prevOverall).padStart(2, "0")} · 20단어)`);
+}
+
+function startSplitBriefing(half) {
+  const p = state.forcedProgress.selectedPart || 1;
+  const d = state.forcedProgress.selectedDayInPart || 1;
+  const all20 = getWordsForPartAndDay(p, d);
+  const sub = half === 1 ? all20.slice(0, 10) : all20.slice(10, 20);
+  touchStudyHabit();
+  startLectureBriefing(sub, `Part ${p} · ${d}일차 (${half === 1 ? "전반 1~10번" : "후반 11~20번"} 집중 브리핑)`);
+}
+
 function switchLearningMode(mode) {
   stopLectureAuto();
+  stopAutoMission();
   state.learningMode = mode;
   saveStorage();
 
@@ -998,17 +1641,20 @@ function switchLearningMode(mode) {
   const vocabListBox = document.getElementById("vocabContainer");
 
   if (mode === "forced") {
-    forcedSession.stage = "hub";
+    stopDiagTimer();
+    forcedSession.stage = state.diagnostic && state.diagnostic.done ? "hub" : "diag_intro";
     if (forcedBox) forcedBox.style.display = "block";
     if (vocabListBox) vocabListBox.style.display = "none";
     renderForcedWorkspace();
-    showToast("미션학습모드: AI 자동 브리핑 후 90% 미션 관문에 도전하세요");
+    showToast(state.diagnostic && state.diagnostic.done
+      ? "미션학습모드: " + getLevelMeta(state.diagnostic.level).name
+      : "미션학습 시작 전, 어휘력 정밀 진단을 먼저 진행합니다");
   } else {
     if (forcedBox) forcedBox.style.display = "none";
     if (vocabListBox) vocabListBox.style.display = "block";
     renderVocabList();
     applySpeakingHighlight();
-    showToast("순차적 학습모드: 자유롭게 단어 복습·체크 가능");
+    showToast("자율학습모드: 자유롭게 단어 복습·체크 가능");
   }
 }
 
@@ -1113,6 +1759,8 @@ function runLectureStep() {
     renderForcedWorkspace();
     return;
   }
+  touchStudyHabit();
+  const meta = getLevelMeta(state.diagnostic ? state.diagnostic.level : 2);
   const w = list[idx];
   const koText = w.meanings.map(m => m.ko).join(", ");
   speakOneShot(w.word, "en-US");
@@ -1124,8 +1772,8 @@ function runLectureStep() {
       forcedSession.lectureIdx += 1;
       renderForcedWorkspace();
       runLectureStep();
-    }, 1850);
-  }, 1350);
+    }, meta.briefDelayKo);
+  }, meta.briefDelayEn);
 }
 
 function toggleLecturePauseResume() {
@@ -1371,6 +2019,209 @@ function renderForcedWorkspace() {
   const dayWords = getWordsForPartAndDay(p, d);
   const highWrongCount = getHighWrongWords().length;
 
+
+  // Stage -3: 초기 어휘력 정밀 진단 안내 화면
+  if (forcedSession.stage === "diag_intro") {
+    box.innerHTML = `
+      <div class="lecture-stage" style="border-color:var(--accent);">
+        <div class="lecture-step-pill" style="background:rgba(52,211,153,0.2); color:var(--accent);">🎯 미션학습 전 필수 · 어휘력 정밀 진단</div>
+        <div style="font-size:19px; font-weight:900; margin-bottom:8px;">나의 현재 어휘 수준을 확인해 볼까요?</div>
+        <div style="font-size:12px; color:var(--sub-text); line-height:1.6; margin-bottom:14px; text-align:left; background:var(--bg); padding:12px; border-radius:10px;">
+          • <strong>선행 학습 정도와 어휘 노출량</strong>에 따라 <strong>Level 1 · 2 · 3</strong> 맞춤 코스를 배정합니다.<br/>
+          • 총 20문항이며, 찍기 방지를 위해 <strong>6초 타이머</strong>와 <strong>'모름(패스)'</strong> 버튼이 제공됩니다.<br/>
+          • 나중에 자율학습으로 실력이 늘면 언제든 <strong>레벨 재진단</strong>을 받을 수 있습니다.
+        </div>
+        <div class="row">
+          <button class="btn btn-accent" style="flex:1;" onclick="startDiagnosticTest()">🚀 정밀 진단 테스트 시작 (20문항)</button>
+        </div>
+        <div style="font-size:11px; color:var(--muted); margin:10px 0 6px;">또는 직접 레벨을 선택해 시작할 수도 있습니다:</div>
+        <div class="row">
+          <button class="btn btn-sm" style="flex:1;" onclick="setManualDiagnosticLevel(1)">Lv.1 기초집중</button>
+          <button class="btn btn-sm" style="flex:1;" onclick="setManualDiagnosticLevel(2)">Lv.2 표준코스</button>
+          <button class="btn btn-sm" style="flex:1;" onclick="setManualDiagnosticLevel(3)">Lv.3 속성실전</button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  // Stage -2: 정밀 진단 테스트 진행 화면
+  if (forcedSession.stage === "diag_quiz") {
+    const item = diagSession.items[diagSession.idx];
+    if (!item) {
+      finishDiagnosticTest();
+      return;
+    }
+    const pctTime = Math.max(0, Math.round((diagSession.timeLeftMs / 6000) * 100));
+    box.innerHTML = `
+      <div class="lecture-stage">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+          <span class="lecture-step-pill" style="margin:0;">🎯 정밀 진단 · ${diagSession.idx + 1} / ${diagSession.items.length}</span>
+          <span style="font-size:11px; color:var(--warn); font-weight:800;">⏱️ 빠른 인출 체크</span>
+        </div>
+        <div class="diag-timer-track"><div class="diag-timer-fill" id="diagTimerFill" style="width:${pctTime}%;"></div></div>
+        <div class="lecture-word">${item.wordObj.word}</div>
+        <div class="lecture-phonetic">${item.wordObj.phonetic || ""}</div>
+        <button class="btn btn-sm" onclick="speakOneShot('${item.wordObj.word.replace(/'/g, "\\'")}', 'en-US')">🔊 발음 듣기</button>
+        <div class="quiz-options">
+          ${item.options.map((opt, oIdx) => {
+            let cls = "quiz-opt-btn";
+            if (diagSession.answered) {
+              if (opt === item.answer) cls += " correct";
+              else if (opt === item.chosen) cls += " wrong";
+            }
+            return `<button class="${cls}" onclick="answerDiagnostic(${oIdx})">${oIdx + 1}. ${opt}</button>`;
+          }).join("")}
+        </div>
+        <div class="row" style="margin-top:10px;">
+          <button class="btn btn-sm" style="flex:1; color:var(--muted);" onclick="answerDiagnostic(-1)">❓ 모름 (찍지 않고 패스)</button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  // Stage -1: 정밀 진단 결과 및 레벨 배정 화면
+  if (forcedSession.stage === "diag_result") {
+    const meta = getLevelMeta(state.diagnostic.level);
+    box.innerHTML = `
+      <div class="lecture-stage" style="border-color:var(--accent);">
+        <div class="lecture-step-pill" style="background:rgba(52,211,153,0.22); color:var(--accent);">📊 정밀 진단 완료</div>
+        <div style="font-size:22px; font-weight:900; color:var(--primary); margin:6px 0;">${meta.name}</div>
+        <div style="font-size:13px; color:var(--sub-text); margin-bottom:10px;">
+          진단 점수: <strong>${state.diagnostic.scorePct}점</strong> (정답 ${diagSession.rawCorrect}개 · 패스 ${diagSession.passCount}개)
+        </div>
+        <div style="font-size:12px; color:var(--text); background:var(--bg); padding:12px; border-radius:10px; margin-bottom:14px; text-align:left;">
+          <strong>추천 진행 방식:</strong><br/>${meta.desc}
+        </div>
+        <div class="row">
+          <button class="btn btn-accent" style="flex:1;" onclick="forcedSession.stage='hub'; renderForcedWorkspace();">🎯 이 코스로 미션학습 시작하기</button>
+        </div>
+        <div class="row" style="margin-top:8px;">
+          <button class="btn btn-sm" style="flex:1;" onclick="setManualDiagnosticLevel(1)">Lv.1 변경</button>
+          <button class="btn btn-sm" style="flex:1;" onclick="setManualDiagnosticLevel(2)">Lv.2 변경</button>
+          <button class="btn btn-sm" style="flex:1;" onclick="setManualDiagnosticLevel(3)">Lv.3 변경</button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+
+  // Stage 0.5: 4단계 자동 완주 미션 파이프라인 화면
+  if (forcedSession.stage === "auto_pipeline") {
+    const ph = autoMission.phase;
+    const p1Cls = ph === "list_brief" ? "active" : "done";
+    const p2Cls = ph === "card_drill" ? "active" : (ph === "blind_drill" ? "done" : "");
+    const p3Cls = ph === "blind_drill" ? "active" : "";
+
+    const pipeBar = `
+      <div class="pipeline-bar">
+        <div class="pipe-step ${p1Cls}">1. 리스트 브리핑</div>
+        <div class="pipe-step ${p2Cls}">2. 1:1 집중카드</div>
+        <div class="pipe-step ${p3Cls}">3. 랜덤 가리기</div>
+        <div class="pipe-step">4. 3종 체크</div>
+      </div>
+    `;
+
+    if (ph === "list_brief") {
+      const rowsHtml = autoMission.words.map((w, i) => `
+        <div class="brief-list-row ${i === autoMission.idx ? "active-row" : ""}" id="brief-row-${i}">
+          <span style="font-size:11px; color:var(--muted); width:20px;">${i + 1}</span>
+          <strong style="width:38%; font-size:calc(15px * var(--font-scale));">${w.word}</strong>
+          <span style="flex:1; font-size:calc(13px * var(--font-scale)); color:var(--sub-text);">${w.meanings.map(m => m.ko).join(", ")}</span>
+        </div>
+      `).join("");
+
+      box.innerHTML = `
+        <div class="lecture-stage" style="text-align:left;">
+          ${pipeBar}
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <span class="lecture-step-pill" style="margin:0;">1단계 · 전체 20단어 강조 브리핑 (${Math.min(autoMission.idx + 1, autoMission.words.length)}/${autoMission.words.length})</span>
+            <button class="btn btn-sm" onclick="skipAutoMissionPhase()">다음 단계 ▶</button>
+          </div>
+          <div class="row" style="margin-bottom:10px;">
+            <button class="btn btn-primary btn-sm" style="flex:1;" onclick="toggleAutoMissionPause()">${autoMission.paused ? "▶ 이어서 자동 진행" : "⏸ 잠시 멈춤"}</button>
+            <button class="btn btn-sm" onclick="stopAutoMission(); forcedSession.stage='hub'; renderForcedWorkspace();">종료</button>
+          </div>
+          <div style="max-height:360px; overflow-y:auto; padding-right:2px;">${rowsHtml}</div>
+        </div>
+      `;
+      return;
+    }
+
+    const w = autoMission.words[Math.min(autoMission.idx, Math.max(0, autoMission.words.length - 1))];
+    if (!w) return;
+    const koStr = w.meanings.map(m => `(${m.pos}) ${m.ko}`).join(" / ");
+    const exEn = w.meanings[0] ? w.meanings[0].en : "";
+    const exKo = w.meanings[0] ? w.meanings[0].en_ko : "";
+
+    if (ph === "card_drill") {
+      const isEx = autoMission.subStep === 1;
+      const isRev = autoMission.subStep === 2;
+      const stepGuide = isEx
+        ? "🎓 1타 강사 풀코스: 예문 문장 + 해석 소리 내어 따라 읽기"
+        : (isRev ? "🔄 역방향 연상: 한국어 뜻 → 영단어 떠올리기" : "▶️ 정방향 학습: 영단어 → 한국어 뜻 연결하기");
+      const exEnHi = highlightWordInExample(exEn, w.word);
+
+      box.innerHTML = `
+        <div class="lecture-stage" style="${isEx ? "border-color:var(--accent);" : ""}">
+          ${pipeBar}
+          <div class="lecture-step-pill">2단계 · 1:1 집중 카드 (${autoMission.repeatRound}/${autoMission.maxCardRounds}회차 · ${autoMission.idx + 1}/${autoMission.words.length})</div>
+          <div style="font-size:11px; color:${isEx ? "var(--accent)" : "var(--warn)"}; font-weight:800; margin-bottom:8px;">
+            ${stepGuide}
+          </div>
+          ${getWordVisualHtml(w)}
+          ${!isRev ? `
+            <div class="lecture-word">${w.word}</div>
+            <div class="lecture-phonetic">${w.phonetic || ""}</div>
+            <div class="lecture-meaning-box" style="${isEx ? "border:1.5px solid var(--accent);" : ""}">
+              <div class="lecture-ko">${koStr}</div>
+              ${exEn ? `<div class="lecture-ex" style="${isEx ? "font-size:calc(15px * var(--font-scale)); color:var(--text); font-weight:700;" : ""}">${exEnHi}</div>` : ""}
+              ${exKo ? `<div class="lecture-ex-ko" style="${isEx ? "color:var(--accent); font-weight:700;" : ""}">${exKo}</div>` : ""}
+            </div>
+          ` : `
+            <div class="lecture-meaning-box">
+              <div class="lecture-ko">${koStr}</div>
+            </div>
+            <div class="lecture-word" style="color:var(--primary);">${w.word}</div>
+            <div class="lecture-phonetic">${w.phonetic || ""}</div>
+          `}
+          <div class="row" style="justify-content:center;">
+            <button class="btn btn-primary btn-sm" onclick="toggleAutoMissionPause()">${autoMission.paused ? "▶ 이어듣기" : "⏸ 잠시 멈춤"}</button>
+            <button class="btn btn-danger btn-sm" onclick="markAutoMissionWeak('${w.id}')">🔥 헷갈림 체크</button>
+            <button class="btn btn-sm" onclick="skipAutoMissionPhase()">3단계로 ▶</button>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    if (ph === "blind_drill") {
+      const revealed = autoMission.subStep === 1;
+      box.innerHTML = `
+        <div class="lecture-stage" style="border-color:var(--warn);">
+          ${pipeBar}
+          <div class="lecture-step-pill" style="background:rgba(251,191,36,0.2); color:var(--warn);">3단계 · 랜덤 가리기 자동 인출 (${autoMission.idx + 1}/${autoMission.words.length})</div>
+          ${getWordVisualHtml(w)}
+          <div class="lecture-word">${w.word}</div>
+          <div class="lecture-phonetic">${w.phonetic || ""}</div>
+          <div class="lecture-meaning-box">
+            ${revealed
+              ? `<div class="lecture-ko">${koStr}</div>`
+              : `<div style="font-size:14px; font-weight:800; color:var(--warn);">🤔 2.5초 안에 뜻을 머릿속으로 떠올려 보세요!</div>`}
+          </div>
+          <div class="row" style="justify-content:center;">
+            <button class="btn btn-primary btn-sm" onclick="toggleAutoMissionPause()">${autoMission.paused ? "▶ 이어듣기" : "⏸ 잠시 멈춤"}</button>
+            <button class="btn btn-danger btn-sm" onclick="markAutoMissionWeak('${w.id}')">🔥 헷갈림 체크</button>
+            <button class="btn btn-accent btn-sm" onclick="skipAutoMissionPhase()">바로 4단계 체크 ▶</button>
+          </div>
+        </div>
+      `;
+      return;
+    }
+  }
+
   // Stage 1: 20단어 AI 1회 자동 브리핑 화면
   if (forcedSession.stage === "lecture") {
     const list = forcedSession.lectureWords;
@@ -1548,21 +2399,64 @@ function renderForcedWorkspace() {
     `;
   }).join("");
 
+  const lvMeta = getLevelMeta(state.diagnostic ? state.diagnostic.level : 2);
+  const daysAway = getDaysSinceLastStudy();
+  const comebackHtml = daysAway >= 2 ? `
+    <div class="comeback-banner">
+      <div>
+        <div style="font-size:12px; font-weight:900; color:var(--danger);">👋 ${daysAway}일 만에 돌아오셨네요!</div>
+        <div style="font-size:11px; color:var(--sub-text);">오랜만이라 부담될 땐 어제 단어나 오답부터 1분 워밍업해 보세요.</div>
+      </div>
+      <button class="btn btn-danger btn-sm" onclick="${highWrongCount > 0 ? "startWrongFocusSession()" : "startYesterdayWarmup()"}">1분 복귀</button>
+    </div>
+  ` : "";
+
   box.innerHTML = `
+    ${comebackHtml}
     <div class="forced-hero">
       <div class="forced-top-meta">
-        <span class="forced-badge">🎓 AI 자동 브리핑 커리큘럼 · Part ${p} / 5</span>
-        <span style="font-size:11px; font-weight:700; color:var(--sub-text);">해금 현황: Part 1~${fp.unlockedPart}</span>
+        <span class="level-pill">${lvMeta.name}</span>
+        <div style="display:flex; gap:6px; align-items:center;">
+          <span class="streak-chip">🔥 연속 ${state.habit && state.habit.streakDays ? state.habit.streakDays : 0}일</span>
+          <button class="btn btn-sm" style="padding:3px 7px; font-size:10px;" onclick="forcedSession.stage='diag_intro'; renderForcedWorkspace();">재진단</button>
+        </div>
       </div>
       <div class="forced-title">Part ${p} · ${d}일차 (Day ${String(overallDay).padStart(2, "0")} · 20단어)</div>
-      <div class="forced-sub">① 20단어 AI 1회 브리핑 후 따라하기 → ② 3일차 중간(90%) + 5일차 최종(90%) 통과 시 다음 단계 해금</div>
+      <div class="forced-sub">${lvMeta.desc}</div>
 
-      <div class="row" style="margin-top:12px;">
-        <button class="btn btn-primary" style="flex:1;" onclick="startLectureBriefing()">🎬 20단어 AI 자동 브리핑 시작</button>
-        <button class="btn btn-accent" style="flex:1;" onclick="startMixedQuiz('day')">🧩 오늘 20단어 3종 랜덤 체크</button>
+      ${overallDay > 1 ? `
+        <div class="row" style="margin-top:10px;">
+          <button class="btn btn-warn btn-sm" style="width:100%;" onclick="startYesterdayWarmup()">⏪ 어제 학습 단어(Day ${String(overallDay - 1).padStart(2, "0")}) 1회 워밍업 먼저 듣기</button>
+        </div>
+      ` : ""}
+
+      <div style="margin-top:10px; padding:9px 11px; border-radius:10px; background:var(--bg); border:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; gap:8px;">
+        <div>
+          <div style="font-size:12px; font-weight:900; color:var(--text);">🎓 1타 강사 풀코스 (예문+해석 음성 포함)</div>
+          <div style="font-size:11px; color:var(--muted);">${state.includeExampleCourse ? "ON · 단어→뜻→예문→해석 자동 낭독 (약 25~30분)" : "OFF · 단어→뜻 핵심 집중 (약 15~20분)"}</div>
+        </div>
+        <button class="switch-btn ${state.includeExampleCourse ? "on" : ""}" onclick="toggleExampleCourse()">${state.includeExampleCourse ? "ON" : "OFF"}</button>
+      </div>
+
+      <div class="row" style="margin-top:8px;">
+        <button class="btn btn-accent" style="width:100%; padding:12px; font-size:14px;" onclick="startFullAutoMission()">
+          🚀 4단계 자동 완주 미션 시작 (${state.includeExampleCourse ? "예문 풀코스 · 25~30분" : "단어 집중 · 15~20분"})
+        </button>
       </div>
       <div class="row" style="margin-top:6px;">
-        <button class="btn btn-sm" style="flex:1;" onclick="jumpToSeqForDay(${overallDay})">🧭 순차적 학습모드로 전환해 복습하기</button>
+        <button class="btn btn-primary btn-sm" style="flex:1;" onclick="touchStudyHabit(); startLectureBriefing()">🎬 20단어 브리핑만</button>
+        <button class="btn btn-sm" style="flex:1;" onclick="touchStudyHabit(); startMixedQuiz('day')">🧩 3종 랜덤 체크만</button>
+      </div>
+
+      ${lvMeta.code === 1 ? `
+        <div class="row" style="margin-top:6px;">
+          <button class="btn btn-sm" style="flex:1;" onclick="startSplitBriefing(1)">🔹 Lv.1 전반 1~10번 집중</button>
+          <button class="btn btn-sm" style="flex:1;" onclick="startSplitBriefing(2)">🔹 Lv.1 후반 11~20번 집중</button>
+        </div>
+      ` : ""}
+
+      <div class="row" style="margin-top:6px;">
+        <button class="btn btn-sm" style="flex:1;" onclick="jumpToSeqForDay(${overallDay})">🧭 자율학습모드로 전환해 복습하기</button>
         ${highWrongCount > 0 ? `<button class="btn btn-danger btn-sm" onclick="startWrongFocusSession()">🔥 오답집중 (${highWrongCount})</button>` : ""}
       </div>
     </div>
