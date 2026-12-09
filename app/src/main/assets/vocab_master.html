@@ -42,52 +42,84 @@
     font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     background: var(--bg);
     color: var(--text);
-    padding-top: 96px;
+    padding-top: 138px;
     padding-bottom: 205px;
     line-height: 1.45;
   }
 
   header {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 20;
-    height: 50px;
+    position: fixed; top: 0; left: 0; right: 0; z-index: 25;
+    height: 48px;
     background: var(--header-bg);
-    padding: 8px 12px;
+    padding: 7px 12px;
     border-bottom: 1px solid var(--border);
     display: flex; justify-content: space-between; align-items: center; gap: 8px;
   }
-  .header-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
-  header h1 { font-size: 16px; font-weight: 900; color: var(--primary); white-space: nowrap; }
+  .header-left { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  header h1 { font-size: 15px; font-weight: 900; color: var(--primary); white-space: nowrap; }
   .settings-open-btn {
     background: rgba(56, 189, 248, 0.16);
     color: var(--primary);
     border: 1px solid var(--primary);
-    padding: 5px 9px;
+    padding: 4px 8px;
     border-radius: 8px;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 800;
     cursor: pointer;
     white-space: nowrap;
   }
   .level-select {
     background: var(--card); color: var(--text); border: 1px solid var(--border);
-    padding: 6px 8px; border-radius: 8px; font-size: 12px; font-weight: 700;
-    max-width: 135px;
+    padding: 5px 7px; border-radius: 8px; font-size: 11px; font-weight: 700;
+    max-width: 125px;
+  }
+
+  /* 모드 전환 바 (순차적 학습모드 vs 미션학습모드) */
+  .mode-bar {
+    position: fixed; top: 48px; left: 0; right: 0; z-index: 22;
+    height: 44px;
+    background: var(--header-bg);
+    border-bottom: 1px solid var(--border);
+    padding: 6px 12px;
+    display: flex; gap: 6px; align-items: center;
+  }
+  .mode-pill {
+    flex: 1;
+    height: 31px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center; gap: 4px;
+  }
+  .mode-pill.active-seq {
+    background: rgba(56, 189, 248, 0.2);
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .mode-pill.active-forced {
+    background: rgba(52, 211, 153, 0.22);
+    border-color: var(--accent);
+    color: var(--accent);
   }
 
   .quick-bar {
-    position: fixed; top: 50px; left: 0; right: 0; z-index: 18;
-    height: 46px;
+    position: fixed; top: 92px; left: 0; right: 0; z-index: 20;
+    height: 44px;
     background: var(--bg);
     border-bottom: 1px solid var(--border);
-    padding: 7px 12px;
+    padding: 6px 12px;
     display: flex; gap: 6px; align-items: center; justify-content: space-between;
   }
   .q-btn {
     flex: 1;
     background: var(--card); color: var(--sub-text);
     border: 1px solid var(--border);
-    border-radius: 9px; padding: 6px 6px;
-    font-size: 12px; font-weight: 700; cursor: pointer;
+    border-radius: 9px; padding: 5px 5px;
+    font-size: 11px; font-weight: 700; cursor: pointer;
     text-align: center; white-space: nowrap;
   }
   .q-btn.active {
@@ -99,6 +131,11 @@
     background: rgba(251, 191, 36, 0.2);
     border-color: var(--warn);
     color: var(--warn);
+  }
+  .q-btn.active-danger {
+    background: rgba(248, 113, 113, 0.22);
+    border-color: var(--danger);
+    color: var(--danger);
   }
 
   .container { padding: 10px 12px; max-width: 640px; margin: 0 auto; }
@@ -112,11 +149,164 @@
   .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
   .row:last-child { margin-bottom: 0; }
   .btn {
-    border: none; border-radius: 10px; padding: 10px 12px;
-    font-size: 13px; font-weight: 700; cursor: pointer;
+    border: none; border-radius: 10px; padding: 10px 13px;
+    font-size: 13px; font-weight: 800; cursor: pointer;
     background: var(--card-light); color: var(--text);
   }
+  .btn-primary { background: var(--primary); color: #0f172a; }
+  .btn-accent { background: var(--accent); color: #0f172a; }
+  .btn-warn { background: var(--warn); color: #0f172a; }
+  .btn-danger { background: var(--danger); color: #0f172a; }
+  body.light-mode .btn-primary,
+  body.light-mode .btn-accent { color: #ffffff; }
   .btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 8px; }
+
+  /* 미션학습모드 전용 대시보드 & 인강 스크린 */
+  .forced-hero {
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(52, 211, 153, 0.14));
+    border: 1px solid var(--accent);
+    border-radius: 16px;
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+  .forced-top-meta {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    margin-bottom: 8px;
+  }
+  .forced-badge {
+    font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+    background: var(--accent); color: #0f172a;
+  }
+  body.light-mode .forced-badge { color: #ffffff; }
+  .forced-title { font-size: 16px; font-weight: 900; color: var(--text); margin-bottom: 4px; }
+  .forced-sub { font-size: 12px; color: var(--sub-text); }
+
+  .part-tabs {
+    display: flex; gap: 5px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 10px;
+  }
+  .part-tab {
+    flex: 1; min-width: 58px;
+    padding: 7px 6px; border-radius: 9px;
+    background: var(--card); border: 1px solid var(--border);
+    color: var(--sub-text); font-size: 11px; font-weight: 800;
+    text-align: center; cursor: pointer;
+  }
+  .part-tab.active {
+    background: var(--primary); color: #0f172a; border-color: var(--primary);
+  }
+  body.light-mode .part-tab.active { color: #ffffff; }
+  .part-tab.locked {
+    opacity: 0.55;
+  }
+
+  .day-grid {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 12px;
+  }
+  .day-node {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 10px; padding: 8px 4px; text-align: center;
+    cursor: pointer;
+  }
+  .day-node.active {
+    border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent);
+  }
+  .day-node.passed {
+    background: rgba(52, 211, 153, 0.14); border-color: var(--accent);
+  }
+  .day-node.locked {
+    opacity: 0.5;
+  }
+  .day-node-num { font-size: 12px; font-weight: 900; }
+  .day-node-st { font-size: 10px; color: var(--muted); margin-top: 2px; }
+
+  .gate-banner {
+    background: rgba(251, 191, 36, 0.14);
+    border: 1px solid var(--warn);
+    border-radius: 12px;
+    padding: 11px 12px;
+    margin-bottom: 12px;
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  }
+  .gate-banner.passed {
+    background: rgba(52, 211, 153, 0.14);
+    border-color: var(--accent);
+  }
+
+  /* 인강형 자동 브리핑 & 퀴즈 스테이지 */
+  .lecture-stage {
+    background: var(--card);
+    border: 2px solid var(--primary);
+    border-radius: 16px;
+    padding: 18px 14px;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+  .lecture-step-pill {
+    display: inline-block;
+    font-size: 11px; font-weight: 800;
+    padding: 3px 10px; border-radius: 999px;
+    background: rgba(56, 189, 248, 0.2); color: var(--primary);
+    margin-bottom: 10px;
+  }
+  .lecture-word {
+    font-size: calc(30px * var(--font-scale));
+    font-weight: 900;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .lecture-phonetic {
+    font-size: calc(14px * var(--font-scale));
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  .lecture-meaning-box {
+    background: var(--bg);
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+  .lecture-ko {
+    font-size: calc(19px * var(--font-scale));
+    font-weight: 800;
+    color: var(--accent);
+  }
+  .lecture-ex {
+    font-size: calc(13px * var(--font-scale));
+    color: var(--sub-text);
+    margin-top: 6px;
+  }
+  .lecture-ex-ko {
+    font-size: calc(12px * var(--font-scale));
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .quiz-options {
+    display: flex; flex-direction: column; gap: 8px; margin-top: 12px; text-align: left;
+  }
+  .quiz-opt-btn {
+    width: 100%;
+    background: var(--bg);
+    color: var(--text);
+    border: 1.5px solid var(--border);
+    border-radius: 11px;
+    padding: 12px 14px;
+    font-size: calc(14px * var(--font-scale));
+    font-weight: 700;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.15s;
+  }
+  .quiz-opt-btn.correct {
+    background: rgba(52, 211, 153, 0.25);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .quiz-opt-btn.wrong {
+    background: rgba(248, 113, 113, 0.25);
+    border-color: var(--danger);
+    color: var(--danger);
+  }
 
   .blind-mask {
     display: inline-block;
@@ -163,6 +353,7 @@
   }
   .tag.suneung { background: rgba(251, 191, 36, 0.2); color: var(--warn); }
   .tag.mastered { background: rgba(52, 211, 153, 0.2); color: var(--accent); }
+  .tag.wrong-tag { background: rgba(248, 113, 113, 0.22); color: var(--danger); }
 
   .word-header-row {
     display: flex; justify-content: space-between; align-items: center; gap: 10px;
@@ -375,7 +566,7 @@
   .nav-icon { font-size: 17px; }
 
   #toast {
-    position: fixed; top: 104px; left: 50%; transform: translateX(-50%);
+    position: fixed; top: 144px; left: 50%; transform: translateX(-50%);
     background: var(--accent); color: #0f172a; font-weight: 800; font-size: 12px;
     padding: 7px 14px; border-radius: 999px; opacity: 0; pointer-events: none;
     transition: opacity 0.25s; z-index: 80; white-space: nowrap;
@@ -391,10 +582,10 @@
     <button class="settings-open-btn" id="openSettingsBtn" onclick="openSettings()">⚙️ 듣기·설정</button>
   </div>
   <select id="levelFilter" class="level-select" onchange="onFilterChanged()">
-    <option value="all" selected>전체 수준</option>
-    <option value="1">중1 기초</option>
-    <option value="2">중2 기본</option>
-    <option value="3">중3 실력</option>
+    <option value="1" selected>중1 기초 (500)</option>
+    <option value="all">전체 수준</option>
+    <option value="2">중2 기본 (대기)</option>
+    <option value="3">중3 실력 (대기)</option>
     <option value="4">고1 필수</option>
     <option value="5">고2 실력</option>
     <option value="6">고3 심화</option>
@@ -402,39 +593,52 @@
   </select>
 </header>
 
+<div class="mode-bar">
+  <button class="mode-pill active-seq" id="modeSeqBtn" onclick="switchLearningMode('seq')">🧭 순차적 학습모드</button>
+  <button class="mode-pill" id="modeForcedBtn" onclick="switchLearningMode('forced')">🎯 미션학습모드</button>
+</div>
+
 <div id="toast">저장되었습니다</div>
 
 <div class="quick-bar" id="vocabQuickBar">
   <button class="q-btn" id="viewModeBtn" onclick="toggleViewMode()">📋 심플모드</button>
   <button class="q-btn" id="hideEnBtn" onclick="toggleHideEn()">🙈 영어 가리기</button>
   <button class="q-btn" id="hideKoBtn" onclick="toggleHideKo()">🙈 뜻 가리기</button>
+  <button class="q-btn" id="wrongOnlyBtn" onclick="toggleWrongOnly()">🔥 오답집중</button>
 </div>
 
 <div class="container">
   <section id="view-vocab" class="view active">
+    <div id="forcedWorkspace" style="display:none;"></div>
     <div id="vocabContainer"></div>
   </section>
 
   <section id="view-review" class="view">
     <div class="panel">
-      <h2 style="font-size:15px; margin-bottom:10px;">📊 완료(마스터) 단어 관리</h2>
+      <h2 style="font-size:15px; margin-bottom:10px;">📊 학습 진도 & 오답 집중 관리</h2>
       <div class="row" style="justify-content:space-between; text-align:center;">
         <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px;">
           <div style="font-size:11px; color:var(--muted);">전체 단어</div>
           <div id="statTotal" style="font-size:20px; font-weight:800;">0</div>
         </div>
         <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px;">
-          <div style="font-size:11px; color:var(--primary);">학습 중</div>
-          <div id="statLearning" style="font-size:20px; font-weight:800; color:var(--primary);">0</div>
-        </div>
-        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px;">
           <div style="font-size:11px; color:var(--accent);">완료(체크)</div>
           <div id="statMastered" style="font-size:20px; font-weight:800; color:var(--accent);">0</div>
         </div>
+        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px;">
+          <div style="font-size:11px; color:var(--danger);">오답 누적</div>
+          <div id="statWrongTotal" style="font-size:20px; font-weight:800; color:var(--danger);">0</div>
+        </div>
+      </div>
+      <div class="row" style="margin-top:10px;">
+        <button class="btn btn-danger" style="flex:1;" onclick="startWrongFocusSession()">🔥 오답률 높은 단어 집중 학습·퀴즈</button>
       </div>
     </div>
 
-    <h3 style="font-size:13px; color:var(--muted); margin:12px 0 8px;">완료 체크한 단어 (언제든 복귀 가능)</h3>
+    <h3 style="font-size:13px; color:var(--danger); margin:12px 0 8px;">🔥 오답률이 높은 단어 순위 (틀린 횟수 누적)</h3>
+    <div id="wrongRankContainer"></div>
+
+    <h3 style="font-size:13px; color:var(--muted); margin:14px 0 8px;">✅ 완료 체크한 단어 (언제든 복귀 가능)</h3>
     <div id="masteredListContainer"></div>
   </section>
 </div>
@@ -472,7 +676,7 @@
       <div class="set-row">
         <div>
           <div class="set-label">영어 단어 읽기</div>
-          <div class="set-desc">1세트당 영어 발음 횟수 (예: 6회)</div>
+          <div class="set-desc">1세트당 영어 발음 횟수</div>
         </div>
         <div class="stepper">
           <button class="step-btn" onclick="adjSetting('enCount', -1, 0, 20)">−</button>
@@ -494,7 +698,7 @@
       <div class="set-row">
         <div>
           <div class="set-label">한국어 뜻 읽기</div>
-          <div class="set-desc">1세트당 뜻 읽기 횟수 (예: 1회)</div>
+          <div class="set-desc">1세트당 뜻 읽기 횟수</div>
         </div>
         <div class="stepper">
           <button class="step-btn" onclick="adjSetting('koCount', -1, 0, 10)">−</button>
@@ -599,8 +803,8 @@
     <span>영단어 학습</span>
   </button>
   <button class="nav-btn" id="tabReviewBtn" onclick="switchTab('review', this)">
-    <span class="nav-icon">✅</span>
-    <span>완료 단어 관리</span>
+    <span class="nav-icon">📊</span>
+    <span>오답·완료 관리</span>
   </button>
 </nav>
 
@@ -619,8 +823,25 @@ function loadStorage(key, fallback) {
   return fallback;
 }
 
+// 미션학습모드 기본 진도 구조:
+// unlockedPart: 1..5 (Part 1부터 시작, 5일차 최종 90% 통과 시 다음 Part 해금)
+// partMidPassed: { "1": true/false, ... } (3일차 중간 60단어 랜덤 체크 90% 이상 통과 시 4~5일차 해금)
+// partFinalPassed: { "1": true/false, ... } (5일차 최종 100단어 랜덤 체크 90% 이상 통과 시 다음 파트 해금)
+// dayLectureDone: { "1": true/false, ... } (1~25일차 AI 1회 브리핑/학습 완료 여부)
+// wrongStats: { "wordId": { wrong: 2, attempts: 3 } }
 let state = {
+  learningMode: loadStorage("vm_learning_mode", "seq"), // "seq" | "forced"
   masteredIds: loadStorage("vm_mastered", []),
+  wrongStats: loadStorage("vm_wrong_stats", {}),
+  forcedProgress: loadStorage("vm_forced_progress", {
+    unlockedPart: 1,
+    selectedPart: 1,
+    selectedDayInPart: 1,
+    dayBriefed: {},
+    partMidPassed: {},
+    partFinalPassed: {}
+  }),
+  wrongOnly: false,
   theme: loadStorage("vm_theme", "dark"),
   fontScale: Number(loadStorage("vm_font_scale", 1.0)) || 1.0,
   viewMode: loadStorage("vm_view_mode", "simple"),
@@ -644,13 +865,32 @@ let state = {
   revealedKo: {}
 };
 
+// AI 자동 브리핑 미션 세션 런타임 상태
+let forcedSession = {
+  stage: "hub", // "hub" | "lecture" | "drill" | "quiz" | "result"
+  lectureTimer: null,
+  lectureWords: [],
+  lectureIdx: 0,
+  lectureAutoRunning: false,
+  quizType: "day", // "day" | "mid3" | "final5" | "wrong_focus"
+  quizTitle: "",
+  quizItems: [],
+  quizIdx: 0,
+  quizScore: 0,
+  quizAnswered: false,
+  quizWrongIds: []
+};
+
 if (window.AndroidBridge && typeof window.AndroidBridge.getBtAutoPlay === "function") {
   try { state.btAutoPlay = Boolean(window.AndroidBridge.getBtAutoPlay()); } catch (e) {}
 }
 
 function saveStorage() {
   try {
+    localStorage.setItem("vm_learning_mode", JSON.stringify(state.learningMode));
     localStorage.setItem("vm_mastered", JSON.stringify(state.masteredIds));
+    localStorage.setItem("vm_wrong_stats", JSON.stringify(state.wrongStats));
+    localStorage.setItem("vm_forced_progress", JSON.stringify(state.forcedProgress));
     localStorage.setItem("vm_theme", JSON.stringify(state.theme));
     localStorage.setItem("vm_font_scale", JSON.stringify(state.fontScale));
     localStorage.setItem("vm_view_mode", JSON.stringify(state.viewMode));
@@ -670,6 +910,8 @@ function saveStorage() {
   if (window.AndroidBridge && typeof window.AndroidBridge.saveBackup === "function") {
     try {
       window.AndroidBridge.saveBackup("vm_mastered", JSON.stringify(state.masteredIds));
+      window.AndroidBridge.saveBackup("vm_wrong_stats", JSON.stringify(state.wrongStats));
+      window.AndroidBridge.saveBackup("vm_forced_progress", JSON.stringify(state.forcedProgress));
     } catch (e) {}
   }
 }
@@ -680,7 +922,679 @@ function showToast(msg) {
   el.textContent = msg;
   el.classList.add("show");
   clearTimeout(window.__toastTimer);
-  window.__toastTimer = setTimeout(() => el.classList.remove("show"), 1700);
+  window.__toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+}
+
+function recordWordResult(wordId, isCorrect) {
+  if (!wordId) return;
+  if (!state.wrongStats[wordId]) {
+    state.wrongStats[wordId] = { wrong: 0, attempts: 0 };
+  }
+  state.wrongStats[wordId].attempts += 1;
+  if (!isCorrect) {
+    state.wrongStats[wordId].wrong += 1;
+  }
+  saveStorage();
+}
+
+function getWrongRateInfo(wordId) {
+  const st = state.wrongStats[wordId];
+  if (!st || !st.attempts || st.wrong <= 0) return { wrong: 0, attempts: 0, rate: 0 };
+  return {
+    wrong: st.wrong,
+    attempts: st.attempts,
+    rate: Math.round((st.wrong / st.attempts) * 100)
+  };
+}
+
+function getHighWrongWords() {
+  return WORDS_DATA
+    .filter(w => getWrongRateInfo(w.id).wrong > 0)
+    .sort((a, b) => {
+      const ia = getWrongRateInfo(a.id);
+      const ib = getWrongRateInfo(b.id);
+      if (ib.rate !== ia.rate) return ib.rate - ia.rate;
+      return ib.wrong - ia.wrong;
+    });
+}
+
+function stopLectureAuto() {
+  forcedSession.lectureAutoRunning = false;
+  if (forcedSession.lectureTimer) {
+    clearTimeout(forcedSession.lectureTimer);
+    forcedSession.lectureTimer = null;
+  }
+}
+
+function speakOneShot(text, lang) {
+  if (window.AndroidBridge && typeof window.AndroidBridge.speakQuick === "function") {
+    try {
+      window.AndroidBridge.speakQuick(text, lang, state.speechSpeed);
+      return;
+    } catch (e) {}
+  }
+  if ("speechSynthesis" in window) {
+    try {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = lang.startsWith("ko") ? "ko-KR" : "en-US";
+      u.rate = state.speechSpeed;
+      window.speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+}
+
+function switchLearningMode(mode) {
+  stopLectureAuto();
+  state.learningMode = mode;
+  saveStorage();
+
+  const seqBtn = document.getElementById("modeSeqBtn");
+  const forcedBtn = document.getElementById("modeForcedBtn");
+  if (seqBtn) seqBtn.className = "mode-pill" + (mode === "seq" ? " active-seq" : "");
+  if (forcedBtn) forcedBtn.className = "mode-pill" + (mode === "forced" ? " active-forced" : "");
+
+  const forcedBox = document.getElementById("forcedWorkspace");
+  const vocabListBox = document.getElementById("vocabContainer");
+
+  if (mode === "forced") {
+    forcedSession.stage = "hub";
+    if (forcedBox) forcedBox.style.display = "block";
+    if (vocabListBox) vocabListBox.style.display = "none";
+    renderForcedWorkspace();
+    showToast("미션학습모드: AI 자동 브리핑 후 90% 미션 관문에 도전하세요");
+  } else {
+    if (forcedBox) forcedBox.style.display = "none";
+    if (vocabListBox) vocabListBox.style.display = "block";
+    renderVocabList();
+    applySpeakingHighlight();
+    showToast("순차적 학습모드: 자유롭게 단어 복습·체크 가능");
+  }
+}
+
+function jumpToSeqForDay(overallDay) {
+  stopLectureAuto();
+  const lvEl = document.getElementById("levelFilter");
+  if (lvEl) lvEl.value = "1";
+  state.wrongOnly = false;
+  switchLearningMode("seq");
+  const dayStr = "Day " + String(overallDay).padStart(2, "0");
+  const target = WORDS_DATA.find(w => w.level === 1 && Array.isArray(w.tags) && w.tags.includes(dayStr));
+  if (target) {
+    setTimeout(() => {
+      const card = document.getElementById("card-" + target.id);
+      if (card) card.scrollIntoView({ behavior: "smooth", block: "center" });
+    }, 120);
+  }
+  showToast(dayStr + " 단어로 이동했습니다. 복습 후 다시 미션학습모드로 돌아오세요!");
+}
+
+function getMid1Words() {
+  return WORDS_DATA.filter(w => w.level === 1);
+}
+
+function getWordsForPartAndDay(partNum, dayInPart) {
+  const m1 = getMid1Words();
+  const start = (partNum - 1) * 100 + (dayInPart - 1) * 20;
+  return m1.slice(start, start + 20);
+}
+
+function getWordsForPartRange(partNum, startDay, endDay) {
+  const m1 = getMid1Words();
+  const s = (partNum - 1) * 100 + (startDay - 1) * 20;
+  const e = (partNum - 1) * 100 + endDay * 20;
+  return m1.slice(s, e);
+}
+
+function isDayUnlocked(partNum, dayInPart) {
+  const fp = state.forcedProgress;
+  if (partNum > fp.unlockedPart) return false;
+  if (dayInPart <= 3) return true;
+  // 4~5일차는 해당 파트의 3일차 중간 점검(90%) 통과 필요
+  return Boolean(fp.partMidPassed && fp.partMidPassed[String(partNum)]);
+}
+
+function selectForcedPart(partNum) {
+  if (partNum > state.forcedProgress.unlockedPart) {
+    showToast("이전 파트의 5일차 최종 관문(90%)을 먼저 통과해야 합니다.");
+    return;
+  }
+  stopLectureAuto();
+  state.forcedProgress.selectedPart = partNum;
+  state.forcedProgress.selectedDayInPart = 1;
+  forcedSession.stage = "hub";
+  saveStorage();
+  renderForcedWorkspace();
+}
+
+function selectForcedDay(dayInPart) {
+  const p = state.forcedProgress.selectedPart;
+  if (!isDayUnlocked(p, dayInPart)) {
+    showToast("3일차 중간 점검(1~3일차 누적 90% 통과)을 먼저 완료해 주세요!");
+    return;
+  }
+  stopLectureAuto();
+  state.forcedProgress.selectedDayInPart = dayInPart;
+  forcedSession.stage = "hub";
+  saveStorage();
+  renderForcedWorkspace();
+}
+
+function startLectureBriefing(customWords, titleOverride) {
+  stopLectureAuto();
+  const p = state.forcedProgress.selectedPart;
+  const d = state.forcedProgress.selectedDayInPart;
+  const list = customWords || getWordsForPartAndDay(p, d);
+  if (!list.length) {
+    showToast("학습할 단어가 없습니다.");
+    return;
+  }
+  forcedSession.stage = "lecture";
+  forcedSession.lectureWords = list;
+  forcedSession.lectureIdx = 0;
+  forcedSession.lectureAutoRunning = true;
+  forcedSession.quizTitle = titleOverride || `Part ${p} · ${d}일차 (20단어 AI 자동 브리핑)`;
+  renderForcedWorkspace();
+  runLectureStep();
+}
+
+function runLectureStep() {
+  if (!forcedSession.lectureAutoRunning || forcedSession.stage !== "lecture") return;
+  const list = forcedSession.lectureWords;
+  const idx = forcedSession.lectureIdx;
+  if (idx >= list.length) {
+    forcedSession.lectureAutoRunning = false;
+    const p = state.forcedProgress.selectedPart;
+    const d = state.forcedProgress.selectedDayInPart;
+    const overallDay = (p - 1) * 5 + d;
+    state.forcedProgress.dayBriefed[String(overallDay)] = true;
+    saveStorage();
+    showToast("1회 AI 자동 브리핑 완료! 이제 가리기 따라하기 또는 체크 관문으로 넘어갑니다.");
+    renderForcedWorkspace();
+    return;
+  }
+  const w = list[idx];
+  const koText = w.meanings.map(m => m.ko).join(", ");
+  speakOneShot(w.word, "en-US");
+  forcedSession.lectureTimer = setTimeout(() => {
+    if (!forcedSession.lectureAutoRunning) return;
+    speakOneShot(koText, "ko-KR");
+    forcedSession.lectureTimer = setTimeout(() => {
+      if (!forcedSession.lectureAutoRunning) return;
+      forcedSession.lectureIdx += 1;
+      renderForcedWorkspace();
+      runLectureStep();
+    }, 1850);
+  }, 1350);
+}
+
+function toggleLecturePauseResume() {
+  if (forcedSession.lectureAutoRunning) {
+    stopLectureAuto();
+    renderForcedWorkspace();
+  } else {
+    forcedSession.lectureAutoRunning = true;
+    renderForcedWorkspace();
+    runLectureStep();
+  }
+}
+
+function moveLectureWord(delta) {
+  stopLectureAuto();
+  const maxIdx = forcedSession.lectureWords.length - 1;
+  forcedSession.lectureIdx = Math.max(0, Math.min(maxIdx, forcedSession.lectureIdx + delta));
+  renderForcedWorkspace();
+  const w = forcedSession.lectureWords[forcedSession.lectureIdx];
+  if (w) speakOneShot(w.word, "en-US");
+}
+
+// 3가지 유형 혼합 랜덤 체크 생성기
+// 유형 1: "en_to_ko" (영단어 -> 한국어 뜻 객관식)
+// 유형 2: "ko_to_en" (한국어 뜻 -> 영단어 객관식)
+// 유형 3: "blind_recall" (가리기 연상 체크: 뜻 또는 영어 가림막 떠올린 뒤 정답 확인 및 자가 체크)
+function buildMixedRandomQuiz(sourceWords, maxQuestions) {
+  const pool = getMid1Words().length >= 10 ? getMid1Words() : WORDS_DATA;
+  const shuffled = sourceWords.slice().sort(() => Math.random() - 0.5);
+  const selected = maxQuestions ? shuffled.slice(0, maxQuestions) : shuffled;
+  const types = ["en_to_ko", "ko_to_en", "blind_recall"];
+
+  return selected.map((w, idx) => {
+    const qType = types[idx % 3];
+    const koCorrect = w.meanings.map(m => m.ko).join(", ");
+    const posHint = w.meanings.map(m => m.pos).join("/");
+
+    if (qType === "en_to_ko") {
+      const distractors = pool
+        .filter(x => x.id !== w.id)
+        .sort(() => Math.random() - 0.5)
+        .slice(0, 3)
+        .map(x => x.meanings.map(m => m.ko).join(", "));
+      const options = [koCorrect].concat(distractors).sort(() => Math.random() - 0.5);
+      return {
+        type: "en_to_ko",
+        wordObj: w,
+        promptMain: w.word,
+        promptSub: w.phonetic || "",
+        options: options,
+        answer: koCorrect
+      };
+    } else if (qType === "ko_to_en") {
+      const distractors = pool
+        .filter(x => x.id !== w.id)
+        .sort(() => Math.random() - 0.5)
+        .slice(0, 3)
+        .map(x => x.word);
+      const options = [w.word].concat(distractors).sort(() => Math.random() - 0.5);
+      return {
+        type: "ko_to_en",
+        wordObj: w,
+        promptMain: koCorrect,
+        promptSub: `품사: ${posHint}`,
+        options: options,
+        answer: w.word
+      };
+    } else {
+      const hideTarget = Math.random() < 0.5 ? "ko" : "en";
+      return {
+        type: "blind_recall",
+        hideTarget: hideTarget,
+        wordObj: w,
+        promptMain: hideTarget === "ko" ? w.word : koCorrect,
+        promptSub: hideTarget === "ko" ? (w.phonetic || "뜻을 먼저 떠올려 보세요") : `품사: ${posHint} · 영단어를 떠올려 보세요`,
+        revealMain: hideTarget === "ko" ? koCorrect : w.word,
+        revealSub: w.meanings[0] ? `${w.meanings[0].en} (${w.meanings[0].en_ko})` : "",
+        revealed: false
+      };
+    }
+  });
+}
+
+function startMixedQuiz(quizType) {
+  stopLectureAuto();
+  const p = state.forcedProgress.selectedPart;
+  const d = state.forcedProgress.selectedDayInPart;
+  let source = [];
+  let title = "";
+  let count = 20;
+
+  if (quizType === "day") {
+    source = getWordsForPartAndDay(p, d);
+    title = `Part ${p} · ${d}일차 3종 혼합 랜덤 체크 (20문항)`;
+    count = 20;
+  } else if (quizType === "mid3") {
+    source = getWordsForPartRange(p, 1, 3);
+    title = `Part ${p} 중간 관문 (1~3일차 누적 60단어 중 20문항 · 90% 통과)`;
+    count = 20;
+  } else if (quizType === "final5") {
+    source = getWordsForPartRange(p, 1, 5);
+    title = `Part ${p} 최종 관문 (1~5일차 누적 100단어 중 25문항 · 90% 통과)`;
+    count = 25;
+  } else if (quizType === "wrong_focus") {
+    source = getHighWrongWords();
+    if (!source.length) {
+      showToast("아직 누적된 오답 단어가 없습니다.");
+      return;
+    }
+    title = `🔥 오답률 높은 단어 집중 체크 (${Math.min(20, source.length)}문항)`;
+    count = Math.min(20, source.length);
+  }
+
+  forcedSession.stage = "quiz";
+  forcedSession.quizType = quizType;
+  forcedSession.quizTitle = title;
+  forcedSession.quizItems = buildMixedRandomQuiz(source, count);
+  forcedSession.quizIdx = 0;
+  forcedSession.quizScore = 0;
+  forcedSession.quizAnswered = false;
+  forcedSession.quizWrongIds = [];
+  renderForcedWorkspace();
+
+  const first = forcedSession.quizItems[0];
+  if (first && first.type === "en_to_ko") {
+    speakOneShot(first.wordObj.word, "en-US");
+  }
+}
+
+function answerChoiceQuiz(optIdx) {
+  if (forcedSession.quizAnswered) return;
+  const item = forcedSession.quizItems[forcedSession.quizIdx];
+  if (!item) return;
+  const chosen = item.options[optIdx];
+  const isOk = chosen === item.answer;
+  forcedSession.quizAnswered = true;
+  item.chosen = chosen;
+
+  recordWordResult(item.wordObj.id, isOk);
+  if (isOk) {
+    forcedSession.quizScore += 1;
+  } else {
+    forcedSession.quizWrongIds.push(item.wordObj.id);
+  }
+  renderForcedWorkspace();
+}
+
+function revealBlindRecall() {
+  const item = forcedSession.quizItems[forcedSession.quizIdx];
+  if (!item) return;
+  item.revealed = true;
+  speakOneShot(item.wordObj.word, "en-US");
+  renderForcedWorkspace();
+}
+
+function judgeBlindRecall(isOk) {
+  if (forcedSession.quizAnswered) return;
+  const item = forcedSession.quizItems[forcedSession.quizIdx];
+  if (!item) return;
+  forcedSession.quizAnswered = true;
+  recordWordResult(item.wordObj.id, isOk);
+  if (isOk) {
+    forcedSession.quizScore += 1;
+  } else {
+    forcedSession.quizWrongIds.push(item.wordObj.id);
+  }
+  nextQuizQuestion();
+}
+
+function nextQuizQuestion() {
+  if (forcedSession.quizIdx + 1 < forcedSession.quizItems.length) {
+    forcedSession.quizIdx += 1;
+    forcedSession.quizAnswered = false;
+    renderForcedWorkspace();
+    const cur = forcedSession.quizItems[forcedSession.quizIdx];
+    if (cur && cur.type === "en_to_ko") {
+      speakOneShot(cur.wordObj.word, "en-US");
+    }
+  } else {
+    finishMixedQuiz();
+  }
+}
+
+function finishMixedQuiz() {
+  forcedSession.stage = "result";
+  const total = forcedSession.quizItems.length || 1;
+  const pct = Math.round((forcedSession.quizScore / total) * 100);
+  const passed = pct >= 90;
+  const p = state.forcedProgress.selectedPart;
+
+  if (passed) {
+    if (forcedSession.quizType === "mid3") {
+      state.forcedProgress.partMidPassed[String(p)] = true;
+    } else if (forcedSession.quizType === "final5") {
+      state.forcedProgress.partFinalPassed[String(p)] = true;
+      if (state.forcedProgress.unlockedPart <= p && p < 5) {
+        state.forcedProgress.unlockedPart = p + 1;
+      }
+    }
+    saveStorage();
+  }
+  renderForcedWorkspace();
+}
+
+function retryWrongFromLastQuiz() {
+  const ids = forcedSession.quizWrongIds || [];
+  const wrongObjs = WORDS_DATA.filter(w => ids.includes(w.id));
+  if (!wrongObjs.length) {
+    forcedSession.stage = "hub";
+    renderForcedWorkspace();
+    return;
+  }
+  forcedSession.stage = "quiz";
+  forcedSession.quizTitle = `오답 집중 재도전 (${wrongObjs.length}문항)`;
+  forcedSession.quizItems = buildMixedRandomQuiz(wrongObjs, wrongObjs.length);
+  forcedSession.quizIdx = 0;
+  forcedSession.quizScore = 0;
+  forcedSession.quizAnswered = false;
+  forcedSession.quizWrongIds = [];
+  renderForcedWorkspace();
+}
+
+function startWrongFocusSession() {
+  const highWrong = getHighWrongWords();
+  if (!highWrong.length) {
+    showToast("아직 누적된 오답 단어가 없습니다.");
+    return;
+  }
+  switchTab("vocab", document.getElementById("tabVocabBtn"));
+  switchLearningMode("forced");
+  startLectureBriefing(highWrong.slice(0, 20), `🔥 오답률 높은 단어 집중 AI 자동 브리핑 (${Math.min(20, highWrong.length)}단어)`);
+}
+
+function renderForcedWorkspace() {
+  const box = document.getElementById("forcedWorkspace");
+  if (!box) return;
+  const fp = state.forcedProgress;
+  const p = fp.selectedPart || 1;
+  const d = fp.selectedDayInPart || 1;
+  const overallDay = (p - 1) * 5 + d;
+  const midPassed = Boolean(fp.partMidPassed && fp.partMidPassed[String(p)]);
+  const finalPassed = Boolean(fp.partFinalPassed && fp.partFinalPassed[String(p)]);
+  const dayWords = getWordsForPartAndDay(p, d);
+  const highWrongCount = getHighWrongWords().length;
+
+  // Stage 1: 20단어 AI 1회 자동 브리핑 화면
+  if (forcedSession.stage === "lecture") {
+    const list = forcedSession.lectureWords;
+    const idx = Math.min(forcedSession.lectureIdx, Math.max(0, list.length - 1));
+    const w = list[idx];
+    if (!w) {
+      forcedSession.stage = "hub";
+      renderForcedWorkspace();
+      return;
+    }
+    const koStr = w.meanings.map(m => `(${m.pos}) ${m.ko}`).join(" / ");
+    const exEn = w.meanings[0] ? w.meanings[0].en : "";
+    const exKo = w.meanings[0] ? w.meanings[0].en_ko : "";
+
+    box.innerHTML = `
+      <div class="lecture-stage">
+        <div class="lecture-step-pill">🎬 20단어 AI 자동 브리핑 · ${idx + 1} / ${list.length}단어</div>
+        <div style="font-size:12px; color:var(--muted); margin-bottom:6px;">${forcedSession.quizTitle}</div>
+        <div class="lecture-word">${w.word}</div>
+        <div class="lecture-phonetic">${w.phonetic || ""}</div>
+        <div class="lecture-meaning-box">
+          <div class="lecture-ko">${koStr}</div>
+          ${exEn ? `<div class="lecture-ex">${exEn}</div>` : ""}
+          ${exKo ? `<div class="lecture-ex-ko">${exKo}</div>` : ""}
+        </div>
+        <div class="row" style="justify-content:center;">
+          <button class="btn btn-sm" onclick="moveLectureWord(-1)">◀ 이전</button>
+          <button class="btn btn-primary btn-sm" onclick="toggleLecturePauseResume()">${forcedSession.lectureAutoRunning ? "⏸ 잠시 멈춤" : "▶ 자동 이어듣기"}</button>
+          <button class="btn btn-sm" onclick="speakOneShot('${w.word.replace(/'/g, "\\'")}', 'en-US')">🔊 다시 듣기</button>
+          <button class="btn btn-sm" onclick="moveLectureWord(1)">다음 ▶</button>
+        </div>
+        <div class="row" style="justify-content:center; margin-top:10px;">
+          <button class="btn btn-accent" style="flex:1;" onclick="startMixedQuiz('${forcedSession.quizTitle.indexOf("오답") >= 0 ? "wrong_focus" : "day"}')">✅ 브리핑 마치고 바로 3종 랜덤 체크 시작</button>
+          <button class="btn btn-sm" onclick="stopLectureAuto(); forcedSession.stage='hub'; renderForcedWorkspace();">목록으로</button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  // Stage 2: 3가지 혼합 랜덤 체크 관문
+  if (forcedSession.stage === "quiz") {
+    const items = forcedSession.quizItems;
+    const idx = forcedSession.quizIdx;
+    const q = items[idx];
+    if (!q) {
+      finishMixedQuiz();
+      return;
+    }
+
+    const typeLabel = q.type === "en_to_ko"
+      ? "유형 1 · 영단어 → 한국어 뜻 선택"
+      : (q.type === "ko_to_en" ? "유형 2 · 한국어 뜻 → 영단어 선택" : "유형 3 · 가리기 연상 체크");
+
+    let bodyHtml = "";
+    if (q.type === "en_to_ko" || q.type === "ko_to_en") {
+      bodyHtml = `
+        <div class="quiz-options">
+          ${q.options.map((opt, oIdx) => {
+            let cls = "quiz-opt-btn";
+            if (forcedSession.quizAnswered) {
+              if (opt === q.answer) cls += " correct";
+              else if (opt === q.chosen) cls += " wrong";
+            }
+            return `<button class="${cls}" onclick="answerChoiceQuiz(${oIdx})">${oIdx + 1}. ${opt}</button>`;
+          }).join("")}
+        </div>
+        ${forcedSession.quizAnswered ? `
+          <div style="margin-top:12px;">
+            <button class="btn btn-primary" style="width:100%;" onclick="nextQuizQuestion()">다음 문항으로 ▶</button>
+          </div>
+        ` : ""}
+      `;
+    } else {
+      bodyHtml = `
+        <div style="margin-top:12px;">
+          ${!q.revealed ? `
+            <button class="btn btn-warn" style="width:100%;" onclick="revealBlindRecall()">👁️ 머릿속으로 떠올린 뒤 정답 확인</button>
+          ` : `
+            <div class="lecture-meaning-box" style="border:1px solid var(--primary);">
+              <div class="lecture-ko">${q.revealMain}</div>
+              <div class="lecture-ex">${q.revealSub}</div>
+            </div>
+            <div class="row" style="margin-top:10px;">
+              <button class="btn btn-accent" style="flex:1;" onclick="judgeBlindRecall(true)">⭕ 정확히 떠올렸음</button>
+              <button class="btn btn-danger" style="flex:1;" onclick="judgeBlindRecall(false)">❌ 헷갈림 / 틀림</button>
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    box.innerHTML = `
+      <div class="lecture-stage">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <span class="lecture-step-pill" style="margin:0;">${typeLabel}</span>
+          <span style="font-size:12px; font-weight:800; color:var(--accent);">${idx + 1} / ${items.length} · 현재 ${forcedSession.quizScore}점</span>
+        </div>
+        <div style="font-size:11px; color:var(--muted); margin-bottom:8px;">${forcedSession.quizTitle}</div>
+        <div class="lecture-word" style="font-size:calc(25px * var(--font-scale));">${q.promptMain}</div>
+        <div class="lecture-phonetic">${q.promptSub}</div>
+        ${q.type !== "ko_to_en" ? `<button class="btn btn-sm" onclick="speakOneShot('${q.wordObj.word.replace(/'/g, "\\'")}', 'en-US')">🔊 발음 듣기</button>` : ""}
+        ${bodyHtml}
+        <div style="margin-top:12px; text-align:right;">
+          <button class="btn btn-sm" onclick="forcedSession.stage='hub'; renderForcedWorkspace();">중단하고 돌아가기</button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  // Stage 3: 관문 결과 판정 (90% 통과 여부)
+  if (forcedSession.stage === "result") {
+    const total = forcedSession.quizItems.length || 1;
+    const pct = Math.round((forcedSession.quizScore / total) * 100);
+    const passed = pct >= 90;
+
+    box.innerHTML = `
+      <div class="lecture-stage" style="border-color:${passed ? "var(--accent)" : "var(--danger)"};">
+        <div class="lecture-step-pill" style="background:${passed ? "rgba(52,211,153,0.22)" : "rgba(248,113,113,0.22)"}; color:${passed ? "var(--accent)" : "var(--danger)"};">
+          ${passed ? "🎉 90% 이상 통과 완료!" : "⚠️ 90% 미달 · 재도전 필요"}
+        </div>
+        <div style="font-size:13px; color:var(--sub-text); margin-bottom:6px;">${forcedSession.quizTitle}</div>
+        <div style="font-size:32px; font-weight:900; color:${passed ? "var(--accent)" : "var(--danger)"}; margin:8px 0;">
+          ${pct}% (${forcedSession.quizScore} / ${total})
+        </div>
+        <div style="font-size:12px; color:var(--muted); margin-bottom:14px;">
+          ${passed
+            ? "기준 점수(90%)를 달성해 다음 단계가 열렸습니다!"
+            : "90% 이상 통과해야 다음 단계로 진행됩니다. 틀린 단어를 다시 확인해 보세요."}
+        </div>
+        <div class="row" style="justify-content:center;">
+          ${forcedSession.quizWrongIds.length > 0 ? `<button class="btn btn-danger" style="flex:1;" onclick="retryWrongFromLastQuiz()">🔥 오답 ${forcedSession.quizWrongIds.length}단어만 다시 풀기</button>` : ""}
+          <button class="btn btn-primary" style="flex:1;" onclick="forcedSession.stage='hub'; renderForcedWorkspace();">학습 단계로 돌아가기</button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  // Stage 0: 미션학습모드 허브 (Part 1~5, Day 1~5, AI 자동 브리핑, 3일차 중간 관문, 5일차 최종 관문)
+  const partTabsHtml = [1, 2, 3, 4, 5].map(num => {
+    const locked = num > fp.unlockedPart;
+    const isAct = num === p;
+    return `<button class="part-tab ${isAct ? "active" : ""} ${locked ? "locked" : ""}" onclick="selectForcedPart(${num})">
+      ${locked ? "🔒 " : ""}Part ${num}
+    </button>`;
+  }).join("");
+
+  const dayGridHtml = [1, 2, 3, 4, 5].map(dayNum => {
+    const locked = !isDayUnlocked(p, dayNum);
+    const isAct = dayNum === d;
+    const oDay = (p - 1) * 5 + dayNum;
+    const briefed = Boolean(fp.dayBriefed && fp.dayBriefed[String(oDay)]);
+    return `
+      <div class="day-node ${isAct ? "active" : ""} ${briefed ? "passed" : ""} ${locked ? "locked" : ""}" onclick="selectForcedDay(${dayNum})">
+        <div class="day-node-num">${locked ? "🔒" : `${dayNum}일차`}</div>
+        <div class="day-node-st">${locked ? "3일차관문후" : (briefed ? "브리핑완료" : "20단어")}</div>
+      </div>
+    `;
+  }).join("");
+
+  const previewRows = dayWords.map((w, i) => {
+    const wInfo = getWrongRateInfo(w.id);
+    return `
+      <div class="simple-row" style="padding:8px 10px;">
+        <div class="simple-left" style="width:42%;" onclick="speakOneShot('${w.word.replace(/'/g, "\\'")}', 'en-US')">
+          <span style="font-size:11px; color:var(--muted); margin-right:4px;">${i + 1}.</span>${w.word}
+        </div>
+        <div class="simple-right">
+          <div class="simple-meaning-line">${w.meanings.map(m => `(${m.pos}) ${m.ko}`).join(", ")}</div>
+        </div>
+        ${wInfo.wrong > 0 ? `<span class="tag wrong-tag">오답 ${wInfo.wrong}회</span>` : ""}
+      </div>
+    `;
+  }).join("");
+
+  box.innerHTML = `
+    <div class="forced-hero">
+      <div class="forced-top-meta">
+        <span class="forced-badge">🎓 AI 자동 브리핑 커리큘럼 · Part ${p} / 5</span>
+        <span style="font-size:11px; font-weight:700; color:var(--sub-text);">해금 현황: Part 1~${fp.unlockedPart}</span>
+      </div>
+      <div class="forced-title">Part ${p} · ${d}일차 (Day ${String(overallDay).padStart(2, "0")} · 20단어)</div>
+      <div class="forced-sub">① 20단어 AI 1회 브리핑 후 따라하기 → ② 3일차 중간(90%) + 5일차 최종(90%) 통과 시 다음 단계 해금</div>
+
+      <div class="row" style="margin-top:12px;">
+        <button class="btn btn-primary" style="flex:1;" onclick="startLectureBriefing()">🎬 20단어 AI 자동 브리핑 시작</button>
+        <button class="btn btn-accent" style="flex:1;" onclick="startMixedQuiz('day')">🧩 오늘 20단어 3종 랜덤 체크</button>
+      </div>
+      <div class="row" style="margin-top:6px;">
+        <button class="btn btn-sm" style="flex:1;" onclick="jumpToSeqForDay(${overallDay})">🧭 순차적 학습모드로 전환해 복습하기</button>
+        ${highWrongCount > 0 ? `<button class="btn btn-danger btn-sm" onclick="startWrongFocusSession()">🔥 오답집중 (${highWrongCount})</button>` : ""}
+      </div>
+    </div>
+
+    <div class="part-tabs">${partTabsHtml}</div>
+    <div class="day-grid">${dayGridHtml}</div>
+
+    <div class="gate-banner ${midPassed ? "passed" : ""}">
+      <div>
+        <div style="font-size:12px; font-weight:900; color:${midPassed ? "var(--accent)" : "var(--warn)"};">
+          ${midPassed ? "✅ 3일차 중간 관문 통과 완료 (4~5일차 해금됨)" : "🚧 1~3일차 중간 관문 (누적 60단어 · 90% 이상 통과 필수)"}
+        </div>
+        <div style="font-size:11px; color:var(--sub-text);">영→한 · 한→영 · 가리기 연상 체크 3종 혼합 출제</div>
+      </div>
+      <button class="btn btn-sm ${midPassed ? "btn-accent" : "btn-warn"}" onclick="startMixedQuiz('mid3')">${midPassed ? "재점검" : "관문 도전"}</button>
+    </div>
+
+    <div class="gate-banner ${finalPassed ? "passed" : ""}">
+      <div>
+        <div style="font-size:12px; font-weight:900; color:${finalPassed ? "var(--accent)" : "var(--warn)"};">
+          ${finalPassed ? `✅ Part ${p} 최종 관문 통과 (Part ${Math.min(5, p + 1)} 해금됨)` : `🏁 5일차 최종 관문 (Part ${p} 100단어 · 90% 이상 통과 시 다음 파트 해금)`}
+        </div>
+        <div style="font-size:11px; color:var(--sub-text);">1~5일차 누적 범위 25문항 랜덤 출제</div>
+      </div>
+      <button class="btn btn-sm ${finalPassed ? "btn-accent" : "btn-warn"}" ${!midPassed ? "disabled style='opacity:0.45;'" : ""} onclick="startMixedQuiz('final5')">${finalPassed ? "재점검" : "최종 도전"}</button>
+    </div>
+
+    <div style="font-size:12px; font-weight:800; color:var(--muted); margin:10px 0 6px;">
+      📋 Part ${p} · ${d}일차 학습 단어 미리보기 (터치 시 발음 재생)
+    </div>
+    ${previewRows}
+  `;
 }
 
 function applyVisualSettings() {
@@ -704,6 +1618,11 @@ function applyVisualSettings() {
   if (koBtn) {
     koBtn.textContent = state.hideKo ? "👁️ 뜻 보이기" : "🙈 뜻 가리기";
     koBtn.classList.toggle("active-warn", state.hideKo);
+  }
+
+  const wrongBtn = document.getElementById("wrongOnlyBtn");
+  if (wrongBtn) {
+    wrongBtn.classList.toggle("active-danger", state.wrongOnly);
   }
 
   const loopBtn = document.getElementById("loopModeBtn");
@@ -890,6 +1809,18 @@ function toggleHideKo() {
   applySpeakingHighlight();
 }
 
+function toggleWrongOnly() {
+  state.wrongOnly = !state.wrongOnly;
+  applyVisualSettings();
+  if (state.learningMode === "forced") {
+    switchLearningMode("seq");
+  } else {
+    renderVocabList();
+    cacheCurrentListToNative();
+  }
+  showToast(state.wrongOnly ? "🔥 오답률이 높은 단어만 필터링 표시" : "전체 학습 목록 표시");
+}
+
 function toggleRevealEn(id, event) {
   if (event) event.stopPropagation();
   state.revealedEn[id] = !state.revealedEn[id];
@@ -947,21 +1878,46 @@ function switchTab(name, btn) {
   const qBar = document.getElementById("vocabQuickBar");
   if (qBar) qBar.style.display = name === "vocab" ? "flex" : "none";
   if (name === "vocab") {
-    renderVocabList();
-    applySpeakingHighlight();
+    if (state.learningMode === "forced") renderForcedWorkspace();
+    else {
+      renderVocabList();
+      applySpeakingHighlight();
+    }
   }
   if (name === "review") renderReviewList();
 }
 
 function onFilterChanged() {
-  renderVocabList();
-  applySpeakingHighlight();
+  if (state.learningMode === "forced") {
+    renderForcedWorkspace();
+  } else {
+    renderVocabList();
+    applySpeakingHighlight();
+  }
   cacheCurrentListToNative();
 }
 
 function getTargetWords(applyShuffle) {
+  if (state.learningMode === "forced") {
+    const p = state.forcedProgress.selectedPart || 1;
+    const d = state.forcedProgress.selectedDayInPart || 1;
+    let fList = getWordsForPartAndDay(p, d);
+    if (applyShuffle && state.shuffle && fList.length > 1) {
+      fList = fList.slice().sort(() => Math.random() - 0.5);
+    }
+    return fList;
+  }
+
+  if (state.wrongOnly) {
+    let wList = getHighWrongWords();
+    if (applyShuffle && state.shuffle && wList.length > 1) {
+      wList = wList.slice().sort(() => Math.random() - 0.5);
+    }
+    return wList;
+  }
+
   const lvEl = document.getElementById("levelFilter");
-  const lv = lvEl ? lvEl.value : "all";
+  const lv = lvEl ? lvEl.value : "1";
   let list = WORDS_DATA.filter(w => {
     if (state.hideMastered && state.masteredIds.includes(w.id)) return false;
     if (lv !== "all" && String(w.level) !== lv) return false;
@@ -1041,7 +1997,9 @@ function renderVocabList() {
   const list = getTargetWords(false);
 
   if (list.length === 0) {
-    container.innerHTML = `<div class="panel" style="text-align:center; color:var(--muted); font-size:13px;">표시할 단어가 없습니다.<br/>상단 수준을 '전체 수준'으로 바꾸거나 ⚙️ 설정에서 '완료 단어 숨기기'를 꺼보세요.</div>`;
+    container.innerHTML = `<div class="panel" style="text-align:center; color:var(--muted); font-size:13px;">
+      ${state.wrongOnly ? "누적된 오답 단어가 아직 없습니다.<br/>상단 '🔥 오답집중' 버튼을 끄면 전체 목록으로 돌아갑니다." : "표시할 단어가 없습니다.<br/>상단 수준을 바꾸거나 ⚙️ 설정에서 '완료 단어 숨기기'를 꺼보세요."}
+    </div>`;
     return;
   }
 
@@ -1050,6 +2008,7 @@ function renderVocabList() {
       const isMastered = state.masteredIds.includes(w.id);
       const enHidden = state.hideEn && !state.revealedEn[w.id];
       const koHidden = state.hideKo && !state.revealedKo[w.id];
+      const wInfo = getWrongRateInfo(w.id);
 
       const enClick = state.hideEn ? `toggleRevealEn('${w.id}', event)` : `playFromWord('${w.id}')`;
       const enHtml = enHidden
@@ -1061,7 +2020,8 @@ function renderVocabList() {
         : w.meanings.map(m => {
             const koClick = state.hideKo ? `toggleRevealKo('${w.id}', event)` : "";
             return `<div class="simple-meaning-line" onclick="${koClick}"><span class="simple-pos">(${m.pos})</span>${m.ko}</div>`;
-          }).join("");
+          }).join("") +
+          (wInfo.wrong > 0 ? `<div style="font-size:10px; color:var(--danger); font-weight:700;">오답률 ${wInfo.rate}% (${wInfo.wrong}/${wInfo.attempts})</div>` : "");
 
       return `
         <div class="simple-row" id="card-${w.id}">
@@ -1078,6 +2038,7 @@ function renderVocabList() {
     const isMastered = state.masteredIds.includes(w.id);
     const enHidden = state.hideEn && !state.revealedEn[w.id];
     const koHidden = state.hideKo && !state.revealedKo[w.id];
+    const wInfo = getWrongRateInfo(w.id);
 
     const enClick = state.hideEn ? `toggleRevealEn('${w.id}', event)` : `playFromWord('${w.id}')`;
     const enHtml = enHidden
@@ -1107,6 +2068,7 @@ function renderVocabList() {
         <div class="tags">
           <span class="tag">#${idx + 1}</span>
           ${w.tags.map(t => `<span class="tag ${t.indexOf("수능") >= 0 ? "suneung" : ""}">${t}</span>`).join("")}
+          ${wInfo.wrong > 0 ? `<span class="tag wrong-tag">오답률 ${wInfo.rate}% (${wInfo.wrong}회)</span>` : ""}
           ${isMastered ? `<span class="tag mastered">완료</span>` : ""}
         </div>
         <div class="word-header-row">
@@ -1219,15 +2181,7 @@ function startWithList(list) {
       return;
     } catch (e) {}
   }
-  if ("speechSynthesis" in window) {
-    try {
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(list[0].word);
-      u.lang = "en-US";
-      u.rate = state.speechSpeed;
-      window.speechSynthesis.speak(u);
-    } catch (e) {}
-  }
+  speakOneShot(list[0].word, "en-US");
 }
 
 function togglePlayPause() {
@@ -1261,17 +2215,38 @@ function stopAudio() {
 function renderReviewList() {
   const elTotal = document.getElementById("statTotal");
   const elMastered = document.getElementById("statMastered");
-  const elLearning = document.getElementById("statLearning");
+  const elWrongTotal = document.getElementById("statWrongTotal");
+  const highWrong = getHighWrongWords();
+
   if (elTotal) elTotal.textContent = String(WORDS_DATA.length);
   if (elMastered) elMastered.textContent = String(state.masteredIds.length);
-  if (elLearning) elLearning.textContent = String(Math.max(0, WORDS_DATA.length - state.masteredIds.length));
+  if (elWrongTotal) elWrongTotal.textContent = String(highWrong.length);
+
+  const wrongContainer = document.getElementById("wrongRankContainer");
+  if (wrongContainer) {
+    wrongContainer.innerHTML = highWrong.length
+      ? highWrong.slice(0, 30).map(w => {
+          const info = getWrongRateInfo(w.id);
+          return `
+            <div class="panel" style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; margin-bottom:8px;">
+              <div>
+                <strong>${w.word}</strong>
+                <span style="font-size:12px; color:var(--muted);"> (${w.meanings.map(m => m.ko).join(", ")})</span>
+                <div style="font-size:11px; color:var(--danger); font-weight:700; margin-top:2px;">오답률 ${info.rate}% (${info.wrong}회 오답 / ${info.attempts}회 시도)</div>
+              </div>
+              <button class="btn btn-sm" onclick="speakOneShot('${w.word.replace(/'/g, "\\'")}', 'en-US')">🔊</button>
+            </div>
+          `;
+        }).join("")
+      : `<div class="panel" style="color:var(--muted); font-size:13px;">누적된 오답 단어가 없습니다. 미션학습모드에서 퀴즈를 풀면 오답률이 자동 기록됩니다.</div>`;
+  }
 
   const listEl = document.getElementById("masteredListContainer");
   if (!listEl) return;
   const masteredWords = WORDS_DATA.filter(w => state.masteredIds.includes(w.id));
   listEl.innerHTML = masteredWords.length
     ? masteredWords.map(w => `
-        <div class="panel" style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px;">
+        <div class="panel" style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; margin-bottom:8px;">
           <div>
             <strong>${w.word}</strong>
             <span style="font-size:12px; color:var(--muted);"> (${w.meanings.map(m => "(" + m.pos + ") " + m.ko).join(", ")})</span>
@@ -1283,7 +2258,7 @@ function renderReviewList() {
 }
 
 applyVisualSettings();
-renderVocabList();
+switchLearningMode(state.learningMode || "seq");
 cacheCurrentListToNative();
 if (window.AndroidBridge && typeof window.AndroidBridge.requestPlaybackState === "function") {
   try { window.AndroidBridge.requestPlaybackState(); } catch (e) {}

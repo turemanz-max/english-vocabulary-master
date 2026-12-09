@@ -1,4 +1,4 @@
-// 저작권 안전 자체 창작 어휘 데이터 (중1 기초 500개 완비)
+// 저작권 안전 자체 창작 어휘 데이터 (큰 파트 5개 × 하루 20단어 소분류 완료)
 window.WORDS_DATA = [
   {
     "id": "v1",
@@ -7,6 +7,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "기초 어휘"
     ],
     "meanings": [
@@ -25,6 +27,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "기초 어휘"
     ],
     "meanings": [
@@ -43,6 +47,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "기초 어휘"
     ],
     "meanings": [
@@ -61,6 +67,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "기초 어휘"
     ],
     "meanings": [
@@ -79,6 +87,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "기초 어휘"
     ],
     "meanings": [
@@ -97,6 +107,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "기초 어휘"
     ],
     "meanings": [
@@ -115,6 +127,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -133,6 +147,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -151,6 +167,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -169,6 +187,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -187,6 +207,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -205,6 +227,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -223,6 +247,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -241,6 +267,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -259,6 +287,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -277,6 +307,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -295,6 +327,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -313,6 +347,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -331,6 +367,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -349,6 +387,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 1일차(20단어)",
+      "Day 01",
       "중등 기초"
     ],
     "meanings": [
@@ -373,6 +413,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 2일차(20단어)",
+      "Day 02",
       "중등 기초"
     ],
     "meanings": [
@@ -391,6 +433,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 2일차(20단어)",
+      "Day 02",
       "중등 기초"
     ],
     "meanings": [
@@ -409,6 +453,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 2일차(20단어)",
+      "Day 02",
       "중등 기초"
     ],
     "meanings": [
@@ -427,6 +473,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 2일차(20단어)",
+      "Day 02",
       "중등 기초"
     ],
     "meanings": [
@@ -445,6 +493,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 2일차(20단어)",
+      "Day 02",
       "중등 기초"
     ],
     "meanings": [
@@ -463,6 +513,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
+      "Part 1 · 2일차(20단어)",
+      "Day 02",
       "중등 기초"
     ],
     "meanings": [
@@ -481,7 +533,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -499,7 +552,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -517,7 +571,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -535,7 +590,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -553,7 +609,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -571,7 +628,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -589,7 +647,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -607,7 +666,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -625,7 +685,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -643,7 +704,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -661,7 +723,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -679,7 +742,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -697,7 +761,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -715,7 +780,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 2일차(20단어)",
+      "Day 02"
     ],
     "meanings": [
       {
@@ -733,7 +799,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -751,7 +818,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -769,7 +837,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -787,7 +856,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -805,7 +875,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -823,7 +894,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -841,7 +913,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -859,7 +932,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -877,7 +951,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -895,7 +970,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -913,7 +989,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -931,7 +1008,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -949,7 +1027,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -967,7 +1046,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -985,7 +1065,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -1003,7 +1084,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -1021,7 +1103,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -1039,7 +1122,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -1057,7 +1141,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -1075,7 +1160,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 3일차(20단어)",
+      "Day 03"
     ],
     "meanings": [
       {
@@ -1093,7 +1179,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1111,7 +1198,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1129,7 +1217,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1147,7 +1236,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1165,7 +1255,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1183,7 +1274,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1201,7 +1293,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1219,7 +1312,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1237,7 +1331,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1255,7 +1350,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1273,7 +1369,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1291,7 +1388,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1309,7 +1407,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1327,7 +1426,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1345,7 +1445,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1363,7 +1464,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1381,7 +1483,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1399,7 +1502,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1417,7 +1521,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1435,7 +1540,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 4일차(20단어)",
+      "Day 04"
     ],
     "meanings": [
       {
@@ -1453,7 +1559,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1471,7 +1578,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1489,7 +1597,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1507,7 +1616,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1525,7 +1635,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1543,7 +1654,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1561,7 +1673,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1579,7 +1692,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1597,7 +1711,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1615,7 +1730,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1633,7 +1749,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1651,7 +1768,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1669,7 +1787,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1687,7 +1806,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1705,7 +1825,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1723,7 +1844,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1741,7 +1863,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1759,7 +1882,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1777,7 +1901,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1795,7 +1920,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 1 · 5일차(20단어)",
+      "Day 05"
     ],
     "meanings": [
       {
@@ -1813,7 +1939,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -1831,7 +1958,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -1849,7 +1977,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -1867,7 +1996,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -1885,7 +2015,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -1903,7 +2034,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -1921,7 +2053,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -1939,7 +2072,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -1957,7 +2091,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -1975,7 +2110,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -1993,7 +2129,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -2011,7 +2148,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -2029,7 +2167,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -2047,7 +2186,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -2065,7 +2205,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -2083,7 +2224,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -2101,7 +2243,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -2119,7 +2262,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -2137,7 +2281,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -2155,7 +2300,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 1일차(20단어)",
+      "Day 06"
     ],
     "meanings": [
       {
@@ -2173,7 +2319,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2191,7 +2338,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2209,7 +2357,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2227,7 +2376,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2245,7 +2395,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2263,7 +2414,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2281,7 +2433,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2299,7 +2452,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2317,7 +2471,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2335,7 +2490,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2353,7 +2509,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2371,7 +2528,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2389,7 +2547,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2407,7 +2566,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2425,7 +2585,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2443,7 +2604,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2461,7 +2623,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2479,7 +2642,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2497,7 +2661,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2515,7 +2680,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 2일차(20단어)",
+      "Day 07"
     ],
     "meanings": [
       {
@@ -2533,7 +2699,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2551,7 +2718,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2569,7 +2737,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2587,7 +2756,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2605,7 +2775,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2623,7 +2794,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2641,7 +2813,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2659,7 +2832,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2677,7 +2851,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2695,7 +2870,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2713,7 +2889,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2731,7 +2908,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2749,7 +2927,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2767,7 +2946,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2785,7 +2965,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2803,7 +2984,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2821,7 +3003,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2839,7 +3022,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2857,7 +3041,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2875,7 +3060,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 3일차(20단어)",
+      "Day 08"
     ],
     "meanings": [
       {
@@ -2893,7 +3079,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -2911,7 +3098,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -2929,7 +3117,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -2947,7 +3136,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -2965,7 +3155,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -2983,7 +3174,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3001,7 +3193,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3019,7 +3212,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3037,7 +3231,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3055,7 +3250,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3073,7 +3269,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3091,7 +3288,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3109,7 +3307,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3127,7 +3326,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3145,7 +3345,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3163,7 +3364,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3181,7 +3383,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3199,7 +3402,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3217,7 +3421,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3235,7 +3440,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 4일차(20단어)",
+      "Day 09"
     ],
     "meanings": [
       {
@@ -3253,7 +3459,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3271,7 +3478,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3289,7 +3497,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3307,7 +3516,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3325,7 +3535,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3343,7 +3554,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3361,7 +3573,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3379,7 +3592,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3397,7 +3611,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3415,7 +3630,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3433,7 +3649,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3451,7 +3668,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3469,7 +3687,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3487,7 +3706,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3505,7 +3725,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3523,7 +3744,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3541,7 +3763,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3559,7 +3782,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3577,7 +3801,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3595,7 +3820,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 2 · 5일차(20단어)",
+      "Day 10"
     ],
     "meanings": [
       {
@@ -3613,7 +3839,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3631,7 +3858,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3649,7 +3877,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3667,7 +3896,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3685,7 +3915,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3703,7 +3934,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3721,7 +3953,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3739,7 +3972,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3757,7 +3991,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3775,7 +4010,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3793,7 +4029,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3811,7 +4048,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3829,7 +4067,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3847,7 +4086,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3865,7 +4105,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3883,7 +4124,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3901,7 +4143,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3919,7 +4162,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3937,7 +4181,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3955,7 +4200,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 1일차(20단어)",
+      "Day 11"
     ],
     "meanings": [
       {
@@ -3973,7 +4219,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -3991,7 +4238,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4009,7 +4257,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4027,7 +4276,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4045,7 +4295,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4063,7 +4314,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4081,7 +4333,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4099,7 +4352,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4117,7 +4371,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4135,7 +4390,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4153,7 +4409,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4171,7 +4428,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4189,7 +4447,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4207,7 +4466,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4225,7 +4485,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4243,7 +4504,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4261,7 +4523,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4279,7 +4542,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4297,7 +4561,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4315,7 +4580,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 2일차(20단어)",
+      "Day 12"
     ],
     "meanings": [
       {
@@ -4333,7 +4599,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4351,7 +4618,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4369,7 +4637,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4387,7 +4656,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4405,7 +4675,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4423,7 +4694,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4441,7 +4713,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4459,7 +4732,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4477,7 +4751,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4495,7 +4770,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4513,7 +4789,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4531,7 +4808,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4549,7 +4827,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4567,7 +4846,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4585,7 +4865,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4603,7 +4884,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4621,7 +4903,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4639,7 +4922,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4657,7 +4941,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4675,7 +4960,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 3일차(20단어)",
+      "Day 13"
     ],
     "meanings": [
       {
@@ -4693,7 +4979,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4711,7 +4998,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4729,7 +5017,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4747,7 +5036,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4765,7 +5055,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4783,7 +5074,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4801,7 +5093,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4819,7 +5112,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4837,7 +5131,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4855,7 +5150,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4873,7 +5169,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4891,7 +5188,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4909,7 +5207,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4927,7 +5226,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4945,7 +5245,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4963,7 +5264,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4981,7 +5283,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -4999,7 +5302,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -5017,7 +5321,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -5035,7 +5340,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 4일차(20단어)",
+      "Day 14"
     ],
     "meanings": [
       {
@@ -5053,7 +5359,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5071,7 +5378,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5089,7 +5397,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5107,7 +5416,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5125,7 +5435,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5143,7 +5454,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5161,7 +5473,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5179,7 +5492,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5197,7 +5511,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5215,7 +5530,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5233,7 +5549,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5251,7 +5568,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5269,7 +5587,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5287,7 +5606,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5305,7 +5625,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5323,7 +5644,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5341,7 +5663,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5359,7 +5682,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
@@ -5377,14 +5701,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "차분한, 고요한",
-        "en": "The calm student shared a helpful answer.",
-        "en_ko": "그 차분한, 고요한 학생이 도움이 되는 답을 나누었다."
+        "en": "A calm example.",
+        "en_ko": "차분한 예시."
       }
     ]
   },
@@ -5395,14 +5720,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 3 · 5일차(20단어)",
+      "Day 15"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "영리한, 재치 있는",
-        "en": "The clever student shared a helpful answer.",
-        "en_ko": "그 영리한, 재치 있는 학생이 도움이 되는 답을 나누었다."
+        "en": "A clever example.",
+        "en_ko": "영리한 예시."
       }
     ]
   },
@@ -5413,14 +5739,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "용감한",
-        "en": "The brave student shared a helpful answer.",
-        "en_ko": "그 용감한 학생이 도움이 되는 답을 나누었다."
+        "en": "A brave example.",
+        "en_ko": "용감한 예시."
       }
     ]
   },
@@ -5431,14 +5758,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "정직한, 솔직한",
-        "en": "The honest student shared a helpful answer.",
-        "en_ko": "그 정직한, 솔직한 학생이 도움이 되는 답을 나누었다."
+        "en": "A honest example.",
+        "en_ko": "정직한 예시."
       }
     ]
   },
@@ -5449,14 +5777,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "쾌활한, 명랑한",
-        "en": "The cheerful student shared a helpful answer.",
-        "en_ko": "그 쾌활한, 명랑한 학생이 도움이 되는 답을 나누었다."
+        "en": "A cheerful example.",
+        "en_ko": "쾌활한 예시."
       }
     ]
   },
@@ -5467,14 +5796,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "호기심이 많은",
-        "en": "The curious student shared a helpful answer.",
-        "en_ko": "그 호기심이 많은 학생이 도움이 되는 답을 나누었다."
+        "en": "A curious example.",
+        "en_ko": "호기심이 많은 예시."
       }
     ]
   },
@@ -5485,14 +5815,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "열심인, 간절히 바라는",
-        "en": "The eager student shared a helpful answer.",
-        "en_ko": "그 열심인, 간절히 바라는 학생이 도움이 되는 답을 나누었다."
+        "en": "A eager example.",
+        "en_ko": "열심인 예시."
       }
     ]
   },
@@ -5503,14 +5834,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "자랑스러운",
-        "en": "The proud student shared a helpful answer.",
-        "en_ko": "그 자랑스러운 학생이 도움이 되는 답을 나누었다."
+        "en": "A proud example.",
+        "en_ko": "자랑스러운 예시."
       }
     ]
   },
@@ -5521,14 +5853,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "수줍어하는",
-        "en": "The shy student shared a helpful answer.",
-        "en_ko": "그 수줍어하는 학생이 도움이 되는 답을 나누었다."
+        "en": "A shy example.",
+        "en_ko": "수줍어하는 예시."
       }
     ]
   },
@@ -5539,14 +5872,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "단정한, 깔끔한",
-        "en": "The neat student shared a helpful answer.",
-        "en_ko": "그 단정한, 깔끔한 학생이 도움이 되는 답을 나누었다."
+        "en": "A neat example.",
+        "en_ko": "단정한 예시."
       }
     ]
   },
@@ -5557,14 +5891,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "어수선한",
-        "en": "The messy student shared a helpful answer.",
-        "en_ko": "그 어수선한 학생이 도움이 되는 답을 나누었다."
+        "en": "A messy example.",
+        "en_ko": "어수선한 예시."
       }
     ]
   },
@@ -5575,14 +5910,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "넓은",
-        "en": "The wide student shared a helpful answer.",
-        "en_ko": "그 넓은 학생이 도움이 되는 답을 나누었다."
+        "en": "A wide example.",
+        "en_ko": "넓은 예시."
       }
     ]
   },
@@ -5593,14 +5929,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "좁은",
-        "en": "The narrow student shared a helpful answer.",
-        "en_ko": "그 좁은 학생이 도움이 되는 답을 나누었다."
+        "en": "A narrow example.",
+        "en_ko": "좁은 예시."
       }
     ]
   },
@@ -5611,14 +5948,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "깊은",
-        "en": "The deep student shared a helpful answer.",
-        "en_ko": "그 깊은 학생이 도움이 되는 답을 나누었다."
+        "en": "A deep example.",
+        "en_ko": "깊은 예시."
       }
     ]
   },
@@ -5629,14 +5967,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "얕은",
-        "en": "The shallow student shared a helpful answer.",
-        "en_ko": "그 얕은 학생이 도움이 되는 답을 나누었다."
+        "en": "A shallow example.",
+        "en_ko": "얕은 예시."
       }
     ]
   },
@@ -5647,14 +5986,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "두꺼운",
-        "en": "The thick student shared a helpful answer.",
-        "en_ko": "그 두꺼운 학생이 도움이 되는 답을 나누었다."
+        "en": "A thick example.",
+        "en_ko": "두꺼운 예시."
       }
     ]
   },
@@ -5665,14 +6005,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "얇은, 마른",
-        "en": "The thin student shared a helpful answer.",
-        "en_ko": "그 얇은, 마른 학생이 도움이 되는 답을 나누었다."
+        "en": "A thin example.",
+        "en_ko": "얇은 예시."
       }
     ]
   },
@@ -5683,14 +6024,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "부드러운",
-        "en": "The soft student shared a helpful answer.",
-        "en_ko": "그 부드러운 학생이 도움이 되는 답을 나누었다."
+        "en": "A soft example.",
+        "en_ko": "부드러운 예시."
       }
     ]
   },
@@ -5701,14 +6043,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "돕다, 도움이 되다",
-        "en": "We help every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 돕다, 도움이 되다."
+        "en": "To help every day.",
+        "en_ko": "매일 돕다하다."
       }
     ]
   },
@@ -5719,14 +6062,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "배우다, 익히다",
-        "en": "We learn every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 배우다, 익히다."
+        "en": "To learn every day.",
+        "en_ko": "매일 배우다하다."
       }
     ]
   },
@@ -5737,14 +6081,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "공부하다, 연구하다",
-        "en": "We study every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 공부하다, 연구하다."
+        "en": "To study every day.",
+        "en_ko": "매일 공부하다하다."
       }
     ]
   },
@@ -5755,14 +6100,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 1일차(20단어)",
+      "Day 16"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "연습하다",
-        "en": "We practice every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 연습하다."
+        "en": "To practice every day.",
+        "en_ko": "매일 연습하다하다."
       }
     ]
   },
@@ -5773,14 +6119,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "확인하다, 점검하다",
-        "en": "We check every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 확인하다, 점검하다."
+        "en": "To check every day.",
+        "en_ko": "매일 확인하다하다."
       }
     ]
   },
@@ -5791,14 +6138,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "노력하다, 시도하다",
-        "en": "We try every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 노력하다, 시도하다."
+        "en": "To try every day.",
+        "en_ko": "매일 노력하다하다."
       }
     ]
   },
@@ -5809,14 +6157,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "사용하다, 쓰다",
-        "en": "We use every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 사용하다, 쓰다."
+        "en": "To use every day.",
+        "en_ko": "매일 사용하다하다."
       }
     ]
   },
@@ -5827,14 +6176,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "알아내다",
-        "en": "We find out every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 알아내다."
+        "en": "To find out every day.",
+        "en_ko": "매일 알아내다하다."
       }
     ]
   },
@@ -5845,14 +6195,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "찾다, 구하다",
-        "en": "We look for every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 찾다, 구하다."
+        "en": "To look for every day.",
+        "en_ko": "매일 찾다하다."
       }
     ]
   },
@@ -5863,14 +6214,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "바라보다",
-        "en": "We look at every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 바라보다."
+        "en": "To look at every day.",
+        "en_ko": "매일 바라보다하다."
       }
     ]
   },
@@ -5881,14 +6233,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "입다, 착용하다",
-        "en": "We put on every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 입다, 착용하다."
+        "en": "To put on every day.",
+        "en_ko": "매일 입다하다."
       }
     ]
   },
@@ -5899,14 +6252,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "벗다, 이륙하다",
-        "en": "We take off every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 벗다, 이륙하다."
+        "en": "To take off every day.",
+        "en_ko": "매일 벗다하다."
       }
     ]
   },
@@ -5917,14 +6271,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "집어 들다, 데리러 가다",
-        "en": "We pick up every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 집어 들다, 데리러 가다."
+        "en": "To pick up every day.",
+        "en_ko": "매일 집어 들다하다."
       }
     ]
   },
@@ -5935,14 +6290,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "치우다, 정리하다",
-        "en": "We put away every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 치우다, 정리하다."
+        "en": "To put away every day.",
+        "en_ko": "매일 치우다하다."
       }
     ]
   },
@@ -5953,14 +6309,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "켜다",
-        "en": "We turn on every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 켜다."
+        "en": "To turn on every day.",
+        "en_ko": "매일 켜다하다."
       }
     ]
   },
@@ -5971,14 +6328,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "끄다",
-        "en": "We turn off every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 끄다."
+        "en": "To turn off every day.",
+        "en_ko": "매일 끄다하다."
       }
     ]
   },
@@ -5989,14 +6347,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "일어나다",
-        "en": "We get up every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 일어나다."
+        "en": "To get up every day.",
+        "en_ko": "매일 일어나다하다."
       }
     ]
   },
@@ -6007,14 +6366,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "나가다, 외출하다",
-        "en": "We go out every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 나가다, 외출하다."
+        "en": "To go out every day.",
+        "en_ko": "매일 나가다하다."
       }
     ]
   },
@@ -6025,14 +6385,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "돌아오다",
-        "en": "We come back every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 돌아오다."
+        "en": "To come back every day.",
+        "en_ko": "매일 돌아오다하다."
       }
     ]
   },
@@ -6043,14 +6404,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "자라다, 성장하다",
-        "en": "We grow up every day to build strong habits.",
-        "en_ko": "우리는 튼튼한 습관을 만들기 위해 매일 자라다, 성장하다."
+        "en": "To grow up every day.",
+        "en_ko": "매일 자라다하다."
       }
     ]
   },
@@ -6061,14 +6423,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "아침 햇살",
-        "en": "We enjoyed the morning sun during our walk.",
-        "en_ko": "우리는 산책하는 동안 아침 햇살을 즐겼다."
+        "en": "A common morning sun.",
+        "en_ko": "흔한 아침 햇살."
       }
     ]
   },
@@ -6079,14 +6442,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "봄날",
-        "en": "We enjoyed the spring day during our walk.",
-        "en_ko": "우리는 산책하는 동안 봄날을 즐겼다."
+        "en": "A common spring day.",
+        "en_ko": "흔한 봄날."
       }
     ]
   },
@@ -6097,14 +6461,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "여름 캠프",
-        "en": "We enjoyed the summer camp during our walk.",
-        "en_ko": "우리는 산책하는 동안 여름 캠프을 즐겼다."
+        "en": "A common summer camp.",
+        "en_ko": "흔한 여름 캠프."
       }
     ]
   },
@@ -6115,14 +6480,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 2일차(20단어)",
+      "Day 17"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "가을바람",
-        "en": "We enjoyed the autumn breeze during our walk.",
-        "en_ko": "우리는 산책하는 동안 가을바람을 즐겼다."
+        "en": "A common autumn breeze.",
+        "en_ko": "흔한 가을바람."
       }
     ]
   },
@@ -6133,14 +6499,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "겨울 코트",
-        "en": "We enjoyed the winter coat during our walk.",
-        "en_ko": "우리는 산책하는 동안 겨울 코트을 즐겼다."
+        "en": "A common winter coat.",
+        "en_ko": "흔한 겨울 코트."
       }
     ]
   },
@@ -6151,14 +6518,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "학교 가방",
-        "en": "We enjoyed the school bag during our walk.",
-        "en_ko": "우리는 산책하는 동안 학교 가방을 즐겼다."
+        "en": "A common school bag.",
+        "en_ko": "흔한 학교 가방."
       }
     ]
   },
@@ -6169,14 +6537,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "공부 책상",
-        "en": "We enjoyed the study desk during our walk.",
-        "en_ko": "우리는 산책하는 동안 공부 책상을 즐겼다."
+        "en": "A common study desk.",
+        "en_ko": "흔한 공부 책상."
       }
     ]
   },
@@ -6187,14 +6556,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "독서 시간",
-        "en": "We enjoyed the reading time during our walk.",
-        "en_ko": "우리는 산책하는 동안 독서 시간을 즐겼다."
+        "en": "A common reading time.",
+        "en_ko": "흔한 독서 시간."
       }
     ]
   },
@@ -6205,14 +6575,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "수업 노트",
-        "en": "We enjoyed the class note during our walk.",
-        "en_ko": "우리는 산책하는 동안 수업 노트을 즐겼다."
+        "en": "A common class note.",
+        "en_ko": "흔한 수업 노트."
       }
     ]
   },
@@ -6223,14 +6594,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "시험지",
-        "en": "We enjoyed the test paper during our walk.",
-        "en_ko": "우리는 산책하는 동안 시험지을 즐겼다."
+        "en": "A common test paper.",
+        "en_ko": "흔한 시험지."
       }
     ]
   },
@@ -6241,14 +6613,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "버스정류장",
-        "en": "We enjoyed the bus stop during our walk.",
-        "en_ko": "우리는 산책하는 동안 버스정류장을 즐겼다."
+        "en": "A common bus stop.",
+        "en_ko": "흔한 버스정류장."
       }
     ]
   },
@@ -6259,14 +6632,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "기차 타기",
-        "en": "We enjoyed the train ride during our walk.",
-        "en_ko": "우리는 산책하는 동안 기차 타기을 즐겼다."
+        "en": "A common train ride.",
+        "en_ko": "흔한 기차 타기."
       }
     ]
   },
@@ -6277,14 +6651,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "공원 벤치",
-        "en": "We enjoyed the park bench during our walk.",
-        "en_ko": "우리는 산책하는 동안 공원 벤치을 즐겼다."
+        "en": "A common park bench.",
+        "en_ko": "흔한 공원 벤치."
       }
     ]
   },
@@ -6295,14 +6670,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "강둑",
-        "en": "We enjoyed the river bank during our walk.",
-        "en_ko": "우리는 산책하는 동안 강둑을 즐겼다."
+        "en": "A common river bank.",
+        "en_ko": "흔한 강둑."
       }
     ]
   },
@@ -6313,14 +6689,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "언덕 꼭대기",
-        "en": "We enjoyed the hill top during our walk.",
-        "en_ko": "우리는 산책하는 동안 언덕 꼭대기을 즐겼다."
+        "en": "A common hill top.",
+        "en_ko": "흔한 언덕 꼭대기."
       }
     ]
   },
@@ -6331,14 +6708,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "바닷바람",
-        "en": "We enjoyed the sea breeze during our walk.",
-        "en_ko": "우리는 산책하는 동안 바닷바람을 즐겼다."
+        "en": "A common sea breeze.",
+        "en_ko": "흔한 바닷바람."
       }
     ]
   },
@@ -6349,14 +6727,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "빗방울",
-        "en": "We enjoyed the rain drop during our walk.",
-        "en_ko": "우리는 산책하는 동안 빗방울을 즐겼다."
+        "en": "A common rain drop.",
+        "en_ko": "흔한 빗방울."
       }
     ]
   },
@@ -6367,14 +6746,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "눈송이",
-        "en": "We enjoyed the snow flake during our walk.",
-        "en_ko": "우리는 산책하는 동안 눈송이을 즐겼다."
+        "en": "A common snow flake.",
+        "en_ko": "흔한 눈송이."
       }
     ]
   },
@@ -6385,14 +6765,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "밤하늘",
-        "en": "We enjoyed the night sky during our walk.",
-        "en_ko": "우리는 산책하는 동안 밤하늘을 즐겼다."
+        "en": "A common night sky.",
+        "en_ko": "흔한 밤하늘."
       }
     ]
   },
@@ -6403,14 +6784,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "별빛",
-        "en": "We enjoyed the star light during our walk.",
-        "en_ko": "우리는 산책하는 동안 별빛을 즐겼다."
+        "en": "A common star light.",
+        "en_ko": "흔한 별빛."
       }
     ]
   },
@@ -6421,14 +6803,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "행동하다",
-        "en": "Students practice 'act' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'act'(행동하다)를 연습한다."
+        "en": "To act every day.",
+        "en_ko": "매일 행동하다하다."
       }
     ]
   },
@@ -6439,14 +6822,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "더하다",
-        "en": "Students practice 'add' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'add'(더하다)를 연습한다."
+        "en": "To add every day.",
+        "en_ko": "매일 더하다하다."
       }
     ]
   },
@@ -6457,14 +6841,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "목표",
-        "en": "Students practice 'aim' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'aim'(목표)를 연습한다."
+        "en": "A common aim.",
+        "en_ko": "흔한 목표."
       }
     ]
   },
@@ -6475,14 +6860,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 3일차(20단어)",
+      "Day 18"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "굽다",
-        "en": "Students practice 'bake' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'bake'(굽다)를 연습한다."
+        "en": "To bake every day.",
+        "en_ko": "매일 굽다하다."
       }
     ]
   },
@@ -6493,14 +6879,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "은행, 강둑",
-        "en": "Students practice 'bank' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'bank'(은행, 강둑)를 연습한다."
+        "en": "A common bank.",
+        "en_ko": "흔한 은행."
       }
     ]
   },
@@ -6511,14 +6898,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "종",
-        "en": "Students practice 'bell' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'bell'(종)를 연습한다."
+        "en": "A common bell.",
+        "en_ko": "흔한 종."
       }
     ]
   },
@@ -6529,14 +6917,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "허리띠",
-        "en": "Students practice 'belt' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'belt'(허리띠)를 연습한다."
+        "en": "A common belt.",
+        "en_ko": "흔한 허리띠."
       }
     ]
   },
@@ -6547,14 +6936,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "구부리다",
-        "en": "Students practice 'bend' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'bend'(구부리다)를 연습한다."
+        "en": "To bend every day.",
+        "en_ko": "매일 구부리다하다."
       }
     ]
   },
@@ -6565,14 +6955,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "요금, 청구서",
-        "en": "Students practice 'bill' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'bill'(요금, 청구서)를 연습한다."
+        "en": "A common bill.",
+        "en_ko": "흔한 요금."
       }
     ]
   },
@@ -6583,14 +6974,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "새",
-        "en": "Students practice 'bird' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'bird'(새)를 연습한다."
+        "en": "A common bird.",
+        "en_ko": "흔한 새."
       }
     ]
   },
@@ -6601,14 +6993,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "물다",
-        "en": "Students practice 'bite' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'bite'(물다)를 연습한다."
+        "en": "To bite every day.",
+        "en_ko": "매일 물다하다."
       }
     ]
   },
@@ -6619,14 +7012,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "불다",
-        "en": "Students practice 'blow' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'blow'(불다)를 연습한다."
+        "en": "To blow every day.",
+        "en_ko": "매일 불다하다."
       }
     ]
   },
@@ -6637,14 +7031,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "뱃놀이",
-        "en": "Students practice 'boat trip' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'boat trip'(뱃놀이)를 연습한다."
+        "en": "A common boat trip.",
+        "en_ko": "흔한 뱃놀이."
       }
     ]
   },
@@ -6655,14 +7050,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "끓이다",
-        "en": "Students practice 'boil' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'boil'(끓이다)를 연습한다."
+        "en": "To boil every day.",
+        "en_ko": "매일 끓이다하다."
       }
     ]
   },
@@ -6673,14 +7069,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "뼈",
-        "en": "Students practice 'bone' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'bone'(뼈)를 연습한다."
+        "en": "A common bone.",
+        "en_ko": "흔한 뼈."
       }
     ]
   },
@@ -6691,14 +7088,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "부츠, 장화",
-        "en": "Students practice 'boot' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'boot'(부츠, 장화)를 연습한다."
+        "en": "A common boot.",
+        "en_ko": "흔한 부츠."
       }
     ]
   },
@@ -6709,14 +7107,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "태어난",
-        "en": "Students practice 'born' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'born'(태어난)를 연습한다."
+        "en": "A born example.",
+        "en_ko": "태어난 예시."
       }
     ]
   },
@@ -6727,14 +7126,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "그릇, 사발",
-        "en": "Students practice 'bowl' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'bowl'(그릇, 사발)를 연습한다."
+        "en": "A common bowl.",
+        "en_ko": "흔한 그릇."
       }
     ]
   },
@@ -6745,14 +7145,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "상자",
-        "en": "Students practice 'box' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'box'(상자)를 연습한다."
+        "en": "A common box.",
+        "en_ko": "흔한 상자."
       }
     ]
   },
@@ -6763,14 +7164,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "타다, 태우다",
-        "en": "Students practice 'burn' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'burn'(타다, 태우다)를 연습한다."
+        "en": "To burn every day.",
+        "en_ko": "매일 타다하다."
       }
     ]
   },
@@ -6781,14 +7183,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "캠프, 야영",
-        "en": "Students practice 'camp' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'camp'(캠프, 야영)를 연습한다."
+        "en": "A common camp.",
+        "en_ko": "흔한 캠프."
       }
     ]
   },
@@ -6799,14 +7202,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "카드",
-        "en": "Students practice 'card' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'card'(카드)를 연습한다."
+        "en": "A common card.",
+        "en_ko": "흔한 카드."
       }
     ]
   },
@@ -6817,14 +7221,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "보살핌, 주의",
-        "en": "Students practice 'care' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'care'(보살핌, 주의)를 연습한다."
+        "en": "A common care.",
+        "en_ko": "흔한 보살핌."
       }
     ]
   },
@@ -6835,14 +7240,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 4일차(20단어)",
+      "Day 19"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "경우, 상자",
-        "en": "Students practice 'case' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'case'(경우, 상자)를 연습한다."
+        "en": "A common case.",
+        "en_ko": "흔한 경우."
       }
     ]
   },
@@ -6853,14 +7259,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "동굴",
-        "en": "Students practice 'cave' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'cave'(동굴)를 연습한다."
+        "en": "A common cave.",
+        "en_ko": "흔한 동굴."
       }
     ]
   },
@@ -6871,14 +7278,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "센트",
-        "en": "Students practice 'cent' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'cent'(센트)를 연습한다."
+        "en": "A common cent.",
+        "en_ko": "흔한 센트."
       }
     ]
   },
@@ -6889,14 +7297,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "사슬, 연쇄",
-        "en": "Students practice 'chain' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'chain'(사슬, 연쇄)를 연습한다."
+        "en": "A common chain.",
+        "en_ko": "흔한 사슬."
       }
     ]
   },
@@ -6907,14 +7316,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "분필",
-        "en": "Students practice 'chalk' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'chalk'(분필)를 연습한다."
+        "en": "A common chalk.",
+        "en_ko": "흔한 분필."
       }
     ]
   },
@@ -6925,14 +7335,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "도표, 차트",
-        "en": "Students practice 'chart' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'chart'(도표, 차트)를 연습한다."
+        "en": "A common chart.",
+        "en_ko": "흔한 도표."
       }
     ]
   },
@@ -6943,14 +7354,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "수다 떨다",
-        "en": "Students practice 'chat' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'chat'(수다 떨다)를 연습한다."
+        "en": "To chat every day.",
+        "en_ko": "매일 수다 떨다하다."
       }
     ]
   },
@@ -6961,14 +7373,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "싼, 저렴한",
-        "en": "Students practice 'cheap' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'cheap'(싼, 저렴한)를 연습한다."
+        "en": "A cheap example.",
+        "en_ko": "싼 예시."
       }
     ]
   },
@@ -6979,14 +7392,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "가슴, 상자",
-        "en": "Students practice 'chest' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'chest'(가슴, 상자)를 연습한다."
+        "en": "A common chest.",
+        "en_ko": "흔한 가슴."
       }
     ]
   },
@@ -6997,14 +7411,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "턱",
-        "en": "Students practice 'chin' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'chin'(턱)를 연습한다."
+        "en": "A common chin.",
+        "en_ko": "흔한 턱."
       }
     ]
   },
@@ -7015,14 +7430,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "조각, 칩",
-        "en": "Students practice 'chip' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'chip'(조각, 칩)를 연습한다."
+        "en": "A common chip.",
+        "en_ko": "흔한 조각."
       }
     ]
   },
@@ -7033,14 +7449,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "동아리, 클럽",
-        "en": "Students practice 'club' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'club'(동아리, 클럽)를 연습한다."
+        "en": "A common club.",
+        "en_ko": "흔한 동아리."
       }
     ]
   },
@@ -7051,14 +7468,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "코트",
-        "en": "Students practice 'coat' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'coat'(코트)를 연습한다."
+        "en": "A common coat.",
+        "en_ko": "흔한 코트."
       }
     ]
   },
@@ -7069,14 +7487,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "동전",
-        "en": "Students practice 'coin' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'coin'(동전)를 연습한다."
+        "en": "A common coin.",
+        "en_ko": "흔한 동전."
       }
     ]
   },
@@ -7087,14 +7506,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "빗",
-        "en": "Students practice 'comb' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'comb'(빗)를 연습한다."
+        "en": "A common comb.",
+        "en_ko": "흔한 빗."
       }
     ]
   },
@@ -7105,14 +7525,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "요리책",
-        "en": "Students practice 'cook book' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'cook book'(요리책)를 연습한다."
+        "en": "A common cook book.",
+        "en_ko": "흔한 요리책."
       }
     ]
   },
@@ -7123,14 +7544,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "시원한 날",
-        "en": "Students practice 'cool day' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'cool day'(시원한 날)를 연습한다."
+        "en": "A common cool day.",
+        "en_ko": "흔한 시원한 날."
       }
     ]
   },
@@ -7141,14 +7563,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "옥수수",
-        "en": "Students practice 'corn' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'corn'(옥수수)를 연습한다."
+        "en": "A common corn.",
+        "en_ko": "흔한 옥수수."
       }
     ]
   },
@@ -7159,14 +7582,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "세다, 계산하다",
-        "en": "Students practice 'count' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'count'(세다, 계산하다)를 연습한다."
+        "en": "To count every day.",
+        "en_ko": "매일 세다하다."
       }
     ]
   },
@@ -7177,14 +7601,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "덮다",
-        "en": "Students practice 'cover' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'cover'(덮다)를 연습한다."
+        "en": "To cover every day.",
+        "en_ko": "매일 덮다하다."
       }
     ]
   },
@@ -7195,14 +7620,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 4 · 5일차(20단어)",
+      "Day 20"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "소",
-        "en": "Students practice 'cow' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'cow'(소)를 연습한다."
+        "en": "A common cow.",
+        "en_ko": "흔한 소."
       }
     ]
   },
@@ -7213,14 +7639,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "게",
-        "en": "Students practice 'crab' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'crab'(게)를 연습한다."
+        "en": "A common crab.",
+        "en_ko": "흔한 게."
       }
     ]
   },
@@ -7231,14 +7658,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "까마귀",
-        "en": "Students practice 'crow' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'crow'(까마귀)를 연습한다."
+        "en": "A common crow.",
+        "en_ko": "흔한 까마귀."
       }
     ]
   },
@@ -7249,14 +7677,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "울다, 외치다",
-        "en": "Students practice 'cry' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'cry'(울다, 외치다)를 연습한다."
+        "en": "To cry every day.",
+        "en_ko": "매일 울다하다."
       }
     ]
   },
@@ -7267,14 +7696,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "컵",
-        "en": "Students practice 'cup' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'cup'(컵)를 연습한다."
+        "en": "A common cup.",
+        "en_ko": "흔한 컵."
       }
     ]
   },
@@ -7285,14 +7715,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "날짜",
-        "en": "Students practice 'date' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'date'(날짜)를 연습한다."
+        "en": "A common date.",
+        "en_ko": "흔한 날짜."
       }
     ]
   },
@@ -7303,14 +7734,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "날, 낮",
-        "en": "Students practice 'day' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'day'(날, 낮)를 연습한다."
+        "en": "A common day.",
+        "en_ko": "흔한 날."
       }
     ]
   },
@@ -7321,14 +7753,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "친애하는, 소중한",
-        "en": "Students practice 'dear' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'dear'(친애하는, 소중한)를 연습한다."
+        "en": "A dear example.",
+        "en_ko": "친애하는 예시."
       }
     ]
   },
@@ -7339,14 +7772,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "사슴",
-        "en": "Students practice 'deer' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'deer'(사슴)를 연습한다."
+        "en": "A common deer.",
+        "en_ko": "흔한 사슴."
       }
     ]
   },
@@ -7357,14 +7791,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "책상 스탠드",
-        "en": "Students practice 'desk lamp' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'desk lamp'(책상 스탠드)를 연습한다."
+        "en": "A common desk lamp.",
+        "en_ko": "흔한 책상 스탠드."
       }
     ]
   },
@@ -7375,14 +7810,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "파다",
-        "en": "Students practice 'dig' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'dig'(파다)를 연습한다."
+        "en": "To dig every day.",
+        "en_ko": "매일 파다하다."
       }
     ]
   },
@@ -7393,14 +7829,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "접시, 요리",
-        "en": "Students practice 'dish' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'dish'(접시, 요리)를 연습한다."
+        "en": "A common dish.",
+        "en_ko": "흔한 접시."
       }
     ]
   },
@@ -7411,14 +7848,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "뛰어들다, 잠수하다",
-        "en": "Students practice 'dive' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'dive'(뛰어들다, 잠수하다)를 연습한다."
+        "en": "To dive every day.",
+        "en_ko": "매일 뛰어들다하다."
       }
     ]
   },
@@ -7429,14 +7867,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "인형",
-        "en": "Students practice 'doll' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'doll'(인형)를 연습한다."
+        "en": "A common doll.",
+        "en_ko": "흔한 인형."
       }
     ]
   },
@@ -7447,14 +7886,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "점",
-        "en": "Students practice 'dot' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'dot'(점)를 연습한다."
+        "en": "A common dot.",
+        "en_ko": "흔한 점."
       }
     ]
   },
@@ -7465,14 +7905,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "비둘기",
-        "en": "Students practice 'dove' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'dove'(비둘기)를 연습한다."
+        "en": "A common dove.",
+        "en_ko": "흔한 비둘기."
       }
     ]
   },
@@ -7483,14 +7924,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "선을 긋다",
-        "en": "Students practice 'draw line' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'draw line'(선을 긋다)를 연습한다."
+        "en": "To draw line every day.",
+        "en_ko": "매일 선을 긋다하다."
       }
     ]
   },
@@ -7501,14 +7943,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "꿈",
-        "en": "Students practice 'dream' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'dream'(꿈)를 연습한다."
+        "en": "A common dream.",
+        "en_ko": "흔한 꿈."
       }
     ]
   },
@@ -7519,14 +7962,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "옷, 드레스",
-        "en": "Students practice 'dress' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'dress'(옷, 드레스)를 연습한다."
+        "en": "A common dress.",
+        "en_ko": "흔한 옷."
       }
     ]
   },
@@ -7537,14 +7981,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "연습, 드릴",
-        "en": "Students practice 'drill' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'drill'(연습, 드릴)를 연습한다."
+        "en": "A common drill.",
+        "en_ko": "흔한 연습."
       }
     ]
   },
@@ -7555,14 +8000,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 1일차(20단어)",
+      "Day 21"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "북, 드럼",
-        "en": "Students practice 'drum' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'drum'(북, 드럼)를 연습한다."
+        "en": "A common drum.",
+        "en_ko": "흔한 북."
       }
     ]
   },
@@ -7573,14 +8019,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "마른, 건조한",
-        "en": "Students practice 'dry' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'dry'(마른, 건조한)를 연습한다."
+        "en": "A dry example.",
+        "en_ko": "마른 예시."
       }
     ]
   },
@@ -7591,14 +8038,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "오리",
-        "en": "Students practice 'duck' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'duck'(오리)를 연습한다."
+        "en": "A common duck.",
+        "en_ko": "흔한 오리."
       }
     ]
   },
@@ -7609,14 +8057,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "먼지",
-        "en": "Students practice 'dust' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'dust'(먼지)를 연습한다."
+        "en": "A common dust.",
+        "en_ko": "흔한 먼지."
       }
     ]
   },
@@ -7627,14 +8076,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "귀",
-        "en": "Students practice 'ear' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'ear'(귀)를 연습한다."
+        "en": "A common ear.",
+        "en_ko": "흔한 귀."
       }
     ]
   },
@@ -7645,14 +8095,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "동쪽",
-        "en": "Students practice 'east' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'east'(동쪽)를 연습한다."
+        "en": "A common east.",
+        "en_ko": "흔한 동쪽."
       }
     ]
   },
@@ -7663,14 +8114,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "쉬운 방법",
-        "en": "Students practice 'easy way' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'easy way'(쉬운 방법)를 연습한다."
+        "en": "A common easy way.",
+        "en_ko": "흔한 쉬운 방법."
       }
     ]
   },
@@ -7681,14 +8133,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "가장자리",
-        "en": "Students practice 'edge' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'edge'(가장자리)를 연습한다."
+        "en": "A common edge.",
+        "en_ko": "흔한 가장자리."
       }
     ]
   },
@@ -7699,14 +8152,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "끝",
-        "en": "Students practice 'end' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'end'(끝)를 연습한다."
+        "en": "A common end.",
+        "en_ko": "흔한 끝."
       }
     ]
   },
@@ -7717,14 +8171,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "눈",
-        "en": "Students practice 'eye' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'eye'(눈)를 연습한다."
+        "en": "A common eye.",
+        "en_ko": "흔한 눈."
       }
     ]
   },
@@ -7735,14 +8190,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "얼굴",
-        "en": "Students practice 'face' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'face'(얼굴)를 연습한다."
+        "en": "A common face.",
+        "en_ko": "흔한 얼굴."
       }
     ]
   },
@@ -7753,14 +8209,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "사실",
-        "en": "Students practice 'fact' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fact'(사실)를 연습한다."
+        "en": "A common fact.",
+        "en_ko": "흔한 사실."
       }
     ]
   },
@@ -7771,14 +8228,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "실패하다",
-        "en": "Students practice 'fail' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fail'(실패하다)를 연습한다."
+        "en": "To fail every day.",
+        "en_ko": "매일 실패하다하다."
       }
     ]
   },
@@ -7789,14 +8247,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "공정한, 맑은",
-        "en": "Students practice 'fair' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fair'(공정한, 맑은)를 연습한다."
+        "en": "A fair example.",
+        "en_ko": "공정한 예시."
       }
     ]
   },
@@ -7807,14 +8266,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "떨어지다, 가을이 오다",
-        "en": "Students practice 'fall' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fall'(떨어지다, 가을이 오다)를 연습한다."
+        "en": "To fall every day.",
+        "en_ko": "매일 떨어지다하다."
       }
     ]
   },
@@ -7825,14 +8285,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "선풍기, 팬",
-        "en": "Students practice 'fan' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fan'(선풍기, 팬)를 연습한다."
+        "en": "A common fan.",
+        "en_ko": "흔한 선풍기."
       }
     ]
   },
@@ -7843,14 +8304,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "먼, 멀리 떨어진",
-        "en": "Students practice 'far' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'far'(먼, 멀리 떨어진)를 연습한다."
+        "en": "A far example.",
+        "en_ko": "먼 예시."
       }
     ]
   },
@@ -7861,14 +8323,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "농장",
-        "en": "Students practice 'farm' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'farm'(농장)를 연습한다."
+        "en": "A common farm.",
+        "en_ko": "흔한 농장."
       }
     ]
   },
@@ -7879,14 +8342,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "빠른 열차",
-        "en": "Students practice 'fast train' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fast train'(빠른 열차)를 연습한다."
+        "en": "A common fast train.",
+        "en_ko": "흔한 빠른 열차."
       }
     ]
   },
@@ -7897,14 +8361,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "뚱뚱한, 기름진",
-        "en": "Students practice 'fat' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fat'(뚱뚱한, 기름진)를 연습한다."
+        "en": "A fat example.",
+        "en_ko": "뚱뚱한 예시."
       }
     ]
   },
@@ -7915,14 +8380,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 2일차(20단어)",
+      "Day 22"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "두려움",
-        "en": "Students practice 'fear' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fear'(두려움)를 연습한다."
+        "en": "A common fear.",
+        "en_ko": "흔한 두려움."
       }
     ]
   },
@@ -7933,14 +8399,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "먹이를 주다",
-        "en": "Students practice 'feed' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'feed'(먹이를 주다)를 연습한다."
+        "en": "To feed every day.",
+        "en_ko": "매일 먹이를 주다하다."
       }
     ]
   },
@@ -7951,14 +8418,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "느끼다",
-        "en": "Students practice 'feel' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'feel'(느끼다)를 연습한다."
+        "en": "To feel every day.",
+        "en_ko": "매일 느끼다하다."
       }
     ]
   },
@@ -7969,14 +8437,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "발들",
-        "en": "Students practice 'feet' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'feet'(발들)를 연습한다."
+        "en": "A common feet.",
+        "en_ko": "흔한 발들."
       }
     ]
   },
@@ -7987,14 +8456,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "들판, 분야",
-        "en": "Students practice 'field' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'field'(들판, 분야)를 연습한다."
+        "en": "A common field.",
+        "en_ko": "흔한 들판."
       }
     ]
   },
@@ -8005,14 +8475,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "채우다",
-        "en": "Students practice 'fill' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fill'(채우다)를 연습한다."
+        "en": "To fill every day.",
+        "en_ko": "매일 채우다하다."
       }
     ]
   },
@@ -8023,14 +8494,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "영화, 필름",
-        "en": "Students practice 'film' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'film'(영화, 필름)를 연습한다."
+        "en": "A common film.",
+        "en_ko": "흔한 영화."
       }
     ]
   },
@@ -8041,14 +8513,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "열쇠를 찾다",
-        "en": "Students practice 'find key' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'find key'(열쇠를 찾다)를 연습한다."
+        "en": "To find key every day.",
+        "en_ko": "매일 열쇠를 찾다하다."
       }
     ]
   },
@@ -8059,14 +8532,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "좋은, 괜찮은",
-        "en": "Students practice 'fine' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fine'(좋은, 괜찮은)를 연습한다."
+        "en": "A fine example.",
+        "en_ko": "좋은 예시."
       }
     ]
   },
@@ -8077,14 +8551,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "반딧불이",
-        "en": "Students practice 'fire fly' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fire fly'(반딧불이)를 연습한다."
+        "en": "A common fire fly.",
+        "en_ko": "흔한 반딧불이."
       }
     ]
   },
@@ -8095,14 +8570,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "깃발",
-        "en": "Students practice 'flag' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'flag'(깃발)를 연습한다."
+        "en": "A common flag.",
+        "en_ko": "흔한 깃발."
       }
     ]
   },
@@ -8113,14 +8589,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "평평한",
-        "en": "Students practice 'flat' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'flat'(평평한)를 연습한다."
+        "en": "A flat example.",
+        "en_ko": "평평한 예시."
       }
     ]
   },
@@ -8131,14 +8608,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "날아갔다",
-        "en": "Students practice 'flew' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'flew'(날아갔다)를 연습한다."
+        "en": "To flew every day.",
+        "en_ko": "매일 날아갔다하다."
       }
     ]
   },
@@ -8149,14 +8627,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "뒤집다",
-        "en": "Students practice 'flip' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'flip'(뒤집다)를 연습한다."
+        "en": "To flip every day.",
+        "en_ko": "매일 뒤집다하다."
       }
     ]
   },
@@ -8167,14 +8646,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "뜨다, 떠다니다",
-        "en": "Students practice 'float' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'float'(뜨다, 떠다니다)를 연습한다."
+        "en": "To float every day.",
+        "en_ko": "매일 뜨다하다."
       }
     ]
   },
@@ -8185,14 +8665,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "홍수",
-        "en": "Students practice 'flood' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'flood'(홍수)를 연습한다."
+        "en": "A common flood.",
+        "en_ko": "흔한 홍수."
       }
     ]
   },
@@ -8203,14 +8684,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "바닥 매트",
-        "en": "Students practice 'floor mat' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'floor mat'(바닥 매트)를 연습한다."
+        "en": "A common floor mat.",
+        "en_ko": "흔한 바닥 매트."
       }
     ]
   },
@@ -8221,14 +8703,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "흐르다",
-        "en": "Students practice 'flow' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'flow'(흐르다)를 연습한다."
+        "en": "To flow every day.",
+        "en_ko": "매일 흐르다하다."
       }
     ]
   },
@@ -8239,14 +8722,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "날다",
-        "en": "Students practice 'fly' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fly'(날다)를 연습한다."
+        "en": "To fly every day.",
+        "en_ko": "매일 날다하다."
       }
     ]
   },
@@ -8257,14 +8741,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "접다",
-        "en": "Students practice 'fold' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fold'(접다)를 연습한다."
+        "en": "To fold every day.",
+        "en_ko": "매일 접다하다."
       }
     ]
   },
@@ -8275,14 +8760,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 3일차(20단어)",
+      "Day 23"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "사람들, 민속의",
-        "en": "Students practice 'folk' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'folk'(사람들, 민속의)를 연습한다."
+        "en": "A common folk.",
+        "en_ko": "흔한 사람들."
       }
     ]
   },
@@ -8293,14 +8779,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "따르다, 뒤따르다",
-        "en": "Students practice 'follow' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'follow'(따르다, 뒤따르다)를 연습한다."
+        "en": "To follow every day.",
+        "en_ko": "매일 따르다하다."
       }
     ]
   },
@@ -8311,14 +8798,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "좋아하는, 다정한",
-        "en": "Students practice 'fond' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fond'(좋아하는, 다정한)를 연습한다."
+        "en": "A fond example.",
+        "en_ko": "좋아하는 예시."
       }
     ]
   },
@@ -8329,14 +8817,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "발, 피트",
-        "en": "Students practice 'foot' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'foot'(발, 피트)를 연습한다."
+        "en": "A common foot.",
+        "en_ko": "흔한 발."
       }
     ]
   },
@@ -8347,14 +8836,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "형태, 양식",
-        "en": "Students practice 'form' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'form'(형태, 양식)를 연습한다."
+        "en": "A common form.",
+        "en_ko": "흔한 형태."
       }
     ]
   },
@@ -8365,14 +8855,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "여우",
-        "en": "Students practice 'fox' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fox'(여우)를 연습한다."
+        "en": "A common fox.",
+        "en_ko": "흔한 여우."
       }
     ]
   },
@@ -8383,14 +8874,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "자유로운, 무료의",
-        "en": "Students practice 'free' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'free'(자유로운, 무료의)를 연습한다."
+        "en": "A free example.",
+        "en_ko": "자유로운 예시."
       }
     ]
   },
@@ -8401,14 +8893,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "개구리",
-        "en": "Students practice 'frog' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'frog'(개구리)를 연습한다."
+        "en": "A common frog.",
+        "en_ko": "흔한 개구리."
       }
     ]
   },
@@ -8419,14 +8912,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "앞, 전면",
-        "en": "Students practice 'front' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'front'(앞, 전면)를 연습한다."
+        "en": "A common front.",
+        "en_ko": "흔한 앞."
       }
     ]
   },
@@ -8437,14 +8931,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "과일 그릇",
-        "en": "Students practice 'fruit bowl' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fruit bowl'(과일 그릇)를 연습한다."
+        "en": "A common fruit bowl.",
+        "en_ko": "흔한 과일 그릇."
       }
     ]
   },
@@ -8455,14 +8950,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "가득 찬, 배부른",
-        "en": "Students practice 'full' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'full'(가득 찬, 배부른)를 연습한다."
+        "en": "A full example.",
+        "en_ko": "가득 찬 예시."
       }
     ]
   },
@@ -8473,14 +8969,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "재미, 즐거움",
-        "en": "Students practice 'fun' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'fun'(재미, 즐거움)를 연습한다."
+        "en": "A common fun.",
+        "en_ko": "흔한 재미."
       }
     ]
   },
@@ -8491,14 +8988,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "문, 대문",
-        "en": "Students practice 'gate' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'gate'(문, 대문)를 연습한다."
+        "en": "A common gate.",
+        "en_ko": "흔한 문."
       }
     ]
   },
@@ -8509,14 +9007,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "선물, 재능",
-        "en": "Students practice 'gift' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'gift'(선물, 재능)를 연습한다."
+        "en": "A common gift.",
+        "en_ko": "흔한 선물."
       }
     ]
   },
@@ -8527,14 +9026,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "소녀",
-        "en": "Students practice 'girl' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'girl'(소녀)를 연습한다."
+        "en": "A common girl.",
+        "en_ko": "흔한 소녀."
       }
     ]
   },
@@ -8545,14 +9045,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "기쁜, 반가운",
-        "en": "Students practice 'glad' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'glad'(기쁜, 반가운)를 연습한다."
+        "en": "A glad example.",
+        "en_ko": "기쁜 예시."
       }
     ]
   },
@@ -8563,14 +9064,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "유리, 컵",
-        "en": "Students practice 'glass' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'glass'(유리, 컵)를 연습한다."
+        "en": "A common glass.",
+        "en_ko": "흔한 유리."
       }
     ]
   },
@@ -8581,14 +9083,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "염소",
-        "en": "Students practice 'goat' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'goat'(염소)를 연습한다."
+        "en": "A common goat.",
+        "en_ko": "흔한 염소."
       }
     ]
   },
@@ -8599,14 +9102,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "금반지",
-        "en": "Students practice 'gold ring' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'gold ring'(금반지)를 연습한다."
+        "en": "A common gold ring.",
+        "en_ko": "흔한 금반지."
       }
     ]
   },
@@ -8617,14 +9121,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "좋은",
-        "en": "Students practice 'good' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'good'(좋은)를 연습한다."
+        "en": "A good example.",
+        "en_ko": "좋은 예시."
       }
     ]
   },
@@ -8635,14 +9140,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 4일차(20단어)",
+      "Day 24"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "거위",
-        "en": "Students practice 'goose' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'goose'(거위)를 연습한다."
+        "en": "A common goose.",
+        "en_ko": "흔한 거위."
       }
     ]
   },
@@ -8653,14 +9159,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "웅장한, 훌륭한",
-        "en": "Students practice 'grand' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'grand'(웅장한, 훌륭한)를 연습한다."
+        "en": "A grand example.",
+        "en_ko": "웅장한 예시."
       }
     ]
   },
@@ -8671,14 +9178,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "포도",
-        "en": "Students practice 'grape' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'grape'(포도)를 연습한다."
+        "en": "A common grape.",
+        "en_ko": "흔한 포도."
       }
     ]
   },
@@ -8689,14 +9197,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "회색의",
-        "en": "Students practice 'gray' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'gray'(회색의)를 연습한다."
+        "en": "A gray example.",
+        "en_ko": "회색의 예시."
       }
     ]
   },
@@ -8707,14 +9216,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "훌륭한, 큰",
-        "en": "Students practice 'great' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'great'(훌륭한, 큰)를 연습한다."
+        "en": "A great example.",
+        "en_ko": "훌륭한 예시."
       }
     ]
   },
@@ -8725,14 +9235,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "형용사",
         "ko": "초록색의, 푸른",
-        "en": "Students practice 'green' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'green'(초록색의, 푸른)를 연습한다."
+        "en": "A green example.",
+        "en_ko": "초록색의 예시."
       }
     ]
   },
@@ -8743,14 +9254,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "자랐다",
-        "en": "Students practice 'grew' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'grew'(자랐다)를 연습한다."
+        "en": "To grew every day.",
+        "en_ko": "매일 자랐다하다."
       }
     ]
   },
@@ -8761,14 +9273,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "모둠 활동",
-        "en": "Students practice 'group work' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'group work'(모둠 활동)를 연습한다."
+        "en": "A common group work.",
+        "en_ko": "흔한 모둠 활동."
       }
     ]
   },
@@ -8779,14 +9292,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "자라다, 재배하다",
-        "en": "Students practice 'grow' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'grow'(자라다, 재배하다)를 연습한다."
+        "en": "To grow every day.",
+        "en_ko": "매일 자라다하다."
       }
     ]
   },
@@ -8797,14 +9311,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "경비원, 보호",
-        "en": "Students practice 'guard' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'guard'(경비원, 보호)를 연습한다."
+        "en": "A common guard.",
+        "en_ko": "흔한 경비원."
       }
     ]
   },
@@ -8815,14 +9330,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "손님",
-        "en": "Students practice 'guest' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'guest'(손님)를 연습한다."
+        "en": "A common guest.",
+        "en_ko": "흔한 손님."
       }
     ]
   },
@@ -8833,14 +9349,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "안내서, 안내자",
-        "en": "Students practice 'guide' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'guide'(안내서, 안내자)를 연습한다."
+        "en": "A common guide.",
+        "en_ko": "흔한 안내서."
       }
     ]
   },
@@ -8851,14 +9368,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "껌, 잇몸",
-        "en": "Students practice 'gum' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'gum'(껌, 잇몸)를 연습한다."
+        "en": "A common gum.",
+        "en_ko": "흔한 껌."
       }
     ]
   },
@@ -8869,14 +9387,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "체육관",
-        "en": "Students practice 'gym' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'gym'(체육관)를 연습한다."
+        "en": "A common gym.",
+        "en_ko": "흔한 체육관."
       }
     ]
   },
@@ -8887,14 +9406,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "머리카락",
-        "en": "Students practice 'hair' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'hair'(머리카락)를 연습한다."
+        "en": "A common hair.",
+        "en_ko": "흔한 머리카락."
       }
     ]
   },
@@ -8905,14 +9425,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "절반, 반",
-        "en": "Students practice 'half' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'half'(절반, 반)를 연습한다."
+        "en": "A common half.",
+        "en_ko": "흔한 절반."
       }
     ]
   },
@@ -8923,14 +9444,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "복도, 회관",
-        "en": "Students practice 'hall' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'hall'(복도, 회관)를 연습한다."
+        "en": "A common hall.",
+        "en_ko": "흔한 복도."
       }
     ]
   },
@@ -8941,14 +9463,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "손",
-        "en": "Students practice 'hand' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'hand'(손)를 연습한다."
+        "en": "A common hand.",
+        "en_ko": "흔한 손."
       }
     ]
   },
@@ -8959,14 +9482,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "걸다, 매달다",
-        "en": "Students practice 'hang' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'hang'(걸다, 매달다)를 연습한다."
+        "en": "To hang every day.",
+        "en_ko": "매일 걸다하다."
       }
     ]
   },
@@ -8977,14 +9501,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "명사",
         "ko": "모자",
-        "en": "Students practice 'hat' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'hat'(모자)를 연습한다."
+        "en": "A common hat.",
+        "en_ko": "흔한 모자."
       }
     ]
   },
@@ -8995,14 +9520,15 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중1 기초",
-      "중1 500"
+      "Part 5 · 5일차(20단어)",
+      "Day 25"
     ],
     "meanings": [
       {
         "pos": "동사",
         "ko": "소음을 싫어하다",
-        "en": "Students practice 'hate noise' during middle school English study.",
-        "en_ko": "학생들은 중학교 영어 학습 시간에 'hate noise'(소음을 싫어하다)를 연습한다."
+        "en": "To hate noise every day.",
+        "en_ko": "매일 소음을 싫어하다하다."
       }
     ]
   },
@@ -9019,8 +9545,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "환경, 주변 여건",
-        "en": "Clean rivers help keep the local environment healthy.",
-        "en_ko": "깨끗한 강은 지역 환경을 건강하게 유지하는 데 도움이 된다."
+        "en": "Good environment helps students solve problems in daily life.",
+        "en_ko": "좋은 환경은/는 일상생활에서 문제를 해결하도록 돕는다."
       }
     ]
   },
@@ -9037,8 +9563,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "향상시키다, 개선되다",
-        "en": "Regular practice can improve your listening skills.",
-        "en_ko": "꾸준한 연습은 듣기 실력을 향상시킬 수 있다."
+        "en": "We try to improve carefully before the test starts.",
+        "en_ko": "우리는 시험이 시작되기 전에 향상시키다려고 노력한다."
       }
     ]
   },
@@ -9055,8 +9581,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "노력, 수고",
-        "en": "Completing the project took months of steady effort.",
-        "en_ko": "그 프로젝트를 마치는 데 몇 달간의 꾸준한 노력이 들었다."
+        "en": "Good effort helps students solve problems in daily life.",
+        "en_ko": "좋은 노력은/는 일상생활에서 문제를 해결하도록 돕는다."
       }
     ]
   },
@@ -9073,8 +9599,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "편리한, 이용하기 쉬운",
-        "en": "A bus stop right outside makes commuting convenient.",
-        "en_ko": "바로 앞 버스정류장 덕분에 출퇴근이 편리하다."
+        "en": "It is convenient to plan ahead when you have a busy week.",
+        "en_ko": "바쁜 한 주가 있을 때는 미리 계획하는 것이 편리한다."
       }
     ]
   },
@@ -9091,8 +9617,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "막다, 예방하다",
-        "en": "Wearing a helmet helps prevent serious head injuries.",
-        "en_ko": "헬멧을 착용하면 심각한 머리 부상을 예방하는 데 도움이 된다."
+        "en": "We try to prevent carefully before the test starts.",
+        "en_ko": "우리는 시험이 시작되기 전에 막다려고 노력한다."
       }
     ]
   },
@@ -9109,14 +9635,386 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "인내심 있는, 참을성 있는",
-        "en": "A patient teacher explains difficult ideas step by step.",
-        "en_ko": "인내심 있는 선생님은 어려운 개념을 단계별로 설명한다."
+        "en": "It is patient to plan ahead when you have a busy week.",
+        "en_ko": "바쁜 한 주가 있을 때는 미리 계획하는 것이 인내심 있는다."
       },
       {
         "pos": "명사",
         "ko": "환자",
         "en": "The nurse checked the patient's chart before rounds.",
         "en_ko": "간호사는 회진 전에 환자의 차트를 확인했다."
+      }
+    ]
+  },
+  {
+    "id": "m2_01",
+    "word": "communicate",
+    "phonetic": "[kəˈmjuː.nɪ.keɪt]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "소통하다, 의사소통하다",
+        "en": "We try to communicate carefully before the test starts.",
+        "en_ko": "우리는 시험이 시작되기 전에 소통하다려고 노력한다."
+      }
+    ]
+  },
+  {
+    "id": "m2_02",
+    "word": "protect",
+    "phonetic": "[prəˈtekt]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "보호하다, 지키다",
+        "en": "We try to protect carefully before the test starts.",
+        "en_ko": "우리는 시험이 시작되기 전에 보호하다려고 노력한다."
+      }
+    ]
+  },
+  {
+    "id": "m2_03",
+    "word": "prepare",
+    "phonetic": "[prɪˈpeər]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "준비하다, 대비하다",
+        "en": "I prepare a short outline before writing a report.",
+        "en_ko": "나는 보고서를 쓰기 전에 짧은 개요를 준비한다."
+      }
+    ]
+  },
+  {
+    "id": "m2_04",
+    "word": "describe",
+    "phonetic": "[dɪˈskraɪb]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "묘사하다, 설명하다",
+        "en": "We try to describe carefully before the test starts.",
+        "en_ko": "우리는 시험이 시작되기 전에 묘사하다려고 노력한다."
+      }
+    ]
+  },
+  {
+    "id": "m2_05",
+    "word": "compare",
+    "phonetic": "[kəmˈpeər]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "비교하다",
+        "en": "Compare the two plans before making a final choice.",
+        "en_ko": "최종 선택을 하기 전에 두 계획을 비교해 보세요."
+      }
+    ]
+  },
+  {
+    "id": "m2_06",
+    "word": "develop",
+    "phonetic": "[dɪˈvel.əp]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "발전시키다, 개발하다",
+        "en": "We try to develop carefully before the test starts.",
+        "en_ko": "우리는 시험이 시작되기 전에 발전시키다려고 노력한다."
+      }
+    ]
+  },
+  {
+    "id": "m2_07",
+    "word": "encourage",
+    "phonetic": "[ɪnˈkʌr.ɪdʒ]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "격려하다, 장려하다",
+        "en": "Teachers encourage students to ask questions in class.",
+        "en_ko": "선생님들은 수업 시간에 질문하도록 학생들을 격려한다."
+      }
+    ]
+  },
+  {
+    "id": "m2_08",
+    "word": "discover",
+    "phonetic": "[dɪˈskʌv.ər]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "발견하다, 알아내다",
+        "en": "We try to discover carefully before the test starts.",
+        "en_ko": "우리는 시험이 시작되기 전에 발견하다려고 노력한다."
+      }
+    ]
+  },
+  {
+    "id": "m2_09",
+    "word": "experience",
+    "phonetic": "[ɪkˈspɪə.ri.əns]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "다의어"
+    ],
+    "meanings": [
+      {
+        "pos": "명사",
+        "ko": "경험, 체험",
+        "en": "Hands-on experience makes science easier to understand.",
+        "en_ko": "직접 해보는 경험은 과학을 더 쉽게 이해하게 한다."
+      },
+      {
+        "pos": "동사",
+        "ko": "경험하다, 겪다",
+        "en": "Many travelers experience delays during peak holidays.",
+        "en_ko": "많은 여행객이 명절 성수기에 지연을 겪는다."
+      }
+    ]
+  },
+  {
+    "id": "m2_10",
+    "word": "necessary",
+    "phonetic": "[ˈnes.ə.ser.i]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "형용사",
+        "ko": "필요한, 필수의",
+        "en": "Safety equipment is necessary before entering the work area.",
+        "en_ko": "작업 구역에 들어가기 전에 안전 장비가 필요하다."
+      }
+    ]
+  },
+  {
+    "id": "m2_11",
+    "word": "polite",
+    "phonetic": "[pəˈlaɪt]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "형용사",
+        "ko": "공손한, 예의 바른",
+        "en": "It is polite to greet people when you enter a room.",
+        "en_ko": "방에 들어갈 때 사람들에게 인사하는 것은 예의 바르다."
+      }
+    ]
+  },
+  {
+    "id": "m2_12",
+    "word": "crowded",
+    "phonetic": "[ˈkraʊ.dɪd]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "형용사",
+        "ko": "붐비는, 사람이 많은",
+        "en": "The downtown market gets crowded on Saturday afternoons.",
+        "en_ko": "토요일 오후에는 시내 시장이 붐빈다."
+      }
+    ]
+  },
+  {
+    "id": "m2_13",
+    "word": "solution",
+    "phonetic": "[səˈluː.ʃən]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "명사",
+        "ko": "해결책, 해법",
+        "en": "The class discussed practical solutions to reduce plastic waste.",
+        "en_ko": "그 반은 플라스틱 쓰레기를 줄일 실질적 해결책을 논의했다."
+      }
+    ]
+  },
+  {
+    "id": "m2_14",
+    "word": "situation",
+    "phonetic": "[ˌsɪtʃ.uˈeɪ.ʃən]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "명사",
+        "ko": "상황, 처지",
+        "en": "Good situation helps students solve problems in daily life.",
+        "en_ko": "좋은 상황은/는 일상생활에서 문제를 해결하도록 돕는다."
+      }
+    ]
+  },
+  {
+    "id": "m2_15",
+    "word": "tradition",
+    "phonetic": "[trəˈdɪʃ.ən]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "명사",
+        "ko": "전통, 관습",
+        "en": "Good tradition helps students solve problems in daily life.",
+        "en_ko": "좋은 전통은/는 일상생활에서 문제를 해결하도록 돕는다."
+      }
+    ]
+  },
+  {
+    "id": "m2_16",
+    "word": "volunteer",
+    "phonetic": "[ˌvɒl.ənˈtɪər]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "다의어"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "자원하다, 자발적으로 돕다",
+        "en": "Several students volunteered to clean up the park trail.",
+        "en_ko": "여러 학생이 공원 산책로를 청소하기 위해 자원했다."
+      },
+      {
+        "pos": "명사",
+        "ko": "자원봉사자",
+        "en": "Good volunteer helps students solve problems in daily life.",
+        "en_ko": "좋은 자원봉사자은/는 일상생활에서 문제를 해결하도록 돕는다."
+      }
+    ]
+  },
+  {
+    "id": "m2_17",
+    "word": "promise",
+    "phonetic": "[ˈprɒm.ɪs]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "약속하다",
+        "en": "He promised to return the book by Friday.",
+        "en_ko": "그는 금요일까지 그 책을 돌려주겠다고 약속했다."
+      }
+    ]
+  },
+  {
+    "id": "m2_18",
+    "word": "realize",
+    "phonetic": "[ˈrɪə.laɪz]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "깨닫다, 실감하다",
+        "en": "We try to realize carefully before the test starts.",
+        "en_ko": "우리는 시험이 시작되기 전에 깨닫다려고 노력한다."
+      }
+    ]
+  },
+  {
+    "id": "m2_19",
+    "word": "foreign",
+    "phonetic": "[ˈfɒr.ən]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "형용사",
+        "ko": "외국의, 낯선",
+        "en": "Learning foreign words becomes easier when used in sentences.",
+        "en_ko": "외국어 단어는 문장 속에서 쓸 때 더 쉽게 익혀진다."
+      }
+    ]
+  },
+  {
+    "id": "m2_20",
+    "word": "temperature",
+    "phonetic": "[ˈtem.prə.tʃər]",
+    "level": 2,
+    "tags": [
+      "중2 기본",
+      "중등 기본"
+    ],
+    "meanings": [
+      {
+        "pos": "명사",
+        "ko": "온도, 기온",
+        "en": "The temperature drops quickly after sunset in autumn.",
+        "en_ko": "가을에는 해가 진 뒤 기온이 빠르게 떨어진다."
       }
     ]
   },
@@ -9133,8 +10031,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "영향을 미치다",
-        "en": "Early experiences often influence how we make choices.",
-        "en_ko": "초기 경험은 우리가 선택을 내리는 방식에 자주 영향을 미친다."
+        "en": "Many learners influence key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 영향을 미치다."
       },
       {
         "pos": "명사",
@@ -9157,8 +10055,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기회",
-        "en": "This workshop gives students a chance to share ideas.",
-        "en_ko": "이 워크숍은 학생들에게 아이디어를 나눌 기회를 준다."
+        "en": "Understanding opportunity helps readers follow the writer's main point in a passage.",
+        "en_ko": "기회을/를 이해하는 것은 독자가 글에서 필자의 요점을 따라가는 데 도움이 된다."
       }
     ]
   },
@@ -9175,8 +10073,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "신뢰할 수 있는, 믿음직한",
-        "en": "We need a reliable schedule that works every week.",
-        "en_ko": "우리는 매주 작동하는 믿음직한 일정표가 필요하다."
+        "en": "It is reliable that daily review plays a key role in reading comprehension.",
+        "en_ko": "매일 하는 복습이 독해 이해에서 핵심 역할을 한다는 점은 신뢰할 수 있는다."
       }
     ]
   },
@@ -9193,8 +10091,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "달성하다, 성취하다",
-        "en": "Setting small goals helps you achieve steady progress.",
-        "en_ko": "작은 목표를 세우면 꾸준한 진전을 달성하는 데 도움이 된다."
+        "en": "Many learners achieve key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 달성하다."
       }
     ]
   },
@@ -9211,8 +10109,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "대체하다, 교체하다",
-        "en": "Old paper records were replaced by digital files.",
-        "en_ko": "오래된 종이 기록은 디지털 파일로 대체되었다."
+        "en": "Many learners replace key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 대체하다."
       }
     ]
   },
@@ -9231,6 +10129,378 @@ window.WORDS_DATA = [
         "ko": "목적, 의도",
         "en": "The main purpose of the meeting is to review safety rules.",
         "en_ko": "회의의 주된 목적은 안전 규칙을 점검하는 것이다."
+      }
+    ]
+  },
+  {
+    "id": "m3_01",
+    "word": "consider",
+    "phonetic": "[kənˈsɪd.ər]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "고려하다, 여기다",
+        "en": "Many learners consider key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 고려하다."
+      }
+    ]
+  },
+  {
+    "id": "m3_02",
+    "word": "require",
+    "phonetic": "[rɪˈkwaɪər]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "필요로 하다, 요구하다",
+        "en": "Many learners require key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 필요로 하다."
+      }
+    ]
+  },
+  {
+    "id": "m3_03",
+    "word": "affect",
+    "phonetic": "[əˈfekt]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "영향을 미치다, 작용하다",
+        "en": "Lack of sleep can affect your focus during the day.",
+        "en_ko": "수면 부족은 낮 동안의 집중력에 영향을 줄 수 있다."
+      }
+    ]
+  },
+  {
+    "id": "m3_04",
+    "word": "recognize",
+    "phonetic": "[ˈrek.əɡ.naɪz]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "알아보다, 인정하다",
+        "en": "Many learners recognize key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 알아보다."
+      }
+    ]
+  },
+  {
+    "id": "m3_05",
+    "word": "reduce",
+    "phonetic": "[rɪˈdjuːs]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "줄이다, 낮추다",
+        "en": "Many learners reduce key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 줄이다."
+      }
+    ]
+  },
+  {
+    "id": "m3_06",
+    "word": "maintain",
+    "phonetic": "[meɪnˈteɪn]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "유지하다, 지키다",
+        "en": "It is important to maintain a steady pace while studying.",
+        "en_ko": "공부할 때는 일정한 속도를 유지하는 것이 중요하다."
+      }
+    ]
+  },
+  {
+    "id": "m3_07",
+    "word": "survive",
+    "phonetic": "[səˈvaɪv]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "살아남다, 버텨 내다",
+        "en": "Many plants have special traits that help them survive dry weather.",
+        "en_ko": "많은 식물은 건조한 날씨를 견디는 특별한 특성을 지닌다."
+      }
+    ]
+  },
+  {
+    "id": "m3_08",
+    "word": "prefer",
+    "phonetic": "[prɪˈfɜːr]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "더 좋아하다, 선호하다",
+        "en": "I prefer studying in a quiet room early in the morning.",
+        "en_ko": "나는 이른 아침 조용한 방에서 공부하는 것을 더 좋아한다."
+      }
+    ]
+  },
+  {
+    "id": "m3_09",
+    "word": "various",
+    "phonetic": "[ˈveə.ri.əs]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "형용사",
+        "ko": "다양한, 여러 가지의",
+        "en": "The school library offers various books on science and history.",
+        "en_ko": "학교 도서관은 과학과 역사에 관한 다양한 책을 제공한다."
+      }
+    ]
+  },
+  {
+    "id": "m3_10",
+    "word": "ancient",
+    "phonetic": "[ˈeɪn.ʃənt]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "형용사",
+        "ko": "고대의, 아주 오래된",
+        "en": "It is ancient that daily review plays a key role in reading comprehension.",
+        "en_ko": "매일 하는 복습이 독해 이해에서 핵심 역할을 한다는 점은 고대의다."
+      }
+    ]
+  },
+  {
+    "id": "m3_11",
+    "word": "obvious",
+    "phonetic": "[ˈɒb.vi.əs]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "형용사",
+        "ko": "분명한, 명백한",
+        "en": "The main idea of the passage was obvious from the first lines.",
+        "en_ko": "그 글의 중심 생각은 첫 몇 줄부터 분명했다."
+      }
+    ]
+  },
+  {
+    "id": "m3_12",
+    "word": "gradually",
+    "phonetic": "[ˈɡrædʒ.u.ə.li]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "부사",
+        "ko": "점차, 서서히",
+        "en": "Vocabulary grows gradually when you read a little every day.",
+        "en_ko": "매일 조금씩 읽으면 어휘력이 점차 늘어난다."
+      }
+    ]
+  },
+  {
+    "id": "m3_13",
+    "word": "resource",
+    "phonetic": "[rɪˈzɔːs]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "명사",
+        "ko": "자원, 자료",
+        "en": "Understanding resource helps readers follow the writer's main point in a passage.",
+        "en_ko": "자원을/를 이해하는 것은 독자가 글에서 필자의 요점을 따라가는 데 도움이 된다."
+      }
+    ]
+  },
+  {
+    "id": "m3_14",
+    "word": "result",
+    "phonetic": "[rɪˈzʌlt]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "다의어"
+    ],
+    "meanings": [
+      {
+        "pos": "명사",
+        "ko": "결과",
+        "en": "Understanding result helps readers follow the writer's main point in a passage.",
+        "en_ko": "결과을/를 이해하는 것은 독자가 글에서 필자의 요점을 따라가는 데 도움이 된다."
+      },
+      {
+        "pos": "동사",
+        "ko": "결과로 이어지다, 생기다",
+        "en": "Many learners result key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 결과로 이어지다."
+      }
+    ]
+  },
+  {
+    "id": "m3_15",
+    "word": "contain",
+    "phonetic": "[kənˈteɪn]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "포함하다, 담고 있다",
+        "en": "Many learners contain key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 포함하다."
+      }
+    ]
+  },
+  {
+    "id": "m3_16",
+    "word": "depend",
+    "phonetic": "[dɪˈpend]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "의존하다, 달려 있다",
+        "en": "Many learners depend key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 의존하다."
+      }
+    ]
+  },
+  {
+    "id": "m3_17",
+    "word": "explain",
+    "phonetic": "[ɪkˈspleɪn]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "설명하다, 해명하다",
+        "en": "Many learners explain key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 설명하다."
+      }
+    ]
+  },
+  {
+    "id": "m3_18",
+    "word": "increase",
+    "phonetic": "[ɪnˈkriːs]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "다의어"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "증가하다, 늘리다",
+        "en": "Many learners increase key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 증가하다."
+      },
+      {
+        "pos": "명사",
+        "ko": "증가, 상승",
+        "en": "There was a steady increase in library visitors this month.",
+        "en_ko": "이번 달 도서관 이용객이 꾸준히 증가했다."
+      }
+    ]
+  },
+  {
+    "id": "m3_19",
+    "word": "mention",
+    "phonetic": "[ˈmen.ʃən]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "언급하다, 말하다",
+        "en": "Many learners mention key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 언급하다."
+      }
+    ]
+  },
+  {
+    "id": "m3_20",
+    "word": "provide",
+    "phonetic": "[prəˈvaɪd]",
+    "level": 3,
+    "tags": [
+      "중3 실력",
+      "중등 실력"
+    ],
+    "meanings": [
+      {
+        "pos": "동사",
+        "ko": "제공하다, 마련하다",
+        "en": "Many learners provide key ideas so that they can remember them longer.",
+        "en_ko": "많은 학습자는 핵심 내용을 더 오래 기억하기 위해 제공하다."
       }
     ]
   },
@@ -9700,750 +10970,6 @@ window.WORDS_DATA = [
         "ko": "회복력 있는, 탄력적인",
         "en": "Resilient systems recover quickly after unexpected disruptions.",
         "en_ko": "회복력 있는 시스템은 예상치 못한 중단 뒤에도 빠르게 회복한다."
-      }
-    ]
-  },
-  {
-    "id": "m2_01",
-    "word": "communicate",
-    "phonetic": "[kəˈmjuː.nɪ.keɪt]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "소통하다, 의사소통하다",
-        "en": "Clear notes help team members communicate effectively.",
-        "en_ko": "명확한 메모는 팀원들이 효과적으로 소통하도록 돕는다."
-      }
-    ]
-  },
-  {
-    "id": "m2_02",
-    "word": "protect",
-    "phonetic": "[prəˈtekt]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "보호하다, 지키다",
-        "en": "Coastal wetlands help protect nearby towns from floods.",
-        "en_ko": "연안 습지는 인근 마을을 홍수로부터 보호하는 데 도움이 된다."
-      }
-    ]
-  },
-  {
-    "id": "m2_03",
-    "word": "prepare",
-    "phonetic": "[prɪˈpeər]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "준비하다, 대비하다",
-        "en": "I prepare a short outline before writing a report.",
-        "en_ko": "나는 보고서를 쓰기 전에 짧은 개요를 준비한다."
-      }
-    ]
-  },
-  {
-    "id": "m2_04",
-    "word": "describe",
-    "phonetic": "[dɪˈskraɪb]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "묘사하다, 설명하다",
-        "en": "Can you describe how the machine works in simple terms?",
-        "en_ko": "그 기계가 어떻게 작동하는지 쉬운 말로 설명해 줄 수 있니?"
-      }
-    ]
-  },
-  {
-    "id": "m2_05",
-    "word": "compare",
-    "phonetic": "[kəmˈpeər]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "비교하다",
-        "en": "Compare the two plans before making a final choice.",
-        "en_ko": "최종 선택을 하기 전에 두 계획을 비교해 보세요."
-      }
-    ]
-  },
-  {
-    "id": "m2_06",
-    "word": "develop",
-    "phonetic": "[dɪˈvel.əp]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "발전시키다, 개발하다",
-        "en": "Students develop critical thinking through reading.",
-        "en_ko": "학생들은 독서를 통해 비판적 사고력을 기른다."
-      }
-    ]
-  },
-  {
-    "id": "m2_07",
-    "word": "encourage",
-    "phonetic": "[ɪnˈkʌr.ɪdʒ]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "격려하다, 장려하다",
-        "en": "Teachers encourage students to ask questions in class.",
-        "en_ko": "선생님들은 수업 시간에 질문하도록 학생들을 격려한다."
-      }
-    ]
-  },
-  {
-    "id": "m2_08",
-    "word": "discover",
-    "phonetic": "[dɪˈskʌv.ər]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "발견하다, 알아내다",
-        "en": "They discovered a new pattern in the test results.",
-        "en_ko": "그들은 시험 결과에서 새로운 패턴을 발견했다."
-      }
-    ]
-  },
-  {
-    "id": "m2_09",
-    "word": "experience",
-    "phonetic": "[ɪkˈspɪə.ri.əns]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "다의어"
-    ],
-    "meanings": [
-      {
-        "pos": "명사",
-        "ko": "경험, 체험",
-        "en": "Hands-on experience makes science easier to understand.",
-        "en_ko": "직접 해보는 경험은 과학을 더 쉽게 이해하게 한다."
-      },
-      {
-        "pos": "동사",
-        "ko": "경험하다, 겪다",
-        "en": "Many travelers experience delays during peak holidays.",
-        "en_ko": "많은 여행객이 명절 성수기에 지연을 겪는다."
-      }
-    ]
-  },
-  {
-    "id": "m2_10",
-    "word": "necessary",
-    "phonetic": "[ˈnes.ə.ser.i]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "형용사",
-        "ko": "필요한, 필수의",
-        "en": "Safety equipment is necessary before entering the work area.",
-        "en_ko": "작업 구역에 들어가기 전에 안전 장비가 필요하다."
-      }
-    ]
-  },
-  {
-    "id": "m2_11",
-    "word": "polite",
-    "phonetic": "[pəˈlaɪt]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "형용사",
-        "ko": "공손한, 예의 바른",
-        "en": "It is polite to greet people when you enter a room.",
-        "en_ko": "방에 들어갈 때 사람들에게 인사하는 것은 예의 바르다."
-      }
-    ]
-  },
-  {
-    "id": "m2_12",
-    "word": "crowded",
-    "phonetic": "[ˈkraʊ.dɪd]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "형용사",
-        "ko": "붐비는, 사람이 많은",
-        "en": "The downtown market gets crowded on Saturday afternoons.",
-        "en_ko": "토요일 오후에는 시내 시장이 붐빈다."
-      }
-    ]
-  },
-  {
-    "id": "m2_13",
-    "word": "solution",
-    "phonetic": "[səˈluː.ʃən]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "명사",
-        "ko": "해결책, 해법",
-        "en": "The class discussed practical solutions to reduce plastic waste.",
-        "en_ko": "그 반은 플라스틱 쓰레기를 줄일 실질적 해결책을 논의했다."
-      }
-    ]
-  },
-  {
-    "id": "m2_14",
-    "word": "situation",
-    "phonetic": "[ˌsɪtʃ.uˈeɪ.ʃən]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "명사",
-        "ko": "상황, 처지",
-        "en": "Stay calm and check the situation carefully first.",
-        "en_ko": "침착함을 유지하고 먼저 상황을 차분히 확인하세요."
-      }
-    ]
-  },
-  {
-    "id": "m2_15",
-    "word": "tradition",
-    "phonetic": "[trəˈdɪʃ.ən]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "명사",
-        "ko": "전통, 관습",
-        "en": "Sharing food with neighbors is a warm local tradition.",
-        "en_ko": "이웃과 음식을 나누는 것은 따뜻한 지역 전통이다."
-      }
-    ]
-  },
-  {
-    "id": "m2_16",
-    "word": "volunteer",
-    "phonetic": "[ˌvɒl.ənˈtɪər]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "다의어"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "자원하다, 자발적으로 돕다",
-        "en": "Several students volunteered to clean up the park trail.",
-        "en_ko": "여러 학생이 공원 산책로를 청소하기 위해 자원했다."
-      },
-      {
-        "pos": "명사",
-        "ko": "자원봉사자",
-        "en": "Volunteers helped guide visitors at the community center.",
-        "en_ko": "자원봉사자들이 주민센터에서 방문객 안내를 도왔다."
-      }
-    ]
-  },
-  {
-    "id": "m2_17",
-    "word": "promise",
-    "phonetic": "[ˈprɒm.ɪs]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "약속하다",
-        "en": "He promised to return the book by Friday.",
-        "en_ko": "그는 금요일까지 그 책을 돌려주겠다고 약속했다."
-      }
-    ]
-  },
-  {
-    "id": "m2_18",
-    "word": "realize",
-    "phonetic": "[ˈrɪə.laɪz]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "깨닫다, 실감하다",
-        "en": "I soon realized that reviewing daily saved time later.",
-        "en_ko": "나는 매일 복습하는 것이 나중에 시간을 아껴 준다는 것을 곧 깨달았다."
-      }
-    ]
-  },
-  {
-    "id": "m2_19",
-    "word": "foreign",
-    "phonetic": "[ˈfɒr.ən]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "형용사",
-        "ko": "외국의, 낯선",
-        "en": "Learning foreign words becomes easier when used in sentences.",
-        "en_ko": "외국어 단어는 문장 속에서 쓸 때 더 쉽게 익혀진다."
-      }
-    ]
-  },
-  {
-    "id": "m2_20",
-    "word": "temperature",
-    "phonetic": "[ˈtem.prə.tʃər]",
-    "level": 2,
-    "tags": [
-      "중2 기본",
-      "중등 기본"
-    ],
-    "meanings": [
-      {
-        "pos": "명사",
-        "ko": "온도, 기온",
-        "en": "The temperature drops quickly after sunset in autumn.",
-        "en_ko": "가을에는 해가 진 뒤 기온이 빠르게 떨어진다."
-      }
-    ]
-  },
-  {
-    "id": "m3_01",
-    "word": "consider",
-    "phonetic": "[kənˈsɪd.ər]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "고려하다, 여기다",
-        "en": "Consider all factors before changing your study routine.",
-        "en_ko": "학습 루틴을 바꾸기 전에 모든 요소를 고려하세요."
-      }
-    ]
-  },
-  {
-    "id": "m3_02",
-    "word": "require",
-    "phonetic": "[rɪˈkwaɪər]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "필요로 하다, 요구하다",
-        "en": "Building strong reading habits requires consistent effort.",
-        "en_ko": "튼튼한 독서 습관을 기르려면 꾸준한 노력이 필요하다."
-      }
-    ]
-  },
-  {
-    "id": "m3_03",
-    "word": "affect",
-    "phonetic": "[əˈfekt]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "영향을 미치다, 작용하다",
-        "en": "Lack of sleep can affect your focus during the day.",
-        "en_ko": "수면 부족은 낮 동안의 집중력에 영향을 줄 수 있다."
-      }
-    ]
-  },
-  {
-    "id": "m3_04",
-    "word": "recognize",
-    "phonetic": "[ˈrek.əɡ.naɪz]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "알아보다, 인정하다",
-        "en": "Good readers quickly recognize key words in a paragraph.",
-        "en_ko": "독해를 잘하는 사람은 문단 속 핵심 단어를 빠르게 알아본다."
-      }
-    ]
-  },
-  {
-    "id": "m3_05",
-    "word": "reduce",
-    "phonetic": "[rɪˈdjuːs]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "줄이다, 낮추다",
-        "en": "Using public transit helps reduce city traffic congestion.",
-        "en_ko": "대중교통을 이용하면 도심 교통 혼잡을 줄이는 데 도움이 된다."
-      }
-    ]
-  },
-  {
-    "id": "m3_06",
-    "word": "maintain",
-    "phonetic": "[meɪnˈteɪn]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "유지하다, 지키다",
-        "en": "It is important to maintain a steady pace while studying.",
-        "en_ko": "공부할 때는 일정한 속도를 유지하는 것이 중요하다."
-      }
-    ]
-  },
-  {
-    "id": "m3_07",
-    "word": "survive",
-    "phonetic": "[səˈvaɪv]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "살아남다, 버텨 내다",
-        "en": "Many plants have special traits that help them survive dry weather.",
-        "en_ko": "많은 식물은 건조한 날씨를 견디는 특별한 특성을 지닌다."
-      }
-    ]
-  },
-  {
-    "id": "m3_08",
-    "word": "prefer",
-    "phonetic": "[prɪˈfɜːr]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "더 좋아하다, 선호하다",
-        "en": "I prefer studying in a quiet room early in the morning.",
-        "en_ko": "나는 이른 아침 조용한 방에서 공부하는 것을 더 좋아한다."
-      }
-    ]
-  },
-  {
-    "id": "m3_09",
-    "word": "various",
-    "phonetic": "[ˈveə.ri.əs]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "형용사",
-        "ko": "다양한, 여러 가지의",
-        "en": "The school library offers various books on science and history.",
-        "en_ko": "학교 도서관은 과학과 역사에 관한 다양한 책을 제공한다."
-      }
-    ]
-  },
-  {
-    "id": "m3_10",
-    "word": "ancient",
-    "phonetic": "[ˈeɪn.ʃənt]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "형용사",
-        "ko": "고대의, 아주 오래된",
-        "en": "Archaeologists studied ancient tools found near the river.",
-        "en_ko": "고고학자들은 강가에서 발견된 고대 도구들을 연구했다."
-      }
-    ]
-  },
-  {
-    "id": "m3_11",
-    "word": "obvious",
-    "phonetic": "[ˈɒb.vi.əs]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "형용사",
-        "ko": "분명한, 명백한",
-        "en": "The main idea of the passage was obvious from the first lines.",
-        "en_ko": "그 글의 중심 생각은 첫 몇 줄부터 분명했다."
-      }
-    ]
-  },
-  {
-    "id": "m3_12",
-    "word": "gradually",
-    "phonetic": "[ˈɡrædʒ.u.ə.li]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "부사",
-        "ko": "점차, 서서히",
-        "en": "Vocabulary grows gradually when you read a little every day.",
-        "en_ko": "매일 조금씩 읽으면 어휘력이 점차 늘어난다."
-      }
-    ]
-  },
-  {
-    "id": "m3_13",
-    "word": "resource",
-    "phonetic": "[rɪˈzɔːs]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "명사",
-        "ko": "자원, 자료",
-        "en": "Clean water is a precious resource for every community.",
-        "en_ko": "깨끗한 물은 모든 지역 사회에 소중한 자원이다."
-      }
-    ]
-  },
-  {
-    "id": "m3_14",
-    "word": "result",
-    "phonetic": "[rɪˈzʌlt]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "다의어"
-    ],
-    "meanings": [
-      {
-        "pos": "명사",
-        "ko": "결과",
-        "en": "The test results showed clear improvement in grammar.",
-        "en_ko": "시험 결과는 문법에서 뚜렷한 향상을 보여 주었다."
-      },
-      {
-        "pos": "동사",
-        "ko": "결과로 이어지다, 생기다",
-        "en": "Careless mistakes often result from rushing too fast.",
-        "en_ko": "부주의한 실수는 너무 서두르는 데서 비롯되는 경우가 많다."
-      }
-    ]
-  },
-  {
-    "id": "m3_15",
-    "word": "contain",
-    "phonetic": "[kənˈteɪn]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "포함하다, 담고 있다",
-        "en": "This guide contains helpful tips for organizing notes.",
-        "en_ko": "이 안내서에는 노트를 정리하는 유용한 팁이 담겨 있다."
-      }
-    ]
-  },
-  {
-    "id": "m3_16",
-    "word": "depend",
-    "phonetic": "[dɪˈpend]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "의존하다, 달려 있다",
-        "en": "Good results depend on steady habits rather than cramming.",
-        "en_ko": "좋은 결과는 벼락치기보다 꾸준한 습관에 달려 있다."
-      }
-    ]
-  },
-  {
-    "id": "m3_17",
-    "word": "explain",
-    "phonetic": "[ɪkˈspleɪn]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "설명하다, 해명하다",
-        "en": "Please explain why you chose that answer.",
-        "en_ko": "그 답을 선택한 이유를 설명해 주세요."
-      }
-    ]
-  },
-  {
-    "id": "m3_18",
-    "word": "increase",
-    "phonetic": "[ɪnˈkriːs]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "다의어"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "증가하다, 늘리다",
-        "en": "Reading aloud can increase your confidence in speaking.",
-        "en_ko": "소리 내어 읽으면 말하기 자신감을 높일 수 있다."
-      },
-      {
-        "pos": "명사",
-        "ko": "증가, 상승",
-        "en": "There was a steady increase in library visitors this month.",
-        "en_ko": "이번 달 도서관 이용객이 꾸준히 증가했다."
-      }
-    ]
-  },
-  {
-    "id": "m3_19",
-    "word": "mention",
-    "phonetic": "[ˈmen.ʃən]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "언급하다, 말하다",
-        "en": "The speaker mentioned two examples of renewable energy.",
-        "en_ko": "연사는 재생 에너지의 두 가지 사례를 언급했다."
-      }
-    ]
-  },
-  {
-    "id": "m3_20",
-    "word": "provide",
-    "phonetic": "[prəˈvaɪd]",
-    "level": 3,
-    "tags": [
-      "중3 실력",
-      "중등 실력"
-    ],
-    "meanings": [
-      {
-        "pos": "동사",
-        "ko": "제공하다, 마련하다",
-        "en": "The workbook provides extra exercises for each unit.",
-        "en_ko": "그 문제집은 각 단원마다 추가 연습 문제를 제공한다."
       }
     ]
   }
