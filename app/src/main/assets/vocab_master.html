@@ -1995,10 +1995,11 @@ function startSplitBriefing(half) {
 }
 
 function switchLearningMode(mode) {
-  stopLectureAuto();
-  stopAutoMission();
-  state.learningMode = mode;
-  saveStorage();
+  try {
+    stopLectureAuto();
+    stopAutoMission();
+    state.learningMode = (mode === "forced") ? "forced" : "seq";
+    saveStorage();
 
   const seqBtn = document.getElementById("modeSeqBtn");
   const forcedBtn = document.getElementById("modeForcedBtn");
@@ -2031,8 +2032,11 @@ function switchLearningMode(mode) {
     if (vocabListBox) vocabListBox.style.display = "block";
     renderSeqRangePanel();
     renderVocabList();
-    applySpeakingHighlight();
+    applySpeakingHighlight(false);
     showToast("자율학습모드: 자유롭게 단어 복습·체크 가능");
+  }
+  } catch (err) {
+    console.error("switchLearningMode error:", err);
   }
 }
 
@@ -2387,9 +2391,20 @@ function startWrongFocusSession() {
 function renderForcedWorkspace() {
   const box = document.getElementById("forcedWorkspace");
   if (!box) return;
-  const fp = state.forcedProgress;
-  const p = fp.selectedPart || 1;
-  const d = fp.selectedDayInPart || 1;
+  try {
+    if (!state.forcedProgress || typeof state.forcedProgress !== "object") {
+      state.forcedProgress = {
+        unlockedPart: 1,
+        selectedPart: 1,
+        selectedDayInPart: 1,
+        dayBriefed: {},
+        partMidPassed: {},
+        partFinalPassed: {}
+      };
+    }
+    const fp = state.forcedProgress;
+    const p = Math.max(1, Math.min(5, Number(fp.selectedPart) || 1));
+    const d = Math.max(1, Math.min(5, Number(fp.selectedDayInPart) || 1));
   const overallDay = (p - 1) * 5 + d;
   const midPassed = Boolean(fp.partMidPassed && fp.partMidPassed[String(p)]);
   const finalPassed = Boolean(fp.partFinalPassed && fp.partFinalPassed[String(p)]);
@@ -2868,6 +2883,9 @@ function renderForcedWorkspace() {
     </div>
     ${previewRows}
   `;
+  } catch (e) {
+    box.innerHTML = `<div class="panel">미션학습 화면 초기화 중 오류가 발생했습니다. <button class="btn btn-sm btn-primary" onclick="forcedSession.stage='hub'; renderForcedWorkspace();">다시 시도</button></div>`;
+  }
 }
 
 function applyVisualSettings() {
@@ -3156,7 +3174,7 @@ function toggleHideEn() {
   saveStorage();
   applyVisualSettings();
   renderVocabList();
-  applySpeakingHighlight();
+  applySpeakingHighlight(false);
 }
 
 function toggleHideKo() {
@@ -3165,7 +3183,7 @@ function toggleHideKo() {
   saveStorage();
   applyVisualSettings();
   renderVocabList();
-  applySpeakingHighlight();
+  applySpeakingHighlight(false);
 }
 
 function toggleWrongOnly() {
@@ -3182,17 +3200,23 @@ function toggleWrongOnly() {
 }
 
 function toggleRevealEn(id, event) {
-  if (event) event.stopPropagation();
+  if (event) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
   state.revealedEn[id] = !state.revealedEn[id];
   renderVocabList();
-  applySpeakingHighlight();
+  applySpeakingHighlight(false);
 }
 
 function toggleRevealKo(id, event) {
-  if (event) event.stopPropagation();
+  if (event) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
   state.revealedKo[id] = !state.revealedKo[id];
   renderVocabList();
-  applySpeakingHighlight();
+  applySpeakingHighlight(false);
 }
 
 function syncOptionsToService() {
@@ -3702,9 +3726,9 @@ function applySpeakingHighlight(forceScroll) {
     var card = document.getElementById("card-" + state.activeWordId);
     if (card) {
       card.classList.add("speaking");
-      if (state.learningMode === "seq" && (forceScroll || __lastScrolledCardId !== state.activeWordId)) {
+      if (forceScroll && state.learningMode === "seq") {
         __lastScrolledCardId = state.activeWordId;
-        smoothScrollWindowTo(card, forceScroll ? 450 : 720);
+        smoothScrollWindowTo(card, 450);
       }
     }
   } else {
@@ -3733,10 +3757,12 @@ window.onServiceStateUpdate = function(info) {
     return;
   }
 
+  var prevWordId = state.activeWordId;
   state.isPlaying = Boolean(info.isPlaying);
   state.isPaused = Boolean(info.isPaused);
   state.activeWordId = info.wordId || "";
-  applySpeakingHighlight();
+  var wordChanged = Boolean(state.activeWordId && state.activeWordId !== prevWordId && state.isPlaying && !state.isPaused);
+  applySpeakingHighlight(wordChanged);
 
   var activePlaying = state.isPlaying && !state.isPaused;
   var idxNum = (Number(info.wordIndex) || 0) + 1;

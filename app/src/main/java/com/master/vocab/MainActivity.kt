@@ -70,12 +70,15 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        volumeControlStream = AudioManager.STREAM_MUSIC
-        quickTts = TextToSpeech(this, this)
-        requestNotificationPermissionIfNeeded()
+        try {
+            volumeControlStream = AudioManager.STREAM_MUSIC
+            try {
+                quickTts = TextToSpeech(this, this)
+            } catch (_: Exception) {}
+            requestNotificationPermissionIfNeeded()
 
-        webView = WebView(this)
-        setContentView(webView)
+            webView = WebView(this)
+            setContentView(webView)
 
         val settings: WebSettings = webView.settings
         settings.javaScriptEnabled = true
@@ -98,13 +101,22 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
-                if (webView.canGoBack()) {
+                if (::webView.isInitialized && webView.canGoBack()) {
                     webView.goBack()
                 } else {
                     finish()
                 }
             }
         })
+        } catch (_: Exception) {
+            try {
+                val fallbackWv = WebView(this)
+                fallbackWv.settings.javaScriptEnabled = true
+                fallbackWv.settings.domStorageEnabled = true
+                setContentView(fallbackWv)
+                fallbackWv.loadUrl("file:///android_asset/vocab_master.html")
+            } catch (_: Exception) {}
+        }
     }
 
     private fun requestServiceState() {
