@@ -19,6 +19,7 @@ import android.os.Looper
 import android.os.PowerManager
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import android.speech.tts.Voice
 import android.support.v4.media.MediaMetadataCompat
 import android.support.v4.media.session.MediaSessionCompat
 import android.support.v4.media.session.PlaybackStateCompat
@@ -34,7 +35,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         val id: String,
         val word: String,
         val koDisplay: String,
-        val koWidget: String,
+        val posShort: String,
         val koSpeak: String,
         val letters: String,
         val exEn: String = "",
@@ -358,14 +359,14 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                 val id = obj.optString("id", "w_$i")
                 val word = obj.optString("word", "")
                 val koDisplay = obj.optString("koDisplay", "")
-                val koWidget = obj.optString("koWidget", koDisplay)
+                val posShort = obj.optString("posShort", "")
                 val koSpeak = obj.optString("koSpeak", koDisplay)
                 val defaultLetters = word.uppercase().toCharArray().joinToString(". ") + "."
                 val letters = obj.optString("letters", defaultLetters)
                 val exEn = obj.optString("exEn", "")
                 val exKo = obj.optString("exKo", "")
                 if (word.isNotEmpty()) {
-                    words.add(WordItem(id, word, koDisplay, koWidget, koSpeak, letters, exEn, exKo))
+                    words.add(WordItem(id, word, koDisplay, posShort, koSpeak, letters, exEn, exKo))
                 }
             }
         } catch (_: Exception) {}
@@ -458,33 +459,8 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
 
     private fun applyVoiceStyleToTts(locale: Locale) {
         val engine = tts ?: return
+        engine.setPitch(1.0f)
         engine.language = locale
-        val pitch = when (voiceStyle) {
-            "female_clear" -> 1.12f
-            "female_soft" -> 1.04f
-            "male_std" -> 0.84f
-            "male_deep" -> 0.72f
-            "bright_kid" -> 1.24f
-            else -> 1.0f
-        }
-        engine.setPitch(pitch)
-        if (voiceStyle != "default" && Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
-            try {
-                val voices = engine.voices?.filter {
-                    it.locale.language == locale.language && !it.isNetworkConnectionRequired
-                }?.sortedBy { it.name } ?: emptyList()
-                if (voices.size >= 2) {
-                    val wantMale = (voiceStyle == "male_std" || voiceStyle == "male_deep")
-                    val matched = voices.firstOrNull { v ->
-                        val n = v.name.lowercase()
-                        if (wantMale) (n.contains("male") || n.contains("-m-") || n.contains("krm") || n.contains("usm") || n.contains("c-"))
-                        else (n.contains("female") || n.contains("-f-") || n.contains("krf") || n.contains("usf") || n.contains("a-"))
-                    }
-                    val chosen = matched ?: if (wantMale) voices[voices.size - 1] else voices[0]
-                    engine.voice = chosen
-                }
-            } catch (_: Exception) {}
-        }
     }
 
     private fun speakCurrentStep() {
@@ -589,7 +565,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         val subLine = "${item.koDisplay}  (${wordIndex + 1}/${words.size} · ${currentRepeat}/${repeatCount}회)"
 
         updateMediaSessionMetadata(item.word, subLine, activePlaying)
-        VocabWidgetProvider.updateAllWidgets(this, item.word, item.koWidget, activePlaying)
+        VocabWidgetProvider.updateAllWidgets(this, item.word, item.koDisplay, activePlaying, item.posShort)
         startForeground(NOTIF_ID, buildMediaNotification(item.word, subLine, activePlaying))
         broadcastCurrentStateOnly()
     }
@@ -669,7 +645,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         if (wakeLock?.isHeld == true) {
             wakeLock?.release()
         }
-        VocabWidgetProvider.updateAllWidgets(this, "영단어 마스터", "재생 버튼을 눌러 단어 듣기 시작", false)
+        VocabWidgetProvider.updateAllWidgets(this, "영단어 마스터", "재생 버튼을 눌러 단어 듣기 시작", false, "")
 
         broadcastStoppedOnly()
 

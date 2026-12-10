@@ -384,6 +384,25 @@
   }
   .pos-badge.verb { background: rgba(52, 211, 153, 0.2); color: var(--accent); }
   .pos-badge.adj { background: rgba(251, 191, 36, 0.22); color: var(--warn); }
+  .pos-badge.adv { background: rgba(192, 132, 252, 0.22); color: #c084fc; }
+  .simple-pos-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(19px * var(--font-scale));
+    height: calc(19px * var(--font-scale));
+    border-radius: 50%;
+    font-size: calc(10px * var(--font-scale));
+    font-weight: 800;
+    margin-right: 6px;
+    flex-shrink: 0;
+    vertical-align: middle;
+    background: rgba(56, 189, 248, 0.2);
+    color: var(--primary);
+  }
+  .simple-pos-circle.verb { background: rgba(52, 211, 153, 0.2); color: var(--accent); }
+  .simple-pos-circle.adj { background: rgba(251, 191, 36, 0.22); color: var(--warn); }
+  .simple-pos-circle.adv { background: rgba(192, 132, 252, 0.22); color: #c084fc; }
   .meaning-ko { font-size: calc(14px * var(--font-scale)); font-weight: 700; }
   .ex-en { font-size: calc(13px * var(--font-scale)); color: var(--sub-text); margin-top: 4px; }
   .ex-ko { font-size: calc(12px * var(--font-scale)); color: var(--muted); }
@@ -815,19 +834,12 @@
 
     <div class="set-group">
       <div class="set-title">🎧 커스텀 듣기 & 속도 세팅</div>
-      <div class="set-row" style="flex-direction:column; align-items:stretch; gap:6px;">
+      <div class="set-row">
         <div>
-          <div class="set-label">음성 스타일 선택 (남성 · 여성 · 기타)</div>
-          <div class="set-desc">원하는 목소리 톤을 고르면 바로 적용됩니다</div>
+          <div class="set-label">음성 엔진 (기기 기본 고음질)</div>
+          <div class="set-desc">갤럭시/구글 TTS 설정에서 원하는 목소리 변경 가능</div>
         </div>
-        <div class="seg-group" style="flex-wrap:wrap;">
-          <button class="seg-btn" id="vs_default" onclick="setVoiceStyle('default')">기본</button>
-          <button class="seg-btn" id="vs_female_clear" onclick="setVoiceStyle('female_clear')">여성(또렷)</button>
-          <button class="seg-btn" id="vs_female_soft" onclick="setVoiceStyle('female_soft')">여성(부드럼)</button>
-          <button class="seg-btn" id="vs_male_std" onclick="setVoiceStyle('male_std')">남성(표준)</button>
-          <button class="seg-btn" id="vs_male_deep" onclick="setVoiceStyle('male_deep')">남성(중저음)</button>
-          <button class="seg-btn" id="vs_bright_kid" onclick="setVoiceStyle('bright_kid')">밝은톤</button>
-        </div>
+        <button class="seg-btn active" onclick="openSystemTtsSettings()">🎙️ 기기 음성 설정</button>
       </div>
       <div class="set-row">
         <div>
@@ -2898,7 +2910,7 @@ function applyVisualSettings() {
 }
 
 function refreshSettingsModalUi() {
-  ["default", "female_clear", "female_soft", "male_std", "male_deep", "bright_kid"].forEach(vs => {
+  ["default", "female_hq", "male_hq", "soft_hq"].forEach(vs => {
     const b = document.getElementById("vs_" + vs);
     if (b) b.classList.toggle("active", state.voiceStyle === vs);
   });
@@ -3004,6 +3016,13 @@ function closeSettingsBackdrop(e) {
   if (e && e.target && e.target.id === "settingsModal") closeSettings();
 }
 
+function openSystemTtsSettings() {
+  if (window.AndroidBridge && typeof window.AndroidBridge.openTtsSettings === "function") {
+    try { window.AndroidBridge.openTtsSettings(); return; } catch (e) {}
+  }
+  showToast("기기 설정 > 일반 > 글자 읽어주기에서 음성을 변경할 수 있습니다.");
+}
+
 function setVoiceStyle(style) {
   state.voiceStyle = style || "default";
   saveStorage();
@@ -3013,12 +3032,10 @@ function setVoiceStyle(style) {
   refreshSettingsModalUi();
   syncOptionsToService();
   const labels = {
-    default: "기본 음성",
-    female_clear: "여성 (또렷한 톤)",
-    female_soft: "여성 (부드러운 톤)",
-    male_std: "남성 (표준 톤)",
-    male_deep: "남성 (중저음)",
-    bright_kid: "밝은 톤"
+    default: "시스템 기본 음성",
+    female_hq: "여성 고음질 음성",
+    male_hq: "남성 고음질 음성",
+    soft_hq: "차분한 톤 음성"
   };
   showToast("🎙️ " + (labels[state.voiceStyle] || "기본 음성") + " 적용됨");
   speakOneShot("apple", "en-US");
@@ -3439,6 +3456,7 @@ function posClass(pos) {
   if (!pos) return "";
   if (pos.indexOf("동사") >= 0) return "verb";
   if (pos.indexOf("형용사") >= 0) return "adj";
+  if (pos.indexOf("부사") >= 0) return "adv";
   return "";
 }
 
@@ -3478,7 +3496,7 @@ function buildServicePayload(list) {
     id: w.id,
     word: w.word,
     koDisplay: formatKoDisplay(w),
-    koWidget: formatKoWidget(w),
+    posShort: (w.meanings && w.meanings[0]) ? shortPosTag(w.meanings[0].pos) : "",
     koSpeak: formatKoSpeak(w),
     letters: formatSpelledLetters(w.word),
     exEn: (w.meanings && w.meanings[0] && w.meanings[0].en) ? w.meanings[0].en : "",
@@ -3562,7 +3580,7 @@ function renderVocabList() {
         ? `<span class="blind-mask" onclick="toggleRevealKo('${w.id}', event)">뜻 보기</span>`
         : w.meanings.map(m => {
             const koClick = state.hideKo ? `onclick="toggleRevealKo('${w.id}', event)"` : "";
-            return `<div class="simple-meaning-line" ${koClick}><span class="simple-pos">(${m.pos})</span>${m.ko}</div>`;
+            return `<div class="simple-meaning-line" style="display:flex; align-items:center;" ${koClick}><span class="simple-pos-circle ${posClass(m.pos)}">${shortPosTag(m.pos)}</span><span>${m.ko}</span></div>`;
           }).join("") +
           (wInfo.wrong > 0 ? `<div style="font-size:10px; color:var(--danger); font-weight:700;">오답률 ${wInfo.rate}% (${wInfo.wrong}/${wInfo.attempts})</div>` : "");
 

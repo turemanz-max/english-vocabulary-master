@@ -6,7 +6,9 @@ import android.appwidget.AppWidgetProvider
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.graphics.Color
 import android.os.Build
+import android.view.View
 import android.widget.RemoteViews
 
 class VocabWidgetProvider : AppWidgetProvider() {
@@ -17,18 +19,25 @@ class VocabWidgetProvider : AppWidgetProvider() {
         const val ACTION_WIDGET_PREV = "com.master.vocab.WIDGET_PREV"
         const val ACTION_WIDGET_STOP = "com.master.vocab.WIDGET_STOP"
 
-        fun updateAllWidgets(context: Context, word: String, meaning: String, isPlaying: Boolean) {
+        fun updateAllWidgets(
+            context: Context,
+            word: String,
+            meaning: String,
+            isPlaying: Boolean,
+            posShort: String = ""
+        ) {
             val prefs = context.getSharedPreferences("VocabWidgetState", Context.MODE_PRIVATE)
             prefs.edit()
                 .putString("word", word)
                 .putString("meaning", meaning)
+                .putString("posShort", posShort)
                 .putBoolean("isPlaying", isPlaying)
                 .apply()
 
             val manager = AppWidgetManager.getInstance(context)
             val ids = manager.getAppWidgetIds(ComponentName(context, VocabWidgetProvider::class.java))
             for (id in ids) {
-                updateSingleWidget(context, manager, id, word, meaning, isPlaying)
+                updateSingleWidget(context, manager, id, word, meaning, isPlaying, posShort)
             }
         }
 
@@ -38,12 +47,28 @@ class VocabWidgetProvider : AppWidgetProvider() {
             appWidgetId: Int,
             word: String,
             meaning: String,
-            isPlaying: Boolean
+            isPlaying: Boolean,
+            posShort: String
         ) {
             val views = RemoteViews(context.packageName, R.layout.widget_vocab_player)
             views.setTextViewText(R.id.widget_word, word)
             views.setTextViewText(R.id.widget_meaning, meaning)
             views.setTextViewText(R.id.widget_btn_play, if (isPlaying) "⏸" else "▶")
+
+            if (posShort.isNotEmpty()) {
+                views.setViewVisibility(R.id.widget_pos_badge, View.VISIBLE)
+                views.setTextViewText(R.id.widget_pos_badge, posShort)
+                val (bgRes, txtColor) = when (posShort) {
+                    "동" -> R.drawable.widget_pos_verb to Color.parseColor("#34D399")
+                    "형" -> R.drawable.widget_pos_adj to Color.parseColor("#FBBF24")
+                    "부" -> R.drawable.widget_pos_adv to Color.parseColor("#C084FC")
+                    else -> R.drawable.widget_pos_noun to Color.parseColor("#38BDF8")
+                }
+                views.setInt(R.id.widget_pos_badge, "setBackgroundResource", bgRes)
+                views.setTextColor(R.id.widget_pos_badge, txtColor)
+            } else {
+                views.setViewVisibility(R.id.widget_pos_badge, View.GONE)
+            }
 
             val openIntent = Intent(context, MainActivity::class.java)
             val openPending = PendingIntent.getActivity(
@@ -83,9 +108,10 @@ class VocabWidgetProvider : AppWidgetProvider() {
         val prefs = context.getSharedPreferences("VocabWidgetState", Context.MODE_PRIVATE)
         val word = prefs.getString("word", "영단어 마스터") ?: "영단어 마스터"
         val meaning = prefs.getString("meaning", "재생 버튼을 눌러 단어 듣기 시작") ?: "재생 버튼을 눌러 단어 듣기 시작"
+        val posShort = prefs.getString("posShort", "") ?: ""
         val isPlaying = prefs.getBoolean("isPlaying", false)
         for (id in appWidgetIds) {
-            updateSingleWidget(context, appWidgetManager, id, word, meaning, isPlaying)
+            updateSingleWidget(context, appWidgetManager, id, word, meaning, isPlaying, posShort)
         }
     }
 

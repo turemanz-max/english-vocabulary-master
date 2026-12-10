@@ -13,6 +13,7 @@ import android.os.Build
 import android.os.Bundle
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import android.speech.tts.Voice
 import android.webkit.JavascriptInterface
 import android.webkit.WebChromeClient
 import android.webkit.WebSettings
@@ -233,31 +234,17 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
         private fun applyQuickVoiceStyle(locale: Locale) {
             val engine = quickTts ?: return
+            engine.setPitch(1.0f)
             engine.language = locale
-            val pitch = when (currentVoiceStyle) {
-                "female_clear" -> 1.12f
-                "female_soft" -> 1.04f
-                "male_std" -> 0.84f
-                "male_deep" -> 0.72f
-                "bright_kid" -> 1.24f
-                else -> 1.0f
-            }
-            engine.setPitch(pitch)
-            if (currentVoiceStyle != "default" && Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
+        }
+
+        @JavascriptInterface
+        fun openTtsSettings() {
+            runOnUiThread {
                 try {
-                    val voices = engine.voices?.filter {
-                        it.locale.language == locale.language && !it.isNetworkConnectionRequired
-                    }?.sortedBy { it.name } ?: emptyList()
-                    if (voices.size >= 2) {
-                        val wantMale = (currentVoiceStyle == "male_std" || currentVoiceStyle == "male_deep")
-                        val matched = voices.firstOrNull { v ->
-                            val n = v.name.lowercase()
-                            if (wantMale) (n.contains("male") || n.contains("-m-") || n.contains("krm") || n.contains("usm") || n.contains("c-"))
-                            else (n.contains("female") || n.contains("-f-") || n.contains("krf") || n.contains("usf") || n.contains("a-"))
-                        }
-                        val chosen = matched ?: if (wantMale) voices[voices.size - 1] else voices[0]
-                        engine.voice = chosen
-                    }
+                    val intent = Intent("com.android.settings.TTS_SETTINGS")
+                    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                    context.startActivity(intent)
                 } catch (_: Exception) {}
             }
         }
