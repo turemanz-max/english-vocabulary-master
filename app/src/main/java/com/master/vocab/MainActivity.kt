@@ -12,6 +12,7 @@ import android.media.AudioManager
 import android.os.Build
 import android.os.Bundle
 import android.speech.tts.TextToSpeech
+import android.speech.tts.UtteranceProgressListener
 import android.webkit.JavascriptInterface
 import android.webkit.WebChromeClient
 import android.webkit.WebSettings
@@ -42,7 +43,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 put("wordIndex", intent.getIntExtra("wordIndex", 0))
                 put("totalWords", intent.getIntExtra("totalWords", 0))
                 put("currentRepeat", intent.getIntExtra("currentRepeat", 1))
-                put("repeatCount", intent.getIntExtra("repeatCount", 20))
+                put("repeatCount", intent.getIntExtra("repeatCount", 5))
                 put("isPlaying", intent.getBooleanExtra("isPlaying", false))
                 put("isPaused", intent.getBooleanExtra("isPaused", false))
                 put("stopped", intent.getBooleanExtra("stopped", false))
@@ -166,6 +167,26 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                     .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
                     .build()
             )
+            quickTts?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+                override fun onStart(utteranceId: String?) {}
+                override fun onDone(utteranceId: String?) {
+                    notifyQuickTtsDone(utteranceId ?: "")
+                }
+                override fun onError(utteranceId: String?) {
+                    notifyQuickTtsDone(utteranceId ?: "")
+                }
+            })
+        }
+    }
+
+    private fun notifyQuickTtsDone(uttId: String) {
+        if (!isPageLoaded || uttId.isEmpty()) return
+        val safeId = JSONObject.quote(uttId)
+        runOnUiThread {
+            webView.evaluateJavascript(
+                "if(typeof window.onQuickTtsDone === 'function'){ window.onQuickTtsDone($safeId); }",
+                null
+            )
         }
     }
 
@@ -211,17 +232,32 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
         @JavascriptInterface
         fun speakQuick(text: String, lang: String, speed: Float) {
+            speakQuickWithId(text, lang, speed, "quick_${System.currentTimeMillis()}")
+        }
+
+        @JavascriptInterface
+        fun speakQuickWithId(text: String, lang: String, speed: Float, uttId: String) {
             runOnUiThread {
-                if (!isQuickTtsReady || quickTts == null) return@runOnUiThread
-                val safeSpeed = speed.coerceIn(0.7f, 1.4f)
+                if (!isQuickTtsReady || quickTts == null) {
+                    notifyQuickTtsDone(uttId)
+                    return@runOnUiThread
+                }
+                val safeSpeed = speed.coerceIn(0.5f, 1.4f)
                 quickTts?.language = if (lang.startsWith("ko")) Locale.KOREAN else Locale.US
-                quickTts?.setSpeechRate(if (lang.startsWith("ko")) safeSpeed else (safeSpeed * 0.94f).coerceIn(0.6f, 1.45f))
-                quickTts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "quick_${System.currentTimeMillis()}")
+                quickTts?.setSpeechRate(if (lang.startsWith("ko")) safeSpeed else (safeSpeed * 0.95f).coerceIn(0.5f, 1.45f))
+                quickTts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, uttId)
             }
         }
 
         @JavascriptInterface
-        fun cachePlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String) {
+        fun stopQuickTts() {
+            runOnUiThread {
+                quickTts?.stop()
+            }
+        }
+
+        @JavascriptInterface
+        fun cachePlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean) {
             val cachePrefs = context.getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
             cachePrefs.edit()
                 .putString("last_words", wordsJson)
@@ -232,11 +268,13 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 .putFloat("last_speech_speed", speechSpeed)
                 .putInt("last_repeats", repeats)
                 .putString("last_loop", loopMode)
+                .putBoolean("last_speak_ex_en", speakExEn)
+                .putBoolean("last_speak_ex_ko", speakExKo)
                 .apply()
         }
 
         @JavascriptInterface
-        fun startUnifiedPlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String) {
+        fun startUnifiedPlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean) {
             val intent = Intent(context, VocabTtsService::class.java).apply {
                 action = VocabTtsService.ACTION_START_PLAYLIST
                 putExtra(VocabTtsService.EXTRA_WORDS_JSON, wordsJson)
@@ -247,12 +285,14 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 putExtra(VocabTtsService.EXTRA_SPEECH_SPEED, speechSpeed)
                 putExtra(VocabTtsService.EXTRA_REPEATS, repeats)
                 putExtra(VocabTtsService.EXTRA_LOOP_MODE, loopMode)
+                putExtra(VocabTtsService.EXTRA_SPEAK_EX_EN, speakExEn)
+                putExtra(VocabTtsService.EXTRA_SPEAK_EX_KO, speakExKo)
             }
             startSvc(intent)
         }
 
         @JavascriptInterface
-        fun updateOptions(order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String) {
+        fun updateOptions(order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean) {
             val intent = Intent(context, VocabTtsService::class.java).apply {
                 action = VocabTtsService.ACTION_UPDATE_OPTIONS
                 putExtra(VocabTtsService.EXTRA_ORDER, order)
@@ -262,6 +302,8 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 putExtra(VocabTtsService.EXTRA_SPEECH_SPEED, speechSpeed)
                 putExtra(VocabTtsService.EXTRA_REPEATS, repeats)
                 putExtra(VocabTtsService.EXTRA_LOOP_MODE, loopMode)
+                putExtra(VocabTtsService.EXTRA_SPEAK_EX_EN, speakExEn)
+                putExtra(VocabTtsService.EXTRA_SPEAK_EX_KO, speakExKo)
             }
             startSvc(intent)
         }

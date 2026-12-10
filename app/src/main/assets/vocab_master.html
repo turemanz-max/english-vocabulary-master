@@ -642,6 +642,98 @@
     transform: scale(1.01);
   }
 
+
+  body.mission-mode-active {
+    padding-bottom: 76px;
+  }
+  body.mission-mode-active .player-dock {
+    display: none !important;
+  }
+  .chunk-sep {
+    color: var(--warn);
+    font-weight: 900;
+    margin: 0 4px;
+  }
+
+
+  /* 자율학습모드 오늘의 학습 구간 패널 */
+  .seq-range-card {
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(52, 211, 153, 0.08));
+    border: 1px solid var(--primary);
+    border-radius: 14px;
+    padding: 12px;
+    margin-bottom: 10px;
+  }
+  .seq-range-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .seq-range-title {
+    font-size: 13px;
+    font-weight: 900;
+    color: var(--primary);
+  }
+  .seq-mode-tabs {
+    display: flex;
+    gap: 4px;
+  }
+  .seq-tab-btn {
+    padding: 4px 8px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .seq-tab-btn.active {
+    background: var(--primary);
+    color: #0f172a;
+    border-color: var(--primary);
+  }
+  body.light-mode .seq-tab-btn.active { color: #ffffff; }
+  .seq-day-nav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+  .seq-day-select {
+    flex: 1;
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 8px;
+    font-size: 12px;
+    font-weight: 800;
+  }
+  .seq-prog-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: var(--sub-text);
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .seq-prog-track {
+    width: 100%;
+    height: 6px;
+    background: var(--bg);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .seq-prog-fill {
+    height: 100%;
+    background: var(--accent);
+    transition: width 0.25s ease;
+  }
+
 </style>
 </head>
 <body>
@@ -680,6 +772,7 @@
 <div class="container">
   <section id="view-vocab" class="view active">
     <div id="forcedWorkspace" style="display:none;"></div>
+    <div id="seqRangePanel"></div>
     <div id="vocabContainer"></div>
   </section>
 
@@ -735,11 +828,11 @@
       <div class="set-row">
         <div>
           <div class="set-label">읽기 속도</div>
-          <div class="set-desc">0.7x ~ 1.4x (철자는 더 천천히 또박또박)</div>
+          <div class="set-desc">0.5x ~ 1.4x (기본 0.7x · 철자는 더 천천히)</div>
         </div>
         <div class="stepper">
           <button class="step-btn" onclick="adjSpeed(-0.1)">−</button>
-          <span class="step-val" id="valSpeechSpeed">1.0x</span>
+          <span class="step-val" id="valSpeechSpeed">0.7x</span>
           <button class="step-btn" onclick="adjSpeed(0.1)">+</button>
         </div>
       </div>
@@ -783,9 +876,23 @@
         </div>
         <div class="stepper">
           <button class="step-btn" onclick="adjSetting('repeatCount', -1, 1, 50)">−</button>
-          <span class="step-val" id="valRepeatCount">20회</span>
+          <span class="step-val" id="valRepeatCount">5회</span>
           <button class="step-btn" onclick="adjSetting('repeatCount', 1, 1, 50)">+</button>
         </div>
+      </div>
+      <div class="set-row">
+        <div>
+          <div class="set-label">문장 읽어주기 (영어 예문)</div>
+          <div class="set-desc">단어·뜻 뒤에 영어 예문 문장까지 함께 낭독</div>
+        </div>
+        <button class="switch-btn" id="swSpeakExEn" onclick="toggleBoolSetting('speakExEn')">OFF</button>
+      </div>
+      <div class="set-row">
+        <div>
+          <div class="set-label">문장 해석하기 (한국어 해석)</div>
+          <div class="set-desc">예문 문장의 한국어 해석까지 함께 낭독</div>
+        </div>
+        <button class="switch-btn" id="swSpeakExKo" onclick="toggleBoolSetting('speakExKo')">OFF</button>
       </div>
       <div class="set-row">
         <div>
@@ -901,6 +1008,8 @@ function loadStorage(key, fallback) {
 // wrongStats: { "wordId": { wrong: 2, attempts: 3 } }
 let state = {
   learningMode: loadStorage("vm_learning_mode", "seq"), // "seq" | "forced"
+  seqRangeMode: loadStorage("vm_seq_range_mode", "day"), // "day" (오늘 20단어 구간) | "all" (전체 보기)
+  seqDay: Number(loadStorage("vm_seq_day", 1)) || 1,
   masteredIds: loadStorage("vm_mastered", []),
   wrongStats: loadStorage("vm_wrong_stats", {}),
   forcedProgress: loadStorage("vm_forced_progress", {
@@ -930,12 +1039,14 @@ let state = {
   hideKo: Boolean(loadStorage("vm_hide_ko", false)),
   hideMastered: loadStorage("vm_hide_mastered", true) !== false,
   speakPos: Boolean(loadStorage("vm_speak_pos", false)),
+  speakExEn: Boolean(loadStorage("vm_speak_ex_en", false)),
+  speakExKo: Boolean(loadStorage("vm_speak_ex_ko", false)),
   playOrder: loadStorage("vm_play_order", "en_ko") || "en_ko",
   enCount: Number(loadStorage("vm_en_count", 1)),
   spellCount: Number(loadStorage("vm_spell_count", 0)),
   koCount: Number(loadStorage("vm_ko_count", 1)),
-  speechSpeed: Number(loadStorage("vm_speech_speed", 1.0)) || 1.0,
-  repeatCount: Number(loadStorage("vm_repeat_count", 20)) || 20,
+  speechSpeed: Number(loadStorage("vm_speech_speed_v2", 0.7)) || 0.7,
+  repeatCount: Number(loadStorage("vm_repeat_count_v2", 5)) || 5,
   loopMode: loadStorage("vm_loop_mode", "all") || "all",
   shuffle: false,
   btAutoPlay: false,
@@ -969,6 +1080,8 @@ if (window.AndroidBridge && typeof window.AndroidBridge.getBtAutoPlay === "funct
 function saveStorage() {
   try {
     localStorage.setItem("vm_learning_mode", JSON.stringify(state.learningMode));
+    localStorage.setItem("vm_seq_range_mode", JSON.stringify(state.seqRangeMode));
+    localStorage.setItem("vm_seq_day", JSON.stringify(state.seqDay));
     localStorage.setItem("vm_mastered", JSON.stringify(state.masteredIds));
     localStorage.setItem("vm_wrong_stats", JSON.stringify(state.wrongStats));
     localStorage.setItem("vm_forced_progress", JSON.stringify(state.forcedProgress));
@@ -982,12 +1095,14 @@ function saveStorage() {
     localStorage.setItem("vm_hide_ko", JSON.stringify(state.hideKo));
     localStorage.setItem("vm_hide_mastered", JSON.stringify(state.hideMastered));
     localStorage.setItem("vm_speak_pos", JSON.stringify(state.speakPos));
+    localStorage.setItem("vm_speak_ex_en", JSON.stringify(state.speakExEn));
+    localStorage.setItem("vm_speak_ex_ko", JSON.stringify(state.speakExKo));
     localStorage.setItem("vm_play_order", JSON.stringify(state.playOrder));
     localStorage.setItem("vm_en_count", JSON.stringify(state.enCount));
     localStorage.setItem("vm_spell_count", JSON.stringify(state.spellCount));
     localStorage.setItem("vm_ko_count", JSON.stringify(state.koCount));
-    localStorage.setItem("vm_speech_speed", JSON.stringify(state.speechSpeed));
-    localStorage.setItem("vm_repeat_count", JSON.stringify(state.repeatCount));
+    localStorage.setItem("vm_speech_speed_v2", JSON.stringify(state.speechSpeed));
+    localStorage.setItem("vm_repeat_count_v2", JSON.stringify(state.repeatCount));
     localStorage.setItem("vm_loop_mode", JSON.stringify(state.loopMode));
   } catch (e) {}
 
@@ -1116,14 +1231,194 @@ let autoMission = {
   phase: "list_brief",
   words: [],
   idx: 0,
-  subStep: 0, // card_drill: 0=영->한, 1=한->영 / blind_drill: 0=가림(생각), 1=정답공개
+  subStep: 0,
   repeatRound: 1,
   maxCardRounds: 1,
   paused: false,
   timer: null,
+  runToken: 0,
   weakIds: []
 };
 
+
+
+
+let __lastScrolledCardId = "";
+let __scrollAnimId = null;
+
+function smoothScrollContainerTo(container, targetEl, durationMs) {
+  if (!container || !targetEl) return;
+  const startTop = container.scrollTop;
+  const targetTop = Math.max(0, targetEl.offsetTop - (container.clientHeight / 2) + (targetEl.clientHeight / 2));
+  const diff = targetTop - startTop;
+  if (Math.abs(diff) < 2) return;
+  const dur = durationMs || 680;
+  const startTime = performance.now();
+  function step(now) {
+    const t = Math.min(1, (now - startTime) / dur);
+    const ease = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    container.scrollTop = startTop + diff * ease;
+    if (t < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+
+function smoothScrollWindowTo(targetEl, durationMs) {
+  if (!targetEl) return;
+  if (__scrollAnimId) cancelAnimationFrame(__scrollAnimId);
+  const rect = targetEl.getBoundingClientRect();
+  const startY = window.pageYOffset || document.documentElement.scrollTop || 0;
+  const viewH = window.innerHeight || 700;
+  // 상단 고정바(138px)와 하단 플레이어 독을 고려해 시각적 중앙에 부드럽게 위치
+  const targetY = Math.max(0, startY + rect.top - (viewH * 0.38));
+  const diff = targetY - startY;
+  if (Math.abs(diff) < 4) return;
+  const dur = durationMs || 720;
+  const startTime = performance.now();
+  function step(now) {
+    const t = Math.min(1, (now - startTime) / dur);
+    const ease = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    window.scrollTo(0, startY + diff * ease);
+    if (t < 1) __scrollAnimId = requestAnimationFrame(step);
+    else __scrollAnimId = null;
+  }
+  __scrollAnimId = requestAnimationFrame(step);
+}
+
+function updateBriefListHighlightInPlace(idx) {
+  const scrollBox = document.getElementById("briefListScrollBox");
+  const counterEl = document.getElementById("briefStepCounter");
+  if (!scrollBox) return false;
+  scrollBox.querySelectorAll(".brief-list-row").forEach((el, i) => {
+    el.classList.toggle("active-row", i === idx);
+  });
+  if (counterEl) {
+    counterEl.textContent = `1단계 · 전체 20단어 강조 브리핑 (${Math.min(idx + 1, autoMission.words.length)}/${autoMission.words.length})`;
+  }
+  const activeEl = document.getElementById("brief-row-" + idx);
+  if (activeEl) smoothScrollContainerTo(scrollBox, activeEl, 700);
+  return true;
+}
+
+let __quickTtsSeq = 0;
+let __quickTtsCallbacks = {};
+
+window.onQuickTtsDone = function(uttId) {
+  const cb = __quickTtsCallbacks[uttId];
+  if (cb) {
+    delete __quickTtsCallbacks[uttId];
+    cb();
+  }
+};
+
+function stopQuickTtsSafe() {
+  __quickTtsCallbacks = {};
+  if (window.AndroidBridge && typeof window.AndroidBridge.stopQuickTts === "function") {
+    try { window.AndroidBridge.stopQuickTts(); } catch (e) {}
+  }
+  if ("speechSynthesis" in window) {
+    try { window.speechSynthesis.cancel(); } catch (e) {}
+  }
+}
+
+function speakAndWait(text, lang, speedOverride) {
+  return new Promise(resolve => {
+    const cleanText = String(text || "").trim();
+    if (!cleanText) {
+      resolve();
+      return;
+    }
+    const rate = Math.max(0.50, Math.min(1.4, Number(speedOverride || state.speechSpeed || 0.7)));
+    const uttId = "q_" + (++__quickTtsSeq) + "_" + Date.now();
+    let settled = false;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      delete __quickTtsCallbacks[uttId];
+      clearTimeout(fallbackTimer);
+      resolve();
+    };
+    // 넉넉한 안전 타임아웃 (TTS 콜백이 오면 즉시 해제됨)
+    const estMs = Math.max(3500, Math.min(12000, Math.round((cleanText.length * 165) / rate) + 2200));
+    const fallbackTimer = setTimeout(finish, estMs);
+
+    if (window.AndroidBridge && typeof window.AndroidBridge.speakQuickWithId === "function") {
+      __quickTtsCallbacks[uttId] = finish;
+      try {
+        window.AndroidBridge.speakQuickWithId(cleanText, lang, rate, uttId);
+        return;
+      } catch (e) {}
+    }
+    if ("speechSynthesis" in window) {
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(cleanText);
+        u.lang = lang.startsWith("ko") ? "ko-KR" : "en-US";
+        u.rate = rate;
+        u.onend = finish;
+        u.onerror = finish;
+        window.speechSynthesis.speak(u);
+        return;
+      } catch (e) {}
+    }
+    setTimeout(finish, 900);
+  });
+}
+
+function waitMs(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+// 한국어 해석 자연스러운 끊어 읽기 (의미 단위 분할)
+function splitKoreanChunks(sentence) {
+  const s = String(sentence || "").trim();
+  if (!s) return [];
+  if (s.length <= 12) return [s];
+  const tokens = s.split(/\s+/);
+  const chunks = [];
+  let buf = [];
+  const breakSuffixes = ["은", "는", "이", "가", "에서", "에게", "으로", "로", "때문에", "위해", "동안", "전에", "후에", "때", "때는", "하면", "지만", "고", "서", "며", "면", "에는", "에도"];
+
+  for (let i = 0; i < tokens.length; i++) {
+    const t = tokens[i];
+    buf.push(t);
+    const joined = buf.join(" ");
+    const hasComma = t.endsWith(",") || t.endsWith("·");
+    const isBreakWord = breakSuffixes.some(sf => t.endsWith(sf) && t.length >= sf.length + 1);
+    const remaining = tokens.length - 1 - i;
+
+    if (hasComma || (joined.length >= 7 && isBreakWord && remaining >= 2) || (joined.length >= 15 && remaining >= 2)) {
+      chunks.push(joined);
+      buf = [];
+    }
+  }
+  if (buf.length > 0) {
+    const tail = buf.join(" ");
+    if (chunks.length > 0 && tail.length <= 4) {
+      chunks[chunks.length - 1] += " " + tail;
+    } else {
+      chunks.push(tail);
+    }
+  }
+  return chunks;
+}
+
+function formatChunkedKoHtml(sentence) {
+  const chunks = splitKoreanChunks(sentence);
+  return chunks.join('<span class="chunk-sep"> / </span>');
+}
+
+async function speakKoreanChunkedSlow(sentence, tokenCheckFn) {
+  const chunks = splitKoreanChunks(sentence);
+  const koSlowRate = Math.max(0.58, Number(((state.speechSpeed || 0.7) * 0.92).toFixed(2)));
+  for (let i = 0; i < chunks.length; i++) {
+    if (tokenCheckFn && !tokenCheckFn()) return;
+    await speakAndWait(chunks[i], "ko-KR", koSlowRate);
+    if (tokenCheckFn && !tokenCheckFn()) return;
+    // 끊어 읽기 호흡 간격
+    await waitMs(i < chunks.length - 1 ? 520 : 1050);
+  }
+}
 
 function toggleExampleCourse() {
   state.includeExampleCourse = !state.includeExampleCourse;
@@ -1148,6 +1443,8 @@ function highlightWordInExample(sentence, word) {
 function stopAutoMission() {
   autoMission.active = false;
   autoMission.paused = false;
+  autoMission.runToken += 1;
+  stopQuickTtsSafe();
   if (autoMission.timer) {
     clearTimeout(autoMission.timer);
     autoMission.timer = null;
@@ -1182,37 +1479,42 @@ function startFullAutoMission() {
   runAutoMissionTick();
 }
 
-function runAutoMissionTick() {
+async function runAutoMissionTick() {
   if (!autoMission.active || autoMission.paused || forcedSession.stage !== "auto_pipeline") return;
-  const meta = getLevelMeta(state.diagnostic ? state.diagnostic.level : 2);
+  const myToken = ++autoMission.runToken;
+  const isAlive = () => autoMission.active && !autoMission.paused && forcedSession.stage === "auto_pipeline" && autoMission.runToken === myToken;
   const w = autoMission.words[autoMission.idx];
+  const baseRate = state.speechSpeed || 0.7;
 
   if (autoMission.phase === "list_brief") {
     if (!w) {
-      // 1단계 완료 -> 2단계 1:1 집중 카드 자동 전환
       autoMission.phase = "card_drill";
       autoMission.idx = 0;
       autoMission.subStep = 0;
       autoMission.repeatRound = 1;
       showToast("1단계 완료! 2단계 1:1 집중 카드 훈련을 시작합니다.");
       renderForcedWorkspace();
-      autoMission.timer = setTimeout(runAutoMissionTick, 1200);
+      await waitMs(1100);
+      if (isAlive()) runAutoMissionTick();
       return;
     }
-    const rowEl = document.getElementById("brief-row-" + autoMission.idx);
-    if (rowEl) rowEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    updateBriefListHighlightInPlace(autoMission.idx);
     const koText = w.meanings.map(m => m.ko).join(", ");
-    speakOneShot(w.word, "en-US");
-    autoMission.timer = setTimeout(() => {
-      if (!autoMission.active || autoMission.paused) return;
-      speakOneShot(koText, "ko-KR");
-      autoMission.timer = setTimeout(() => {
-        if (!autoMission.active || autoMission.paused) return;
-        autoMission.idx += 1;
-        renderForcedWorkspace();
-        runAutoMissionTick();
-      }, meta.briefDelayKo);
-    }, meta.briefDelayEn);
+    await speakAndWait(w.word, "en-US", baseRate);
+    if (!isAlive()) return;
+    await waitMs(480);
+    if (!isAlive()) return;
+    await speakAndWait(koText, "ko-KR", baseRate);
+    if (!isAlive()) return;
+    await waitMs(950);
+    if (!isAlive()) return;
+    autoMission.idx += 1;
+    if (autoMission.idx < autoMission.words.length) {
+      updateBriefListHighlightInPlace(autoMission.idx);
+    } else {
+      renderForcedWorkspace();
+    }
+    runAutoMissionTick();
     return;
   }
 
@@ -1224,19 +1526,21 @@ function runAutoMissionTick() {
         autoMission.subStep = 0;
         showToast(`2단계 집중 카드 ${autoMission.repeatRound}회차 반복 시작!`);
         renderForcedWorkspace();
-        autoMission.timer = setTimeout(runAutoMissionTick, 1000);
+        await waitMs(1000);
+        if (isAlive()) runAutoMissionTick();
         return;
       }
-      // 2단계 완료 -> 3단계 랜덤 가리기 인출 훈련
       autoMission.phase = "blind_drill";
       autoMission.words = autoMission.words.slice().sort(() => Math.random() - 0.5);
       autoMission.idx = 0;
       autoMission.subStep = 0;
       showToast("2단계 완료! 3단계 랜덤 가리기 연상 훈련을 시작합니다.");
       renderForcedWorkspace();
-      autoMission.timer = setTimeout(runAutoMissionTick, 1200);
+      await waitMs(1100);
+      if (isAlive()) runAutoMissionTick();
       return;
     }
+
     const koText = w.meanings.map(m => m.ko).join(", ");
     const exEn = (w.meanings && w.meanings[0] && w.meanings[0].en) ? w.meanings[0].en : "";
     const exKo = (w.meanings && w.meanings[0] && w.meanings[0].en_ko) ? w.meanings[0].en_ko : "";
@@ -1244,53 +1548,54 @@ function runAutoMissionTick() {
 
     if (autoMission.subStep === 0) {
       // 정방향: 영 -> 한
-      speakOneShot(w.word, "en-US");
-      autoMission.timer = setTimeout(() => {
-        if (!autoMission.active || autoMission.paused) return;
-        speakOneShot(koText, "ko-KR");
-        autoMission.timer = setTimeout(() => {
-          if (!autoMission.active || autoMission.paused) return;
-          autoMission.subStep = useEx ? 1 : 2;
-          renderForcedWorkspace();
-          runAutoMissionTick();
-        }, meta.briefDelayKo);
-      }, meta.briefDelayEn);
+      await speakAndWait(w.word, "en-US", baseRate);
+      if (!isAlive()) return;
+      await waitMs(450);
+      if (!isAlive()) return;
+      await speakAndWait(koText, "ko-KR", baseRate);
+      if (!isAlive()) return;
+      await waitMs(850);
+      if (!isAlive()) return;
+      autoMission.subStep = useEx ? 1 : 2;
+      renderForcedWorkspace();
+      runAutoMissionTick();
     } else if (autoMission.subStep === 1 && useEx) {
-      // 1타 강사 풀코스: 영어 예문 -> 한국어 해석
-      const exEnMs = Math.max(2400, Math.min(4800, exEn.length * 72));
-      const exKoMs = Math.max(2200, Math.min(4400, exKo.length * 95));
-      speakOneShot(exEn, "en-US");
-      autoMission.timer = setTimeout(() => {
-        if (!autoMission.active || autoMission.paused) return;
-        if (exKo) speakOneShot(exKo, "ko-KR");
-        autoMission.timer = setTimeout(() => {
-          if (!autoMission.active || autoMission.paused) return;
-          autoMission.subStep = 2;
-          renderForcedWorkspace();
-          runAutoMissionTick();
-        }, exKo ? exKoMs : 900);
-      }, exEnMs);
+      // 1타 강사 풀코스: 예문 천천히 읽기 -> 한국어 해석 끊어 읽기 (끝까지 완료 후 진행)
+      const exEnRate = Math.max(0.55, Number((baseRate * 0.90).toFixed(2)));
+      await speakAndWait(exEn, "en-US", exEnRate);
+      if (!isAlive()) return;
+      await waitMs(750);
+      if (!isAlive()) return;
+      if (exKo) {
+        await speakKoreanChunkedSlow(exKo, isAlive);
+        if (!isAlive()) return;
+      } else {
+        await waitMs(900);
+        if (!isAlive()) return;
+      }
+      autoMission.subStep = 2;
+      renderForcedWorkspace();
+      runAutoMissionTick();
     } else {
       // 역방향 연상: 한 -> 영
-      speakOneShot(koText, "ko-KR");
-      autoMission.timer = setTimeout(() => {
-        if (!autoMission.active || autoMission.paused) return;
-        speakOneShot(w.word, "en-US");
-        autoMission.timer = setTimeout(() => {
-          if (!autoMission.active || autoMission.paused) return;
-          autoMission.subStep = 0;
-          autoMission.idx += 1;
-          renderForcedWorkspace();
-          runAutoMissionTick();
-        }, meta.briefDelayEn + 400);
-      }, meta.briefDelayKo);
+      await speakAndWait(koText, "ko-KR", baseRate);
+      if (!isAlive()) return;
+      await waitMs(550);
+      if (!isAlive()) return;
+      await speakAndWait(w.word, "en-US", baseRate);
+      if (!isAlive()) return;
+      await waitMs(1000);
+      if (!isAlive()) return;
+      autoMission.subStep = 0;
+      autoMission.idx += 1;
+      renderForcedWorkspace();
+      runAutoMissionTick();
     }
     return;
   }
 
   if (autoMission.phase === "blind_drill") {
     if (!w) {
-      // 3단계 완료 -> 4단계 3종 랜덤 체크 자동 연결
       stopAutoMission();
       const p = state.forcedProgress.selectedPart || 1;
       const d = state.forcedProgress.selectedDayInPart || 1;
@@ -1302,25 +1607,59 @@ function runAutoMissionTick() {
     }
     const koText = w.meanings.map(m => m.ko).join(", ");
     if (autoMission.subStep === 0) {
-      // 가림 상태: 영어만 들려주고 2.5초 생각할 시간
-      speakOneShot(w.word, "en-US");
-      autoMission.timer = setTimeout(() => {
-        if (!autoMission.active || autoMission.paused) return;
-        autoMission.subStep = 1;
-        renderForcedWorkspace();
-        runAutoMissionTick();
-      }, 2500);
+      await speakAndWait(w.word, "en-US", baseRate);
+      if (!isAlive()) return;
+      await waitMs(2500);
+      if (!isAlive()) return;
+      autoMission.subStep = 1;
+      renderForcedWorkspace();
+      runAutoMissionTick();
     } else {
-      // 정답 공개
-      speakOneShot(koText, "ko-KR");
-      autoMission.timer = setTimeout(() => {
-        if (!autoMission.active || autoMission.paused) return;
-        autoMission.subStep = 0;
-        autoMission.idx += 1;
-        renderForcedWorkspace();
-        runAutoMissionTick();
-      }, 1900);
+      await speakAndWait(koText, "ko-KR", baseRate);
+      if (!isAlive()) return;
+      await waitMs(1100);
+      if (!isAlive()) return;
+      autoMission.subStep = 0;
+      autoMission.idx += 1;
+      renderForcedWorkspace();
+      runAutoMissionTick();
     }
+  }
+}
+
+async function replayCurrentAutoWord() {
+  const w = autoMission.words[Math.min(autoMission.idx, Math.max(0, autoMission.words.length - 1))];
+  if (!w) return;
+  const wasPaused = autoMission.paused;
+  autoMission.runToken += 1;
+  stopQuickTtsSafe();
+  const baseRate = state.speechSpeed || 0.7;
+  const koText = w.meanings.map(m => m.ko).join(", ");
+  const exEn = (w.meanings && w.meanings[0] && w.meanings[0].en) ? w.meanings[0].en : "";
+  const exKo = (w.meanings && w.meanings[0] && w.meanings[0].en_ko) ? w.meanings[0].en_ko : "";
+
+  if (autoMission.phase === "card_drill" && autoMission.subStep === 1 && exEn) {
+    const exEnRate = Math.max(0.55, Number((baseRate * 0.90).toFixed(2)));
+    const myTok = autoMission.runToken;
+    const alive = () => autoMission.runToken === myTok;
+    await speakAndWait(exEn, "en-US", exEnRate);
+    if (!alive()) return;
+    await waitMs(650);
+    if (!alive()) return;
+    if (exKo) await speakKoreanChunkedSlow(exKo, alive);
+  } else if (autoMission.phase === "blind_drill" && autoMission.subStep === 0) {
+    await speakAndWait(w.word, "en-US", baseRate);
+  } else {
+    const myTok = autoMission.runToken;
+    await speakAndWait(w.word, "en-US", baseRate);
+    if (autoMission.runToken !== myTok) return;
+    await waitMs(400);
+    if (autoMission.runToken !== myTok) return;
+    await speakAndWait(koText, "ko-KR", baseRate);
+  }
+
+  if (!wasPaused && autoMission.active && !autoMission.paused && forcedSession.stage === "auto_pipeline") {
+    runAutoMissionTick();
   }
 }
 
@@ -1328,10 +1667,8 @@ function toggleAutoMissionPause() {
   if (!autoMission.active) return;
   autoMission.paused = !autoMission.paused;
   if (autoMission.paused) {
-    if (autoMission.timer) {
-      clearTimeout(autoMission.timer);
-      autoMission.timer = null;
-    }
+    autoMission.runToken += 1;
+    stopQuickTtsSafe();
   } else {
     runAutoMissionTick();
   }
@@ -1340,10 +1677,8 @@ function toggleAutoMissionPause() {
 
 function skipAutoMissionPhase() {
   if (!autoMission.active) return;
-  if (autoMission.timer) {
-    clearTimeout(autoMission.timer);
-    autoMission.timer = null;
-  }
+  autoMission.runToken += 1;
+  stopQuickTtsSafe();
   if (autoMission.phase === "list_brief") {
     autoMission.phase = "card_drill";
     autoMission.idx = 0;
@@ -1441,29 +1776,29 @@ function getLevelMeta(lv) {
     return {
       code: 1,
       name: "Level 1 · 기초 집중 코스",
-      desc: "10단어씩 쪼개기 브리핑 · 천천히(0.9x) · 어제 단어 워밍업 필수",
-      speed: 0.9,
-      briefDelayEn: 1550,
-      briefDelayKo: 2150
+      desc: "10단어씩 쪼개기 브리핑 · 아주 천천히(0.65x) · 어제 단어 워밍업 필수",
+      speed: 0.65,
+      briefDelayEn: 1650,
+      briefDelayKo: 2250
     };
   }
   if (lv === 3) {
     return {
       code: 3,
       name: "Level 3 · 속성·실전 코스",
-      desc: "빠른 브리핑(1.15x) · 바로 3종 랜덤 체크 직행 가능",
-      speed: 1.15,
-      briefDelayEn: 1100,
-      briefDelayKo: 1450
+      desc: "표준 이상 속도(0.85x) · 바로 3종 랜덤 체크 직행 가능",
+      speed: 0.85,
+      briefDelayEn: 1250,
+      briefDelayKo: 1650
     };
   }
   return {
     code: 2,
     name: "Level 2 · 표준 커리큘럼 코스",
-    desc: "20단어 AI 자동 브리핑(1.0x) → 가리기 → 3종 랜덤 체크",
-    speed: 1.0,
-    briefDelayEn: 1350,
-    briefDelayKo: 1850
+    desc: "20단어 AI 자동 브리핑(기본 0.7x) → 가리기 → 3종 랜덤 체크",
+    speed: 0.7,
+    briefDelayEn: 1500,
+    briefDelayKo: 2050
   };
 }
 
@@ -1638,12 +1973,15 @@ function switchLearningMode(mode) {
   if (forcedBtn) forcedBtn.className = "mode-pill" + (mode === "forced" ? " active-forced" : "");
 
   const forcedBox = document.getElementById("forcedWorkspace");
+  const seqRangeBox = document.getElementById("seqRangePanel");
   const vocabListBox = document.getElementById("vocabContainer");
 
+  document.body.classList.toggle("mission-mode-active", mode === "forced");
   if (mode === "forced") {
     stopDiagTimer();
     forcedSession.stage = state.diagnostic && state.diagnostic.done ? "hub" : "diag_intro";
     if (forcedBox) forcedBox.style.display = "block";
+    if (seqRangeBox) seqRangeBox.style.display = "none";
     if (vocabListBox) vocabListBox.style.display = "none";
     renderForcedWorkspace();
     showToast(state.diagnostic && state.diagnostic.done
@@ -1651,7 +1989,8 @@ function switchLearningMode(mode) {
       : "미션학습 시작 전, 어휘력 정밀 진단을 먼저 진행합니다");
   } else {
     if (forcedBox) forcedBox.style.display = "none";
-    if (vocabListBox) vocabListBox.style.display = "block";
+    if (seqRangeBox) seqRangeBox.style.display = "block";
+    renderSeqRangePanel();
     renderVocabList();
     applySpeakingHighlight();
     showToast("자율학습모드: 자유롭게 단어 복습·체크 가능");
@@ -1663,16 +2002,13 @@ function jumpToSeqForDay(overallDay) {
   const lvEl = document.getElementById("levelFilter");
   if (lvEl) lvEl.value = "1";
   state.wrongOnly = false;
+  state.seqRangeMode = "day";
+  state.seqDay = Math.max(1, Number(overallDay) || 1);
+  saveStorage();
   switchLearningMode("seq");
-  const dayStr = "Day " + String(overallDay).padStart(2, "0");
-  const target = WORDS_DATA.find(w => w.level === 1 && Array.isArray(w.tags) && w.tags.includes(dayStr));
-  if (target) {
-    setTimeout(() => {
-      const card = document.getElementById("card-" + target.id);
-      if (card) card.scrollIntoView({ behavior: "smooth", block: "center" });
-    }, 120);
-  }
-  showToast(dayStr + " 단어로 이동했습니다. 복습 후 다시 미션학습모드로 돌아오세요!");
+  cacheCurrentListToNative();
+  const dayStr = "Day " + String(state.seqDay).padStart(2, "0");
+  showToast(dayStr + " (20단어) 자율학습 구간으로 이동했습니다!");
 }
 
 function getMid1Words() {
@@ -2137,14 +2473,14 @@ function renderForcedWorkspace() {
         <div class="lecture-stage" style="text-align:left;">
           ${pipeBar}
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-            <span class="lecture-step-pill" style="margin:0;">1단계 · 전체 20단어 강조 브리핑 (${Math.min(autoMission.idx + 1, autoMission.words.length)}/${autoMission.words.length})</span>
+            <span class="lecture-step-pill" id="briefStepCounter" style="margin:0;">1단계 · 전체 20단어 강조 브리핑 (${Math.min(autoMission.idx + 1, autoMission.words.length)}/${autoMission.words.length})</span>
             <button class="btn btn-sm" onclick="skipAutoMissionPhase()">다음 단계 ▶</button>
           </div>
           <div class="row" style="margin-bottom:10px;">
             <button class="btn btn-primary btn-sm" style="flex:1;" onclick="toggleAutoMissionPause()">${autoMission.paused ? "▶ 이어서 자동 진행" : "⏸ 잠시 멈춤"}</button>
             <button class="btn btn-sm" onclick="stopAutoMission(); forcedSession.stage='hub'; renderForcedWorkspace();">종료</button>
           </div>
-          <div style="max-height:360px; overflow-y:auto; padding-right:2px;">${rowsHtml}</div>
+          <div id="briefListScrollBox" style="position:relative; max-height:360px; overflow-y:auto; padding-right:2px;">${rowsHtml}</div>
         </div>
       `;
       return;
@@ -2178,7 +2514,7 @@ function renderForcedWorkspace() {
             <div class="lecture-meaning-box" style="${isEx ? "border:1.5px solid var(--accent);" : ""}">
               <div class="lecture-ko">${koStr}</div>
               ${exEn ? `<div class="lecture-ex" style="${isEx ? "font-size:calc(15px * var(--font-scale)); color:var(--text); font-weight:700;" : ""}">${exEnHi}</div>` : ""}
-              ${exKo ? `<div class="lecture-ex-ko" style="${isEx ? "color:var(--accent); font-weight:700;" : ""}">${exKo}</div>` : ""}
+              ${exKo ? `<div class="lecture-ex-ko" style="${isEx ? "color:var(--accent); font-weight:700; font-size:calc(14px * var(--font-scale)); margin-top:6px;" : ""}">${isEx ? formatChunkedKoHtml(exKo) : exKo}</div>` : ""}
             </div>
           ` : `
             <div class="lecture-meaning-box">
@@ -2188,9 +2524,10 @@ function renderForcedWorkspace() {
             <div class="lecture-phonetic">${w.phonetic || ""}</div>
           `}
           <div class="row" style="justify-content:center;">
-            <button class="btn btn-primary btn-sm" onclick="toggleAutoMissionPause()">${autoMission.paused ? "▶ 이어듣기" : "⏸ 잠시 멈춤"}</button>
-            <button class="btn btn-danger btn-sm" onclick="markAutoMissionWeak('${w.id}')">🔥 헷갈림 체크</button>
-            <button class="btn btn-sm" onclick="skipAutoMissionPhase()">3단계로 ▶</button>
+            <button class="btn btn-primary btn-sm" onclick="toggleAutoMissionPause()">${autoMission.paused ? "▶ 이어듣기" : "⏸ 멈춤"}</button>
+            <button class="btn btn-sm" onclick="replayCurrentAutoWord()">🔊 다시 듣기</button>
+            <button class="btn btn-danger btn-sm" onclick="markAutoMissionWeak('${w.id}')">🔥 헷갈림</button>
+            <button class="btn btn-sm" onclick="skipAutoMissionPhase()">3단계 ▶</button>
           </div>
         </div>
       `;
@@ -2212,9 +2549,10 @@ function renderForcedWorkspace() {
               : `<div style="font-size:14px; font-weight:800; color:var(--warn);">🤔 2.5초 안에 뜻을 머릿속으로 떠올려 보세요!</div>`}
           </div>
           <div class="row" style="justify-content:center;">
-            <button class="btn btn-primary btn-sm" onclick="toggleAutoMissionPause()">${autoMission.paused ? "▶ 이어듣기" : "⏸ 잠시 멈춤"}</button>
-            <button class="btn btn-danger btn-sm" onclick="markAutoMissionWeak('${w.id}')">🔥 헷갈림 체크</button>
-            <button class="btn btn-accent btn-sm" onclick="skipAutoMissionPhase()">바로 4단계 체크 ▶</button>
+            <button class="btn btn-primary btn-sm" onclick="toggleAutoMissionPause()">${autoMission.paused ? "▶ 이어듣기" : "⏸ 멈춤"}</button>
+            <button class="btn btn-sm" onclick="replayCurrentAutoWord()">🔊 다시 듣기</button>
+            <button class="btn btn-danger btn-sm" onclick="markAutoMissionWeak('${w.id}')">🔥 헷갈림</button>
+            <button class="btn btn-accent btn-sm" onclick="skipAutoMissionPhase()">4단계 체크 ▶</button>
           </div>
         </div>
       `;
@@ -2561,6 +2899,18 @@ function refreshSettingsModalUi() {
     swPos.classList.toggle("on", state.speakPos);
   }
 
+  const swExEn = document.getElementById("swSpeakExEn");
+  if (swExEn) {
+    swExEn.textContent = state.speakExEn ? "ON" : "OFF";
+    swExEn.classList.toggle("on", state.speakExEn);
+  }
+
+  const swExKo = document.getElementById("swSpeakExKo");
+  if (swExKo) {
+    swExKo.textContent = state.speakExKo ? "ON" : "OFF";
+    swExKo.classList.toggle("on", state.speakExKo);
+  }
+
   const swHideM = document.getElementById("swHideMastered");
   if (swHideM) {
     swHideM.textContent = state.hideMastered ? "ON" : "OFF";
@@ -2597,6 +2947,8 @@ function refreshSettingsModalUi() {
     if (state.spellCount > 0) parts.push("철자 " + state.spellCount + "회");
     if (state.enCount > 0) parts.push("영어 " + state.enCount + "회");
   }
+  if (state.speakExEn) parts.push("영어예문");
+  if (state.speakExKo) parts.push("문장해석");
   const seqStr = parts.length ? parts.join(" → ") : "영어 1회 → 한국어 1회";
   const preview = document.getElementById("customPreviewText");
   if (preview) {
@@ -2627,7 +2979,7 @@ function setPlayOrder(ord) {
 }
 
 function adjSpeed(delta) {
-  const next = Math.round(Math.max(0.7, Math.min(1.4, (state.speechSpeed || 1.0) + delta)) * 10) / 10;
+  const next = Math.round(Math.max(0.5, Math.min(1.4, (state.speechSpeed || 0.7) + delta)) * 10) / 10;
   state.speechSpeed = next;
   saveStorage();
   refreshSettingsModalUi();
@@ -2650,8 +3002,8 @@ function toggleBoolSetting(key) {
     renderVocabList();
     cacheCurrentListToNative();
   }
-  if (key === "speakPos") {
-    cacheCurrentListToNative();
+  if (key === "speakPos" || key === "speakExEn" || key === "speakExKo") {
+    syncOptionsToService();
   }
 }
 
@@ -2709,6 +3061,7 @@ function toggleWrongOnly() {
   if (state.learningMode === "forced") {
     switchLearningMode("seq");
   } else {
+    renderSeqRangePanel();
     renderVocabList();
     cacheCurrentListToNative();
   }
@@ -2733,7 +3086,7 @@ function syncOptionsToService() {
   if (window.AndroidBridge && typeof window.AndroidBridge.updateOptions === "function") {
     try {
       window.AndroidBridge.updateOptions(
-        state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode
+        state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, state.speakExEn, state.speakExKo
       );
     } catch (e) {}
   }
@@ -2771,9 +3124,11 @@ function switchTab(name, btn) {
   if (btn) btn.classList.add("active");
   const qBar = document.getElementById("vocabQuickBar");
   if (qBar) qBar.style.display = name === "vocab" ? "flex" : "none";
+  document.body.classList.toggle("mission-mode-active", name === "vocab" && state.learningMode === "forced");
   if (name === "vocab") {
     if (state.learningMode === "forced") renderForcedWorkspace();
     else {
+      renderSeqRangePanel();
       renderVocabList();
       applySpeakingHighlight();
     }
@@ -2781,10 +3136,175 @@ function switchTab(name, btn) {
   if (name === "review") renderReviewList();
 }
 
+
+function getSeqBaseLevelWords() {
+  const lvEl = document.getElementById("levelFilter");
+  const lv = lvEl ? lvEl.value : "1";
+  return WORDS_DATA.filter(w => lv === "all" || String(w.level) === lv);
+}
+
+function getSeqTotalDays() {
+  const base = getSeqBaseLevelWords();
+  return Math.max(1, Math.ceil(base.length / 20));
+}
+
+function clampSeqDay() {
+  const maxDay = getSeqTotalDays();
+  if (!state.seqDay || state.seqDay < 1) state.seqDay = 1;
+  if (state.seqDay > maxDay) state.seqDay = maxDay;
+  return state.seqDay;
+}
+
+function getSeqWordsForCurrentDay() {
+  const base = getSeqBaseLevelWords();
+  const d = clampSeqDay();
+  const start = (d - 1) * 20;
+  return base.slice(start, start + 20);
+}
+
+function setSeqRangeMode(mode) {
+  state.seqRangeMode = mode;
+  saveStorage();
+  renderSeqRangePanel();
+  renderVocabList();
+  applySpeakingHighlight();
+  cacheCurrentListToNative();
+  showToast(mode === "day" ? "📅 오늘의 학습 구간 (20단어) 집중 보기" : "📚 선택한 수준의 전체 단어 보기");
+}
+
+function changeSeqDay(delta) {
+  const maxDay = getSeqTotalDays();
+  const next = Math.max(1, Math.min(maxDay, clampSeqDay() + delta));
+  state.seqDay = next;
+  state.seqRangeMode = "day";
+  state.revealedEn = {};
+  state.revealedKo = {};
+  saveStorage();
+  renderSeqRangePanel();
+  renderVocabList();
+  applySpeakingHighlight();
+  cacheCurrentListToNative();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function selectSeqDayFromDropdown(val) {
+  state.seqDay = Math.max(1, Math.min(getSeqTotalDays(), Number(val) || 1));
+  state.seqRangeMode = "day";
+  state.revealedEn = {};
+  state.revealedKo = {};
+  saveStorage();
+  renderSeqRangePanel();
+  renderVocabList();
+  applySpeakingHighlight();
+  cacheCurrentListToNative();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function syncSeqDayWithMission() {
+  const fp = state.forcedProgress || { selectedPart: 1, selectedDayInPart: 1 };
+  const overall = ((fp.selectedPart || 1) - 1) * 5 + (fp.selectedDayInPart || 1);
+  const lvEl = document.getElementById("levelFilter");
+  if (lvEl) lvEl.value = "1";
+  state.wrongOnly = false;
+  state.seqRangeMode = "day";
+  state.seqDay = Math.max(1, Math.min(getSeqTotalDays(), overall));
+  saveStorage();
+  applyVisualSettings();
+  renderSeqRangePanel();
+  renderVocabList();
+  applySpeakingHighlight();
+  cacheCurrentListToNative();
+  showToast(`🎯 미션 진도(Part ${fp.selectedPart || 1} · ${fp.selectedDayInPart || 1}일차)로 맞췄습니다!`);
+}
+
+function formatSeqDayLabel(dayNum, isMid1) {
+  const startNo = (dayNum - 1) * 20 + 1;
+  const endNo = dayNum * 20;
+  if (isMid1) {
+    const p = Math.floor((dayNum - 1) / 5) + 1;
+    const dInP = ((dayNum - 1) % 5) + 1;
+    return `Part ${p} · ${dInP}일차 (Day ${String(dayNum).padStart(2, "0")} · ${startNo}~${endNo}번)`;
+  }
+  return `${dayNum}일차 구간 (${startNo}~${endNo}번)`;
+}
+
+function renderSeqRangePanel() {
+  const box = document.getElementById("seqRangePanel");
+  if (!box) return;
+  if (state.learningMode !== "seq") {
+    box.style.display = "none";
+    return;
+  }
+  box.style.display = "block";
+
+  if (state.wrongOnly) {
+    const wCount = getHighWrongWords().length;
+    box.innerHTML = `
+      <div class="seq-range-card" style="border-color:var(--danger);">
+        <div class="seq-range-top" style="margin-bottom:0;">
+          <div class="seq-range-title" style="color:var(--danger);">🔥 오답집중 필터 적용 중 (${wCount}단어)</div>
+          <button class="seq-tab-btn" onclick="toggleWrongOnly()">구간 보기로 복귀</button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  const lvEl = document.getElementById("levelFilter");
+  const isMid1 = !lvEl || lvEl.value === "1";
+  const totalDays = getSeqTotalDays();
+  const curDay = clampSeqDay();
+  const dayWords = getSeqWordsForCurrentDay();
+  const doneInDay = dayWords.filter(w => state.masteredIds.includes(w.id)).length;
+  const totalInDay = dayWords.length || 1;
+  const pct = Math.round((doneInDay / totalInDay) * 100);
+  const allDone = dayWords.length > 0 && doneInDay >= dayWords.length;
+
+  let optionsHtml = "";
+  for (let i = 1; i <= totalDays; i++) {
+    optionsHtml += `<option value="${i}" ${i === curDay ? "selected" : ""}>${formatSeqDayLabel(i, isMid1)}</option>`;
+  }
+
+  box.innerHTML = `
+    <div class="seq-range-card">
+      <div class="seq-range-top">
+        <div class="seq-range-title">📅 자율학습 · 오늘의 구간</div>
+        <div class="seq-mode-tabs">
+          <button class="seq-tab-btn ${state.seqRangeMode === "day" ? "active" : ""}" onclick="setSeqRangeMode('day')">오늘 구간(20)</button>
+          <button class="seq-tab-btn ${state.seqRangeMode === "all" ? "active" : ""}" onclick="setSeqRangeMode('all')">전체 보기</button>
+        </div>
+      </div>
+      ${state.seqRangeMode === "day" ? `
+        <div class="seq-day-nav">
+          <button class="btn btn-sm" onclick="changeSeqDay(-1)" ${curDay <= 1 ? "disabled style='opacity:0.4;'" : ""}>◀</button>
+          <select class="seq-day-select" onchange="selectSeqDayFromDropdown(this.value)">${optionsHtml}</select>
+          <button class="btn btn-sm" onclick="changeSeqDay(1)" ${curDay >= totalDays ? "disabled style='opacity:0.4;'" : ""}>▶</button>
+        </div>
+        <div class="seq-prog-row">
+          <span>오늘 구간 완료: <strong style="color:var(--accent);">${doneInDay} / ${dayWords.length}단어 (${pct}%)</strong></span>
+          ${isMid1 ? `<button class="seq-tab-btn" onclick="syncSeqDayWithMission()">🎯 미션 진도 맞추기</button>` : ""}
+        </div>
+        <div class="seq-prog-track"><div class="seq-prog-fill" style="width:${pct}%;"></div></div>
+        ${allDone && curDay < totalDays ? `
+          <div style="margin-top:8px;">
+            <button class="btn btn-accent btn-sm" style="width:100%;" onclick="changeSeqDay(1)">🎉 오늘 구간 완료! 다음 일차(${curDay + 1}일차)로 이동 ▶</button>
+          </div>
+        ` : ""}
+      ` : `
+        <div style="font-size:11px; color:var(--sub-text);">
+          선택한 수준의 전체 단어를 한 번에 보고 있습니다. 하루 20단어씩 집중하려면 <strong>‘오늘 구간(20)’</strong>을 눌러주세요.
+        </div>
+      `}
+    </div>
+  `;
+}
+
 function onFilterChanged() {
   if (state.learningMode === "forced") {
     renderForcedWorkspace();
   } else {
+    clampSeqDay();
+    renderSeqRangePanel();
     renderVocabList();
     applySpeakingHighlight();
   }
@@ -2810,11 +3330,11 @@ function getTargetWords(applyShuffle) {
     return wList;
   }
 
-  const lvEl = document.getElementById("levelFilter");
-  const lv = lvEl ? lvEl.value : "1";
-  let list = WORDS_DATA.filter(w => {
+  const baseList = state.seqRangeMode === "day"
+    ? getSeqWordsForCurrentDay()
+    : getSeqBaseLevelWords();
+  let list = baseList.filter(w => {
     if (state.hideMastered && state.masteredIds.includes(w.id)) return false;
-    if (lv !== "all" && String(w.level) !== lv) return false;
     return true;
   });
   if (applyShuffle && state.shuffle && list.length > 1) {
@@ -2849,7 +3369,9 @@ function buildServicePayload(list) {
     word: w.word,
     koDisplay: formatKoDisplay(w),
     koSpeak: formatKoSpeak(w),
-    letters: formatSpelledLetters(w.word)
+    letters: formatSpelledLetters(w.word),
+    exEn: (w.meanings && w.meanings[0] && w.meanings[0].en) ? w.meanings[0].en : "",
+    exKo: (w.meanings && w.meanings[0] && w.meanings[0].en_ko) ? w.meanings[0].en_ko : ""
   }));
 }
 
@@ -2860,7 +3382,7 @@ function cacheCurrentListToNative() {
       if (list.length > 0) {
         window.AndroidBridge.cachePlaylist(
           JSON.stringify(buildServicePayload(list)),
-          state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode
+          state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, state.speakExEn, state.speakExKo
         );
       }
     } catch (e) {}
@@ -2891,9 +3413,23 @@ function renderVocabList() {
   const list = getTargetWords(false);
 
   if (list.length === 0) {
-    container.innerHTML = `<div class="panel" style="text-align:center; color:var(--muted); font-size:13px;">
-      ${state.wrongOnly ? "누적된 오답 단어가 아직 없습니다.<br/>상단 '🔥 오답집중' 버튼을 끄면 전체 목록으로 돌아갑니다." : "표시할 단어가 없습니다.<br/>상단 수준을 바꾸거나 ⚙️ 설정에서 '완료 단어 숨기기'를 꺼보세요."}
-    </div>`;
+    const isDayDone = !state.wrongOnly && state.seqRangeMode === "day" && getSeqWordsForCurrentDay().length > 0;
+    const curD = clampSeqDay();
+    const maxD = getSeqTotalDays();
+    if (isDayDone) {
+      container.innerHTML = `<div class="panel" style="text-align:center; font-size:13px;">
+        <div style="font-size:16px; font-weight:900; color:var(--accent); margin-bottom:6px;">🎉 ${curD}일차 구간(20단어)을 모두 완료했습니다!</div>
+        <div style="color:var(--muted); margin-bottom:12px;">완료 체크한 단어가 숨겨져 있습니다. 다음 구간으로 넘어가거나 복습해 보세요.</div>
+        <div class="row" style="justify-content:center;">
+          ${curD < maxD ? `<button class="btn btn-accent btn-sm" onclick="changeSeqDay(1)">다음 ${curD + 1}일차로 이동 ▶</button>` : ""}
+          <button class="btn btn-sm" onclick="toggleBoolSetting('hideMastered')">완료 단어도 다시 보기</button>
+        </div>
+      </div>`;
+    } else {
+      container.innerHTML = `<div class="panel" style="text-align:center; color:var(--muted); font-size:13px;">
+        ${state.wrongOnly ? "누적된 오답 단어가 아직 없습니다.<br/>상단 '🔥 오답집중' 버튼을 끄면 전체 목록으로 돌아갑니다." : "표시할 단어가 없습니다.<br/>상단 수준을 바꾸거나 ⚙️ 설정에서 '완료 단어 숨기기'를 꺼보세요."}
+      </div>`;
+    }
     return;
   }
 
@@ -2984,6 +3520,7 @@ function toggleMaster(id) {
     showToast("완료 체크되었습니다");
   }
   saveStorage();
+  renderSeqRangePanel();
   renderVocabList();
   applySpeakingHighlight();
   renderReviewList();
@@ -2998,7 +3535,13 @@ function applySpeakingHighlight() {
     var card = document.getElementById("card-" + state.activeWordId);
     if (card) {
       card.classList.add("speaking");
+      if (state.learningMode === "seq" && __lastScrolledCardId !== state.activeWordId) {
+        __lastScrolledCardId = state.activeWordId;
+        smoothScrollWindowTo(card, 720);
+      }
     }
+  } else {
+    __lastScrolledCardId = "";
   }
 }
 
@@ -3032,7 +3575,7 @@ window.onServiceStateUpdate = function(info) {
   var idxNum = (Number(info.wordIndex) || 0) + 1;
   var totalNum = Number(info.totalWords) || 1;
   var curRep = Number(info.currentRepeat) || 1;
-  var maxRep = Number(info.repeatCount) || 20;
+  var maxRep = Number(info.repeatCount) || 5;
 
   if (wordEl) wordEl.textContent = info.word || "영단어 마스터";
   if (subEl) subEl.textContent = info.meaning || "";
@@ -3070,7 +3613,9 @@ function startWithList(list) {
         state.koCount,
         state.speechSpeed,
         state.repeatCount,
-        state.loopMode
+        state.loopMode,
+        state.speakExEn,
+        state.speakExKo
       );
       return;
     } catch (e) {}
