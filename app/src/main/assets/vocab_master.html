@@ -406,6 +406,7 @@
   .meaning-ko { font-size: calc(14px * var(--font-scale)); font-weight: 700; }
   .ex-en { font-size: calc(13px * var(--font-scale)); color: var(--sub-text); margin-top: 4px; }
   .ex-ko { font-size: calc(12px * var(--font-scale)); color: var(--muted); }
+  .ex-ko.masked-space { visibility: hidden; user-select: none; pointer-events: none; }
 
   .simple-row {
     background: var(--card);
@@ -3171,9 +3172,35 @@ function toggleViewMode() {
   showToast(state.viewMode === "simple" ? "심플모드 (단어·뜻 집중 · 예문 음성 OFF)" : "확장모드 (발음기호·예문 포함)");
 }
 
-function runWithoutScrollShift(fn) {
+function runWithoutScrollShift(fn, anchorWordId) {
+  var anchorId = anchorWordId ? ("card-" + anchorWordId) : "";
+  var anchorTop = null;
+  if (anchorId) {
+    var el = document.getElementById(anchorId);
+    if (el) anchorTop = el.getBoundingClientRect().top;
+  } else {
+    var cards = document.querySelectorAll("#vocabContainer .word-card, #vocabContainer .simple-row");
+    for (var i = 0; i < cards.length; i++) {
+      var r = cards[i].getBoundingClientRect();
+      if (r.bottom > 145) {
+        anchorId = cards[i].id;
+        anchorTop = r.top;
+        break;
+      }
+    }
+  }
   var prevY = window.pageYOffset || document.documentElement.scrollTop || 0;
   fn();
+  if (anchorId && anchorTop !== null) {
+    var nextEl = document.getElementById(anchorId);
+    if (nextEl) {
+      var delta = nextEl.getBoundingClientRect().top - anchorTop;
+      if (Math.abs(delta) > 1) {
+        window.scrollBy(0, delta);
+      }
+      return;
+    }
+  }
   requestAnimationFrame(function() {
     var curY = window.pageYOffset || document.documentElement.scrollTop || 0;
     if (Math.abs(curY - prevY) > 1) {
@@ -3226,7 +3253,7 @@ function toggleRevealEn(id, event) {
     state.revealedEn[id] = !state.revealedEn[id];
     renderVocabList();
     applySpeakingHighlight(false);
-  });
+  }, id);
 }
 
 function toggleRevealKo(id, event) {
@@ -3238,7 +3265,7 @@ function toggleRevealKo(id, event) {
     state.revealedKo[id] = !state.revealedKo[id];
     renderVocabList();
     applySpeakingHighlight(false);
-  });
+  }, id);
 }
 
 function syncOptionsToService() {
@@ -3701,7 +3728,7 @@ function renderVocabList() {
               : `<span class="meaning-ko" onclick="${koClick}">${m.ko}</span>`}
           </div>
           <div class="ex-en">${exEnDisplay}</div>
-          ${koHidden ? "" : `<div class="ex-ko">${m.en_ko}</div>`}
+          <div class="ex-ko ${koHidden ? "masked-space" : ""}">${m.en_ko}</div>
         </div>
       `;
     }).join("");

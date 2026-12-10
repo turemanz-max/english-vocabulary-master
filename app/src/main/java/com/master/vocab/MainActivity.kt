@@ -344,7 +344,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 putExtra(VocabTtsService.EXTRA_SPEAK_EX_KO, speakExKo)
                 putExtra(VocabTtsService.EXTRA_VOICE_STYLE, voiceStyle)
             }
-            startSvc(intent)
+            startSvcBackgroundSafe(intent)
         }
 
         @JavascriptInterface
@@ -356,31 +356,39 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
         @JavascriptInterface
         fun nextWord() {
-            startSvc(Intent(context, VocabTtsService::class.java).apply {
+            startSvcBackgroundSafe(Intent(context, VocabTtsService::class.java).apply {
                 action = VocabTtsService.ACTION_NEXT_WORD
             })
         }
 
         @JavascriptInterface
         fun prevWord() {
-            startSvc(Intent(context, VocabTtsService::class.java).apply {
+            startSvcBackgroundSafe(Intent(context, VocabTtsService::class.java).apply {
                 action = VocabTtsService.ACTION_PREV_WORD
             })
         }
 
         @JavascriptInterface
         fun stopAll() {
-            startSvc(Intent(context, VocabTtsService::class.java).apply {
-                action = VocabTtsService.ACTION_STOP
-            })
+            try {
+                context.stopService(Intent(context, VocabTtsService::class.java))
+            } catch (_: Exception) {}
+        }
+
+        private fun startSvcBackgroundSafe(intent: Intent) {
+            try {
+                context.startService(intent)
+            } catch (_: Exception) {}
         }
 
         private fun startSvc(intent: Intent) {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                context.startForegroundService(intent)
-            } else {
-                context.startService(intent)
-            }
+            try {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                    context.startForegroundService(intent)
+                } else {
+                    context.startService(intent)
+                }
+            } catch (_: Exception) {}
         }
     }
 }

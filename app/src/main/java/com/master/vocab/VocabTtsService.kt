@@ -289,6 +289,9 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                 }
             }
             ACTION_STOP -> {
+                try {
+                    startForeground(NOTIF_ID, buildMediaNotification("영단어 마스터", "정지 중...", false))
+                } catch (_: Exception) {}
                 stopAll()
             }
         }
@@ -672,6 +675,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             unregisterReceiver(becomingNoisyReceiver)
         } catch (_: Exception) {}
         isPlaying = false
+        isPaused = false
         cancelPendingStep()
         tts?.stop()
         tts?.shutdown()
@@ -679,6 +683,10 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         if (wakeLock?.isHeld == true) {
             wakeLock?.release()
         }
+        try {
+            VocabWidgetProvider.updateAllWidgets(this, "영단어 마스터", "재생 버튼을 눌러 단어 듣기 시작", false, "")
+            broadcastStoppedOnly()
+        } catch (_: Exception) {}
         super.onDestroy()
     }
 
