@@ -836,10 +836,14 @@
       <div class="set-title">🎧 커스텀 듣기 & 속도 세팅</div>
       <div class="set-row">
         <div>
-          <div class="set-label">음성 엔진 (기기 기본 고음질)</div>
-          <div class="set-desc">갤럭시/구글 TTS 설정에서 원하는 목소리 변경 가능</div>
+          <div class="set-label">음성 선택</div>
+          <div class="set-desc">또렷하고 부드러운 발음 톤</div>
         </div>
-        <button class="seg-btn active" onclick="openSystemTtsSettings()">🎙️ 기기 음성 설정</button>
+        <div class="seg-group">
+          <button class="seg-btn" id="vs_default" onclick="setVoiceStyle('default')">기본</button>
+          <button class="seg-btn" id="vs_female_soft" onclick="setVoiceStyle('female_soft')">여성</button>
+          <button class="seg-btn" id="vs_male_soft" onclick="setVoiceStyle('male_soft')">남성</button>
+        </div>
       </div>
       <div class="set-row">
         <div>
@@ -2022,6 +2026,7 @@ function switchLearningMode(mode) {
   } else {
     if (forcedBox) forcedBox.style.display = "none";
     if (seqRangeBox) seqRangeBox.style.display = "block";
+    if (vocabListBox) vocabListBox.style.display = "block";
     renderSeqRangePanel();
     renderVocabList();
     applySpeakingHighlight();
@@ -2910,7 +2915,7 @@ function applyVisualSettings() {
 }
 
 function refreshSettingsModalUi() {
-  ["default", "female_hq", "male_hq", "soft_hq"].forEach(vs => {
+  ["default", "female_soft", "male_soft"].forEach(vs => {
     const b = document.getElementById("vs_" + vs);
     if (b) b.classList.toggle("active", state.voiceStyle === vs);
   });
@@ -3016,13 +3021,6 @@ function closeSettingsBackdrop(e) {
   if (e && e.target && e.target.id === "settingsModal") closeSettings();
 }
 
-function openSystemTtsSettings() {
-  if (window.AndroidBridge && typeof window.AndroidBridge.openTtsSettings === "function") {
-    try { window.AndroidBridge.openTtsSettings(); return; } catch (e) {}
-  }
-  showToast("기기 설정 > 일반 > 글자 읽어주기에서 음성을 변경할 수 있습니다.");
-}
-
 function setVoiceStyle(style) {
   state.voiceStyle = style || "default";
   saveStorage();
@@ -3032,10 +3030,9 @@ function setVoiceStyle(style) {
   refreshSettingsModalUi();
   syncOptionsToService();
   const labels = {
-    default: "시스템 기본 음성",
-    female_hq: "여성 고음질 음성",
-    male_hq: "남성 고음질 음성",
-    soft_hq: "차분한 톤 음성"
+    default: "기본 음성",
+    female_soft: "여성 음성",
+    male_soft: "남성 음성"
   };
   showToast("🎙️ " + (labels[state.voiceStyle] || "기본 음성") + " 적용됨");
   speakOneShot("apple", "en-US");
@@ -3123,11 +3120,20 @@ function toggleBtAutoPlay() {
 }
 
 function toggleViewMode() {
+  const prevActiveId = state.activeWordId;
   state.viewMode = state.viewMode === "simple" ? "extended" : "simple";
   saveStorage();
   applyVisualSettings();
   renderVocabList();
-  applySpeakingHighlight();
+  __lastScrolledCardId = "";
+  applySpeakingHighlight(true);
+  if (!state.isPlaying && prevActiveId) {
+    const targetCard = document.getElementById("card-" + prevActiveId);
+    if (targetCard) {
+      targetCard.classList.add("speaking");
+      smoothScrollWindowTo(targetCard, 450);
+    }
+  }
   syncOptionsToService();
   showToast(state.viewMode === "simple" ? "심플모드 (단어·뜻 집중 · 예문 음성 OFF)" : "확장모드 (발음기호·예문 포함)");
 }
@@ -3518,6 +3524,27 @@ function cacheCurrentListToNative() {
   }
 }
 
+function highlightWordInSentence(sentence, word) {
+  if (!sentence || !word) return sentence || "";
+  const clean = String(word).trim();
+  if (!clean) return sentence;
+  const parts = clean.split(/\s+/).map(p => p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const basePattern = parts.join("\\s+");
+  // 단어 원형 및 기본 변화형(s, es, ed, ing, d, y->ies/ied 등)까지 함께 강조
+  const stem = clean.length >= 4 && /[ey]$/.test(clean)
+    ? clean.slice(0, -1).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    : basePattern;
+  const regexStr = parts.length === 1
+    ? "\\b(" + basePattern + "(?:s|es|ed|d|ing|er|est)?|" + stem + "(?:ies|ied|ing|ed|es|s))\\b"
+    : "(" + basePattern + ")";
+  try {
+    const re = new RegExp(regexStr, "gi");
+    return sentence.replace(re, '<span style="color:var(--warn); font-weight:900; background:rgba(251,191,36,0.16); padding:0 4px; border-radius:4px;">$1</span>');
+  } catch (e) {
+    return sentence;
+  }
+}
+
 function maskWordInSentence(sentence, word) {
   if (!sentence || !word) return sentence || "";
   const lowerSentence = sentence.toLowerCase();
@@ -3608,7 +3635,7 @@ function renderVocabList() {
         (w.phonetic ? `<span class="word-phonetic">${w.phonetic}</span>` : "");
 
     const meaningsHtml = w.meanings.map(m => {
-      const exEnDisplay = enHidden ? maskWordInSentence(m.en, w.word) : m.en;
+      const exEnDisplay = enHidden ? maskWordInSentence(m.en, w.word) : highlightWordInSentence(m.en, w.word);
       const koClick = state.hideKo ? `toggleRevealKo('${w.id}', event)` : "";
       return `
         <div class="meaning-item">
@@ -3658,17 +3685,17 @@ function toggleMaster(id) {
   cacheCurrentListToNative();
 }
 
-function applySpeakingHighlight() {
+function applySpeakingHighlight(forceScroll) {
   document.querySelectorAll(".word-card, .simple-row").forEach(function(c) {
     c.classList.remove("speaking");
   });
-  if (state.isPlaying && state.activeWordId) {
+  if (state.activeWordId) {
     var card = document.getElementById("card-" + state.activeWordId);
     if (card) {
       card.classList.add("speaking");
-      if (state.learningMode === "seq" && __lastScrolledCardId !== state.activeWordId) {
+      if (state.learningMode === "seq" && (forceScroll || __lastScrolledCardId !== state.activeWordId)) {
         __lastScrolledCardId = state.activeWordId;
-        smoothScrollWindowTo(card, 720);
+        smoothScrollWindowTo(card, forceScroll ? 450 : 720);
       }
     }
   } else {
