@@ -2012,17 +2012,20 @@ function switchLearningMode(mode) {
 
   document.body.classList.toggle("mission-mode-active", mode === "forced");
   if (mode === "forced") {
-    stopAudio();
+    try { stopAudio(); } catch (e0) {}
     state.isPlaying = false;
     state.isPaused = false;
     state.activeWordId = "";
-    applySpeakingHighlight(false);
-    stopDiagTimer();
-    forcedSession.stage = state.diagnostic && state.diagnostic.done ? "hub" : "diag_intro";
+    try { applySpeakingHighlight(false); } catch (e1) {}
+    try { stopDiagTimer(); } catch (e2) {}
+    forcedSession.stage = (state.diagnostic && state.diagnostic.done) ? "hub" : "diag_intro";
     if (forcedBox) forcedBox.style.display = "block";
     if (seqRangeBox) seqRangeBox.style.display = "none";
     if (vocabListBox) vocabListBox.style.display = "none";
-    renderForcedWorkspace();
+    window.scrollTo(0, 0);
+    requestAnimationFrame(function() {
+      try { renderForcedWorkspace(); } catch (e3) {}
+    });
     showToast(state.diagnostic && state.diagnostic.done
       ? "미션학습모드: " + getLevelMeta(state.diagnostic.level).name
       : "미션학습 시작 전, 어휘력 정밀 진단을 먼저 진행합니다");
@@ -3168,22 +3171,37 @@ function toggleViewMode() {
   showToast(state.viewMode === "simple" ? "심플모드 (단어·뜻 집중 · 예문 음성 OFF)" : "확장모드 (발음기호·예문 포함)");
 }
 
+function runWithoutScrollShift(fn) {
+  var prevY = window.pageYOffset || document.documentElement.scrollTop || 0;
+  fn();
+  requestAnimationFrame(function() {
+    var curY = window.pageYOffset || document.documentElement.scrollTop || 0;
+    if (Math.abs(curY - prevY) > 1) {
+      window.scrollTo(0, prevY);
+    }
+  });
+}
+
 function toggleHideEn() {
-  state.hideEn = !state.hideEn;
-  state.revealedEn = {};
-  saveStorage();
-  applyVisualSettings();
-  renderVocabList();
-  applySpeakingHighlight(false);
+  runWithoutScrollShift(function() {
+    state.hideEn = !state.hideEn;
+    state.revealedEn = {};
+    saveStorage();
+    applyVisualSettings();
+    renderVocabList();
+    applySpeakingHighlight(false);
+  });
 }
 
 function toggleHideKo() {
-  state.hideKo = !state.hideKo;
-  state.revealedKo = {};
-  saveStorage();
-  applyVisualSettings();
-  renderVocabList();
-  applySpeakingHighlight(false);
+  runWithoutScrollShift(function() {
+    state.hideKo = !state.hideKo;
+    state.revealedKo = {};
+    saveStorage();
+    applyVisualSettings();
+    renderVocabList();
+    applySpeakingHighlight(false);
+  });
 }
 
 function toggleWrongOnly() {
@@ -3204,9 +3222,11 @@ function toggleRevealEn(id, event) {
     event.preventDefault();
     event.stopPropagation();
   }
-  state.revealedEn[id] = !state.revealedEn[id];
-  renderVocabList();
-  applySpeakingHighlight(false);
+  runWithoutScrollShift(function() {
+    state.revealedEn[id] = !state.revealedEn[id];
+    renderVocabList();
+    applySpeakingHighlight(false);
+  });
 }
 
 function toggleRevealKo(id, event) {
@@ -3214,9 +3234,11 @@ function toggleRevealKo(id, event) {
     event.preventDefault();
     event.stopPropagation();
   }
-  state.revealedKo[id] = !state.revealedKo[id];
-  renderVocabList();
-  applySpeakingHighlight(false);
+  runWithoutScrollShift(function() {
+    state.revealedKo[id] = !state.revealedKo[id];
+    renderVocabList();
+    applySpeakingHighlight(false);
+  });
 }
 
 function syncOptionsToService() {
