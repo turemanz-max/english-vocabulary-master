@@ -815,6 +815,20 @@
 
     <div class="set-group">
       <div class="set-title">🎧 커스텀 듣기 & 속도 세팅</div>
+      <div class="set-row" style="flex-direction:column; align-items:stretch; gap:6px;">
+        <div>
+          <div class="set-label">음성 스타일 선택 (남성 · 여성 · 기타)</div>
+          <div class="set-desc">원하는 목소리 톤을 고르면 바로 적용됩니다</div>
+        </div>
+        <div class="seg-group" style="flex-wrap:wrap;">
+          <button class="seg-btn" id="vs_default" onclick="setVoiceStyle('default')">기본</button>
+          <button class="seg-btn" id="vs_female_clear" onclick="setVoiceStyle('female_clear')">여성(또렷)</button>
+          <button class="seg-btn" id="vs_female_soft" onclick="setVoiceStyle('female_soft')">여성(부드럼)</button>
+          <button class="seg-btn" id="vs_male_std" onclick="setVoiceStyle('male_std')">남성(표준)</button>
+          <button class="seg-btn" id="vs_male_deep" onclick="setVoiceStyle('male_deep')">남성(중저음)</button>
+          <button class="seg-btn" id="vs_bright_kid" onclick="setVoiceStyle('bright_kid')">밝은톤</button>
+        </div>
+      </div>
       <div class="set-row">
         <div>
           <div class="set-label">재생 순서</div>
@@ -1047,8 +1061,9 @@ let state = {
   koCount: Number(loadStorage("vm_ko_count", 1)),
   speechSpeed: Number(loadStorage("vm_speech_speed_v2", 0.7)) || 0.7,
   repeatCount: Number(loadStorage("vm_repeat_count_v2", 5)) || 5,
+  voiceStyle: loadStorage("vm_voice_style", "default") || "default",
   loopMode: loadStorage("vm_loop_mode", "all") || "all",
-  shuffle: false,
+  shuffle: Boolean(loadStorage("vm_shuffle", false)),
   btAutoPlay: false,
   isPlaying: false,
   isPaused: false,
@@ -1103,7 +1118,9 @@ function saveStorage() {
     localStorage.setItem("vm_ko_count", JSON.stringify(state.koCount));
     localStorage.setItem("vm_speech_speed_v2", JSON.stringify(state.speechSpeed));
     localStorage.setItem("vm_repeat_count_v2", JSON.stringify(state.repeatCount));
+    localStorage.setItem("vm_voice_style", JSON.stringify(state.voiceStyle));
     localStorage.setItem("vm_loop_mode", JSON.stringify(state.loopMode));
+    localStorage.setItem("vm_shuffle", JSON.stringify(state.shuffle));
   } catch (e) {}
 
   if (window.AndroidBridge && typeof window.AndroidBridge.saveBackup === "function") {
@@ -1919,7 +1936,10 @@ function finishDiagnosticTest() {
   state.speechSpeed = meta.speed;
   touchStudyHabit();
   saveStorage();
-  applyVisualSettings();
+  if (window.AndroidBridge && typeof window.AndroidBridge.setVoiceStyle === "function") {
+  try { window.AndroidBridge.setVoiceStyle(state.voiceStyle); } catch (e) {}
+}
+applyVisualSettings();
   forcedSession.stage = "diag_result";
   renderForcedWorkspace();
 }
@@ -2462,7 +2482,7 @@ function renderForcedWorkspace() {
 
     if (ph === "list_brief") {
       const rowsHtml = autoMission.words.map((w, i) => `
-        <div class="brief-list-row ${i === autoMission.idx ? "active-row" : ""}" id="brief-row-${i}">
+        <div class="brief-list-row ${i === autoMission.idx ? "active-row" : ""}" id="brief-row-${i}" onclick="jumpBriefListTo(${i})" style="cursor:pointer;">
           <span style="font-size:11px; color:var(--muted); width:20px;">${i + 1}</span>
           <strong style="width:38%; font-size:calc(15px * var(--font-scale));">${w.word}</strong>
           <span style="flex:1; font-size:calc(13px * var(--font-scale)); color:var(--sub-text);">${w.meanings.map(m => m.ko).join(", ")}</span>
@@ -2857,6 +2877,9 @@ function applyVisualSettings() {
     wrongBtn.classList.toggle("active-danger", state.wrongOnly);
   }
 
+  const shufBtn = document.getElementById("shuffleBtn");
+  if (shufBtn) shufBtn.classList.toggle("active-mode", Boolean(state.shuffle));
+
   const loopBtn = document.getElementById("loopModeBtn");
   if (loopBtn) {
     if (state.loopMode === "all") {
@@ -2875,6 +2898,11 @@ function applyVisualSettings() {
 }
 
 function refreshSettingsModalUi() {
+  ["default", "female_clear", "female_soft", "male_std", "male_deep", "bright_kid"].forEach(vs => {
+    const b = document.getElementById("vs_" + vs);
+    if (b) b.classList.toggle("active", state.voiceStyle === vs);
+  });
+
   const ordEnKo = document.getElementById("ordEnKo");
   const ordKoEn = document.getElementById("ordKoEn");
   if (ordEnKo) ordEnKo.classList.toggle("active", state.playOrder === "en_ko");
@@ -2899,16 +2927,21 @@ function refreshSettingsModalUi() {
     swPos.classList.toggle("on", state.speakPos);
   }
 
+  const extOn = isExtendedMode();
   const swExEn = document.getElementById("swSpeakExEn");
   if (swExEn) {
-    swExEn.textContent = state.speakExEn ? "ON" : "OFF";
-    swExEn.classList.toggle("on", state.speakExEn);
+    const activeEn = extOn && state.speakExEn;
+    swExEn.textContent = extOn ? (activeEn ? "ON" : "OFF") : "확장전용";
+    swExEn.classList.toggle("on", activeEn);
+    swExEn.style.opacity = extOn ? "1" : "0.45";
   }
 
   const swExKo = document.getElementById("swSpeakExKo");
   if (swExKo) {
-    swExKo.textContent = state.speakExKo ? "ON" : "OFF";
-    swExKo.classList.toggle("on", state.speakExKo);
+    const activeKo = extOn && state.speakExKo;
+    swExKo.textContent = extOn ? (activeKo ? "ON" : "OFF") : "확장전용";
+    swExKo.classList.toggle("on", activeKo);
+    swExKo.style.opacity = extOn ? "1" : "0.45";
   }
 
   const swHideM = document.getElementById("swHideMastered");
@@ -2947,8 +2980,8 @@ function refreshSettingsModalUi() {
     if (state.spellCount > 0) parts.push("철자 " + state.spellCount + "회");
     if (state.enCount > 0) parts.push("영어 " + state.enCount + "회");
   }
-  if (state.speakExEn) parts.push("영어예문");
-  if (state.speakExKo) parts.push("문장해석");
+  if (getEffectiveSpeakExEn()) parts.push("영어예문");
+  if (getEffectiveSpeakExKo()) parts.push("문장해석");
   const seqStr = parts.length ? parts.join(" → ") : "영어 1회 → 한국어 1회";
   const preview = document.getElementById("customPreviewText");
   if (preview) {
@@ -2969,6 +3002,26 @@ function closeSettings() {
 
 function closeSettingsBackdrop(e) {
   if (e && e.target && e.target.id === "settingsModal") closeSettings();
+}
+
+function setVoiceStyle(style) {
+  state.voiceStyle = style || "default";
+  saveStorage();
+  if (window.AndroidBridge && typeof window.AndroidBridge.setVoiceStyle === "function") {
+    try { window.AndroidBridge.setVoiceStyle(state.voiceStyle); } catch (e) {}
+  }
+  refreshSettingsModalUi();
+  syncOptionsToService();
+  const labels = {
+    default: "기본 음성",
+    female_clear: "여성 (또렷한 톤)",
+    female_soft: "여성 (부드러운 톤)",
+    male_std: "남성 (표준 톤)",
+    male_deep: "남성 (중저음)",
+    bright_kid: "밝은 톤"
+  };
+  showToast("🎙️ " + (labels[state.voiceStyle] || "기본 음성") + " 적용됨");
+  speakOneShot("apple", "en-US");
 }
 
 function setPlayOrder(ord) {
@@ -2994,7 +3047,31 @@ function adjSetting(key, delta, minVal, maxVal) {
   syncOptionsToService();
 }
 
+
+function isExtendedMode() {
+  return state.viewMode === "extended";
+}
+function getEffectiveSpeakExEn() {
+  return isExtendedMode() && Boolean(state.speakExEn);
+}
+function getEffectiveSpeakExKo() {
+  return isExtendedMode() && Boolean(state.speakExKo);
+}
+function jumpBriefListTo(idx) {
+  if (!autoMission.active || autoMission.phase !== "list_brief") return;
+  autoMission.runToken += 1;
+  stopQuickTtsSafe();
+  autoMission.idx = Math.max(0, Math.min(autoMission.words.length - 1, idx));
+  autoMission.paused = false;
+  updateBriefListHighlightInPlace(autoMission.idx);
+  runAutoMissionTick();
+}
+
 function toggleBoolSetting(key) {
+  if ((key === "speakExEn" || key === "speakExKo") && !isExtendedMode()) {
+    showToast("📖 확장모드에서만 문장 읽기·해석을 선택할 수 있습니다.");
+    return;
+  }
   state[key] = !state[key];
   saveStorage();
   refreshSettingsModalUi();
@@ -3034,7 +3111,8 @@ function toggleViewMode() {
   applyVisualSettings();
   renderVocabList();
   applySpeakingHighlight();
-  showToast(state.viewMode === "simple" ? "심플모드 (한눈에 보기)" : "확장모드 (발음기호·예문 포함)");
+  syncOptionsToService();
+  showToast(state.viewMode === "simple" ? "심플모드 (단어·뜻 집중 · 예문 음성 OFF)" : "확장모드 (발음기호·예문 포함)");
 }
 
 function toggleHideEn() {
@@ -3086,7 +3164,7 @@ function syncOptionsToService() {
   if (window.AndroidBridge && typeof window.AndroidBridge.updateOptions === "function") {
     try {
       window.AndroidBridge.updateOptions(
-        state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, state.speakExEn, state.speakExKo
+        state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, getEffectiveSpeakExEn(), getEffectiveSpeakExKo(), state.voiceStyle
       );
     } catch (e) {}
   }
@@ -3111,9 +3189,23 @@ function cycleLoopMode() {
 
 function toggleShuffle() {
   state.shuffle = !state.shuffle;
+  saveStorage();
   const btn = document.getElementById("shuffleBtn");
   if (btn) btn.classList.toggle("active-mode", state.shuffle);
-  showToast(state.shuffle ? "셔플(랜덤) 재생 ON" : "순차 재생 모드");
+  showToast(state.shuffle ? "🔀 셔플(랜덤) 재생 ON" : "➡️ 순차 재생 모드");
+  if (state.isPlaying) {
+    let nextList = getTargetWords(state.shuffle);
+    if (state.activeWordId && nextList.length > 1) {
+      const curIdx = nextList.findIndex(w => w.id === state.activeWordId);
+      if (curIdx > 0) {
+        const curItem = nextList.splice(curIdx, 1)[0];
+        nextList.unshift(curItem);
+      }
+    }
+    startWithList(nextList);
+  } else {
+    cacheCurrentListToNative();
+  }
 }
 
 function switchTab(name, btn) {
@@ -3350,8 +3442,26 @@ function posClass(pos) {
   return "";
 }
 
+function shortPosTag(pos) {
+  if (!pos) return "";
+  if (pos.indexOf("동사") >= 0) return "동";
+  if (pos.indexOf("명사") >= 0) return "명";
+  if (pos.indexOf("형용사") >= 0) return "형";
+  if (pos.indexOf("부사") >= 0) return "부";
+  if (pos.indexOf("전치사") >= 0) return "전";
+  if (pos.indexOf("접속사") >= 0) return "접";
+  return pos.slice(0, 1);
+}
+
 function formatKoDisplay(w) {
   return w.meanings.map(m => m.ko).join(", ");
+}
+
+function formatKoWidget(w) {
+  return w.meanings.map(m => {
+    const sp = shortPosTag(m.pos);
+    return (sp ? "(" + sp + ") " : "") + m.ko;
+  }).join(", ");
 }
 
 function formatKoSpeak(w) {
@@ -3368,6 +3478,7 @@ function buildServicePayload(list) {
     id: w.id,
     word: w.word,
     koDisplay: formatKoDisplay(w),
+    koWidget: formatKoWidget(w),
     koSpeak: formatKoSpeak(w),
     letters: formatSpelledLetters(w.word),
     exEn: (w.meanings && w.meanings[0] && w.meanings[0].en) ? w.meanings[0].en : "",
@@ -3382,7 +3493,7 @@ function cacheCurrentListToNative() {
       if (list.length > 0) {
         window.AndroidBridge.cachePlaylist(
           JSON.stringify(buildServicePayload(list)),
-          state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, state.speakExEn, state.speakExKo
+          state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, getEffectiveSpeakExEn(), getEffectiveSpeakExKo(), state.voiceStyle
         );
       }
     } catch (e) {}
@@ -3440,24 +3551,26 @@ function renderVocabList() {
       const koHidden = state.hideKo && !state.revealedKo[w.id];
       const wInfo = getWrongRateInfo(w.id);
 
-      const enClick = state.hideEn ? `toggleRevealEn('${w.id}', event)` : `playFromWord('${w.id}')`;
+      const phoneticSmall = w.phonetic
+        ? `<span style="display:inline-block; font-size:calc(11px * var(--font-scale)); font-weight:600; color:var(--muted); margin-left:4px;">${w.phonetic}</span>`
+        : "";
       const enHtml = enHidden
         ? `<span class="blind-mask" onclick="toggleRevealEn('${w.id}', event)">영어 보기</span>`
-        : `<span onclick="${enClick}">${w.word}</span>`;
+        : `<span ${state.hideEn ? `onclick="toggleRevealEn('${w.id}', event)"` : ""}>${w.word}${phoneticSmall}</span>`;
 
       const koHtml = koHidden
         ? `<span class="blind-mask" onclick="toggleRevealKo('${w.id}', event)">뜻 보기</span>`
         : w.meanings.map(m => {
-            const koClick = state.hideKo ? `toggleRevealKo('${w.id}', event)` : "";
-            return `<div class="simple-meaning-line" onclick="${koClick}"><span class="simple-pos">(${m.pos})</span>${m.ko}</div>`;
+            const koClick = state.hideKo ? `onclick="toggleRevealKo('${w.id}', event)"` : "";
+            return `<div class="simple-meaning-line" ${koClick}><span class="simple-pos">(${m.pos})</span>${m.ko}</div>`;
           }).join("") +
           (wInfo.wrong > 0 ? `<div style="font-size:10px; color:var(--danger); font-weight:700;">오답률 ${wInfo.rate}% (${wInfo.wrong}/${wInfo.attempts})</div>` : "");
 
       return `
-        <div class="simple-row" id="card-${w.id}">
+        <div class="simple-row" id="card-${w.id}" onclick="playFromWord('${w.id}')" style="cursor:pointer;">
           <div class="simple-left">${enHtml}</div>
           <div class="simple-right">${koHtml}</div>
-          <button class="done-check-btn ${isMastered ? "checked" : ""}" onclick="toggleMaster('${w.id}')" title="완료 체크">✓</button>
+          <button class="done-check-btn ${isMastered ? "checked" : ""}" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크">✓</button>
         </div>
       `;
     }).join("");
@@ -3494,7 +3607,7 @@ function renderVocabList() {
     }).join("");
 
     return `
-      <div class="word-card" id="card-${w.id}">
+      <div class="word-card" id="card-${w.id}" onclick="playFromWord('${w.id}')" style="cursor:pointer;">
         <div class="tags">
           <span class="tag">#${idx + 1}</span>
           ${w.tags.map(t => `<span class="tag ${t.indexOf("수능") >= 0 ? "suneung" : ""}">${t}</span>`).join("")}
@@ -3503,7 +3616,7 @@ function renderVocabList() {
         </div>
         <div class="word-header-row">
           <div class="word-title-group">${enHtml}</div>
-          <button class="done-check-btn ${isMastered ? "checked" : ""}" onclick="toggleMaster('${w.id}')" title="완료 체크">✓</button>
+          <button class="done-check-btn ${isMastered ? "checked" : ""}" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크">✓</button>
         </div>
         <div class="meaning-list">${meaningsHtml}</div>
       </div>
@@ -3593,8 +3706,14 @@ function playFromWord(id) {
   const list = getTargetWords(false);
   const idx = list.findIndex(w => w.id === id);
   if (idx < 0) return;
-  const rotated = list.slice(idx).concat(list.slice(0, idx));
-  startWithList(rotated);
+  if (state.shuffle) {
+    const picked = list[idx];
+    const rest = list.filter((_, i) => i !== idx).sort(() => Math.random() - 0.5);
+    startWithList([picked].concat(rest));
+  } else {
+    const rotated = list.slice(idx).concat(list.slice(0, idx));
+    startWithList(rotated);
+  }
 }
 
 function startWithList(list) {
@@ -3614,8 +3733,9 @@ function startWithList(list) {
         state.speechSpeed,
         state.repeatCount,
         state.loopMode,
-        state.speakExEn,
-        state.speakExKo
+        getEffectiveSpeakExEn(),
+        getEffectiveSpeakExKo(),
+        state.voiceStyle
       );
       return;
     } catch (e) {}

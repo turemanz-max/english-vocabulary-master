@@ -6,10 +6,10 @@
     android:background="@drawable/widget_bg"
     android:gravity="center_vertical"
     android:orientation="horizontal"
-    android:paddingLeft="14dp"
-    android:paddingRight="10dp"
-    android:paddingTop="8dp"
-    android:paddingBottom="8dp">
+    android:paddingLeft="16dp"
+    android:paddingRight="14dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp">
 
     <LinearLayout
         android:id="@+id/widget_text_area"
@@ -17,7 +17,7 @@
         android:layout_height="wrap_content"
         android:layout_weight="1"
         android:orientation="vertical"
-        android:paddingRight="8dp">
+        android:paddingRight="12dp">
 
         <TextView
             android:id="@+id/widget_word"
@@ -34,11 +34,11 @@
             android:id="@+id/widget_meaning"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="2dp"
+            android:layout_marginTop="3dp"
             android:ellipsize="end"
             android:maxLines="1"
             android:text="재생 버튼을 눌러 단어 듣기 시작"
-            android:textColor="#F8FAFC"
+            android:textColor="#E2E8F0"
             android:textSize="12sp" />
     </LinearLayout>
 
@@ -50,36 +50,36 @@
 
         <TextView
             android:id="@+id/widget_btn_prev"
-            android:layout_width="34dp"
-            android:layout_height="34dp"
-            android:layout_marginRight="4dp"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="12dp"
             android:background="@drawable/widget_btn_bg"
             android:gravity="center"
             android:text="⏮"
             android:textColor="#F8FAFC"
-            android:textSize="14sp" />
+            android:textSize="16sp" />
 
         <TextView
             android:id="@+id/widget_btn_play"
-            android:layout_width="38dp"
-            android:layout_height="38dp"
-            android:layout_marginRight="4dp"
-            android:background="@drawable/widget_btn_bg"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/widget_play_btn_bg"
             android:gravity="center"
             android:text="▶"
             android:textColor="#38BDF8"
-            android:textSize="16sp"
+            android:textSize="18sp"
             android:textStyle="bold" />
 
         <TextView
             android:id="@+id/widget_btn_next"
-            android:layout_width="34dp"
-            android:layout_height="34dp"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
             android:background="@drawable/widget_btn_bg"
             android:gravity="center"
             android:text="⏭"
             android:textColor="#F8FAFC"
-            android:textSize="14sp" />
+            android:textSize="16sp" />
     </LinearLayout>
 
 </LinearLayout>

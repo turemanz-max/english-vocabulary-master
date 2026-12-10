@@ -32,6 +32,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
     private var isQuickTtsReady = false
     private var isPageLoaded = false
     private var latestStatePayload: String? = null
+    private var currentVoiceStyle: String = "default"
 
     private val stateReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context?, intent: Intent?) {
@@ -230,6 +231,42 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
             }
         }
 
+        private fun applyQuickVoiceStyle(locale: Locale) {
+            val engine = quickTts ?: return
+            engine.language = locale
+            val pitch = when (currentVoiceStyle) {
+                "female_clear" -> 1.12f
+                "female_soft" -> 1.04f
+                "male_std" -> 0.84f
+                "male_deep" -> 0.72f
+                "bright_kid" -> 1.24f
+                else -> 1.0f
+            }
+            engine.setPitch(pitch)
+            if (currentVoiceStyle != "default" && Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
+                try {
+                    val voices = engine.voices?.filter {
+                        it.locale.language == locale.language && !it.isNetworkConnectionRequired
+                    }?.sortedBy { it.name } ?: emptyList()
+                    if (voices.size >= 2) {
+                        val wantMale = (currentVoiceStyle == "male_std" || currentVoiceStyle == "male_deep")
+                        val matched = voices.firstOrNull { v ->
+                            val n = v.name.lowercase()
+                            if (wantMale) (n.contains("male") || n.contains("-m-") || n.contains("krm") || n.contains("usm") || n.contains("c-"))
+                            else (n.contains("female") || n.contains("-f-") || n.contains("krf") || n.contains("usf") || n.contains("a-"))
+                        }
+                        val chosen = matched ?: if (wantMale) voices[voices.size - 1] else voices[0]
+                        engine.voice = chosen
+                    }
+                } catch (_: Exception) {}
+            }
+        }
+
+        @JavascriptInterface
+        fun setVoiceStyle(style: String) {
+            currentVoiceStyle = style
+        }
+
         @JavascriptInterface
         fun speakQuick(text: String, lang: String, speed: Float) {
             speakQuickWithId(text, lang, speed, "quick_${System.currentTimeMillis()}")
@@ -243,7 +280,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                     return@runOnUiThread
                 }
                 val safeSpeed = speed.coerceIn(0.5f, 1.4f)
-                quickTts?.language = if (lang.startsWith("ko")) Locale.KOREAN else Locale.US
+                applyQuickVoiceStyle(if (lang.startsWith("ko")) Locale.KOREAN else Locale.US)
                 quickTts?.setSpeechRate(if (lang.startsWith("ko")) safeSpeed else (safeSpeed * 0.95f).coerceIn(0.5f, 1.45f))
                 quickTts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, uttId)
             }
@@ -257,7 +294,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         }
 
         @JavascriptInterface
-        fun cachePlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean) {
+        fun cachePlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean, voiceStyle: String) {
             val cachePrefs = context.getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
             cachePrefs.edit()
                 .putString("last_words", wordsJson)
@@ -270,11 +307,12 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 .putString("last_loop", loopMode)
                 .putBoolean("last_speak_ex_en", speakExEn)
                 .putBoolean("last_speak_ex_ko", speakExKo)
+                .putString("last_voice_style", voiceStyle)
                 .apply()
         }
 
         @JavascriptInterface
-        fun startUnifiedPlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean) {
+        fun startUnifiedPlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean, voiceStyle: String) {
             val intent = Intent(context, VocabTtsService::class.java).apply {
                 action = VocabTtsService.ACTION_START_PLAYLIST
                 putExtra(VocabTtsService.EXTRA_WORDS_JSON, wordsJson)
@@ -287,12 +325,13 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 putExtra(VocabTtsService.EXTRA_LOOP_MODE, loopMode)
                 putExtra(VocabTtsService.EXTRA_SPEAK_EX_EN, speakExEn)
                 putExtra(VocabTtsService.EXTRA_SPEAK_EX_KO, speakExKo)
+                putExtra(VocabTtsService.EXTRA_VOICE_STYLE, voiceStyle)
             }
             startSvc(intent)
         }
 
         @JavascriptInterface
-        fun updateOptions(order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean) {
+        fun updateOptions(order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean, voiceStyle: String) {
             val intent = Intent(context, VocabTtsService::class.java).apply {
                 action = VocabTtsService.ACTION_UPDATE_OPTIONS
                 putExtra(VocabTtsService.EXTRA_ORDER, order)
@@ -304,6 +343,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 putExtra(VocabTtsService.EXTRA_LOOP_MODE, loopMode)
                 putExtra(VocabTtsService.EXTRA_SPEAK_EX_EN, speakExEn)
                 putExtra(VocabTtsService.EXTRA_SPEAK_EX_KO, speakExKo)
+                putExtra(VocabTtsService.EXTRA_VOICE_STYLE, voiceStyle)
             }
             startSvc(intent)
         }

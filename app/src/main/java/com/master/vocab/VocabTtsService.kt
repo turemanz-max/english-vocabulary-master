@@ -13,7 +13,9 @@ import android.media.AudioAttributes
 import android.media.AudioManager
 import android.os.Build
 import android.os.Bundle
+import android.os.Handler
 import android.os.IBinder
+import android.os.Looper
 import android.os.PowerManager
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
@@ -32,6 +34,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         val id: String,
         val word: String,
         val koDisplay: String,
+        val koWidget: String,
         val koSpeak: String,
         val letters: String,
         val exEn: String = "",
@@ -63,9 +66,17 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
     private var speakExEn = false
     private var speakExKo = false
     private var loopMode = "all"
+    private var voiceStyle = "default"
 
     private var isPlaying = false
     private var isPaused = false
+    private val mainHandler = Handler(Looper.getMainLooper())
+    private var pendingStepRunnable: Runnable? = null
+
+    private fun cancelPendingStep() {
+        pendingStepRunnable?.let { mainHandler.removeCallbacks(it) }
+        pendingStepRunnable = null
+    }
 
     private val becomingNoisyReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context?, intent: Intent?) {
@@ -101,6 +112,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         const val EXTRA_LOOP_MODE = "EXTRA_LOOP_MODE"
         const val EXTRA_SPEAK_EX_EN = "EXTRA_SPEAK_EX_EN"
         const val EXTRA_SPEAK_EX_KO = "EXTRA_SPEAK_EX_KO"
+        const val EXTRA_VOICE_STYLE = "EXTRA_VOICE_STYLE"
 
         const val BROADCAST_STATE = "com.master.vocab.PLAYBACK_STATE"
     }
@@ -168,6 +180,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                 loopMode = intent.getStringExtra(EXTRA_LOOP_MODE) ?: "all"
                 speakExEn = intent.getBooleanExtra(EXTRA_SPEAK_EX_EN, false)
                 speakExKo = intent.getBooleanExtra(EXTRA_SPEAK_EX_KO, false)
+                voiceStyle = intent.getStringExtra(EXTRA_VOICE_STYLE) ?: "default"
                 saveLastPlaylist(jsonStr)
                 parseWords(jsonStr)
 
@@ -175,6 +188,8 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                     stopAll()
                     return START_NOT_STICKY
                 }
+                cancelPendingStep()
+                tts?.stop()
                 wordIndex = 0
                 currentRepeat = 1
                 stepInRepeat = 0
@@ -200,6 +215,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                     loopMode = intent.getStringExtra(EXTRA_LOOP_MODE) ?: loopMode
                     if (intent.hasExtra(EXTRA_SPEAK_EX_EN)) speakExEn = intent.getBooleanExtra(EXTRA_SPEAK_EX_EN, speakExEn)
                     if (intent.hasExtra(EXTRA_SPEAK_EX_KO)) speakExKo = intent.getBooleanExtra(EXTRA_SPEAK_EX_KO, speakExKo)
+                    intent.getStringExtra(EXTRA_VOICE_STYLE)?.let { voiceStyle = it }
                     saveLastPlaylist(jsonStr)
                 }
                 if (isPlaying) {
@@ -264,6 +280,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                 intent.getStringExtra(EXTRA_LOOP_MODE)?.let { loopMode = it }
                 if (intent.hasExtra(EXTRA_SPEAK_EX_EN)) speakExEn = intent.getBooleanExtra(EXTRA_SPEAK_EX_EN, speakExEn)
                 if (intent.hasExtra(EXTRA_SPEAK_EX_KO)) speakExKo = intent.getBooleanExtra(EXTRA_SPEAK_EX_KO, speakExKo)
+                intent.getStringExtra(EXTRA_VOICE_STYLE)?.let { voiceStyle = it }
                 saveOptionsOnly()
                 if (isPlaying) {
                     stepInRepeat = 0
@@ -290,6 +307,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             .putString("last_loop", loopMode)
             .putBoolean("last_speak_ex_en", speakExEn)
             .putBoolean("last_speak_ex_ko", speakExKo)
+            .putString("last_voice_style", voiceStyle)
             .apply()
     }
 
@@ -305,6 +323,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             .putString("last_loop", loopMode)
             .putBoolean("last_speak_ex_en", speakExEn)
             .putBoolean("last_speak_ex_ko", speakExKo)
+            .putString("last_voice_style", voiceStyle)
             .apply()
     }
 
@@ -320,6 +339,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         loopMode = prefs.getString("last_loop", "all") ?: "all"
         speakExEn = prefs.getBoolean("last_speak_ex_en", false)
         speakExKo = prefs.getBoolean("last_speak_ex_ko", false)
+        voiceStyle = prefs.getString("last_voice_style", "default") ?: "default"
         if (jsonStr.isNotEmpty()) {
             parseWords(jsonStr)
         }
@@ -338,13 +358,14 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                 val id = obj.optString("id", "w_$i")
                 val word = obj.optString("word", "")
                 val koDisplay = obj.optString("koDisplay", "")
+                val koWidget = obj.optString("koWidget", koDisplay)
                 val koSpeak = obj.optString("koSpeak", koDisplay)
                 val defaultLetters = word.uppercase().toCharArray().joinToString(". ") + "."
                 val letters = obj.optString("letters", defaultLetters)
                 val exEn = obj.optString("exEn", "")
                 val exKo = obj.optString("exKo", "")
                 if (word.isNotEmpty()) {
-                    words.add(WordItem(id, word, koDisplay, koSpeak, letters, exEn, exKo))
+                    words.add(WordItem(id, word, koDisplay, koWidget, koSpeak, letters, exEn, exKo))
                 }
             }
         } catch (_: Exception) {}
@@ -386,13 +407,19 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
 
     private fun advanceStep() {
         if (!isPlaying || isPaused || words.isEmpty()) return
-        val currentSteps = buildCycleSteps(words[wordIndex])
+        val prevSteps = buildCycleSteps(words[wordIndex])
+        val prevStep = prevSteps.getOrNull(stepInRepeat)
+        var movedNewWord = false
+        var movedNewRepeat = false
+
         stepInRepeat++
-        if (stepInRepeat >= currentSteps.size) {
+        if (stepInRepeat >= prevSteps.size) {
             stepInRepeat = 0
             currentRepeat++
+            movedNewRepeat = true
             if (currentRepeat > repeatCount) {
                 currentRepeat = 1
+                movedNewWord = true
                 if (loopMode == "one") {
                 } else if (wordIndex + 1 < words.size) {
                     wordIndex++
@@ -405,7 +432,59 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             }
         }
         updateMediaAndUi()
-        speakCurrentStep()
+
+        val nextSteps = buildCycleSteps(words[wordIndex])
+        val nextStep = nextSteps.getOrNull(stepInRepeat)
+        val isRepeatedEn = (prevStep != null && nextStep != null && prevStep.lang == "en-US" && nextStep.lang == "en-US")
+
+        // 영어 단어 여러 번 반복 시 1.15초, 세트 반복 시 1.1초, 다음 단어 이동 시 1.2초, 영->한 전환 시 0.55초 간격
+        val delayMs = when {
+            movedNewWord -> 1700L
+            movedNewRepeat -> 1250L
+            isRepeatedEn -> 1500L
+            else -> 600L
+        }
+
+        cancelPendingStep()
+        val runnable = Runnable {
+            pendingStepRunnable = null
+            if (isPlaying && !isPaused) {
+                speakCurrentStep()
+            }
+        }
+        pendingStepRunnable = runnable
+        mainHandler.postDelayed(runnable, delayMs)
+    }
+
+    private fun applyVoiceStyleToTts(locale: Locale) {
+        val engine = tts ?: return
+        engine.language = locale
+        val pitch = when (voiceStyle) {
+            "female_clear" -> 1.12f
+            "female_soft" -> 1.04f
+            "male_std" -> 0.84f
+            "male_deep" -> 0.72f
+            "bright_kid" -> 1.24f
+            else -> 1.0f
+        }
+        engine.setPitch(pitch)
+        if (voiceStyle != "default" && Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
+            try {
+                val voices = engine.voices?.filter {
+                    it.locale.language == locale.language && !it.isNetworkConnectionRequired
+                }?.sortedBy { it.name } ?: emptyList()
+                if (voices.size >= 2) {
+                    val wantMale = (voiceStyle == "male_std" || voiceStyle == "male_deep")
+                    val matched = voices.firstOrNull { v ->
+                        val n = v.name.lowercase()
+                        if (wantMale) (n.contains("male") || n.contains("-m-") || n.contains("krm") || n.contains("usm") || n.contains("c-"))
+                        else (n.contains("female") || n.contains("-f-") || n.contains("krf") || n.contains("usf") || n.contains("a-"))
+                    }
+                    val chosen = matched ?: if (wantMale) voices[voices.size - 1] else voices[0]
+                    engine.voice = chosen
+                }
+            } catch (_: Exception) {}
+        }
     }
 
     private fun speakCurrentStep() {
@@ -415,7 +494,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         if (stepInRepeat >= steps.size) stepInRepeat = 0
         val step = steps[stepInRepeat]
 
-        tts?.language = if (step.lang.startsWith("ko")) Locale.KOREAN else Locale.US
+        applyVoiceStyleToTts(if (step.lang.startsWith("ko")) Locale.KOREAN else Locale.US)
         tts?.setSpeechRate(step.rate)
         val params = Bundle()
         tts?.speak(step.text, TextToSpeech.QUEUE_FLUSH, params, "vm_step_${wordIndex}_${currentRepeat}_${stepInRepeat}")
@@ -423,6 +502,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
 
     private fun pausePlayback() {
         isPaused = true
+        cancelPendingStep()
         tts?.stop()
         updateMediaAndUi()
     }
@@ -438,6 +518,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
 
     private fun skipNext() {
         if (words.isEmpty()) return
+        cancelPendingStep()
         tts?.stop()
         wordIndex = (wordIndex + 1) % words.size
         currentRepeat = 1
@@ -451,6 +532,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
 
     private fun skipPrev() {
         if (words.isEmpty()) return
+        cancelPendingStep()
         tts?.stop()
         wordIndex = (wordIndex - 1 + words.size) % words.size
         currentRepeat = 1
@@ -507,7 +589,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         val subLine = "${item.koDisplay}  (${wordIndex + 1}/${words.size} · ${currentRepeat}/${repeatCount}회)"
 
         updateMediaSessionMetadata(item.word, subLine, activePlaying)
-        VocabWidgetProvider.updateAllWidgets(this, item.word, item.koDisplay, activePlaying)
+        VocabWidgetProvider.updateAllWidgets(this, item.word, item.koWidget, activePlaying)
         startForeground(NOTIF_ID, buildMediaNotification(item.word, subLine, activePlaying))
         broadcastCurrentStateOnly()
     }
@@ -582,6 +664,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
     private fun stopAll() {
         isPlaying = false
         isPaused = false
+        cancelPendingStep()
         tts?.stop()
         if (wakeLock?.isHeld == true) {
             wakeLock?.release()
@@ -613,6 +696,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             unregisterReceiver(becomingNoisyReceiver)
         } catch (_: Exception) {}
         isPlaying = false
+        cancelPendingStep()
         tts?.stop()
         tts?.shutdown()
         mediaSession?.release()
