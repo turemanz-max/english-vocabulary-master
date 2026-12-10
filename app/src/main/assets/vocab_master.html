@@ -763,14 +763,14 @@
     <button class="settings-open-btn" id="openSettingsBtn" onclick="openSettings()">⚙️ 듣기·설정</button>
   </div>
   <select id="levelFilter" class="level-select" onchange="onFilterChanged()">
-    <option value="1" selected>중1 기초 (500)</option>
-    <option value="all">전체 수준</option>
-    <option value="2">중2 기본 (대기)</option>
-    <option value="3">중3 실력 (대기)</option>
-    <option value="4">고1 필수</option>
-    <option value="5">고2 실력</option>
-    <option value="6">고3 심화</option>
-    <option value="7">수능 고난도</option>
+    <option value="1" selected>중1 기초 (700)</option>
+    <option value="2">중2 기본 (1,000)</option>
+    <option value="3">중3 실력 (1,200)</option>
+    <option value="4">고1 필수 (1,200)</option>
+    <option value="5">고2 실력 (1,200)</option>
+    <option value="6">고3 심화 (1,200)</option>
+    <option value="7">수능 고난도 (1,000)</option>
+    <option value="all">전체 수준 (7,500)</option>
   </select>
 </header>
 
@@ -3348,12 +3348,9 @@ function formatSeqDayLabel(dayNum, isMid1) {
   const base = getSeqBaseLevelWords();
   const startNo = (dayNum - 1) * 20 + 1;
   const endNo = Math.min(base.length, dayNum * 20);
-  if (isMid1) {
-    const p = Math.floor((dayNum - 1) / 5) + 1;
-    const dInP = ((dayNum - 1) % 5) + 1;
-    return `P${p} · ${dInP}일차 (${startNo}–${endNo})`;
-  }
-  return `${dayNum}일차 (${startNo}–${endNo})`;
+  const p = Math.floor((dayNum - 1) / 5) + 1;
+  const dInP = ((dayNum - 1) % 5) + 1;
+  return `P${p} · ${dInP}일차 (${startNo}–${endNo})`;
 }
 
 function renderSeqRangePanel() {
