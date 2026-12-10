@@ -836,14 +836,10 @@
       <div class="set-title">🎧 커스텀 듣기 & 속도 세팅</div>
       <div class="set-row">
         <div>
-          <div class="set-label">음성 선택</div>
-          <div class="set-desc">또렷하고 부드러운 발음 톤</div>
+          <div class="set-label">음성 엔진</div>
+          <div class="set-desc">기기 기본 음성 사용</div>
         </div>
-        <div class="seg-group">
-          <button class="seg-btn" id="vs_default" onclick="setVoiceStyle('default')">기본</button>
-          <button class="seg-btn" id="vs_female_soft" onclick="setVoiceStyle('female_soft')">여성</button>
-          <button class="seg-btn" id="vs_male_soft" onclick="setVoiceStyle('male_soft')">남성</button>
-        </div>
+        <span style="font-size:12px; font-weight:800; color:var(--accent);">기본 음성</span>
       </div>
       <div class="set-row">
         <div>
@@ -1485,6 +1481,7 @@ function stopAutoMission() {
 }
 
 function startFullAutoMission() {
+  stopAudio();
   stopLectureAuto();
   stopDiagTimer();
   stopAutoMission();
@@ -2014,6 +2011,11 @@ function switchLearningMode(mode) {
 
   document.body.classList.toggle("mission-mode-active", mode === "forced");
   if (mode === "forced") {
+    stopAudio();
+    state.isPlaying = false;
+    state.isPaused = false;
+    state.activeWordId = "";
+    applySpeakingHighlight(false);
     stopDiagTimer();
     forcedSession.stage = state.diagnostic && state.diagnostic.done ? "hub" : "diag_intro";
     if (forcedBox) forcedBox.style.display = "block";
@@ -2100,6 +2102,8 @@ function selectForcedDay(dayInPart) {
 }
 
 function startLectureBriefing(customWords, titleOverride) {
+  stopAudio();
+  stopAutoMission();
   stopLectureAuto();
   const p = state.forcedProgress.selectedPart;
   const d = state.forcedProgress.selectedDayInPart;
@@ -2915,7 +2919,7 @@ function applyVisualSettings() {
 }
 
 function refreshSettingsModalUi() {
-  ["default", "female_soft", "male_soft"].forEach(vs => {
+  ["default", "female_hq", "male_hq", "soft_hq"].forEach(vs => {
     const b = document.getElementById("vs_" + vs);
     if (b) b.classList.toggle("active", state.voiceStyle === vs);
   });
@@ -3021,6 +3025,13 @@ function closeSettingsBackdrop(e) {
   if (e && e.target && e.target.id === "settingsModal") closeSettings();
 }
 
+function openSystemTtsSettings() {
+  if (window.AndroidBridge && typeof window.AndroidBridge.openTtsSettings === "function") {
+    try { window.AndroidBridge.openTtsSettings(); return; } catch (e) {}
+  }
+  showToast("기기 설정 > 일반 > 글자 읽어주기에서 음성을 변경할 수 있습니다.");
+}
+
 function setVoiceStyle(style) {
   state.voiceStyle = style || "default";
   saveStorage();
@@ -3030,9 +3041,10 @@ function setVoiceStyle(style) {
   refreshSettingsModalUi();
   syncOptionsToService();
   const labels = {
-    default: "기본 음성",
-    female_soft: "여성 음성",
-    male_soft: "남성 음성"
+    default: "시스템 기본 음성",
+    female_hq: "여성 고음질 음성",
+    male_hq: "남성 고음질 음성",
+    soft_hq: "차분한 톤 음성"
   };
   showToast("🎙️ " + (labels[state.voiceStyle] || "기본 음성") + " 적용됨");
   speakOneShot("apple", "en-US");
@@ -3333,14 +3345,15 @@ function syncSeqDayWithMission() {
 }
 
 function formatSeqDayLabel(dayNum, isMid1) {
+  const base = getSeqBaseLevelWords();
   const startNo = (dayNum - 1) * 20 + 1;
-  const endNo = dayNum * 20;
+  const endNo = Math.min(base.length, dayNum * 20);
   if (isMid1) {
     const p = Math.floor((dayNum - 1) / 5) + 1;
     const dInP = ((dayNum - 1) % 5) + 1;
-    return `Part ${p} · ${dInP}일차 (Day ${String(dayNum).padStart(2, "0")} · ${startNo}~${endNo}번)`;
+    return `P${p} · ${dInP}일차 (${startNo}–${endNo})`;
   }
-  return `${dayNum}일차 구간 (${startNo}~${endNo}번)`;
+  return `${dayNum}일차 (${startNo}–${endNo})`;
 }
 
 function renderSeqRangePanel() {
@@ -3381,33 +3394,33 @@ function renderSeqRangePanel() {
   }
 
   box.innerHTML = `
-    <div class="seq-range-card">
-      <div class="seq-range-top">
-        <div class="seq-range-title">📅 자율학습 · 오늘의 구간</div>
+    <div class="seq-range-card" style="padding:10px 12px; border-radius:12px;">
+      <div class="seq-range-top" style="margin-bottom:6px;">
+        <div class="seq-range-title" style="font-size:12px;">📅 학습 구간</div>
         <div class="seq-mode-tabs">
-          <button class="seq-tab-btn ${state.seqRangeMode === "day" ? "active" : ""}" onclick="setSeqRangeMode('day')">오늘 구간(20)</button>
-          <button class="seq-tab-btn ${state.seqRangeMode === "all" ? "active" : ""}" onclick="setSeqRangeMode('all')">전체 보기</button>
+          <button class="seq-tab-btn ${state.seqRangeMode === "day" ? "active" : ""}" onclick="setSeqRangeMode('day')">20개씩</button>
+          <button class="seq-tab-btn ${state.seqRangeMode === "all" ? "active" : ""}" onclick="setSeqRangeMode('all')">전체</button>
         </div>
       </div>
       ${state.seqRangeMode === "day" ? `
-        <div class="seq-day-nav">
-          <button class="btn btn-sm" onclick="changeSeqDay(-1)" ${curDay <= 1 ? "disabled style='opacity:0.4;'" : ""}>◀</button>
-          <select class="seq-day-select" onchange="selectSeqDayFromDropdown(this.value)">${optionsHtml}</select>
-          <button class="btn btn-sm" onclick="changeSeqDay(1)" ${curDay >= totalDays ? "disabled style='opacity:0.4;'" : ""}>▶</button>
+        <div class="seq-day-nav" style="margin-bottom:6px; gap:5px;">
+          <button class="btn btn-sm" style="padding:5px 9px;" onclick="changeSeqDay(-1)" ${curDay <= 1 ? "disabled style='opacity:0.35;'" : ""}>◀</button>
+          <select class="seq-day-select" style="padding:5px 8px; font-size:12px;" onchange="selectSeqDayFromDropdown(this.value)">${optionsHtml}</select>
+          <button class="btn btn-sm" style="padding:5px 9px;" onclick="changeSeqDay(1)" ${curDay >= totalDays ? "disabled style='opacity:0.35;'" : ""}>▶</button>
         </div>
-        <div class="seq-prog-row">
-          <span>오늘 구간 완료: <strong style="color:var(--accent);">${doneInDay} / ${dayWords.length}단어 (${pct}%)</strong></span>
-          ${isMid1 ? `<button class="seq-tab-btn" onclick="syncSeqDayWithMission()">🎯 미션 진도 맞추기</button>` : ""}
+        <div class="seq-prog-row" style="font-size:11px;">
+          <span>완료 <strong style="color:var(--accent);">${doneInDay}/${dayWords.length} (${pct}%)</strong></span>
+          ${isMid1 ? `<button class="seq-tab-btn" onclick="syncSeqDayWithMission()">미션 동기화</button>` : ""}
         </div>
-        <div class="seq-prog-track"><div class="seq-prog-fill" style="width:${pct}%;"></div></div>
+        <div class="seq-prog-track" style="height:4px;"><div class="seq-prog-fill" style="width:${pct}%;"></div></div>
         ${allDone && curDay < totalDays ? `
-          <div style="margin-top:8px;">
-            <button class="btn btn-accent btn-sm" style="width:100%;" onclick="changeSeqDay(1)">🎉 오늘 구간 완료! 다음 일차(${curDay + 1}일차)로 이동 ▶</button>
+          <div style="margin-top:6px;">
+            <button class="btn btn-accent btn-sm" style="width:100%; padding:5px 8px; font-size:11px;" onclick="changeSeqDay(1)">${curDay + 1}일차로 이동 ▶</button>
           </div>
         ` : ""}
       ` : `
         <div style="font-size:11px; color:var(--sub-text);">
-          선택한 수준의 전체 단어를 한 번에 보고 있습니다. 하루 20단어씩 집중하려면 <strong>‘오늘 구간(20)’</strong>을 눌러주세요.
+          전체 단어를 보고 있습니다. <strong>20개씩</strong>을 누르면 일차별로 나뉩니다.
         </div>
       `}
     </div>
@@ -3530,7 +3543,6 @@ function highlightWordInSentence(sentence, word) {
   if (!clean) return sentence;
   const parts = clean.split(/\s+/).map(p => p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
   const basePattern = parts.join("\\s+");
-  // 단어 원형 및 기본 변화형(s, es, ed, ing, d, y->ies/ied 등)까지 함께 강조
   const stem = clean.length >= 4 && /[ey]$/.test(clean)
     ? clean.slice(0, -1).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
     : basePattern;

@@ -459,14 +459,8 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
 
     private fun applyVoiceStyleToTts(locale: Locale) {
         val engine = tts ?: return
+        engine.setPitch(1.0f)
         engine.language = locale
-        // 왜곡 없는 자연스러운 범위 내에서 부드럽고 또렷한 톤 / 차분한 남성 톤 적용
-        val pitch = when (voiceStyle) {
-            "female_soft" -> 1.03f
-            "male_soft" -> 0.88f
-            else -> 0.97f
-        }
-        engine.setPitch(pitch)
     }
 
     private fun speakCurrentStep() {

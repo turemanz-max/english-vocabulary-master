@@ -234,13 +234,19 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
         private fun applyQuickVoiceStyle(locale: Locale) {
             val engine = quickTts ?: return
+            engine.setPitch(1.0f)
             engine.language = locale
-            val pitch = when (currentVoiceStyle) {
-                "female_soft" -> 1.03f
-                "male_soft" -> 0.88f
-                else -> 0.97f
+        }
+
+        @JavascriptInterface
+        fun openTtsSettings() {
+            runOnUiThread {
+                try {
+                    val intent = Intent("com.android.settings.TTS_SETTINGS")
+                    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                    context.startActivity(intent)
+                } catch (_: Exception) {}
             }
-            engine.setPitch(pitch)
         }
 
         @JavascriptInterface
