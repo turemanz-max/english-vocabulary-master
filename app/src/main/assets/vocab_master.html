@@ -4193,29 +4193,50 @@ function formatSpelledLetters(word) {
 }
 
 function buildServicePayload(list) {
-  return list.map(w => ({
-    id: w.id,
-    word: w.word,
-    koDisplay: formatKoDisplay(w),
-    posShort: (w.meanings && w.meanings[0]) ? shortPosTag(w.meanings[0].pos) : "",
-    koSpeak: formatKoSpeak(w),
-    letters: formatSpelledLetters(w.word),
-    exEn: (w.meanings && w.meanings[0] && w.meanings[0].en) ? w.meanings[0].en : "",
-    exKo: (w.meanings && w.meanings[0] && w.meanings[0].en_ko) ? w.meanings[0].en_ko : ""
-  }));
+  if (!Array.isArray(list)) return [];
+  return list.map(w => {
+    const meanings = Array.isArray(w.meanings) ? w.meanings : [];
+    const firstM = meanings[0] || {};
+    const koJoined = meanings.map(m => (m && m.ko) ? String(m.ko) : "").filter(Boolean).join(", ");
+    const koSpoken = state.speakPos
+      ? meanings.map(m => `${(m && m.pos) ? m.pos : ""}, ${(m && m.ko) ? m.ko : ""}`).join(". ")
+      : koJoined;
+    const wordStr = String(w.word || "");
+    return {
+      id: String(w.id || ""),
+      word: wordStr,
+      koDisplay: koJoined,
+      posShort: firstM.pos ? shortPosTag(firstM.pos) : "",
+      koSpeak: koSpoken,
+      letters: formatSpelledLetters(wordStr),
+      exEn: firstM.en ? String(firstM.en) : "",
+      exKo: firstM.en_ko ? String(firstM.en_ko) : ""
+    };
+  });
 }
 
 function cacheCurrentListToNative() {
   if (window.AndroidBridge && typeof window.AndroidBridge.cachePlaylist === "function") {
     try {
       const list = getTargetWords(false);
-      if (list.length > 0) {
+      if (Array.isArray(list) && list.length > 0) {
         window.AndroidBridge.cachePlaylist(
           JSON.stringify(buildServicePayload(list)),
-          state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, getEffectiveSpeakExEn(), getEffectiveSpeakExKo(), state.voiceStyle
+          state.playOrder,
+          state.enCount,
+          state.spellCount,
+          state.koCount,
+          state.speechSpeed,
+          state.repeatCount,
+          state.loopMode,
+          getEffectiveSpeakExEn(),
+          getEffectiveSpeakExKo(),
+          state.voiceStyle
         );
       }
-    } catch (e) {}
+    } catch (e) {
+      console.error("cacheCurrentListToNative error:", e);
+    }
   }
 }
 
@@ -4450,8 +4471,15 @@ window.onServiceStateUpdate = function(info) {
 
 function playFromWord(id) {
   const list = getTargetWords(false);
-  const idx = list.findIndex(w => w.id === id);
-  if (idx < 0) return;
+  if (!Array.isArray(list) || list.length === 0) {
+    showToast("재생할 단어가 없습니다.");
+    return;
+  }
+  const idx = list.findIndex(w => w && w.id === id);
+  if (idx < 0) {
+    showToast("현재 구간에서 단어를 찾지 못했습니다.");
+    return;
+  }
   if (state.shuffle) {
     const picked = list[idx];
     const rest = list.filter((_, i) => i !== idx).sort(() => Math.random() - 0.5);
@@ -4463,15 +4491,23 @@ function playFromWord(id) {
 }
 
 function startWithList(list) {
-  if (!list || list.length === 0) {
+  if (!Array.isArray(list) || list.length === 0) {
     showToast("재생할 단어가 없습니다.");
     return;
   }
-  const payload = buildServicePayload(list);
+  let payloadJson = "[]";
+  try {
+    payloadJson = JSON.stringify(buildServicePayload(list));
+  } catch (e) {
+    console.error("buildServicePayload error:", e);
+    speakOneShot(list[0].word, "en-US");
+    return;
+  }
+
   if (window.AndroidBridge && typeof window.AndroidBridge.startUnifiedPlaylist === "function") {
     try {
       window.AndroidBridge.startUnifiedPlaylist(
-        JSON.stringify(payload),
+        payloadJson,
         state.playOrder,
         state.enCount,
         state.spellCount,
@@ -4484,18 +4520,29 @@ function startWithList(list) {
         state.voiceStyle
       );
       return;
-    } catch (e) {}
+    } catch (e) {
+      console.error("startUnifiedPlaylist error:", e);
+    }
   }
   speakOneShot(list[0].word, "en-US");
 }
 
 function togglePlayPause() {
   if (!state.isPlaying) {
-    startWithList(getTargetWords(true));
+    const list = getTargetWords(true);
+    if (!Array.isArray(list) || list.length === 0) {
+      showToast("재생할 단어가 없습니다.");
+      return;
+    }
+    startWithList(list);
     return;
   }
   if (window.AndroidBridge && typeof window.AndroidBridge.togglePlayPause === "function") {
-    try { window.AndroidBridge.togglePlayPause(); } catch (e) {}
+    try {
+      window.AndroidBridge.togglePlayPause();
+    } catch (e) {
+      console.error("togglePlayPause error:", e);
+    }
   }
 }
 
