@@ -42,7 +42,7 @@
     font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     background: var(--bg);
     color: var(--text);
-    padding-top: 138px;
+    padding-top: 96px;
     padding-bottom: 156px;
     line-height: 1.45;
   }
@@ -51,17 +51,17 @@
     position: fixed; top: 0; left: 0; right: 0; z-index: 25;
     height: 48px;
     background: var(--header-bg);
-    padding: 7px 12px;
+    padding: 7px 10px;
     border-bottom: 1px solid var(--border);
-    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    display: flex; justify-content: space-between; align-items: center; gap: 6px;
   }
-  .header-left { display: flex; align-items: center; gap: 7px; min-width: 0; }
-  header h1 { font-size: 15px; font-weight: 900; color: var(--primary); white-space: nowrap; }
+  .header-left { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+  header h1 { font-size: 14px; font-weight: 900; color: var(--primary); white-space: nowrap; }
   .settings-open-btn {
     background: rgba(56, 189, 248, 0.16);
     color: var(--primary);
     border: 1px solid var(--primary);
-    padding: 4px 8px;
+    padding: 4px 6px;
     border-radius: 8px;
     font-size: 11px;
     font-weight: 800;
@@ -70,30 +70,33 @@
   }
   .level-select {
     background: var(--card); color: var(--text); border: 1px solid var(--border);
-    padding: 5px 7px; border-radius: 8px; font-size: 11px; font-weight: 700;
-    max-width: 125px;
+    padding: 4px 5px; border-radius: 8px; font-size: 11px; font-weight: 700;
+    max-width: 102px; flex-shrink: 0;
   }
 
-  /* 모드 전환 바 (자율학습모드 vs 미션학습모드) */
-  .mode-bar {
-    position: fixed; top: 48px; left: 0; right: 0; z-index: 22;
-    height: 44px;
-    background: var(--header-bg);
-    border-bottom: 1px solid var(--border);
-    padding: 6px 12px;
-    display: flex; gap: 6px; align-items: center;
+  /* 상단 헤더 중앙 모드 전환 버튼 (자율학습 vs 미션학습) */
+  .header-mode-group {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    justify-content: center;
   }
   .mode-pill {
     flex: 1;
-    height: 31px;
-    border-radius: 9px;
+    min-width: 0;
+    height: 29px;
+    padding: 0 4px;
+    border-radius: 8px;
     border: 1px solid var(--border);
     background: var(--card);
     color: var(--muted);
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 800;
     cursor: pointer;
-    display: flex; align-items: center; justify-content: center; gap: 4px;
+    white-space: nowrap;
+    display: flex; align-items: center; justify-content: center; gap: 2px;
   }
   .mode-pill.active-seq {
     background: rgba(56, 189, 248, 0.2);
@@ -107,7 +110,7 @@
   }
 
   .quick-bar {
-    position: fixed; top: 92px; left: 0; right: 0; z-index: 20;
+    position: fixed; top: 48px; left: 0; right: 0; z-index: 20;
     height: 44px;
     background: var(--bg);
     border-bottom: 1px solid var(--border);
@@ -616,7 +619,7 @@
   .nav-icon { font-size: 17px; }
 
   #toast {
-    position: fixed; top: 144px; left: 50%; transform: translateX(-50%);
+    position: fixed; top: 98px; left: 50%; transform: translateX(-50%);
     background: var(--accent); color: #0f172a; font-weight: 800; font-size: 12px;
     padding: 7px 14px; border-radius: 999px; opacity: 0; pointer-events: none;
     transition: opacity 0.25s; z-index: 80; white-space: nowrap;
@@ -694,19 +697,8 @@
 
 
   body.mission-mode-active {
-    padding-top: 96px;
+    padding-top: 54px;
     padding-bottom: 76px;
-  }
-  body.top-bars-folded {
-    padding-top: 54px !important;
-  }
-  body.top-bars-folded .mode-bar,
-  body.top-bars-folded .quick-bar,
-  body.top-bars-folded #seqRangePanel {
-    display: none !important;
-  }
-  body.top-bars-folded #toast {
-    top: 56px;
   }
   body.mission-mode-active #vocabQuickBar,
   body.mission-mode-active .player-dock {
@@ -823,27 +815,23 @@
 <header>
   <div class="header-left">
     <h1>영단어온</h1>
-    <button class="settings-open-btn" id="openSettingsBtn" onclick="openSettings()">⚙️ 설정</button>
+    <button class="settings-open-btn" id="openSettingsBtn" onclick="openSettings()">⚙️설정</button>
   </div>
-  <div style="display:flex; align-items:center; gap:6px; min-width:0;">
-    <button class="settings-open-btn" id="foldBarsBtn" onclick="toggleTopBarsFold()">▴ 접기</button>
-    <select id="levelFilter" class="level-select" onchange="onFilterChanged()">
-    <option value="1" selected>중1기초(700)</option>
-    <option value="2">중2기본(1,000)</option>
-    <option value="3">중3실력(1,200)</option>
-    <option value="4">고1필수(1,200)</option>
-    <option value="5">고2실력(1,200)</option>
-    <option value="6">고3심화(1,200)</option>
-    <option value="7">수능고난도(1,000)</option>
-    <option value="all">전체(7,500)</option>
+  <div class="header-mode-group">
+    <button class="mode-pill active-seq" id="modeSeqBtn" onclick="switchLearningMode('seq')">🧭자율학습</button>
+    <button class="mode-pill" id="modeForcedBtn" onclick="switchLearningMode('forced')">🎯미션학습</button>
+  </div>
+  <select id="levelFilter" class="level-select" onchange="onFilterChanged()">
+    <option value="1" selected>중1기초 700</option>
+    <option value="2">중2기본 1,000</option>
+    <option value="3">중3실력 1,200</option>
+    <option value="4">고1필수 1,200</option>
+    <option value="5">고2실력 1,200</option>
+    <option value="6">고3심화 1,200</option>
+    <option value="7">수능고난도 1,000</option>
+    <option value="all">전체 7,500</option>
   </select>
-  </div>
 </header>
-
-<div class="mode-bar">
-  <button class="mode-pill active-seq" id="modeSeqBtn" onclick="switchLearningMode('seq')">🧭 자율학습</button>
-  <button class="mode-pill" id="modeForcedBtn" onclick="switchLearningMode('forced')">🎯 미션학습</button>
-</div>
 
 <div id="toast">저장되었습니다</div>
 
@@ -3023,46 +3011,29 @@ const LEVEL_LABELS_SHORT = {
   "all": "전체"
 };
 const LEVEL_LABELS_FULL = {
-  "1": "중1기초(700)",
-  "2": "중2기본(1,000)",
-  "3": "중3실력(1,200)",
-  "4": "고1필수(1,200)",
-  "5": "고2실력(1,200)",
-  "6": "고3심화(1,200)",
-  "7": "수능고난도(1,000)",
-  "all": "전체(7,500)"
+  "1": "중1기초 700",
+  "2": "중2기본 1,000",
+  "3": "중3실력 1,200",
+  "4": "고1필수 1,200",
+  "5": "고2실력 1,200",
+  "6": "고3심화 1,200",
+  "7": "수능고난도 1,000",
+  "all": "전체 7,500"
 };
 
-function syncLevelSelectLabels(folded) {
+function syncLevelSelectLabels() {
   const sel = document.getElementById("levelFilter");
   if (!sel) return;
-  const map = folded ? LEVEL_LABELS_FULL : LEVEL_LABELS_SHORT;
   Array.from(sel.options).forEach(opt => {
-    if (map[opt.value]) opt.textContent = map[opt.value];
+    if (LEVEL_LABELS_FULL[opt.value]) opt.textContent = LEVEL_LABELS_FULL[opt.value];
   });
 }
 
 function applyTopBarsFold() {
-  const folded = Boolean(state.topBarsFolded) && state.learningMode !== "forced";
-  document.body.classList.toggle("top-bars-folded", folded);
-  syncLevelSelectLabels(folded);
-  const btn = document.getElementById("foldBarsBtn");
-  if (btn) {
-    btn.textContent = folded ? "▾ 펼치기" : "▴ 접기";
-    btn.classList.toggle("active", folded);
-  }
+  syncLevelSelectLabels();
 }
 
-function toggleTopBarsFold() {
-  if (state.learningMode === "forced") {
-    showToast("미션학습에서는 상단 메뉴가 자동으로 접혀 있습니다.");
-    return;
-  }
-  state.topBarsFolded = !state.topBarsFolded;
-  saveStorage();
-  applyTopBarsFold();
-  showToast(state.topBarsFolded ? "상단 모드·구간 바를 접었습니다" : "상단 모드·구간 바를 펼쳤습니다");
-}
+function toggleTopBarsFold() {}
 
 function applyVisualSettings() {
   applyTopBarsFold();
