@@ -3411,4 +3411,727 @@ function toggleWrongOnly() {
     switchLearningMode("seq");
   } else {
     renderSeqRangePanel();
-    renderVo
+    renderVocabList();
+    cacheCurrentListToNative();
+  }
+  showToast(state.wrongOnly ? "🔥 오답률이 높은 단어만 필터링 표시" : "전체 학습 목록 표시");
+}
+
+function toggleRevealEn(id, event) {
+  if (event) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
+  runWithoutScrollShift(function() {
+    state.revealedEn[id] = !state.revealedEn[id];
+    renderVocabList();
+    applySpeakingHighlight(false);
+  }, id);
+}
+
+function toggleRevealKo(id, event) {
+  if (event) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
+  runWithoutScrollShift(function() {
+    state.revealedKo[id] = !state.revealedKo[id];
+    renderVocabList();
+    applySpeakingHighlight(false);
+  }, id);
+}
+
+function syncOptionsToService() {
+  if (window.AndroidBridge && typeof window.AndroidBridge.updateOptions === "function") {
+    try {
+      window.AndroidBridge.updateOptions(
+        state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, getEffectiveSpeakExEn(), getEffectiveSpeakExKo(), state.voiceStyle
+      );
+    } catch (e) {}
+  }
+  cacheCurrentListToNative();
+}
+
+function cycleLoopMode() {
+  if (state.loopMode === "all") {
+    state.loopMode = "one";
+    showToast("현재 단어를 계속 반복합니다.");
+  } else if (state.loopMode === "one") {
+    state.loopMode = "off";
+    showToast("목록 1회 완주 후 정지합니다.");
+  } else {
+    state.loopMode = "all";
+    showToast("전체 단어 목록을 무한 반복합니다.");
+  }
+  saveStorage();
+  applyVisualSettings();
+  syncOptionsToService();
+}
+
+function toggleShuffle() {
+  state.shuffle = !state.shuffle;
+  saveStorage();
+  const btn = document.getElementById("shuffleBtn");
+  if (btn) btn.classList.toggle("active-mode", state.shuffle);
+  showToast(state.shuffle ? "🔀 셔플(랜덤) 재생 ON" : "➡️ 순차 재생 모드");
+  if (state.isPlaying) {
+    let nextList = getTargetWords(state.shuffle);
+    if (state.activeWordId && nextList.length > 1) {
+      const curIdx = nextList.findIndex(w => w.id === state.activeWordId);
+      if (curIdx > 0) {
+        const curItem = nextList.splice(curIdx, 1)[0];
+        nextList.unshift(curItem);
+      }
+    }
+    startWithList(nextList);
+  } else {
+    cacheCurrentListToNative();
+  }
+}
+
+function switchTab(name, btn) {
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+  const targetView = document.getElementById("view-" + name);
+  if (targetView) targetView.classList.add("active");
+  document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
+  if (btn) btn.classList.add("active");
+  const qBar = document.getElementById("vocabQuickBar");
+  if (qBar) qBar.style.display = name === "vocab" ? "flex" : "none";
+  document.body.classList.toggle("mission-mode-active", name === "vocab" && state.learningMode === "forced");
+  if (name === "vocab") {
+    if (state.learningMode === "forced") renderForcedWorkspace();
+    else {
+      renderSeqRangePanel();
+      renderVocabList();
+      applySpeakingHighlight();
+    }
+  }
+  if (name === "review") renderReviewList();
+}
+
+
+function getSeqBaseLevelWords() {
+  const lvEl = document.getElementById("levelFilter");
+  const lv = lvEl ? lvEl.value : "1";
+  return WORDS_DATA.filter(w => lv === "all" || String(w.level) === lv);
+}
+
+function getSeqTotalDays() {
+  const base = getSeqBaseLevelWords();
+  return Math.max(1, Math.ceil(base.length / 20));
+}
+
+function clampSeqDay() {
+  const maxDay = getSeqTotalDays();
+  if (!state.seqDay || state.seqDay < 1) state.seqDay = 1;
+  if (state.seqDay > maxDay) state.seqDay = maxDay;
+  return state.seqDay;
+}
+
+function getSeqWordsForCurrentDay() {
+  const base = getSeqBaseLevelWords();
+  const d = clampSeqDay();
+  const start = (d - 1) * 20;
+  return base.slice(start, start + 20);
+}
+
+function setSeqRangeMode(mode) {
+  state.seqRangeMode = mode;
+  saveStorage();
+  renderSeqRangePanel();
+  renderVocabList();
+  applySpeakingHighlight();
+  cacheCurrentListToNative();
+  showToast(mode === "day" ? "📅 오늘의 학습 구간 (20단어) 집중 보기" : "📚 선택한 수준의 전체 단어 보기");
+}
+
+function changeSeqDay(delta) {
+  const maxDay = getSeqTotalDays();
+  const next = Math.max(1, Math.min(maxDay, clampSeqDay() + delta));
+  state.seqDay = next;
+  state.seqRangeMode = "day";
+  state.revealedEn = {};
+  state.revealedKo = {};
+  saveStorage();
+  renderSeqRangePanel();
+  renderVocabList();
+  applySpeakingHighlight();
+  cacheCurrentListToNative();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function selectSeqDayFromDropdown(val) {
+  state.seqDay = Math.max(1, Math.min(getSeqTotalDays(), Number(val) || 1));
+  state.seqRangeMode = "day";
+  state.revealedEn = {};
+  state.revealedKo = {};
+  saveStorage();
+  renderSeqRangePanel();
+  renderVocabList();
+  applySpeakingHighlight();
+  cacheCurrentListToNative();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function syncSeqDayWithMission() {
+  const fp = state.forcedProgress || { selectedPart: 1, selectedDayInPart: 1 };
+  const overall = ((fp.selectedPart || 1) - 1) * 5 + (fp.selectedDayInPart || 1);
+  const lvEl = document.getElementById("levelFilter");
+  if (lvEl) lvEl.value = "1";
+  state.wrongOnly = false;
+  state.seqRangeMode = "day";
+  state.seqDay = Math.max(1, Math.min(getSeqTotalDays(), overall));
+  saveStorage();
+  applyVisualSettings();
+  renderSeqRangePanel();
+  renderVocabList();
+  applySpeakingHighlight();
+  cacheCurrentListToNative();
+  showToast(`🎯 미션 진도(Part ${fp.selectedPart || 1} · ${fp.selectedDayInPart || 1}일차)로 맞췄습니다!`);
+}
+
+function formatSeqDayLabel(dayNum, isMid1) {
+  const base = getSeqBaseLevelWords();
+  const startNo = (dayNum - 1) * 20 + 1;
+  const endNo = Math.min(base.length, dayNum * 20);
+  const p = Math.floor((dayNum - 1) / 5) + 1;
+  const dInP = ((dayNum - 1) % 5) + 1;
+  return `P${p} · ${dInP}일차 (${startNo}–${endNo})`;
+}
+
+function renderSeqRangePanel() {
+  const box = document.getElementById("seqRangePanel");
+  if (!box) return;
+  if (state.learningMode !== "seq") {
+    box.style.display = "none";
+    return;
+  }
+  box.style.display = "block";
+
+  if (state.wrongOnly) {
+    const wCount = getHighWrongWords().length;
+    box.innerHTML = `
+      <div class="seq-range-card" style="border-color:var(--danger);">
+        <div class="seq-range-top" style="margin-bottom:0;">
+          <div class="seq-range-title" style="color:var(--danger);">🔥 오답집중 필터 적용 중 (${wCount}단어)</div>
+          <button class="seq-tab-btn" onclick="toggleWrongOnly()">구간 보기로 복귀</button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  const lvEl = document.getElementById("levelFilter");
+  const isMid1 = !lvEl || lvEl.value === "1";
+  const totalDays = getSeqTotalDays();
+  const curDay = clampSeqDay();
+  const dayWords = getSeqWordsForCurrentDay();
+  const doneInDay = dayWords.filter(w => state.masteredIds.includes(w.id)).length;
+  const totalInDay = dayWords.length || 1;
+  const pct = Math.round((doneInDay / totalInDay) * 100);
+  const allDone = dayWords.length > 0 && doneInDay >= dayWords.length;
+
+  let optionsHtml = "";
+  for (let i = 1; i <= totalDays; i++) {
+    optionsHtml += `<option value="${i}" ${i === curDay ? "selected" : ""}>${formatSeqDayLabel(i, isMid1)}</option>`;
+  }
+
+  box.innerHTML = `
+    <div class="seq-range-card" style="padding:10px 12px; border-radius:12px;">
+      <div class="seq-range-top" style="margin-bottom:6px;">
+        <div class="seq-range-title" style="font-size:12px;">📅 학습 구간</div>
+        <div class="seq-mode-tabs">
+          <button class="seq-tab-btn ${state.seqRangeMode === "day" ? "active" : ""}" onclick="setSeqRangeMode('day')">20개씩</button>
+          <button class="seq-tab-btn ${state.seqRangeMode === "all" ? "active" : ""}" onclick="setSeqRangeMode('all')">전체</button>
+        </div>
+      </div>
+      ${state.seqRangeMode === "day" ? `
+        <div class="seq-day-nav" style="margin-bottom:6px; gap:5px;">
+          <button class="btn btn-sm" style="padding:5px 9px;" onclick="changeSeqDay(-1)" ${curDay <= 1 ? "disabled style='opacity:0.35;'" : ""}>◀</button>
+          <select class="seq-day-select" style="padding:5px 8px; font-size:12px;" onchange="selectSeqDayFromDropdown(this.value)">${optionsHtml}</select>
+          <button class="btn btn-sm" style="padding:5px 9px;" onclick="changeSeqDay(1)" ${curDay >= totalDays ? "disabled style='opacity:0.35;'" : ""}>▶</button>
+        </div>
+        <div class="seq-prog-row" style="font-size:11px;">
+          <span>완료 <strong style="color:var(--accent);">${doneInDay}/${dayWords.length} (${pct}%)</strong></span>
+          ${isMid1 ? `<button class="seq-tab-btn" onclick="syncSeqDayWithMission()">미션 동기화</button>` : ""}
+        </div>
+        <div class="seq-prog-track" style="height:4px;"><div class="seq-prog-fill" style="width:${pct}%;"></div></div>
+        ${allDone && curDay < totalDays ? `
+          <div style="margin-top:6px;">
+            <button class="btn btn-accent btn-sm" style="width:100%; padding:5px 8px; font-size:11px;" onclick="changeSeqDay(1)">${curDay + 1}일차로 이동 ▶</button>
+          </div>
+        ` : ""}
+      ` : `
+        <div style="font-size:11px; color:var(--sub-text);">
+          전체 단어를 보고 있습니다. <strong>20개씩</strong>을 누르면 일차별로 나뉩니다.
+        </div>
+      `}
+    </div>
+  `;
+}
+
+function onFilterChanged() {
+  if (state.learningMode === "forced") {
+    renderForcedWorkspace();
+  } else {
+    clampSeqDay();
+    renderSeqRangePanel();
+    renderVocabList();
+    applySpeakingHighlight();
+  }
+  cacheCurrentListToNative();
+}
+
+function getTargetWords(applyShuffle) {
+  if (state.learningMode === "forced") {
+    const p = state.forcedProgress.selectedPart || 1;
+    const d = state.forcedProgress.selectedDayInPart || 1;
+    let fList = getWordsForPartAndDay(p, d);
+    if (applyShuffle && state.shuffle && fList.length > 1) {
+      fList = fList.slice().sort(() => Math.random() - 0.5);
+    }
+    return fList;
+  }
+
+  if (state.wrongOnly) {
+    let wList = getHighWrongWords();
+    if (applyShuffle && state.shuffle && wList.length > 1) {
+      wList = wList.slice().sort(() => Math.random() - 0.5);
+    }
+    return wList;
+  }
+
+  const baseList = state.seqRangeMode === "day"
+    ? getSeqWordsForCurrentDay()
+    : getSeqBaseLevelWords();
+  let list = baseList.filter(w => {
+    if (state.hideMastered && state.masteredIds.includes(w.id)) return false;
+    return true;
+  });
+  if (applyShuffle && state.shuffle && list.length > 1) {
+    list = list.slice().sort(() => Math.random() - 0.5);
+  }
+  return list;
+}
+
+function posClass(pos) {
+  if (!pos) return "";
+  if (pos.indexOf("동사") >= 0) return "verb";
+  if (pos.indexOf("형용사") >= 0) return "adj";
+  if (pos.indexOf("부사") >= 0) return "adv";
+  return "";
+}
+
+function shortPosTag(pos) {
+  if (!pos) return "";
+  if (pos.indexOf("동사") >= 0) return "동";
+  if (pos.indexOf("명사") >= 0) return "명";
+  if (pos.indexOf("형용사") >= 0) return "형";
+  if (pos.indexOf("부사") >= 0) return "부";
+  if (pos.indexOf("전치사") >= 0) return "전";
+  if (pos.indexOf("접속사") >= 0) return "접";
+  return pos.slice(0, 1);
+}
+
+function formatKoDisplay(w) {
+  return w.meanings.map(m => m.ko).join(", ");
+}
+
+function formatKoWidget(w) {
+  return w.meanings.map(m => {
+    const sp = shortPosTag(m.pos);
+    return (sp ? "(" + sp + ") " : "") + m.ko;
+  }).join(", ");
+}
+
+function formatKoSpeak(w) {
+  if (!state.speakPos) return w.meanings.map(m => m.ko).join(", ");
+  return w.meanings.map(m => m.pos + ", " + m.ko).join(". ");
+}
+
+function formatSpelledLetters(word) {
+  return word.toUpperCase().split("").join(". ") + ".";
+}
+
+function buildServicePayload(list) {
+  return list.map(w => ({
+    id: w.id,
+    word: w.word,
+    koDisplay: formatKoDisplay(w),
+    posShort: (w.meanings && w.meanings[0]) ? shortPosTag(w.meanings[0].pos) : "",
+    koSpeak: formatKoSpeak(w),
+    letters: formatSpelledLetters(w.word),
+    exEn: (w.meanings && w.meanings[0] && w.meanings[0].en) ? w.meanings[0].en : "",
+    exKo: (w.meanings && w.meanings[0] && w.meanings[0].en_ko) ? w.meanings[0].en_ko : ""
+  }));
+}
+
+function cacheCurrentListToNative() {
+  if (window.AndroidBridge && typeof window.AndroidBridge.cachePlaylist === "function") {
+    try {
+      const list = getTargetWords(false);
+      if (list.length > 0) {
+        window.AndroidBridge.cachePlaylist(
+          JSON.stringify(buildServicePayload(list)),
+          state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, getEffectiveSpeakExEn(), getEffectiveSpeakExKo(), state.voiceStyle
+        );
+      }
+    } catch (e) {}
+  }
+}
+
+function highlightWordInSentence(sentence, word) {
+  if (!sentence || !word) return sentence || "";
+  const clean = String(word).trim();
+  if (!clean) return sentence;
+  const parts = clean.split(/\s+/).map(p => p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const basePattern = parts.join("\\s+");
+  const stem = clean.length >= 4 && /[ey]$/.test(clean)
+    ? clean.slice(0, -1).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    : basePattern;
+  const regexStr = parts.length === 1
+    ? "\\b(" + basePattern + "(?:s|es|ed|d|ing|er|est)?|" + stem + "(?:ies|ied|ing|ed|es|s))\\b"
+    : "(" + basePattern + ")";
+  try {
+    const re = new RegExp(regexStr, "gi");
+    return sentence.replace(re, '<span style="color:var(--warn); font-weight:900; background:rgba(251,191,36,0.16); padding:0 4px; border-radius:4px;">$1</span>');
+  } catch (e) {
+    return sentence;
+  }
+}
+
+function maskWordInSentence(sentence, word) {
+  if (!sentence || !word) return sentence || "";
+  const lowerSentence = sentence.toLowerCase();
+  const lowerWord = word.toLowerCase();
+  let result = "";
+  let pos = 0;
+  while (pos < sentence.length) {
+    const idx = lowerSentence.indexOf(lowerWord, pos);
+    if (idx < 0) {
+      result += sentence.slice(pos);
+      break;
+    }
+    result += sentence.slice(pos, idx) + "_____";
+    pos = idx + lowerWord.length;
+  }
+  return result;
+}
+
+function renderVocabList() {
+  const container = document.getElementById("vocabContainer");
+  if (!container) return;
+  const list = getTargetWords(false);
+
+  if (list.length === 0) {
+    const isDayDone = !state.wrongOnly && state.seqRangeMode === "day" && getSeqWordsForCurrentDay().length > 0;
+    const curD = clampSeqDay();
+    const maxD = getSeqTotalDays();
+    if (isDayDone) {
+      container.innerHTML = `<div class="panel" style="text-align:center; font-size:13px;">
+        <div style="font-size:16px; font-weight:900; color:var(--accent); margin-bottom:6px;">🎉 ${curD}일차 구간(20단어)을 모두 완료했습니다!</div>
+        <div style="color:var(--muted); margin-bottom:12px;">완료 체크한 단어가 숨겨져 있습니다. 다음 구간으로 넘어가거나 복습해 보세요.</div>
+        <div class="row" style="justify-content:center;">
+          ${curD < maxD ? `<button class="btn btn-accent btn-sm" onclick="changeSeqDay(1)">다음 ${curD + 1}일차로 이동 ▶</button>` : ""}
+          <button class="btn btn-sm" onclick="toggleBoolSetting('hideMastered')">완료 단어도 다시 보기</button>
+        </div>
+      </div>`;
+    } else {
+      container.innerHTML = `<div class="panel" style="text-align:center; color:var(--muted); font-size:13px;">
+        ${state.wrongOnly ? "누적된 오답 단어가 아직 없습니다.<br/>상단 '🔥 오답집중' 버튼을 끄면 전체 목록으로 돌아갑니다." : "표시할 단어가 없습니다.<br/>상단 수준을 바꾸거나 ⚙️ 설정에서 '완료 단어 숨기기'를 꺼보세요."}
+      </div>`;
+    }
+    return;
+  }
+
+  if (state.viewMode === "simple") {
+    container.innerHTML = list.map(w => {
+      const isMastered = state.masteredIds.includes(w.id);
+      const enHidden = state.hideEn && !state.revealedEn[w.id];
+      const koHidden = state.hideKo && !state.revealedKo[w.id];
+      const wInfo = getWrongRateInfo(w.id);
+
+      const phoneticSmall = w.phonetic
+        ? `<span style="display:inline-block; font-size:calc(11px * var(--font-scale)); font-weight:600; color:var(--muted); margin-left:4px;">${w.phonetic}</span>`
+        : "";
+      const enHtml = enHidden
+        ? `<span class="blind-mask" onclick="toggleRevealEn('${w.id}', event)">영어 보기</span>`
+        : `<span ${state.hideEn ? `onclick="toggleRevealEn('${w.id}', event)"` : ""}>${w.word}${phoneticSmall}</span>`;
+
+      const koHtml = koHidden
+        ? `<span class="blind-mask" onclick="toggleRevealKo('${w.id}', event)">뜻 보기</span>`
+        : w.meanings.map(m => {
+            const koClick = state.hideKo ? `onclick="toggleRevealKo('${w.id}', event)"` : "";
+            return `<div class="simple-meaning-line" style="display:flex; align-items:center;" ${koClick}><span class="simple-pos-circle ${posClass(m.pos)}">${shortPosTag(m.pos)}</span><span>${m.ko}</span></div>`;
+          }).join("") +
+          (wInfo.wrong > 0 ? `<div style="font-size:10px; color:var(--danger); font-weight:700;">오답률 ${wInfo.rate}% (${wInfo.wrong}/${wInfo.attempts})</div>` : "");
+
+      const safeWord = w.word.replace(/'/g, "\\'");
+      return `
+        <div class="simple-row" id="card-${w.id}" onclick="playFromWord('${w.id}')" style="cursor:pointer;">
+          <div class="simple-left">${enHtml}</div>
+          <div class="simple-right">${koHtml}</div>
+          <div class="dict-btn-wrap" onclick="openExternalDict('${safeWord}', event)" title="외부 사전 검색"><button type="button" class="dict-btn">🔍</button></div>
+          <div class="done-check-wrap" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크"><button type="button" class="done-check-btn ${isMastered ? "checked" : ""}">✓</button></div>
+        </div>
+      `;
+    }).join("");
+    return;
+  }
+
+  container.innerHTML = list.map((w, idx) => {
+    const isMastered = state.masteredIds.includes(w.id);
+    const enHidden = state.hideEn && !state.revealedEn[w.id];
+    const koHidden = state.hideKo && !state.revealedKo[w.id];
+    const wInfo = getWrongRateInfo(w.id);
+
+    const enClick = state.hideEn ? `toggleRevealEn('${w.id}', event)` : `playFromWord('${w.id}')`;
+    const enHtml = enHidden
+      ? `<span class="blind-mask" onclick="toggleRevealEn('${w.id}', event)">영어 단어 보기 (터치)</span>`
+      : `<span class="word-title" onclick="${enClick}">${w.word}</span>` +
+        (w.phonetic ? `<span class="word-phonetic">${w.phonetic}</span>` : "");
+
+    const meaningsHtml = w.meanings.map(m => {
+      const exEnDisplay = enHidden ? maskWordInSentence(m.en, w.word) : highlightWordInSentence(m.en, w.word);
+      const koClick = state.hideKo ? `toggleRevealKo('${w.id}', event)` : "";
+      return `
+        <div class="meaning-item">
+          <div>
+            <span class="pos-badge ${posClass(m.pos)}">${m.pos}</span>
+            ${koHidden
+              ? `<span class="blind-mask" onclick="toggleRevealKo('${w.id}', event)">뜻 보기</span>`
+              : `<span class="meaning-ko" onclick="${koClick}">${m.ko}</span>`}
+          </div>
+          <div class="ex-en">${exEnDisplay}</div>
+          <div class="ex-ko ${koHidden ? "masked-space" : ""}">${m.en_ko}</div>
+        </div>
+      `;
+    }).join("");
+
+    return `
+      <div class="word-card" id="card-${w.id}" onclick="playFromWord('${w.id}')" style="cursor:pointer;">
+        <div class="tags">
+          <span class="tag">#${idx + 1}</span>
+          ${w.tags.map(t => `<span class="tag ${t.indexOf("수능") >= 0 ? "suneung" : ""}">${t}</span>`).join("")}
+          ${wInfo.wrong > 0 ? `<span class="tag wrong-tag">오답률 ${wInfo.rate}% (${wInfo.wrong}회)</span>` : ""}
+          ${isMastered ? `<span class="tag mastered">완료</span>` : ""}
+        </div>
+        <div class="word-header-row">
+          <div class="word-title-group">${enHtml}</div>
+          <div style="display:flex; align-items:center; gap:2px; flex-shrink:0;">
+            <div class="dict-btn-wrap" onclick="openExternalDict('${w.word.replace(/'/g, "\\'")}', event)" title="외부 사전 검색"><button type="button" class="dict-btn">🔍</button></div>
+            <div class="done-check-wrap" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크"><button type="button" class="done-check-btn ${isMastered ? "checked" : ""}">✓</button></div>
+          </div>
+        </div>
+        <div class="meaning-list">${meaningsHtml}</div>
+      </div>
+    `;
+  }).join("");
+}
+
+function toggleMaster(id) {
+  if (state.masteredIds.includes(id)) {
+    state.masteredIds = state.masteredIds.filter(x => x !== id);
+    showToast("완료 해제 · 학습 목록으로 복귀");
+  } else {
+    state.masteredIds.push(id);
+    showToast("완료 체크되었습니다");
+  }
+  saveStorage();
+  renderSeqRangePanel();
+  renderVocabList();
+  applySpeakingHighlight();
+  renderReviewList();
+  cacheCurrentListToNative();
+}
+
+function applySpeakingHighlight(forceScroll) {
+  document.querySelectorAll(".word-card, .simple-row").forEach(function(c) {
+    c.classList.remove("speaking");
+  });
+  if (state.activeWordId) {
+    var card = document.getElementById("card-" + state.activeWordId);
+    if (card) {
+      card.classList.add("speaking");
+      if (forceScroll && state.learningMode === "seq") {
+        __lastScrolledCardId = state.activeWordId;
+        smoothScrollWindowTo(card, 450);
+      }
+    }
+  } else {
+    __lastScrolledCardId = "";
+  }
+}
+
+window.onServiceStateUpdate = function(info) {
+  if (!info) return;
+  var wordEl = document.getElementById("playerWordBig");
+  var subEl = document.getElementById("playerMeaningSub");
+  var badgeEl = document.getElementById("playerProgressBadge");
+  var fillEl = document.getElementById("playerProgressFill");
+  var playBtn = document.getElementById("playPauseBtn");
+
+  if (info.stopped) {
+    state.isPlaying = false;
+    state.isPaused = false;
+    state.activeWordId = "";
+    applySpeakingHighlight();
+    if (wordEl) wordEl.textContent = "영단어온";
+    if (subEl) subEl.textContent = "정지됨";
+    if (badgeEl) badgeEl.textContent = "정지됨";
+    if (fillEl) fillEl.style.width = "0%";
+    if (playBtn) playBtn.textContent = "▶ 재생";
+    return;
+  }
+
+  var prevWordId = state.activeWordId;
+  state.isPlaying = Boolean(info.isPlaying);
+  state.isPaused = Boolean(info.isPaused);
+  state.activeWordId = info.wordId || "";
+  var wordChanged = Boolean(state.activeWordId && state.activeWordId !== prevWordId && state.isPlaying && !state.isPaused);
+  applySpeakingHighlight(wordChanged);
+
+  var activePlaying = state.isPlaying && !state.isPaused;
+  var idxNum = (Number(info.wordIndex) || 0) + 1;
+  var totalNum = Number(info.totalWords) || 1;
+  var curRep = Number(info.currentRepeat) || 1;
+  var maxRep = Number(info.repeatCount) || 5;
+
+  if (wordEl) wordEl.textContent = info.word || "영단어온";
+  if (subEl) subEl.textContent = info.meaning || "";
+  if (badgeEl) {
+    var statusLabel = activePlaying ? "재생 중" : (state.isPaused ? "일시정지" : "대기 중");
+    badgeEl.textContent = statusLabel + " · " + idxNum + "/" + totalNum + " · " + curRep + "/" + maxRep + "회";
+  }
+
+  var pct = Math.min(100, Math.max(0, Math.round((curRep / maxRep) * 100)));
+  if (fillEl) fillEl.style.width = pct + "%";
+  if (playBtn) playBtn.textContent = activePlaying ? "⏸ 일시정지" : "▶ 재생";
+};
+
+function playFromWord(id) {
+  const list = getTargetWords(false);
+  const idx = list.findIndex(w => w.id === id);
+  if (idx < 0) return;
+  if (state.shuffle) {
+    const picked = list[idx];
+    const rest = list.filter((_, i) => i !== idx).sort(() => Math.random() - 0.5);
+    startWithList([picked].concat(rest));
+  } else {
+    const rotated = list.slice(idx).concat(list.slice(0, idx));
+    startWithList(rotated);
+  }
+}
+
+function startWithList(list) {
+  if (!list || list.length === 0) {
+    showToast("재생할 단어가 없습니다.");
+    return;
+  }
+  const payload = buildServicePayload(list);
+  if (window.AndroidBridge && typeof window.AndroidBridge.startUnifiedPlaylist === "function") {
+    try {
+      window.AndroidBridge.startUnifiedPlaylist(
+        JSON.stringify(payload),
+        state.playOrder,
+        state.enCount,
+        state.spellCount,
+        state.koCount,
+        state.speechSpeed,
+        state.repeatCount,
+        state.loopMode,
+        getEffectiveSpeakExEn(),
+        getEffectiveSpeakExKo(),
+        state.voiceStyle
+      );
+      return;
+    } catch (e) {}
+  }
+  speakOneShot(list[0].word, "en-US");
+}
+
+function togglePlayPause() {
+  if (!state.isPlaying) {
+    startWithList(getTargetWords(true));
+    return;
+  }
+  if (window.AndroidBridge && typeof window.AndroidBridge.togglePlayPause === "function") {
+    try { window.AndroidBridge.togglePlayPause(); } catch (e) {}
+  }
+}
+
+function prevWord() {
+  if (window.AndroidBridge && typeof window.AndroidBridge.prevWord === "function") {
+    try { window.AndroidBridge.prevWord(); } catch (e) {}
+  }
+}
+
+function nextWord() {
+  if (window.AndroidBridge && typeof window.AndroidBridge.nextWord === "function") {
+    try { window.AndroidBridge.nextWord(); } catch (e) {}
+  }
+}
+
+function stopAudio() {
+  if (window.AndroidBridge && typeof window.AndroidBridge.stopAll === "function") {
+    try { window.AndroidBridge.stopAll(); } catch (e) {}
+  }
+}
+
+function renderReviewList() {
+  const elTotal = document.getElementById("statTotal");
+  const elMastered = document.getElementById("statMastered");
+  const elWrongTotal = document.getElementById("statWrongTotal");
+  const highWrong = getHighWrongWords();
+
+  if (elTotal) elTotal.textContent = String(WORDS_DATA.length);
+  if (elMastered) elMastered.textContent = String(state.masteredIds.length);
+  if (elWrongTotal) elWrongTotal.textContent = String(highWrong.length);
+
+  const wrongContainer = document.getElementById("wrongRankContainer");
+  if (wrongContainer) {
+    wrongContainer.innerHTML = highWrong.length
+      ? highWrong.slice(0, 30).map(w => {
+          const info = getWrongRateInfo(w.id);
+          return `
+            <div class="panel" style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; margin-bottom:8px;">
+              <div>
+                <strong>${w.word}</strong>
+                <span style="font-size:12px; color:var(--muted);"> (${w.meanings.map(m => m.ko).join(", ")})</span>
+                <div style="font-size:11px; color:var(--danger); font-weight:700; margin-top:2px;">오답률 ${info.rate}% (${info.wrong}회 오답 / ${info.attempts}회 시도)</div>
+              </div>
+              <div style="display:flex; gap:5px; flex-shrink:0;">
+                <button class="btn btn-sm" onclick="openExternalDict('${w.word.replace(/'/g, "\\'")}', event)" title="외부 사전 검색">🔍</button>
+                <button class="btn btn-sm" onclick="speakOneShot('${w.word.replace(/'/g, "\\'")}', 'en-US')">🔊</button>
+              </div>
+            </div>
+          `;
+        }).join("")
+      : `<div class="panel" style="color:var(--muted); font-size:13px;">누적된 오답 단어가 없습니다. 미션학습모드에서 퀴즈를 풀면 오답률이 자동 기록됩니다.</div>`;
+  }
+
+  const listEl = document.getElementById("masteredListContainer");
+  if (!listEl) return;
+  const masteredWords = WORDS_DATA.filter(w => state.masteredIds.includes(w.id));
+  listEl.innerHTML = masteredWords.length
+    ? masteredWords.map(w => `
+        <div class="panel" style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; margin-bottom:8px;">
+          <div>
+            <strong>${w.word}</strong>
+            <span style="font-size:12px; color:var(--muted);"> (${w.meanings.map(m => "(" + m.pos + ") " + m.ko).join(", ")})</span>
+          </div>
+          <button class="btn btn-sm" onclick="toggleMaster('${w.id}')">복귀</button>
+        </div>
+      `).join("")
+    : `<div class="panel" style="color:var(--muted); font-size:13px;">완료 체크한 단어가 없습니다.</div>`;
+}
+
+applyVisualSettings();
+switchLearningMode(state.learningMode || "seq");
+cacheCurrentListToNative();
+if (window.AndroidBridge && typeof window.AndroidBridge.requestPlaybackState === "function") {
+  try { window.AndroidBridge.requestPlaybackState(); } catch (e) {}
+}
+</script>
+</body>
+</html>
