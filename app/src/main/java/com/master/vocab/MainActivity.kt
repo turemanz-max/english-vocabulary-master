@@ -262,6 +262,13 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         }
 
         @JavascriptInterface
+        fun openExternalDictionary(rawWord: String) {
+            runOnUiThread {
+                DictionaryHelper.openExternalDictionary(context, rawWord)
+            }
+        }
+
+        @JavascriptInterface
         fun setVoiceStyle(style: String) {
             currentVoiceStyle = style
         }
