@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>영단어 마스터</title>
+<title>영단어온</title>
 <script src="words_data.js"></script>
 <style>
   :root {
@@ -347,6 +347,25 @@
     color: #0f172a;
   }
   body.light-mode .done-check-btn.checked { color: #ffffff; }
+  .dict-btn-wrap {
+    flex-shrink: 0;
+    padding: 6px 2px 6px 6px;
+    margin: -6px 0 -6px 0;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+  }
+  .dict-btn {
+    flex-shrink: 0;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    border: 1.5px solid var(--border);
+    background: var(--bg);
+    color: var(--primary);
+    font-size: 14px;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    pointer-events: none;
+  }
 
   .word-card {
     background: var(--card); border: 1px solid var(--border);
@@ -789,7 +808,7 @@
 
 <header>
   <div class="header-left">
-    <h1>영단어 마스터</h1>
+    <h1>영단어온</h1>
     <button class="settings-open-btn" id="openSettingsBtn" onclick="openSettings()">⚙️ 듣기·설정</button>
   </div>
   <select id="levelFilter" class="level-select" onchange="onFilterChanged()">
@@ -1012,7 +1031,7 @@
 <div class="player-dock">
   <div class="player-header-row">
     <div class="player-word-wrap">
-      <div class="player-word-big" id="playerWordBig">영단어 마스터</div>
+      <div class="player-word-big" id="playerWordBig">영단어온</div>
       <div class="player-meaning-sub" id="playerMeaningSub">▶ 재생을 누르면 잠금화면·위젯에도 표시됩니다</div>
     </div>
     <div class="player-badge" id="playerProgressBadge">대기 중</div>
@@ -1185,6 +1204,30 @@ function showToast(msg) {
   el.classList.add("show");
   clearTimeout(window.__toastTimer);
   window.__toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+}
+
+function openExternalDict(word, event) {
+  if (event) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
+  const clean = String(word || "").trim();
+  if (!clean) return;
+
+  if (typeof autoMission !== "undefined" && autoMission.active && !autoMission.paused) {
+    toggleAutoMissionPause();
+  }
+  if (typeof forcedSession !== "undefined" && forcedSession.lectureAutoRunning) {
+    stopLectureAuto();
+  }
+
+  if (window.AndroidBridge && typeof window.AndroidBridge.openExternalDictionary === "function") {
+    try {
+      window.AndroidBridge.openExternalDictionary(clean);
+      return;
+    } catch (e) {}
+  }
+  window.open("https://en.dict.naver.com/#/search?query=" + encodeURIComponent(clean), "_blank");
 }
 
 function recordWordResult(wordId, isCorrect) {
@@ -2642,6 +2685,7 @@ function renderForcedWorkspace() {
           </div>
           <div class="row" style="justify-content:center; gap:6px; margin-top:6px;">
             <button class="btn btn-sm" onclick="replayCurrentAutoWord()">🔊 다시듣기</button>
+            <button class="btn btn-sm" onclick="openExternalDict('${w.word.replace(/'/g, "\\'")}', event)">🔍 사전</button>
             <button class="btn btn-sm" onclick="cycleMissionPause()">⏱️ 간격 ${(state.missionPauseSec || 1.5).toFixed(1)}초</button>
             <button class="btn btn-danger btn-sm" onclick="markAutoMissionWeak('${w.id}')">🔥 헷갈림</button>
             <button class="btn btn-sm" onclick="skipAutoMissionPhase()">3단계 ▶</button>
@@ -3748,10 +3792,12 @@ function renderVocabList() {
           }).join("") +
           (wInfo.wrong > 0 ? `<div style="font-size:10px; color:var(--danger); font-weight:700;">오답률 ${wInfo.rate}% (${wInfo.wrong}/${wInfo.attempts})</div>` : "");
 
+      const safeWord = w.word.replace(/'/g, "\\'");
       return `
         <div class="simple-row" id="card-${w.id}" onclick="playFromWord('${w.id}')" style="cursor:pointer;">
           <div class="simple-left">${enHtml}</div>
           <div class="simple-right">${koHtml}</div>
+          <div class="dict-btn-wrap" onclick="openExternalDict('${safeWord}', event)" title="외부 사전 검색"><button type="button" class="dict-btn">🔍</button></div>
           <div class="done-check-wrap" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크"><button type="button" class="done-check-btn ${isMastered ? "checked" : ""}">✓</button></div>
         </div>
       `;
@@ -3798,7 +3844,10 @@ function renderVocabList() {
         </div>
         <div class="word-header-row">
           <div class="word-title-group">${enHtml}</div>
-          <div class="done-check-wrap" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크"><button type="button" class="done-check-btn ${isMastered ? "checked" : ""}">✓</button></div>
+          <div style="display:flex; align-items:center; gap:2px; flex-shrink:0;">
+            <div class="dict-btn-wrap" onclick="openExternalDict('${w.word.replace(/'/g, "\\'")}', event)" title="외부 사전 검색"><button type="button" class="dict-btn">🔍</button></div>
+            <div class="done-check-wrap" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크"><button type="button" class="done-check-btn ${isMastered ? "checked" : ""}">✓</button></div>
+          </div>
         </div>
         <div class="meaning-list">${meaningsHtml}</div>
       </div>
@@ -3853,7 +3902,7 @@ window.onServiceStateUpdate = function(info) {
     state.isPaused = false;
     state.activeWordId = "";
     applySpeakingHighlight();
-    if (wordEl) wordEl.textContent = "영단어 마스터";
+    if (wordEl) wordEl.textContent = "영단어온";
     if (subEl) subEl.textContent = "정지됨 · ▶ 재생을 눌러 다시 시작하세요";
     if (badgeEl) badgeEl.textContent = "정지됨";
     if (fillEl) fillEl.style.width = "0%";
@@ -3874,7 +3923,7 @@ window.onServiceStateUpdate = function(info) {
   var curRep = Number(info.currentRepeat) || 1;
   var maxRep = Number(info.repeatCount) || 5;
 
-  if (wordEl) wordEl.textContent = info.word || "영단어 마스터";
+  if (wordEl) wordEl.textContent = info.word || "영단어온";
   if (subEl) subEl.textContent = info.meaning || "";
   if (badgeEl) {
     var statusLabel = activePlaying ? "재생 중" : (state.isPaused ? "일시정지" : "대기 중");
@@ -3977,7 +4026,10 @@ function renderReviewList() {
                 <span style="font-size:12px; color:var(--muted);"> (${w.meanings.map(m => m.ko).join(", ")})</span>
                 <div style="font-size:11px; color:var(--danger); font-weight:700; margin-top:2px;">오답률 ${info.rate}% (${info.wrong}회 오답 / ${info.attempts}회 시도)</div>
               </div>
-              <button class="btn btn-sm" onclick="speakOneShot('${w.word.replace(/'/g, "\\'")}', 'en-US')">🔊</button>
+              <div style="display:flex; gap:5px; flex-shrink:0;">
+                <button class="btn btn-sm" onclick="openExternalDict('${w.word.replace(/'/g, "\\'")}', event)" title="외부 사전 검색">🔍</button>
+                <button class="btn btn-sm" onclick="speakOneShot('${w.word.replace(/'/g, "\\'")}', 'en-US')">🔊</button>
+              </div>
             </div>
           `;
         }).join("")
