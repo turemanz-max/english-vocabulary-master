@@ -694,6 +694,17 @@
     padding-top: 96px;
     padding-bottom: 76px;
   }
+  body.top-bars-folded {
+    padding-top: 54px !important;
+  }
+  body.top-bars-folded .mode-bar,
+  body.top-bars-folded .quick-bar,
+  body.top-bars-folded #seqRangePanel {
+    display: none !important;
+  }
+  body.top-bars-folded #toast {
+    top: 56px;
+  }
   body.mission-mode-active #vocabQuickBar,
   body.mission-mode-active .player-dock {
     display: none !important;
@@ -809,10 +820,12 @@
 <header>
   <div class="header-left">
     <h1>영단어온</h1>
-    <button class="settings-open-btn" id="openSettingsBtn" onclick="openSettings()">⚙️ 듣기·설정</button>
+    <button class="settings-open-btn" id="openSettingsBtn" onclick="openSettings()">⚙️ 설정</button>
   </div>
-  <select id="levelFilter" class="level-select" onchange="onFilterChanged()">
-    <option value="1" selected>중1 기초 (700)</option>
+  <div style="display:flex; align-items:center; gap:6px; min-width:0;">
+    <button class="settings-open-btn" id="foldBarsBtn" onclick="toggleTopBarsFold()">▴ 접기</button>
+    <select id="levelFilter" class="level-select" onchange="onFilterChanged()">
+    <option value="1" selected>중1기초</option>
     <option value="2">중2 기본 (1,000)</option>
     <option value="3">중3 실력 (1,200)</option>
     <option value="4">고1 필수 (1,200)</option>
@@ -821,19 +834,20 @@
     <option value="7">수능 고난도 (1,000)</option>
     <option value="all">전체 수준 (7,500)</option>
   </select>
+  </div>
 </header>
 
 <div class="mode-bar">
-  <button class="mode-pill active-seq" id="modeSeqBtn" onclick="switchLearningMode('seq')">🧭 자율학습모드</button>
-  <button class="mode-pill" id="modeForcedBtn" onclick="switchLearningMode('forced')">🎯 미션학습모드</button>
+  <button class="mode-pill active-seq" id="modeSeqBtn" onclick="switchLearningMode('seq')">🧭 자율학습</button>
+  <button class="mode-pill" id="modeForcedBtn" onclick="switchLearningMode('forced')">🎯 미션학습</button>
 </div>
 
 <div id="toast">저장되었습니다</div>
 
 <div class="quick-bar" id="vocabQuickBar">
   <button class="q-btn" id="viewModeBtn" onclick="toggleViewMode()">📋 심플모드</button>
-  <button class="q-btn" id="hideEnBtn" onclick="toggleHideEn()">🙈 영어 가리기</button>
-  <button class="q-btn" id="hideKoBtn" onclick="toggleHideKo()">🙈 뜻 가리기</button>
+  <button class="q-btn" id="hideEnBtn" onclick="toggleHideEn()">🙈 영어숨김</button>
+  <button class="q-btn" id="hideKoBtn" onclick="toggleHideKo()">🙈 뜻숨김</button>
   <button class="q-btn" id="wrongOnlyBtn" onclick="toggleWrongOnly()">🔥 오답집중</button>
 </div>
 
@@ -1082,6 +1096,7 @@ function loadStorage(key, fallback) {
 // dayLectureDone: { "1": true/false, ... } (1~25일차 AI 1회 브리핑/학습 완료 여부)
 // wrongStats: { "wordId": { wrong: 2, attempts: 3 } }
 let state = {
+  topBarsFolded: Boolean(loadStorage("vm_top_bars_folded", false)),
   learningMode: loadStorage("vm_learning_mode", "seq"), // "seq" | "forced"
   seqRangeMode: loadStorage("vm_seq_range_mode", "day"), // "day" (오늘 20단어 구간) | "all" (전체 보기)
   seqDay: Number(loadStorage("vm_seq_day", 1)) || 1,
@@ -1156,6 +1171,7 @@ if (window.AndroidBridge && typeof window.AndroidBridge.getBtAutoPlay === "funct
 
 function saveStorage() {
   try {
+    localStorage.setItem("vm_top_bars_folded", JSON.stringify(state.topBarsFolded));
     localStorage.setItem("vm_learning_mode", JSON.stringify(state.learningMode));
     localStorage.setItem("vm_seq_range_mode", JSON.stringify(state.seqRangeMode));
     localStorage.setItem("vm_seq_day", JSON.stringify(state.seqDay));
@@ -2119,6 +2135,7 @@ function switchLearningMode(mode) {
     if (seqRangeBox) seqRangeBox.style.display = "none";
     if (vocabListBox) vocabListBox.style.display = "none";
     window.scrollTo(0, 0);
+    applyTopBarsFold();
     requestAnimationFrame(function() {
       try { renderForcedWorkspace(); } catch (e3) {}
     });
@@ -2132,7 +2149,8 @@ function switchLearningMode(mode) {
     renderSeqRangePanel();
     renderVocabList();
     applySpeakingHighlight(false);
-    showToast("자율학습모드: 자유롭게 단어 복습·체크 가능");
+    applyTopBarsFold();
+    showToast("자율학습: 자유롭게 단어 복습·체크 가능");
   }
   } catch (err) {
     console.error("switchLearningMode error:", err);
@@ -2991,7 +3009,29 @@ function renderForcedWorkspace() {
   }
 }
 
+function applyTopBarsFold() {
+  const folded = Boolean(state.topBarsFolded) && state.learningMode !== "forced";
+  document.body.classList.toggle("top-bars-folded", folded);
+  const btn = document.getElementById("foldBarsBtn");
+  if (btn) {
+    btn.textContent = folded ? "▾ 펼치기" : "▴ 접기";
+    btn.classList.toggle("active", folded);
+  }
+}
+
+function toggleTopBarsFold() {
+  if (state.learningMode === "forced") {
+    showToast("미션학습에서는 상단 메뉴가 자동으로 접혀 있습니다.");
+    return;
+  }
+  state.topBarsFolded = !state.topBarsFolded;
+  saveStorage();
+  applyTopBarsFold();
+  showToast(state.topBarsFolded ? "상단 모드·구간 바를 접었습니다" : "상단 모드·구간 바를 펼쳤습니다");
+}
+
 function applyVisualSettings() {
+  applyTopBarsFold();
   if (state.theme === "light") document.body.classList.add("light-mode");
   else document.body.classList.remove("light-mode");
   document.documentElement.style.setProperty("--font-scale", String(state.fontScale));
@@ -3004,13 +3044,13 @@ function applyVisualSettings() {
 
   const enBtn = document.getElementById("hideEnBtn");
   if (enBtn) {
-    enBtn.textContent = state.hideEn ? "👁️ 영어 보이기" : "🙈 영어 가리기";
+    enBtn.textContent = state.hideEn ? "👁️ 영어표시" : "🙈 영어숨김";
     enBtn.classList.toggle("active-warn", state.hideEn);
   }
 
   const koBtn = document.getElementById("hideKoBtn");
   if (koBtn) {
-    koBtn.textContent = state.hideKo ? "👁️ 뜻 보이기" : "🙈 뜻 가리기";
+    koBtn.textContent = state.hideKo ? "👁️ 뜻표시" : "🙈 뜻숨김";
     koBtn.classList.toggle("active-warn", state.hideKo);
   }
 
