@@ -321,9 +321,16 @@
     user-select: none;
   }
 
+  .done-check-wrap {
+    flex-shrink: 0;
+    padding: 8px 6px 8px 12px;
+    margin: -8px -6px -8px 0;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+  }
   .done-check-btn {
     flex-shrink: 0;
-    width: 32px; height: 32px;
+    width: 34px; height: 34px;
     border-radius: 50%;
     border: 1.5px solid var(--border);
     background: var(--bg);
@@ -331,6 +338,7 @@
     font-size: 15px; font-weight: 900;
     display: flex; align-items: center; justify-content: center;
     cursor: pointer;
+    pointer-events: none;
     transition: all 0.15s;
   }
   .done-check-btn.checked {
@@ -664,11 +672,32 @@
 
 
   body.mission-mode-active {
+    padding-top: 96px;
     padding-bottom: 76px;
   }
+  body.mission-mode-active #vocabQuickBar,
   body.mission-mode-active .player-dock {
     display: none !important;
   }
+  details.clean-fold {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+  }
+  details.clean-fold > summary {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--sub-text);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  details.clean-fold > summary::-webkit-details-marker { display: none; }
+  details.clean-fold[open] > summary { margin-bottom: 10px; color: var(--primary); }
   .chunk-sep {
     color: var(--warn);
     font-weight: 900;
@@ -1059,6 +1088,7 @@ let state = {
   }),
   wrongOnly: false,
   includeExampleCourse: loadStorage("vm_include_example_course", true) !== false,
+  missionPauseSec: Number(loadStorage("vm_mission_pause_sec", 1.5)) || 1.5,
   theme: loadStorage("vm_theme", "dark"),
   fontScale: Number(loadStorage("vm_font_scale", 1.0)) || 1.0,
   viewMode: loadStorage("vm_view_mode", "simple"),
@@ -1116,6 +1146,7 @@ function saveStorage() {
     localStorage.setItem("vm_diagnostic", JSON.stringify(state.diagnostic));
     localStorage.setItem("vm_habit", JSON.stringify(state.habit));
     localStorage.setItem("vm_include_example_course", JSON.stringify(state.includeExampleCourse));
+    localStorage.setItem("vm_mission_pause_sec", JSON.stringify(state.missionPauseSec));
     localStorage.setItem("vm_theme", JSON.stringify(state.theme));
     localStorage.setItem("vm_font_scale", JSON.stringify(state.fontScale));
     localStorage.setItem("vm_view_mode", JSON.stringify(state.viewMode));
@@ -1533,11 +1564,11 @@ async function runAutoMissionTick() {
     const koText = w.meanings.map(m => m.ko).join(", ");
     await speakAndWait(w.word, "en-US", baseRate);
     if (!isAlive()) return;
-    await waitMs(480);
+    await waitMs(650);
     if (!isAlive()) return;
     await speakAndWait(koText, "ko-KR", baseRate);
     if (!isAlive()) return;
-    await waitMs(950);
+    await waitMs(Math.round((state.missionPauseSec || 1.5) * 1000));
     if (!isAlive()) return;
     autoMission.idx += 1;
     if (autoMission.idx < autoMission.words.length) {
@@ -1581,11 +1612,11 @@ async function runAutoMissionTick() {
       // 정방향: 영 -> 한
       await speakAndWait(w.word, "en-US", baseRate);
       if (!isAlive()) return;
-      await waitMs(450);
+      await waitMs(650);
       if (!isAlive()) return;
       await speakAndWait(koText, "ko-KR", baseRate);
       if (!isAlive()) return;
-      await waitMs(850);
+      await waitMs(1000);
       if (!isAlive()) return;
       autoMission.subStep = useEx ? 1 : 2;
       renderForcedWorkspace();
@@ -1615,7 +1646,7 @@ async function runAutoMissionTick() {
       if (!isAlive()) return;
       await speakAndWait(w.word, "en-US", baseRate);
       if (!isAlive()) return;
-      await waitMs(1000);
+      await waitMs(Math.round((state.missionPauseSec || 1.5) * 1000));
       if (!isAlive()) return;
       autoMission.subStep = 0;
       autoMission.idx += 1;
@@ -1640,7 +1671,7 @@ async function runAutoMissionTick() {
     if (autoMission.subStep === 0) {
       await speakAndWait(w.word, "en-US", baseRate);
       if (!isAlive()) return;
-      await waitMs(2500);
+      await waitMs(Math.round(((state.missionPauseSec || 1.5) + 1.5) * 1000));
       if (!isAlive()) return;
       autoMission.subStep = 1;
       renderForcedWorkspace();
@@ -1648,7 +1679,7 @@ async function runAutoMissionTick() {
     } else {
       await speakAndWait(koText, "ko-KR", baseRate);
       if (!isAlive()) return;
-      await waitMs(1100);
+      await waitMs(Math.round((state.missionPauseSec || 1.5) * 1000));
       if (!isAlive()) return;
       autoMission.subStep = 0;
       autoMission.idx += 1;
@@ -1724,6 +1755,27 @@ function skipAutoMissionPhase() {
     startMixedQuiz("day");
     return;
   }
+  renderForcedWorkspace();
+  if (!autoMission.paused) runAutoMissionTick();
+}
+
+function cycleMissionPause() {
+  const opts = [1.0, 1.5, 2.0, 2.5];
+  const cur = Number(state.missionPauseSec) || 1.5;
+  const idx = opts.indexOf(cur);
+  state.missionPauseSec = opts[(idx + 1) % opts.length];
+  saveStorage();
+  renderForcedWorkspace();
+  showToast("⏱️ 다음 단어 간격: " + state.missionPauseSec.toFixed(1) + "초");
+}
+
+function moveAutoMissionWord(delta) {
+  if (!autoMission.active) return;
+  autoMission.runToken += 1;
+  stopQuickTtsSafe();
+  const maxIdx = Math.max(0, autoMission.words.length - 1);
+  autoMission.idx = Math.max(0, Math.min(maxIdx, autoMission.idx + delta));
+  autoMission.subStep = 0;
   renderForcedWorkspace();
   if (!autoMission.paused) runAutoMissionTick();
 }
@@ -2583,9 +2635,14 @@ function renderForcedWorkspace() {
             <div class="lecture-word" style="color:var(--primary);">${w.word}</div>
             <div class="lecture-phonetic">${w.phonetic || ""}</div>
           `}
-          <div class="row" style="justify-content:center;">
+          <div class="row" style="justify-content:center; gap:6px;">
+            <button class="btn btn-sm" onclick="moveAutoMissionWord(-1)">◀ 이전</button>
             <button class="btn btn-primary btn-sm" onclick="toggleAutoMissionPause()">${autoMission.paused ? "▶ 이어듣기" : "⏸ 멈춤"}</button>
-            <button class="btn btn-sm" onclick="replayCurrentAutoWord()">🔊 다시 듣기</button>
+            <button class="btn btn-sm" onclick="moveAutoMissionWord(1)">다음 ▶</button>
+          </div>
+          <div class="row" style="justify-content:center; gap:6px; margin-top:6px;">
+            <button class="btn btn-sm" onclick="replayCurrentAutoWord()">🔊 다시듣기</button>
+            <button class="btn btn-sm" onclick="cycleMissionPause()">⏱️ 간격 ${(state.missionPauseSec || 1.5).toFixed(1)}초</button>
             <button class="btn btn-danger btn-sm" onclick="markAutoMissionWeak('${w.id}')">🔥 헷갈림</button>
             <button class="btn btn-sm" onclick="skipAutoMissionPhase()">3단계 ▶</button>
           </div>
@@ -2608,9 +2665,14 @@ function renderForcedWorkspace() {
               ? `<div class="lecture-ko">${koStr}</div>`
               : `<div style="font-size:14px; font-weight:800; color:var(--warn);">🤔 2.5초 안에 뜻을 머릿속으로 떠올려 보세요!</div>`}
           </div>
-          <div class="row" style="justify-content:center;">
+          <div class="row" style="justify-content:center; gap:6px;">
+            <button class="btn btn-sm" onclick="moveAutoMissionWord(-1)">◀ 이전</button>
             <button class="btn btn-primary btn-sm" onclick="toggleAutoMissionPause()">${autoMission.paused ? "▶ 이어듣기" : "⏸ 멈춤"}</button>
-            <button class="btn btn-sm" onclick="replayCurrentAutoWord()">🔊 다시 듣기</button>
+            <button class="btn btn-sm" onclick="moveAutoMissionWord(1)">다음 ▶</button>
+          </div>
+          <div class="row" style="justify-content:center; gap:6px; margin-top:6px;">
+            <button class="btn btn-sm" onclick="replayCurrentAutoWord()">🔊 다시듣기</button>
+            <button class="btn btn-sm" onclick="cycleMissionPause()">⏱️ 간격 ${(state.missionPauseSec || 1.5).toFixed(1)}초</button>
             <button class="btn btn-danger btn-sm" onclick="markAutoMissionWeak('${w.id}')">🔥 헷갈림</button>
             <button class="btn btn-accent btn-sm" onclick="skipAutoMissionPhase()">4단계 체크 ▶</button>
           </div>
@@ -2814,78 +2876,71 @@ function renderForcedWorkspace() {
     <div class="forced-hero">
       <div class="forced-top-meta">
         <span class="level-pill">${lvMeta.name}</span>
-        <div style="display:flex; gap:6px; align-items:center;">
-          <span class="streak-chip">🔥 연속 ${state.habit && state.habit.streakDays ? state.habit.streakDays : 0}일</span>
-          <button class="btn btn-sm" style="padding:3px 7px; font-size:10px;" onclick="forcedSession.stage='diag_intro'; renderForcedWorkspace();">재진단</button>
-        </div>
+        <span class="streak-chip">🔥 연속 ${state.habit && state.habit.streakDays ? state.habit.streakDays : 0}일</span>
       </div>
       <div class="forced-title">Part ${p} · ${d}일차 (Day ${String(overallDay).padStart(2, "0")} · 20단어)</div>
-      <div class="forced-sub">${lvMeta.desc}</div>
-
-      ${overallDay > 1 ? `
-        <div class="row" style="margin-top:10px;">
-          <button class="btn btn-warn btn-sm" style="width:100%;" onclick="startYesterdayWarmup()">⏪ 어제 학습 단어(Day ${String(overallDay - 1).padStart(2, "0")}) 1회 워밍업 먼저 듣기</button>
-        </div>
-      ` : ""}
-
-      <div style="margin-top:10px; padding:9px 11px; border-radius:10px; background:var(--bg); border:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; gap:8px;">
-        <div>
-          <div style="font-size:12px; font-weight:900; color:var(--text);">🎓 1타 강사 풀코스 (예문+해석 음성 포함)</div>
-          <div style="font-size:11px; color:var(--muted);">${state.includeExampleCourse ? "ON · 단어→뜻→예문→해석 자동 낭독 (약 25~30분)" : "OFF · 단어→뜻 핵심 집중 (약 15~20분)"}</div>
-        </div>
-        <button class="switch-btn ${state.includeExampleCourse ? "on" : ""}" onclick="toggleExampleCourse()">${state.includeExampleCourse ? "ON" : "OFF"}</button>
-      </div>
-
-      <div class="row" style="margin-top:8px;">
-        <button class="btn btn-accent" style="width:100%; padding:12px; font-size:14px;" onclick="startFullAutoMission()">
-          🚀 4단계 자동 완주 미션 시작 (${state.includeExampleCourse ? "예문 풀코스 · 25~30분" : "단어 집중 · 15~20분"})
+      <div class="row" style="margin-top:10px; margin-bottom:0;">
+        <button class="btn btn-accent" style="width:100%; padding:13px; font-size:15px;" onclick="startFullAutoMission()">
+          🚀 오늘의 미션 시작 (${state.includeExampleCourse ? "예문 포함" : "단어 집중"} · 간격 ${(state.missionPauseSec || 1.5).toFixed(1)}초)
         </button>
-      </div>
-      <div class="row" style="margin-top:6px;">
-        <button class="btn btn-primary btn-sm" style="flex:1;" onclick="touchStudyHabit(); startLectureBriefing()">🎬 20단어 브리핑만</button>
-        <button class="btn btn-sm" style="flex:1;" onclick="touchStudyHabit(); startMixedQuiz('day')">🧩 3종 랜덤 체크만</button>
-      </div>
-
-      ${lvMeta.code === 1 ? `
-        <div class="row" style="margin-top:6px;">
-          <button class="btn btn-sm" style="flex:1;" onclick="startSplitBriefing(1)">🔹 Lv.1 전반 1~10번 집중</button>
-          <button class="btn btn-sm" style="flex:1;" onclick="startSplitBriefing(2)">🔹 Lv.1 후반 11~20번 집중</button>
-        </div>
-      ` : ""}
-
-      <div class="row" style="margin-top:6px;">
-        <button class="btn btn-sm" style="flex:1;" onclick="jumpToSeqForDay(${overallDay})">🧭 자율학습모드로 전환해 복습하기</button>
-        ${highWrongCount > 0 ? `<button class="btn btn-danger btn-sm" onclick="startWrongFocusSession()">🔥 오답집중 (${highWrongCount})</button>` : ""}
       </div>
     </div>
 
     <div class="part-tabs">${partTabsHtml}</div>
     <div class="day-grid">${dayGridHtml}</div>
 
-    <div class="gate-banner ${midPassed ? "passed" : ""}">
-      <div>
-        <div style="font-size:12px; font-weight:900; color:${midPassed ? "var(--accent)" : "var(--warn)"};">
-          ${midPassed ? "✅ 3일차 중간 관문 통과 완료 (4~5일차 해금됨)" : "🚧 1~3일차 중간 관문 (누적 60단어 · 90% 이상 통과 필수)"}
-        </div>
-        <div style="font-size:11px; color:var(--sub-text);">영→한 · 한→영 · 가리기 연상 체크 3종 혼합 출제</div>
+    <details class="clean-fold">
+      <summary><span>⚙️ 세부 옵션 · 보조 학습 기능</span><span>▾</span></summary>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px; padding:8px 10px; background:var(--bg); border-radius:9px;">
+        <span style="font-size:12px; font-weight:800;">🎓 예문+해석 풀코스</span>
+        <button class="switch-btn ${state.includeExampleCourse ? "on" : ""}" onclick="toggleExampleCourse()">${state.includeExampleCourse ? "ON" : "OFF"}</button>
       </div>
-      <button class="btn btn-sm ${midPassed ? "btn-accent" : "btn-warn"}" onclick="startMixedQuiz('mid3')">${midPassed ? "재점검" : "관문 도전"}</button>
-    </div>
-
-    <div class="gate-banner ${finalPassed ? "passed" : ""}">
-      <div>
-        <div style="font-size:12px; font-weight:900; color:${finalPassed ? "var(--accent)" : "var(--warn)"};">
-          ${finalPassed ? `✅ Part ${p} 최종 관문 통과 (Part ${Math.min(5, p + 1)} 해금됨)` : `🏁 5일차 최종 관문 (Part ${p} 100단어 · 90% 이상 통과 시 다음 파트 해금)`}
-        </div>
-        <div style="font-size:11px; color:var(--sub-text);">1~5일차 누적 범위 25문항 랜덤 출제</div>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px; padding:8px 10px; background:var(--bg); border-radius:9px;">
+        <span style="font-size:12px; font-weight:800;">⏱️ 다음 단어 간격</span>
+        <button class="btn btn-sm" onclick="cycleMissionPause()">${(state.missionPauseSec || 1.5).toFixed(1)}초 (변경)</button>
       </div>
-      <button class="btn btn-sm ${finalPassed ? "btn-accent" : "btn-warn"}" ${!midPassed ? "disabled style='opacity:0.45;'" : ""} onclick="startMixedQuiz('final5')">${finalPassed ? "재점검" : "최종 도전"}</button>
-    </div>
+      <div class="row" style="margin-bottom:6px;">
+        <button class="btn btn-primary btn-sm" style="flex:1;" onclick="touchStudyHabit(); startLectureBriefing()">🎬 브리핑만</button>
+        <button class="btn btn-sm" style="flex:1;" onclick="touchStudyHabit(); startMixedQuiz('day')">🧩 3종 체크만</button>
+      </div>
+      ${overallDay > 1 ? `<div class="row" style="margin-bottom:6px;"><button class="btn btn-warn btn-sm" style="width:100%;" onclick="startYesterdayWarmup()">⏪ 어제 단어(Day ${String(overallDay - 1).padStart(2, "0")}) 워밍업</button></div>` : ""}
+      ${lvMeta.code === 1 ? `
+        <div class="row" style="margin-bottom:6px;">
+          <button class="btn btn-sm" style="flex:1;" onclick="startSplitBriefing(1)">🔹 전반 1~10번</button>
+          <button class="btn btn-sm" style="flex:1;" onclick="startSplitBriefing(2)">🔹 후반 11~20번</button>
+        </div>
+      ` : ""}
+      <div class="row" style="margin-bottom:0;">
+        <button class="btn btn-sm" style="flex:1;" onclick="jumpToSeqForDay(${overallDay})">🧭 자율학습으로</button>
+        ${highWrongCount > 0 ? `<button class="btn btn-danger btn-sm" onclick="startWrongFocusSession()">🔥 오답 (${highWrongCount})</button>` : ""}
+        <button class="btn btn-sm" onclick="forcedSession.stage='diag_intro'; renderForcedWorkspace();">재진단</button>
+      </div>
+    </details>
 
-    <div style="font-size:12px; font-weight:800; color:var(--muted); margin:10px 0 6px;">
-      📋 Part ${p} · ${d}일차 학습 단어 미리보기 (터치 시 발음 재생)
-    </div>
-    ${previewRows}
+    <details class="clean-fold">
+      <summary><span>🚧 파트 관문 (중간 · 최종 90% 체크)</span><span>▾</span></summary>
+      <div class="gate-banner ${midPassed ? "passed" : ""}" style="margin-bottom:8px;">
+        <div>
+          <div style="font-size:12px; font-weight:900; color:${midPassed ? "var(--accent)" : "var(--warn)"};">
+            ${midPassed ? "✅ 3일차 중간 관문 통과" : "🚧 1~3일차 중간 관문 (60단어)"}
+          </div>
+        </div>
+        <button class="btn btn-sm ${midPassed ? "btn-accent" : "btn-warn"}" onclick="startMixedQuiz('mid3')">${midPassed ? "재점검" : "도전"}</button>
+      </div>
+      <div class="gate-banner ${finalPassed ? "passed" : ""}" style="margin-bottom:0;">
+        <div>
+          <div style="font-size:12px; font-weight:900; color:${finalPassed ? "var(--accent)" : "var(--warn)"};">
+            ${finalPassed ? `✅ Part ${p} 최종 관문 통과` : `🏁 5일차 최종 관문 (100단어)`}
+          </div>
+        </div>
+        <button class="btn btn-sm ${finalPassed ? "btn-accent" : "btn-warn"}" ${!midPassed ? "disabled style='opacity:0.45;'" : ""} onclick="startMixedQuiz('final5')">${finalPassed ? "재점검" : "도전"}</button>
+      </div>
+    </details>
+
+    <details class="clean-fold">
+      <summary><span>📋 오늘의 20단어 미리보기</span><span>▾</span></summary>
+      ${previewRows}
+    </details>
   `;
   } catch (e) {
     box.innerHTML = `<div class="panel">미션학습 화면 초기화 중 오류가 발생했습니다. <button class="btn btn-sm btn-primary" onclick="forcedSession.stage='hub'; renderForcedWorkspace();">다시 시도</button></div>`;
@@ -3697,7 +3752,7 @@ function renderVocabList() {
         <div class="simple-row" id="card-${w.id}" onclick="playFromWord('${w.id}')" style="cursor:pointer;">
           <div class="simple-left">${enHtml}</div>
           <div class="simple-right">${koHtml}</div>
-          <button class="done-check-btn ${isMastered ? "checked" : ""}" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크">✓</button>
+          <div class="done-check-wrap" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크"><button type="button" class="done-check-btn ${isMastered ? "checked" : ""}">✓</button></div>
         </div>
       `;
     }).join("");
@@ -3743,7 +3798,7 @@ function renderVocabList() {
         </div>
         <div class="word-header-row">
           <div class="word-title-group">${enHtml}</div>
-          <button class="done-check-btn ${isMastered ? "checked" : ""}" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크">✓</button>
+          <div class="done-check-wrap" onclick="event.stopPropagation(); toggleMaster('${w.id}')" title="완료 체크"><button type="button" class="done-check-btn ${isMastered ? "checked" : ""}">✓</button></div>
         </div>
         <div class="meaning-list">${meaningsHtml}</div>
       </div>
