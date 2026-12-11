@@ -11,15 +11,27 @@ android {
         applicationId "com.master.vocab"
         minSdk 26
         targetSdk 34
-        versionCode 7
-        versionName "1.4.2"
+        def runNumber = System.getenv("GITHUB_RUN_NUMBER")?.toInteger() ?: 1
+        versionCode 10 + runNumber
+        versionName "2.16.${runNumber}"
+    }
+
+    signingConfigs {
+        release {
+            if (System.getenv("RELEASE_KEYSTORE_FILE")) {
+                storeFile file(System.getenv("RELEASE_KEYSTORE_FILE"))
+                storePassword System.getenv("RELEASE_KEYSTORE_PASS")
+                keyAlias System.getenv("RELEASE_KEY_ALIAS")
+                keyPassword System.getenv("RELEASE_KEY_PASS")
+            }
+        }
     }
 
     buildTypes {
         release {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-            signingConfig signingConfigs.debug
+            signingConfig signingConfigs.release
         }
     }
     compileOptions {
