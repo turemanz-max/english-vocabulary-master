@@ -808,6 +808,44 @@
     transition: width 0.25s ease;
   }
 
+
+  /* 예문 내 개별 단어 터치 가능 스타일 (오터치 방지 여백 포함) */
+  .ex-word-tok {
+    display: inline-block;
+    padding: 2px 3px;
+    margin: 1px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+  }
+  .ex-word-tok:active,
+  .ex-word-tok.selected-tok {
+    background: rgba(56, 189, 248, 0.28);
+    color: var(--primary);
+    font-weight: 800;
+  }
+
+  /* 예문 단어 즉시 뜻·품사·발음 팝업 카드 */
+  .word-lookup-backdrop {
+    position: fixed; inset: 0; z-index: 75;
+    background: rgba(0, 0, 0, 0.45);
+    display: none; align-items: flex-end; justify-content: center;
+  }
+  .word-lookup-backdrop.open { display: flex; }
+  .word-lookup-card {
+    width: 100%; max-width: 640px;
+    background: var(--card);
+    border-top: 2px solid var(--primary);
+    border-radius: 18px 18px 0 0;
+    padding: 16px 16px 22px;
+    box-shadow: 0 -6px 24px rgba(0,0,0,0.45);
+    animation: slideUpPop 0.18s ease-out;
+  }
+  @keyframes slideUpPop {
+    from { transform: translateY(20px); opacity: 0.7; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
 </style>
 </head>
 <body>
@@ -1033,6 +1071,27 @@
   </div>
 </div>
 
+
+<div class="word-lookup-backdrop" id="wordLookupModal" onclick="closeWordLookupBackdrop(event)">
+  <div class="word-lookup-card" onclick="event.stopPropagation()">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:10px;">
+      <div>
+        <div style="display:flex; align-items:baseline; gap:8px; flex-wrap:wrap;">
+          <span id="wlWordTitle" style="font-size:22px; font-weight:900; color:var(--primary);">word</span>
+          <span id="wlPhonetic" style="font-size:13px; color:var(--muted); font-weight:600;"></span>
+          <span id="wlLemmaTag" style="font-size:11px; color:var(--accent); font-weight:800;"></span>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:6px; flex-shrink:0;">
+        <button class="btn btn-sm" id="wlSpeakBtn" onclick="speakLookupWord()">🔊 발음</button>
+        <button class="btn btn-primary btn-sm" id="wlExtDictBtn" onclick="openLookupExternalDict()">🔍 사전</button>
+        <button class="modal-close" onclick="closeWordLookup()">✕</button>
+      </div>
+    </div>
+    <div id="wlMeaningsBody" style="background:var(--bg); border-radius:12px; padding:12px; font-size:14px; line-height:1.55;"></div>
+  </div>
+</div>
+
 <div class="player-dock">
   <div class="player-header-row">
     <div class="player-word-wrap">
@@ -1093,14 +1152,7 @@ let state = {
   seqDay: Number(loadStorage("vm_seq_day", 1)) || 1,
   masteredIds: loadStorage("vm_mastered", []),
   wrongStats: loadStorage("vm_wrong_stats", {}),
-  forcedProgress: loadStorage("vm_forced_progress", {
-    unlockedPart: 1,
-    selectedPart: 1,
-    selectedDayInPart: 1,
-    dayBriefed: {},
-    partMidPassed: {},
-    partFinalPassed: {}
-  }),
+  forcedProgressByLevel: loadStorage("vm_forced_progress_by_level", {}),
   diagnostic: loadStorage("vm_diagnostic", {
     done: false,
     level: 2,
@@ -1168,7 +1220,7 @@ function saveStorage() {
     localStorage.setItem("vm_seq_day", JSON.stringify(state.seqDay));
     localStorage.setItem("vm_mastered", JSON.stringify(state.masteredIds));
     localStorage.setItem("vm_wrong_stats", JSON.stringify(state.wrongStats));
-    localStorage.setItem("vm_forced_progress", JSON.stringify(state.forcedProgress));
+    localStorage.setItem("vm_forced_progress_by_level", JSON.stringify(state.forcedProgressByLevel));
     localStorage.setItem("vm_diagnostic", JSON.stringify(state.diagnostic));
     localStorage.setItem("vm_habit", JSON.stringify(state.habit));
     localStorage.setItem("vm_include_example_course", JSON.stringify(state.includeExampleCourse));
@@ -1197,7 +1249,7 @@ function saveStorage() {
     try {
       window.AndroidBridge.saveBackup("vm_mastered", JSON.stringify(state.masteredIds));
       window.AndroidBridge.saveBackup("vm_wrong_stats", JSON.stringify(state.wrongStats));
-      window.AndroidBridge.saveBackup("vm_forced_progress", JSON.stringify(state.forcedProgress));
+      window.AndroidBridge.saveBackup("vm_forced_progress_by_level", JSON.stringify(state.forcedProgressByLevel));
       window.AndroidBridge.saveBackup("vm_diagnostic", JSON.stringify(state.diagnostic));
       window.AndroidBridge.saveBackup("vm_habit", JSON.stringify(state.habit));
     } catch (e) {}
@@ -1569,8 +1621,9 @@ function startFullAutoMission() {
   stopAutoMission();
   touchStudyHabit();
 
-  const p = state.forcedProgress.selectedPart || 1;
-  const d = state.forcedProgress.selectedDayInPart || 1;
+  const fpCur = getLevelForcedProgress();
+  const p = fpCur.selectedPart || 1;
+  const d = fpCur.selectedDayInPart || 1;
   const list = getWordsForPartAndDay(p, d);
   if (!list.length) {
     showToast("학습할 단어가 없습니다.");
@@ -1711,7 +1764,7 @@ async function runAutoMissionTick() {
       stopAutoMission();
       const p = state.forcedProgress.selectedPart || 1;
       const d = state.forcedProgress.selectedDayInPart || 1;
-      state.forcedProgress.dayBriefed[String((p - 1) * 5 + d)] = true;
+      getLevelForcedProgress().dayBriefed[String((p - 1) * 5 + d)] = true;
       saveStorage();
       showToast("3단계 훈련 완료! 이제 4단계 오늘의 3종 랜덤 체크를 시작합니다.");
       startMixedQuiz("day");
@@ -2073,8 +2126,9 @@ function setManualDiagnosticLevel(lv) {
 }
 
 function startYesterdayWarmup() {
-  const p = state.forcedProgress.selectedPart || 1;
-  const d = state.forcedProgress.selectedDayInPart || 1;
+  const fpCur = getLevelForcedProgress();
+  const p = fpCur.selectedPart || 1;
+  const d = fpCur.selectedDayInPart || 1;
   const overallDay = (p - 1) * 5 + d;
   if (overallDay <= 1) {
     showToast("1일차는 어제 단어가 없습니다. 오늘 20단어 브리핑을 시작하세요!");
@@ -2089,8 +2143,9 @@ function startYesterdayWarmup() {
 }
 
 function startSplitBriefing(half) {
-  const p = state.forcedProgress.selectedPart || 1;
-  const d = state.forcedProgress.selectedDayInPart || 1;
+  const fpCur = getLevelForcedProgress();
+  const p = fpCur.selectedPart || 1;
+  const d = fpCur.selectedDayInPart || 1;
   const all20 = getWordsForPartAndDay(p, d);
   const sub = half === 1 ? all20.slice(0, 10) : all20.slice(10, 20);
   touchStudyHabit();
@@ -2150,8 +2205,9 @@ function switchLearningMode(mode) {
 
 function jumpToSeqForDay(overallDay) {
   stopLectureAuto();
+  const activeLv = String(getActiveMissionLevel());
   const lvEl = document.getElementById("levelFilter");
-  if (lvEl) lvEl.value = "1";
+  if (lvEl) lvEl.value = activeLv;
   state.wrongOnly = false;
   state.seqRangeMode = "day";
   state.seqDay = Math.max(1, Number(overallDay) || 1);
@@ -2162,25 +2218,418 @@ function jumpToSeqForDay(overallDay) {
   showToast(dayStr + " (20단어) 자율학습 구간으로 이동했습니다!");
 }
 
+
+function getActiveMissionLevel() {
+  const lvEl = document.getElementById("levelFilter");
+  const val = lvEl ? lvEl.value : "1";
+  if (val === "all") return 1;
+  const num = Number(val);
+  return (num >= 1 && num <= 7) ? num : 1;
+}
+
+function getMissionLevelLabel(lv) {
+  const names = {
+    1: "중1기초",
+    2: "중2기본",
+    3: "중3실력",
+    4: "고1필수",
+    5: "고2실력",
+    6: "고3심화",
+    7: "수능고난도"
+  };
+  return names[lv] || "중1기초";
+}
+
+function getMissionWordsForCurrentLevel() {
+  const lv = getActiveMissionLevel();
+  const list = WORDS_DATA.filter(w => Number(w.level) === lv);
+  return list.length > 0 ? list : WORDS_DATA.filter(w => Number(w.level) === 1);
+}
+
+function getLevelForcedProgress() {
+  if (!state.forcedProgressByLevel || typeof state.forcedProgressByLevel !== "object") {
+    state.forcedProgressByLevel = {};
+  }
+  const lvKey = String(getActiveMissionLevel());
+  if (!state.forcedProgressByLevel[lvKey] || typeof state.forcedProgressByLevel[lvKey] !== "object") {
+    state.forcedProgressByLevel[lvKey] = {
+      unlockedPart: 1,
+      selectedPart: 1,
+      selectedDayInPart: 1,
+      dayBriefed: {},
+      partMidPassed: {},
+      partFinalPassed: {}
+    };
+  }
+  const fp = state.forcedProgressByLevel[lvKey];
+  if (!fp.unlockedPart || fp.unlockedPart < 1) fp.unlockedPart = 1;
+  if (!fp.selectedPart || fp.selectedPart < 1) fp.selectedPart = 1;
+  if (!fp.selectedDayInPart || fp.selectedDayInPart < 1) fp.selectedDayInPart = 1;
+  if (!fp.dayBriefed) fp.dayBriefed = {};
+  if (!fp.partMidPassed) fp.partMidPassed = {};
+  if (!fp.partFinalPassed) fp.partFinalPassed = {};
+  return fp;
+}
+
+function getTotalPartsForCurrentLevel() {
+  const totalWords = getMissionWordsForCurrentLevel().length;
+  return Math.max(1, Math.ceil(totalWords / 100));
+}
+
+function resetCurrentLevelMissionProgress() {
+  const lv = getActiveMissionLevel();
+  const lvName = getMissionLevelLabel(lv);
+  state.forcedProgressByLevel[String(lv)] = {
+    unlockedPart: 1,
+    selectedPart: 1,
+    selectedDayInPart: 1,
+    dayBriefed: {},
+    partMidPassed: {},
+    partFinalPassed: {}
+  };
+  forcedSession.stage = "hub";
+  saveStorage();
+  renderForcedWorkspace();
+  showToast(lvName + " 미션 진도가 1일차로 초기화되었습니다.");
+}
+
+// ==========================================
+// 예문 개별 단어 즉시 뜻·품사·발음 오프라인 사전
+// ==========================================
+const MINI_CORE_DICT = {
+  "a": { pos: "관사", ko: "하나의, 어떤" },
+  "an": { pos: "관사", ko: "하나의 (모음 앞)" },
+  "the": { pos: "관사", ko: "그, 저 (특정한 대상)" },
+  "i": { pos: "대명사", ko: "나는, 내가" },
+  "my": { pos: "대명사", ko: "나의" },
+  "me": { pos: "대명사", ko: "나를, 나에게" },
+  "you": { pos: "대명사", ko: "너는, 너를, 여러분" },
+  "your": { pos: "대명사", ko: "너의, 여러분의" },
+  "he": { pos: "대명사", ko: "그는" },
+  "his": { pos: "대명사", ko: "그의" },
+  "him": { pos: "대명사", ko: "그를, 그에게" },
+  "she": { pos: "대명사", ko: "그녀는" },
+  "her": { pos: "대명사", ko: "그녀의, 그녀를" },
+  "it": { pos: "대명사", ko: "그것은, 그것을" },
+  "its": { pos: "대명사", ko: "그것의" },
+  "we": { pos: "대명사", ko: "우리는" },
+  "our": { pos: "대명사", ko: "우리의" },
+  "us": { pos: "대명사", ko: "우리를, 우리에게" },
+  "they": { pos: "대명사", ko: "그들은, 그것들은" },
+  "their": { pos: "대명사", ko: "그들의, 그것들의" },
+  "them": { pos: "대명사", ko: "그들을, 그것들을" },
+  "this": { pos: "대명사/형용사", ko: "이것, 이" },
+  "that": { pos: "대명사/접속사", ko: "저것, 그, ~라는 것" },
+  "these": { pos: "대명사/형용사", ko: "이것들, 이" },
+  "those": { pos: "대명사/형용사", ko: "저것들, 그" },
+  "is": { pos: "동사", ko: "~이다, ~에 있다 (be동사 현재)" },
+  "am": { pos: "동사", ko: "~이다, ~에 있다 (I의 be동사)" },
+  "are": { pos: "동사", ko: "~이다, ~에 있다 (복수/you be동사)" },
+  "was": { pos: "동사", ko: "~이었다, ~에 있었다 (is/am의 과거)" },
+  "were": { pos: "동사", ko: "~이었다, ~에 있었다 (are의 과거)" },
+  "be": { pos: "동사", ko: "~이다, 되다, 존재하다" },
+  "been": { pos: "동사", ko: "~이었다 (be의 과거분사)" },
+  "have": { pos: "동사", ko: "가지다, 먹다, ~해 왔다" },
+  "has": { pos: "동사", ko: "가진다 (have의 3인칭 단수)" },
+  "had": { pos: "동사", ko: "가졌다 (have의 과거)" },
+  "do": { pos: "동사", ko: "하다, (의문·부정 조동사)" },
+  "does": { pos: "동사", ko: "한다 (do의 3인칭 단수)" },
+  "did": { pos: "동사", ko: "했다 (do의 과거)" },
+  "can": { pos: "조동사", ko: "~할 수 있다, ~해도 된다" },
+  "could": { pos: "조동사", ko: "~할 수 있었다, ~할 수 있을 것이다" },
+  "will": { pos: "조동사", ko: "~할 것이다, ~하겠다" },
+  "would": { pos: "조동사", ko: "~할 것이다, ~하곤 했다" },
+  "should": { pos: "조동사", ko: "~해야 한다" },
+  "must": { pos: "조동사", ko: "~해야 한다, ~임에 틀림없다" },
+  "may": { pos: "조동사", ko: "~일지도 모른다, ~해도 좋다" },
+  "might": { pos: "조동사", ko: "~일지도 모른다" },
+  "in": { pos: "전치사", ko: "~ 안에, ~에" },
+  "on": { pos: "전치사", ko: "~ 위에, ~에(요일·날짜)" },
+  "at": { pos: "전치사", ko: "~에(장소·시각)" },
+  "to": { pos: "전치사/부사", ko: "~로, ~에게, ~하기 위해" },
+  "for": { pos: "전치사", ko: "~을 위해, ~ 동안" },
+  "from": { pos: "전치사", ko: "~로부터, ~에서" },
+  "with": { pos: "전치사", ko: "~와 함께, ~을 가지고" },
+  "without": { pos: "전치사", ko: "~ 없이" },
+  "by": { pos: "전치사", ko: "~ 옆에, ~에 의해, ~까지" },
+  "about": { pos: "전치사", ko: "~에 대하여, 약 ~" },
+  "of": { pos: "전치사", ko: "~의, ~ 중에서" },
+  "into": { pos: "전치사", ko: "~ 안으로" },
+  "over": { pos: "전치사/부사", ko: "~ 위에, ~ 동안, 끝난" },
+  "under": { pos: "전치사", ko: "~ 아래에" },
+  "after": { pos: "전치사/접속사", ko: "~ 후에, ~ 뒤에" },
+  "before": { pos: "전치사/접속사", ko: "~ 전에, ~ 앞에" },
+  "during": { pos: "전치사", ko: "~ 동안에" },
+  "until": { pos: "전치사/접속사", ko: "~할 때까지" },
+  "through": { pos: "전치사", ko: "~을 통하여, 지나서" },
+  "across": { pos: "전치사", ko: "~을 가로질러, 건너편에" },
+  "around": { pos: "전치사/부사", ko: "~ 주위에, 약" },
+  "between": { pos: "전치사", ko: "~ 사이에(둘)" },
+  "among": { pos: "전치사", ko: "~ 사이에(셋 이상)" },
+  "and": { pos: "접속사", ko: "그리고, ~와" },
+  "but": { pos: "접속사", ko: "그러나, 하지만" },
+  "or": { pos: "접속사", ko: "또는, 혹은" },
+  "so": { pos: "접속사/부사", ko: "그래서, 매우" },
+  "because": { pos: "접속사", ko: "왜냐하면, ~ 때문에" },
+  "when": { pos: "접속사/의문사", ko: "~할 때, 언제" },
+  "while": { pos: "접속사", ko: "~하는 동안에, 반면에" },
+  "if": { pos: "접속사", ko: "만약 ~라면, ~인지 아닌지" },
+  "not": { pos: "부사", ko: "~이 아니다, ~하지 않다" },
+  "very": { pos: "부사", ko: "매우, 아주" },
+  "too": { pos: "부사", ko: "너무, 또한" },
+  "also": { pos: "부사", ko: "또한, 역시" },
+  "every": { pos: "형용사", ko: "모든, 매~" },
+  "all": { pos: "형용사/대명사", ko: "모든, 전부" },
+  "some": { pos: "형용사/대명사", ko: "약간의, 어떤" },
+  "any": { pos: "형용사/대명사", ko: "어떤, 조금이라도" },
+  "many": { pos: "형용사", ko: "많은 (셀 수 있는 명사)" },
+  "much": { pos: "형용사/부사", ko: "많은, 많이" },
+  "more": { pos: "형용사/부사", ko: "더 많은, 더" },
+  "most": { pos: "형용사/부사", ko: "가장 많은, 대부분" },
+  "other": { pos: "형용사", ko: "다른" },
+  "another": { pos: "형용사/대명사", ko: "또 다른 하나" },
+  "one": { pos: "수사/대명사", ko: "하나, 한 사람" },
+  "two": { pos: "수사", ko: "둘, 2" },
+  "three": { pos: "수사", ko: "셋, 3" },
+  "first": { pos: "형용사/부사", ko: "첫 번째의, 처음으로" },
+  "next": { pos: "형용사/부사", ko: "다음의, 다음에" },
+  "new": { pos: "형용사", ko: "새로운" },
+  "good": { pos: "형용사", ko: "좋은" },
+  "great": { pos: "형용사", ko: "훌륭한, 큰" },
+  "little": { pos: "형용사", ko: "작은, 거의 없는" },
+  "own": { pos: "형용사/동사", ko: "자신의, 소유하다" },
+  "same": { pos: "형용사", ko: "같은, 동일한" },
+  "different": { pos: "형용사", ko: "다른, 차이가 나는" },
+  "crisp": { pos: "형용사", ko: "아삭아삭한, 상쾌한" },
+  "sits": { pos: "동사", ko: "앉다, 놓여 있다 (sit의 3인칭)" },
+  "brought": { pos: "동사", ko: "가져왔다 (bring의 과거)" },
+  "homemade": { pos: "형용사", ko: "집에서 만든, 수제의" },
+  "soup": { pos: "명사", ko: "수프, 국" },
+  "stamps": { pos: "명사", ko: "우표들 (stamp의 복수)" },
+  "countries": { pos: "명사", ko: "나라들 (country의 복수)" },
+  "went": { pos: "동사", ko: "갔다 (go의 과거)" },
+  "came": { pos: "동사", ko: "왔다 (come의 과거)" },
+  "saw": { pos: "동사", ko: "보았다 (see의 과거)" },
+  "took": { pos: "동사", ko: "가져갔다, 걸렸다 (take의 과거)" },
+  "made": { pos: "동사", ko: "만들었다 (make의 과거)" },
+  "gave": { pos: "동사", ko: "주었다 (give의 과거)" },
+  "found": { pos: "동사", ko: "찾았다, 발견했다 (find의 과거)" },
+  "told": { pos: "동사", ko: "말했다 (tell의 과거)" },
+  "said": { pos: "동사", ko: "말했다 (say의 과거)" },
+  "got": { pos: "동사", ko: "얻었다, 되었다 (get의 과거)" },
+  "felt": { pos: "동사", ko: "느꼈다 (feel의 과거)" },
+  "kept": { pos: "동사", ko: "유지했다, 지켰다 (keep의 과거)" },
+  "left": { pos: "동사/형용사", ko: "떠났다, 왼쪽의" },
+  "sat": { pos: "동사", ko: "앉았다 (sit의 과거)" },
+  "stood": { pos: "동사", ko: "서 있었다 (stand의 과거)" },
+  "blew": { pos: "동사", ko: "불었다 (blow의 과거)" },
+  "drew": { pos: "동사", ko: "그렸다 (draw의 과거)" },
+  "flew": { pos: "동사", ko: "날았다 (fly의 과거)" },
+  "grew": { pos: "동사", ko: "자랐다 (grow의 과거)" },
+  "knew": { pos: "동사", ko: "알았다 (know의 과거)" },
+  "ran": { pos: "동사", ko: "달렸다 (run의 과거)" },
+  "won": { pos: "동사", ko: "이겼다 (win의 과거)" },
+  "ate": { pos: "동사", ko: "먹었다 (eat의 과거)" },
+  "drank": { pos: "동사", ko: "마셨다 (drink의 과거)" },
+  "slept": { pos: "동사", ko: "잤다 (sleep의 과거)" },
+  "woke": { pos: "동사", ko: "깼다 (wake의 과거)" },
+  "wrote": { pos: "동사", ko: "썼다 (write의 과거)" },
+  "spoke": { pos: "동사", ko: "말했다 (speak의 과거)" },
+  "chose": { pos: "동사", ko: "골랐다 (choose의 과거)" },
+  "forgot": { pos: "동사", ko: "잊었다 (forget의 과거)" },
+  "began": { pos: "동사", ko: "시작했다 (begin의 과거)" }
+};
+
+let __wordIndexMap = null;
+function getWordIndexMap() {
+  if (__wordIndexMap) return __wordIndexMap;
+  __wordIndexMap = {};
+  for (let i = 0; i < WORDS_DATA.length; i++) {
+    const w = WORDS_DATA[i];
+    const key = String(w.word || "").toLowerCase().trim();
+    if (key && !__wordIndexMap[key]) {
+      __wordIndexMap[key] = w;
+    }
+  }
+  return __wordIndexMap;
+}
+
+function lookupEnglishWordLocal(rawToken) {
+  const cleaned = String(rawToken || "").replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, "");
+  if (!cleaned) return null;
+  const lower = cleaned.toLowerCase();
+  const db = getWordIndexMap();
+
+  // 1) 정확 일치
+  if (db[lower]) {
+    return { surface: cleaned, lemma: db[lower].word, phonetic: db[lower].phonetic || "", meanings: db[lower].meanings, source: "db" };
+  }
+  if (MINI_CORE_DICT[lower]) {
+    return { surface: cleaned, lemma: lower, phonetic: "", meanings: [MINI_CORE_DICT[lower]], source: "core" };
+  }
+
+  // 2) 굴절형(복수·과거·진행·비교급·부사) 원형 추정
+  const candidates = [];
+  if (lower.endsWith("ies") && lower.length > 4) candidates.push(lower.slice(0, -3) + "y");
+  if (lower.endsWith("es") && lower.length > 3) {
+    candidates.push(lower.slice(0, -2));
+    candidates.push(lower.slice(0, -1));
+  }
+  if (lower.endsWith("s") && lower.length > 2) candidates.push(lower.slice(0, -1));
+  if (lower.endsWith("ied") && lower.length > 4) candidates.push(lower.slice(0, -3) + "y");
+  if (lower.endsWith("ed") && lower.length > 3) {
+    candidates.push(lower.slice(0, -2));
+    candidates.push(lower.slice(0, -1));
+    if (lower.length > 4 && lower[lower.length - 3] === lower[lower.length - 4]) {
+      candidates.push(lower.slice(0, -3));
+    }
+  }
+  if (lower.endsWith("ing") && lower.length > 4) {
+    const stem = lower.slice(0, -3);
+    candidates.push(stem);
+    candidates.push(stem + "e");
+    if (stem.length > 2 && stem[stem.length - 1] === stem[stem.length - 2]) {
+      candidates.push(stem.slice(0, -1));
+    }
+  }
+  if (lower.endsWith("er") && lower.length > 3) {
+    candidates.push(lower.slice(0, -2));
+    candidates.push(lower.slice(0, -1));
+  }
+  if (lower.endsWith("est") && lower.length > 4) {
+    candidates.push(lower.slice(0, -3));
+    candidates.push(lower.slice(0, -2));
+  }
+  if (lower.endsWith("ly") && lower.length > 3) {
+    candidates.push(lower.slice(0, -2));
+  }
+
+  for (let i = 0; i < candidates.length; i++) {
+    const c = candidates[i];
+    if (db[c]) {
+      return { surface: cleaned, lemma: db[c].word, phonetic: db[c].phonetic || "", meanings: db[c].meanings, source: "db" };
+    }
+    if (MINI_CORE_DICT[c]) {
+      return { surface: cleaned, lemma: c, phonetic: "", meanings: [MINI_CORE_DICT[c]], source: "core" };
+    }
+  }
+
+  return { surface: cleaned, lemma: lower, phonetic: "", meanings: null, source: "none" };
+}
+
+let __currentLookupWord = "";
+
+function openWordLookupPopup(rawToken, event) {
+  if (event) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
+  const info = lookupEnglishWordLocal(rawToken);
+  if (!info) return;
+
+  __currentLookupWord = info.lemma || info.surface;
+
+  const titleEl = document.getElementById("wlWordTitle");
+  const phonEl = document.getElementById("wlPhonetic");
+  const lemmaEl = document.getElementById("wlLemmaTag");
+  const bodyEl = document.getElementById("wlMeaningsBody");
+  const modal = document.getElementById("wordLookupModal");
+
+  if (titleEl) titleEl.textContent = info.surface;
+  if (phonEl) phonEl.textContent = info.phonetic || "";
+  if (lemmaEl) {
+    lemmaEl.textContent = (info.lemma && info.lemma.toLowerCase() !== info.surface.toLowerCase())
+      ? `(기본형: ${info.lemma})`
+      : "";
+  }
+
+  if (bodyEl) {
+    if (info.meanings && info.meanings.length > 0) {
+      bodyEl.innerHTML = info.meanings.map(m => `
+        <div style="margin-bottom:6px;">
+          <span class="pos-badge ${posClass(m.pos)}">${m.pos}</span>
+          <strong style="color:var(--text);">${m.ko}</strong>
+        </div>
+      `).join("");
+    } else {
+      bodyEl.innerHTML = `
+        <div style="color:var(--sub-text); font-size:13px;">
+          기본 어휘 목록에 없는 단어입니다.<br/>
+          오른쪽 위 <strong>🔍 사전</strong> 버튼을 누르면 네이버 영어사전에서 바로 뜻과 예문을 확인할 수 있습니다.
+        </div>
+      `;
+    }
+  }
+
+  if (modal) modal.classList.add("open");
+  speakOneShot(info.surface, "en-US");
+}
+
+function closeWordLookup() {
+  const modal = document.getElementById("wordLookupModal");
+  if (modal) modal.classList.remove("open");
+}
+
+function closeWordLookupBackdrop(e) {
+  if (e && e.target && e.target.id === "wordLookupModal") closeWordLookup();
+}
+
+function speakLookupWord() {
+  const titleEl = document.getElementById("wlWordTitle");
+  const w = titleEl ? titleEl.textContent : __currentLookupWord;
+  if (w) speakOneShot(w, "en-US");
+}
+
+function openLookupExternalDict() {
+  const w = __currentLookupWord || (document.getElementById("wlWordTitle") ? document.getElementById("wlWordTitle").textContent : "");
+  if (w) openExternalDict(w, null);
+}
+
+function renderInteractiveExampleSentence(sentence, targetWord, isMasked) {
+  if (!sentence) return "";
+  const displayStr = isMasked ? maskWordInSentence(sentence, targetWord) : sentence;
+  const cleanTarget = String(targetWord || "").trim().toLowerCase();
+  const stemTarget = cleanTarget.length >= 4 && /[ey]$/.test(cleanTarget) ? cleanTarget.slice(0, -1) : cleanTarget;
+
+  // 문장을 단어 토큰과 공백/구두점으로 분리하여 각 단어를 개별 터치 가능하게 변환
+  const tokens = displayStr.split(/([A-Za-z]+(?:'[A-Za-z]+)?)/);
+  return tokens.map(tok => {
+    if (!/^[A-Za-z]+(?:'[A-Za-z]+)?$/.test(tok)) {
+      return tok;
+    }
+    const low = tok.toLowerCase();
+    const isTarget = cleanTarget && (
+      low === cleanTarget ||
+      low.startsWith(cleanTarget) ||
+      (stemTarget.length >= 3 && low.startsWith(stemTarget))
+    );
+    const safeTok = tok.replace(/'/g, "\'");
+    if (isTarget) {
+      return `<span class="ex-word-tok" style="color:var(--warn); font-weight:900; background:rgba(251,191,36,0.16);" onclick="openWordLookupPopup('${safeTok}', event)">${tok}</span>`;
+    }
+    return `<span class="ex-word-tok" onclick="openWordLookupPopup('${safeTok}', event)">${tok}</span>`;
+  }).join("");
+}
+
 function getMid1Words() {
   return WORDS_DATA.filter(w => w.level === 1);
 }
 
 function getWordsForPartAndDay(partNum, dayInPart) {
-  const m1 = getMid1Words();
+  const list = getMissionWordsForCurrentLevel();
   const start = (partNum - 1) * 100 + (dayInPart - 1) * 20;
-  return m1.slice(start, start + 20);
+  return list.slice(start, start + 20);
 }
 
 function getWordsForPartRange(partNum, startDay, endDay) {
-  const m1 = getMid1Words();
+  const list = getMissionWordsForCurrentLevel();
   const s = (partNum - 1) * 100 + (startDay - 1) * 20;
   const e = (partNum - 1) * 100 + endDay * 20;
-  return m1.slice(s, e);
+  return list.slice(s, e);
 }
 
 function isDayUnlocked(partNum, dayInPart) {
-  const fp = state.forcedProgress;
+  const fp = getLevelForcedProgress();
   if (partNum > fp.unlockedPart) return false;
   if (dayInPart <= 3) return true;
   // 4~5일차는 해당 파트의 3일차 중간 점검(90%) 통과 필요
@@ -2188,26 +2637,45 @@ function isDayUnlocked(partNum, dayInPart) {
 }
 
 function selectForcedPart(partNum) {
-  if (partNum > state.forcedProgress.unlockedPart) {
-    showToast("이전 파트의 5일차 최종 관문(90%)을 먼저 통과해야 합니다.");
+  const fp = getLevelForcedProgress();
+  if (partNum > fp.unlockedPart) {
+    showToast("이전 파트의 최종 관문(90%)을 먼저 통과해야 합니다.");
     return;
   }
   stopLectureAuto();
-  state.forcedProgress.selectedPart = partNum;
-  state.forcedProgress.selectedDayInPart = 1;
+  fp.selectedPart = partNum;
+  fp.selectedDayInPart = 1;
   forcedSession.stage = "hub";
   saveStorage();
   renderForcedWorkspace();
 }
 
 function selectForcedDay(dayInPart) {
-  const p = state.forcedProgress.selectedPart;
+  const fp = getLevelForcedProgress();
+  const p = fp.selectedPart;
   if (!isDayUnlocked(p, dayInPart)) {
-    showToast("3일차 중간 점검(1~3일차 누적 90% 통과)을 먼저 완료해 주세요!");
+    showToast("중간 점검(1~3일차 누적 90% 통과)을 먼저 완료해 주세요!");
     return;
   }
   stopLectureAuto();
-  state.forcedProgress.selectedDayInPart = dayInPart;
+  fp.selectedDayInPart = dayInPart;
+  forcedSession.stage = "hub";
+  saveStorage();
+  renderForcedWorkspace();
+}
+
+function selectForcedOverallDay(overallDay) {
+  const fp = getLevelForcedProgress();
+  const oDay = Math.max(1, Number(overallDay) || 1);
+  const targetPart = Math.floor((oDay - 1) / 5) + 1;
+  const targetDayInPart = ((oDay - 1) % 5) + 1;
+  if (!isDayUnlocked(targetPart, targetDayInPart)) {
+    showToast("이전 단계 관문을 먼저 통과해야 합니다!");
+    return;
+  }
+  stopLectureAuto();
+  fp.selectedPart = targetPart;
+  fp.selectedDayInPart = targetDayInPart;
   forcedSession.stage = "hub";
   saveStorage();
   renderForcedWorkspace();
@@ -2217,8 +2685,9 @@ function startLectureBriefing(customWords, titleOverride) {
   stopAudio();
   stopAutoMission();
   stopLectureAuto();
-  const p = state.forcedProgress.selectedPart;
-  const d = state.forcedProgress.selectedDayInPart;
+  const fpCur = getLevelForcedProgress();
+  const p = fpCur.selectedPart;
+  const d = fpCur.selectedDayInPart;
   const list = customWords || getWordsForPartAndDay(p, d);
   if (!list.length) {
     showToast("학습할 단어가 없습니다.");
@@ -2242,7 +2711,7 @@ function runLectureStep() {
     const p = state.forcedProgress.selectedPart;
     const d = state.forcedProgress.selectedDayInPart;
     const overallDay = (p - 1) * 5 + d;
-    state.forcedProgress.dayBriefed[String(overallDay)] = true;
+    getLevelForcedProgress().dayBriefed[String(overallDay)] = true;
     saveStorage();
     showToast("1회 AI 자동 브리핑 완료! 이제 가리기 따라하기 또는 체크 관문으로 넘어갑니다.");
     renderForcedWorkspace();
@@ -2348,8 +2817,9 @@ function buildMixedRandomQuiz(sourceWords, maxQuestions) {
 
 function startMixedQuiz(quizType) {
   stopLectureAuto();
-  const p = state.forcedProgress.selectedPart;
-  const d = state.forcedProgress.selectedDayInPart;
+  const fpCur = getLevelForcedProgress();
+  const p = fpCur.selectedPart;
+  const d = fpCur.selectedDayInPart;
   let source = [];
   let title = "";
   let count = 20;
@@ -2451,15 +2921,17 @@ function finishMixedQuiz() {
   const total = forcedSession.quizItems.length || 1;
   const pct = Math.round((forcedSession.quizScore / total) * 100);
   const passed = pct >= 90;
-  const p = state.forcedProgress.selectedPart;
+  const fp = getLevelForcedProgress();
+  const p = fp.selectedPart;
+  const totalParts = getTotalPartsForCurrentLevel();
 
   if (passed) {
     if (forcedSession.quizType === "mid3") {
-      state.forcedProgress.partMidPassed[String(p)] = true;
+      fp.partMidPassed[String(p)] = true;
     } else if (forcedSession.quizType === "final5") {
-      state.forcedProgress.partFinalPassed[String(p)] = true;
-      if (state.forcedProgress.unlockedPart <= p && p < 5) {
-        state.forcedProgress.unlockedPart = p + 1;
+      fp.partFinalPassed[String(p)] = true;
+      if (fp.unlockedPart <= p && p < totalParts) {
+        fp.unlockedPart = p + 1;
       }
     }
     saveStorage();
@@ -2500,18 +2972,9 @@ function renderForcedWorkspace() {
   const box = document.getElementById("forcedWorkspace");
   if (!box) return;
   try {
-    if (!state.forcedProgress || typeof state.forcedProgress !== "object") {
-      state.forcedProgress = {
-        unlockedPart: 1,
-        selectedPart: 1,
-        selectedDayInPart: 1,
-        dayBriefed: {},
-        partMidPassed: {},
-        partFinalPassed: {}
-      };
-    }
-    const fp = state.forcedProgress;
-    const p = Math.max(1, Math.min(5, Number(fp.selectedPart) || 1));
+    const fp = getLevelForcedProgress();
+    const totalParts = getTotalPartsForCurrentLevel();
+    const p = Math.max(1, Math.min(totalParts, Number(fp.selectedPart) || 1));
     const d = Math.max(1, Math.min(5, Number(fp.selectedDayInPart) || 1));
   const overallDay = (p - 1) * 5 + d;
   const midPassed = Boolean(fp.partMidPassed && fp.partMidPassed[String(p)]);
@@ -2662,7 +3125,7 @@ function renderForcedWorkspace() {
       const stepGuide = isEx
         ? "🎓 1타 강사 풀코스: 예문 문장 + 해석 소리 내어 따라 읽기"
         : (isRev ? "🔄 역방향 연상: 한국어 뜻 → 영단어 떠올리기" : "▶️ 정방향 학습: 영단어 → 한국어 뜻 연결하기");
-      const exEnHi = highlightWordInExample(exEn, w.word);
+      const exEnHi = renderInteractiveExampleSentence(exEn, w.word, false);
 
       box.innerHTML = `
         <div class="lecture-stage" style="${isEx ? "border-color:var(--accent);" : ""}">
@@ -2757,7 +3220,7 @@ function renderForcedWorkspace() {
         <div class="lecture-phonetic">${w.phonetic || ""}</div>
         <div class="lecture-meaning-box">
           <div class="lecture-ko">${koStr}</div>
-          ${exEn ? `<div class="lecture-ex">${exEn}</div>` : ""}
+          ${exEn ? `<div class="lecture-ex">${renderInteractiveExampleSentence(exEn, w.word, false)}</div>` : ""}
           ${exKo ? `<div class="lecture-ex-ko">${exKo}</div>` : ""}
         </div>
         <div class="row" style="justify-content:center;">
@@ -2876,7 +3339,7 @@ function renderForcedWorkspace() {
   }
 
   // Stage 0: 미션학습모드 허브 (Part 1~5, Day 1~5, AI 자동 브리핑, 3일차 중간 관문, 5일차 최종 관문)
-  const partTabsHtml = [1, 2, 3, 4, 5].map(num => {
+  const partTabsHtml = Array.from({ length: totalParts }, (_, idx) => idx + 1).map(num => {
     const locked = num > fp.unlockedPart;
     const isAct = num === p;
     return `<button class="part-tab ${isAct ? "active" : ""} ${locked ? "locked" : ""}" onclick="selectForcedPart(${num})">
@@ -2884,15 +3347,18 @@ function renderForcedWorkspace() {
     </button>`;
   }).join("");
 
-  const dayGridHtml = [1, 2, 3, 4, 5].map(dayNum => {
-    const locked = !isDayUnlocked(p, dayNum);
-    const isAct = dayNum === d;
-    const oDay = (p - 1) * 5 + dayNum;
+  const maxContinuousDays = Math.max(5, Math.ceil(getMissionWordsForCurrentLevel().length / 20));
+  const curOverallDay = (p - 1) * 5 + d;
+  const dayGridHtml = Array.from({ length: maxContinuousDays }, (_, idx) => idx + 1).map(oDay => {
+    const partOfDay = Math.floor((oDay - 1) / 5) + 1;
+    const dayInPart = ((oDay - 1) % 5) + 1;
+    const locked = !isDayUnlocked(partOfDay, dayInPart);
+    const isAct = oDay === curOverallDay;
     const briefed = Boolean(fp.dayBriefed && fp.dayBriefed[String(oDay)]);
     return `
-      <div class="day-node ${isAct ? "active" : ""} ${briefed ? "passed" : ""} ${locked ? "locked" : ""}" onclick="selectForcedDay(${dayNum})">
-        <div class="day-node-num">${locked ? "🔒" : `${dayNum}일차`}</div>
-        <div class="day-node-st">${locked ? "3일차관문후" : (briefed ? "브리핑완료" : "20단어")}</div>
+      <div class="day-node ${isAct ? "active" : ""} ${briefed ? "passed" : ""} ${locked ? "locked" : ""}" onclick="selectForcedOverallDay(${oDay})">
+        <div class="day-node-num">${locked ? "🔒" : `${oDay}일차`}</div>
+        <div class="day-node-st">${locked ? "관문후" : (briefed ? "완료" : "20단어")}</div>
       </div>
     `;
   }).join("");
@@ -2931,7 +3397,7 @@ function renderForcedWorkspace() {
         <span class="level-pill">${lvMeta.name}</span>
         <span class="streak-chip">🔥 연속 ${state.habit && state.habit.streakDays ? state.habit.streakDays : 0}일</span>
       </div>
-      <div class="forced-title">Part ${p} · ${d}일차 (Day ${String(overallDay).padStart(2, "0")} · 20단어)</div>
+      <div class="forced-title">[${getMissionLevelLabel(getActiveMissionLevel())}] Part ${p} · ${overallDay}일차 (20단어)</div>
       <div class="row" style="margin-top:10px; margin-bottom:0;">
         <button class="btn btn-accent" style="width:100%; padding:13px; font-size:15px;" onclick="startFullAutoMission()">
           🚀 오늘의 미션 시작 (${state.includeExampleCourse ? "예문 포함" : "단어 집중"} · 간격 ${(state.missionPauseSec || 1.5).toFixed(1)}초)
@@ -2967,6 +3433,7 @@ function renderForcedWorkspace() {
         <button class="btn btn-sm" style="flex:1;" onclick="jumpToSeqForDay(${overallDay})">🧭 자율학습으로</button>
         ${highWrongCount > 0 ? `<button class="btn btn-danger btn-sm" onclick="startWrongFocusSession()">🔥 오답 (${highWrongCount})</button>` : ""}
         <button class="btn btn-sm" onclick="forcedSession.stage='diag_intro'; renderForcedWorkspace();">재진단</button>
+        <button class="btn btn-sm" onclick="resetCurrentLevelMissionProgress()">진도초기화</button>
       </div>
     </details>
 
@@ -3545,7 +4012,7 @@ function selectSeqDayFromDropdown(val) {
 }
 
 function syncSeqDayWithMission() {
-  const fp = state.forcedProgress || { selectedPart: 1, selectedDayInPart: 1 };
+  const fp = getLevelForcedProgress();
   const overall = ((fp.selectedPart || 1) - 1) * 5 + (fp.selectedDayInPart || 1);
   const lvEl = document.getElementById("levelFilter");
   if (lvEl) lvEl.value = "1";
@@ -3655,8 +4122,9 @@ function onFilterChanged() {
 
 function getTargetWords(applyShuffle) {
   if (state.learningMode === "forced") {
-    const p = state.forcedProgress.selectedPart || 1;
-    const d = state.forcedProgress.selectedDayInPart || 1;
+    const fpCur = getLevelForcedProgress();
+    const p = fpCur.selectedPart || 1;
+    const d = fpCur.selectedDayInPart || 1;
     let fList = getWordsForPartAndDay(p, d);
     if (applyShuffle && state.shuffle && fList.length > 1) {
       fList = fList.slice().sort(() => Math.random() - 0.5);
@@ -3863,7 +4331,7 @@ function renderVocabList() {
         (w.phonetic ? `<span class="word-phonetic">${w.phonetic}</span>` : "");
 
     const meaningsHtml = w.meanings.map(m => {
-      const exEnDisplay = enHidden ? maskWordInSentence(m.en, w.word) : highlightWordInSentence(m.en, w.word);
+      const exEnDisplay = renderInteractiveExampleSentence(m.en, w.word, enHidden);
       const koClick = state.hideKo ? `toggleRevealKo('${w.id}', event)` : "";
       return `
         <div class="meaning-item">
