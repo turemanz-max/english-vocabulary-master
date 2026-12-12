@@ -52995,8 +52995,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무심코, 격식 없이",
-        "en": "Data trends shifted casually after the new policy took effect.",
-        "en_ko": "새 정책이 시행된 후 데이터 추세가 무심코 변했다."
+        "en": "The speaker responded casually during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 무심코 반응했다."
       }
     ]
   },
@@ -53013,8 +53013,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "어색하게",
-        "en": "The experiment progressed awkwardly across all test groups.",
-        "en_ko": "실험은 모든 시험군에서 어색하게 진행되었다."
+        "en": "The speaker responded awkwardly during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 어색하게 반응했다."
       }
     ]
   },
@@ -53031,8 +53031,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "몹시, 쓰라리게",
-        "en": "The author bitterly contrasts two competing viewpoints in the text.",
-        "en_ko": "저자는 본문에서 상반되는 두 관점을 몹시 대조한다."
+        "en": "The speaker responded bitterly during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 몹시 반응했다."
       }
     ]
   },
@@ -54309,8 +54309,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "불안하게, 간절히",
-        "en": "The author anxiously contrasts two competing viewpoints in the text.",
-        "en_ko": "저자는 본문에서 상반되는 두 관점을 불안하게 대조한다."
+        "en": "The speaker responded anxiously during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 불안하게 반응했다."
       }
     ]
   },
@@ -75979,8 +75979,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "열심히, 간절히",
-        "en": "Data trends shifted eagerly after the new policy took effect.",
-        "en_ko": "새 정책이 시행된 후 데이터 추세가 열심히 변했다."
+        "en": "The speaker responded eagerly during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 열심히 반응했다."
       }
     ]
   },
@@ -76483,8 +76483,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "솔직히",
-        "en": "Data trends shifted frankly after the new policy took effect.",
-        "en_ko": "새 정책이 시행된 후 데이터 추세가 솔직히 변했다."
+        "en": "The speaker responded frankly during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 솔직히 반응했다."
       }
     ]
   },
@@ -97578,8 +97578,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "긴장하여, 초조하게",
-        "en": "The experiment progressed nervously across all test groups.",
-        "en_ko": "실험은 모든 시험군에서 긴장하여 진행되었다."
+        "en": "The speaker responded nervously during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 긴장하여 반응했다."
       }
     ]
   },
@@ -98186,8 +98186,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "행복하게, 기꺼이",
-        "en": "Please examine the passage happily to spot subtle clues.",
-        "en_ko": "미묘한 단서를 찾으려면 지문을 행복하게 살펴보세요."
+        "en": "The speaker responded happily during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 행복하게 반응했다."
       }
     ]
   },
@@ -98319,8 +98319,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "분개하여, 원망스럽게",
-        "en": "Please examine the passage resentfully to spot subtle clues.",
-        "en_ko": "미묘한 단서를 찾으려면 지문을 분개하여 살펴보세요."
+        "en": "She glanced resentfully at the extra assignment on her desk.",
+        "en_ko": "그녀는 책상 위의 추가 과제를 원망스럽게 힐끗 보았다."
       }
     ]
   },
@@ -99003,8 +99003,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "가혹하게, 거칠게",
-        "en": "The experiment progressed harshly across all test groups.",
-        "en_ko": "실험은 모든 시험군에서 가혹하게 진행되었다."
+        "en": "The speaker responded harshly during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 가혹하게 반응했다."
       }
     ]
   },
@@ -99706,8 +99706,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "감사하게",
-        "en": "The experiment progressed gratefully across all test groups.",
-        "en_ko": "실험은 모든 시험군에서 감사하게 진행되었다."
+        "en": "The speaker responded gratefully during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 감사하게 반응했다."
       }
     ]
   },
@@ -123268,8 +123268,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "화나서, 성나서",
-        "en": "The experiment progressed angrily across all test groups.",
-        "en_ko": "실험은 모든 시험군에서 화나서 진행되었다."
+        "en": "The speaker responded angrily during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 화나서 반응했다."
       }
     ]
   },
@@ -131478,8 +131478,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "수줍게",
-        "en": "Data trends shifted shyly after the new policy took effect.",
-        "en_ko": "새 정책이 시행된 후 데이터 추세가 수줍게 변했다."
+        "en": "The speaker responded shyly during the class discussion.",
+        "en_ko": "발표자는 수업 토론 중에 수줍게 반응했다."
       }
     ]
   },
