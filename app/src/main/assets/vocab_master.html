@@ -1764,8 +1764,9 @@ async function runAutoMissionTick() {
   if (autoMission.phase === "blind_drill") {
     if (!w) {
       stopAutoMission();
-      const p = state.forcedProgress.selectedPart || 1;
-      const d = state.forcedProgress.selectedDayInPart || 1;
+      const fpCur = getLevelForcedProgress();
+      const p = fpCur.selectedPart || 1;
+      const d = fpCur.selectedDayInPart || 1;
       getLevelForcedProgress().dayBriefed[String((p - 1) * 5 + d)] = true;
       saveStorage();
       showToast("3단계 훈련 완료! 이제 4단계 오늘의 3종 랜덤 체크를 시작합니다.");
@@ -2648,7 +2649,7 @@ function renderInteractiveExampleSentence(sentence, targetWord, isMasked) {
 }
 
 (function bindVocabContainerDelegation() {
-  document.addEventListener("DOMContentLoaded", function() {
+  function attach() {
     const vc = document.getElementById("vocabContainer");
     if (!vc || vc.dataset.delegatedBound === "1") return;
     vc.dataset.delegatedBound = "1";
@@ -2690,7 +2691,12 @@ function renderInteractiveExampleSentence(sentence, targetWord, isMasked) {
         if (wid) playFromWord(wid);
       }
     });
-  });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", attach);
+  } else {
+    attach();
+  }
 })();
 
 function getMid1Words() {
@@ -2790,8 +2796,9 @@ function runLectureStep() {
   const idx = forcedSession.lectureIdx;
   if (idx >= list.length) {
     forcedSession.lectureAutoRunning = false;
-    const p = state.forcedProgress.selectedPart;
-    const d = state.forcedProgress.selectedDayInPart;
+    const fpCur = getLevelForcedProgress();
+    const p = fpCur.selectedPart;
+    const d = fpCur.selectedDayInPart;
     const overallDay = (p - 1) * 5 + d;
     getLevelForcedProgress().dayBriefed[String(overallDay)] = true;
     saveStorage();
@@ -4533,8 +4540,15 @@ window.onServiceStateUpdate = function(info) {
 };
 
 function playFromWord(id) {
-  const list = getTargetWords(false);
-  const idx = list.findIndex(w => w.id === id);
+  let list = getTargetWords(false);
+  let idx = list.findIndex(w => w.id === id);
+  if (idx < 0) {
+    // Fallback to current level words if mastered word was tapped while hideMastered is ON
+    const lvEl = document.getElementById("levelFilter");
+    const lv = lvEl ? lvEl.value : "1";
+    list = WORDS_DATA.filter(w => lv === "all" || String(w.level) === lv);
+    idx = list.findIndex(w => w.id === id);
+  }
   if (idx < 0) return;
   if (state.shuffle) {
     const picked = list[idx];
