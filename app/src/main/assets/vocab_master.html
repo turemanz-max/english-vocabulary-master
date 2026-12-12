@@ -1926,7 +1926,6 @@ function speakOneShot(text, lang) {
   if ("speechSynthesis" in window) {
     try {
       window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(text);
       const isKoU = String(lang || "").startsWith("ko");
       const u = new SpeechSynthesisUtterance(isKoU ? sanitizeKoreanForTts(text) : text);
       u.lang = isKoU ? "ko-KR" : "en-US";
