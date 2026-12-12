@@ -4193,33 +4193,23 @@ function formatSpelledLetters(word) {
 }
 
 function buildServicePayload(list) {
-  if (!Array.isArray(list)) return [];
-  return list.map(w => {
-    const meanings = Array.isArray(w.meanings) ? w.meanings : [];
-    const firstM = meanings[0] || {};
-    const koJoined = meanings.map(m => (m && m.ko) ? String(m.ko) : "").filter(Boolean).join(", ");
-    const koSpoken = state.speakPos
-      ? meanings.map(m => `${(m && m.pos) ? m.pos : ""}, ${(m && m.ko) ? m.ko : ""}`).join(". ")
-      : koJoined;
-    const wordStr = String(w.word || "");
-    return {
-      id: String(w.id || ""),
-      word: wordStr,
-      koDisplay: koJoined,
-      posShort: firstM.pos ? shortPosTag(firstM.pos) : "",
-      koSpeak: koSpoken,
-      letters: formatSpelledLetters(wordStr),
-      exEn: firstM.en ? String(firstM.en) : "",
-      exKo: firstM.en_ko ? String(firstM.en_ko) : ""
-    };
-  });
+  return list.map(w => ({
+    id: w.id,
+    word: w.word,
+    koDisplay: formatKoDisplay(w),
+    posShort: (w.meanings && w.meanings[0]) ? shortPosTag(w.meanings[0].pos) : "",
+    koSpeak: formatKoSpeak(w),
+    letters: formatSpelledLetters(w.word),
+    exEn: (w.meanings && w.meanings[0] && w.meanings[0].en) ? w.meanings[0].en : "",
+    exKo: (w.meanings && w.meanings[0] && w.meanings[0].en_ko) ? w.meanings[0].en_ko : ""
+  }));
 }
 
 function cacheCurrentListToNative() {
   if (window.AndroidBridge && typeof window.AndroidBridge.cachePlaylist === "function") {
     try {
       const list = getTargetWords(false);
-      if (Array.isArray(list) && list.length > 0) {
+      if (list.length > 0) {
         window.AndroidBridge.cachePlaylist(
           JSON.stringify(buildServicePayload(list)),
           state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, getEffectiveSpeakExEn(), getEffectiveSpeakExKo(), state.voiceStyle
@@ -4460,11 +4450,7 @@ window.onServiceStateUpdate = function(info) {
 
 function playFromWord(id) {
   const list = getTargetWords(false);
-  if (!Array.isArray(list) || list.length === 0) {
-    showToast("재생할 단어가 없습니다.");
-    return;
-  }
-  const idx = list.findIndex(w => w && String(w.id) === String(id));
+  const idx = list.findIndex(w => w.id === id);
   if (idx < 0) return;
   if (state.shuffle) {
     const picked = list[idx];
@@ -4477,21 +4463,15 @@ function playFromWord(id) {
 }
 
 function startWithList(list) {
-  if (!Array.isArray(list) || list.length === 0) {
+  if (!list || list.length === 0) {
     showToast("재생할 단어가 없습니다.");
     return;
   }
-  let payloadJson = "[]";
-  try {
-    payloadJson = JSON.stringify(buildServicePayload(list));
-  } catch (e) {
-    speakOneShot(list[0].word, "en-US");
-    return;
-  }
+  const payload = buildServicePayload(list);
   if (window.AndroidBridge && typeof window.AndroidBridge.startUnifiedPlaylist === "function") {
     try {
       window.AndroidBridge.startUnifiedPlaylist(
-        payloadJson,
+        JSON.stringify(payload),
         state.playOrder,
         state.enCount,
         state.spellCount,
@@ -4511,33 +4491,13 @@ function startWithList(list) {
 
 function togglePlayPause() {
   if (!state.isPlaying) {
-    const list = getTargetWords(true);
-    if (!Array.isArray(list) || list.length === 0) {
-      showToast("재생할 단어가 없습니다.");
-      return;
-    }
-    startWithList(list);
+    startWithList(getTargetWords(true));
     return;
   }
   if (window.AndroidBridge && typeof window.AndroidBridge.togglePlayPause === "function") {
     try { window.AndroidBridge.togglePlayPause(); } catch (e) {}
   }
 }
-
-(function bindVocabDelegation() {
-  var vc = document.getElementById("vocabContainer");
-  if (!vc || vc.__delegatedBound) return;
-  vc.__delegatedBound = true;
-  vc.addEventListener("click", function(ev) {
-    var t = ev.target;
-    if (!t) return;
-    if (t.closest(".ex-word-tok, .dict-btn-wrap, .done-check-wrap, .blind-mask")) return;
-    var card = t.closest(".word-card, .simple-row");
-    if (!card || !card.id || card.id.indexOf("card-") !== 0) return;
-    var wid = card.id.slice(5);
-    if (wid) playFromWord(wid);
-  });
-})();
 
 function prevWord() {
   if (window.AndroidBridge && typeof window.AndroidBridge.prevWord === "function") {
@@ -4614,106 +4574,3 @@ if (window.AndroidBridge && typeof window.AndroidBridge.requestPlaybackState ===
 </script>
 </body>
 </html>
-앞으로도 코드 안내나 파일 전달 시 코드를 펼쳐 보여드리지 않고 접힌 영역(details)으로만 표기하겠습니다. 방금 기준 반영한 vocab_master-v4.html 파일을 함께 올려드립니다.이번 반영 정리buildServicePayload, playFromWord, startWithList, togglePlayPause 배열·항목 방어 및 예외 처리 반영#vocabContainer 클릭 위임(bindVocabDelegation)으로 카드 터치 이벤트 처리 보완코드 블록은 모두 접은 상태로만 표기   JavaScriptfunction buildServicePayload(list) {
-  if (!Array.isArray(list)) return [];
-  return list.map(w => {
-    const meanings = Array.isArray(w.meanings) ? w.meanings : [];
-    const firstM = meanings[0] || {};
-    const koJoined = meanings.map(m => (m && m.ko) ? String(m.ko) : "").filter(Boolean).join(", ");
-    const koSpoken = state.speakPos
-      ? meanings.map(m => `${(m && m.pos) ? m.pos : ""}, ${(m && m.ko) ? m.ko : ""}`).join(". ")
-      : koJoined;
-    const wordStr = String(w.word || "");
-    return {
-      id: String(w.id || ""),
-      word: wordStr,
-      koDisplay: koJoined,
-      posShort: firstM.pos ? shortPosTag(firstM.pos) : "",
-      koSpeak: koSpoken,
-      letters: formatSpelledLetters(wordStr),
-      exEn: firstM.en ? String(firstM.en) : "",
-      exKo: firstM.en_ko ? String(firstM.en_ko) : ""
-    };
-  });
-}
-
-function playFromWord(id) {
-  const list = getTargetWords(false);
-  if (!Array.isArray(list) || list.length === 0) {
-    showToast("재생할 단어가 없습니다.");
-    return;
-  }
-  const idx = list.findIndex(w => w && String(w.id) === String(id));
-  if (idx < 0) return;
-  if (state.shuffle) {
-    const picked = list[idx];
-    const rest = list.filter((_, i) => i !== idx).sort(() => Math.random() - 0.5);
-    startWithList([picked].concat(rest));
-  } else {
-    const rotated = list.slice(idx).concat(list.slice(0, idx));
-    startWithList(rotated);
-  }
-}
-
-function startWithList(list) {
-  if (!Array.isArray(list) || list.length === 0) {
-    showToast("재생할 단어가 없습니다.");
-    return;
-  }
-  let payloadJson = "[]";
-  try {
-    payloadJson = JSON.stringify(buildServicePayload(list));
-  } catch (e) {
-    speakOneShot(list[0].word, "en-US");
-    return;
-  }
-  if (window.AndroidBridge && typeof window.AndroidBridge.startUnifiedPlaylist === "function") {
-    try {
-      window.AndroidBridge.startUnifiedPlaylist(
-        payloadJson,
-        state.playOrder,
-        state.enCount,
-        state.spellCount,
-        state.koCount,
-        state.speechSpeed,
-        state.repeatCount,
-        state.loopMode,
-        getEffectiveSpeakExEn(),
-        getEffectiveSpeakExKo(),
-        state.voiceStyle
-      );
-      return;
-    } catch (e) {}
-  }
-  speakOneShot(list[0].word, "en-US");
-}
-
-function togglePlayPause() {
-  if (!state.isPlaying) {
-    const list = getTargetWords(true);
-    if (!Array.isArray(list) || list.length === 0) {
-      showToast("재생할 단어가 없습니다.");
-      return;
-    }
-    startWithList(list);
-    return;
-  }
-  if (window.AndroidBridge && typeof window.AndroidBridge.togglePlayPause === "function") {
-    try { window.AndroidBridge.togglePlayPause(); } catch (e) {}
-  }
-}
-
-(function bindVocabDelegation() {
-  var vc = document.getElementById("vocabContainer");
-  if (!vc || vc.__delegatedBound) return;
-  vc.__delegatedBound = true;
-  vc.addEventListener("click", function(ev) {
-    var t = ev.target;
-    if (!t) return;
-    if (t.closest(".ex-word-tok, .dict-btn-wrap, .done-check-wrap, .blind-mask")) return;
-    var card = t.closest(".word-card, .simple-row");
-    if (!card || !card.id || card.id.indexOf("card-") !== 0) return;
-    var wid = card.id.slice(5);
-    if (wid) playFromWord(wid);
-  });
-})();
