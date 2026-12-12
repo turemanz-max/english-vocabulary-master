@@ -118916,9 +118916,9 @@ window.WORDS_DATA = [
     "meanings": [
       {
         "pos": "동사",
-        "ko": "~로부터 추론하다",
+        "ko": "무엇으로부터 추론하다",
         "en": "Scholars often infer from evidence before drawing a conclusion.",
-        "en_ko": "학자들은 결론을 내리기 전에 흔히 증거를 ~로부터 추론하는다."
+        "en_ko": "학자들은 결론을 내리기 전에 흔히 증거로부터 추론하는다."
       }
     ]
   },
@@ -119106,7 +119106,7 @@ window.WORDS_DATA = [
     "meanings": [
       {
         "pos": "동사",
-        "ko": "~하는 것을 삼가다",
+        "ko": "뭐뭐하는 것을 삼가다",
         "en": "New findings help scientists refrain from doing existing theories.",
         "en_ko": "새로운 발견은 과학자들이 기존 이론을 ~하는 것을 삼가도록 돕는다."
       }
