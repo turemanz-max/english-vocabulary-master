@@ -1902,15 +1902,23 @@ function stopLectureAuto() {
 
 function sanitizeKoreanForTts(rawText) {
   let s = String(rawText || "");
-  // 문맥에 맞게 '~'를 자연스러운 한국어(무엇을/어떻게)로 치환하여 '물결' 발음 방지
+  // 개별 단어 뜻에서 '~'만 '무엇' 계열로 자연스럽게 치환 ('물결' 발음 방지)
   s = s.replace(/~\s*로부터/g, "무엇으로부터");
-  s = s.replace(/~\s*으로/g, "어떻게으로");
-  s = s.replace(/~\s*로/g, "어떻게로");
+  s = s.replace(/~\s*에게/g, "누구에게");
+  s = s.replace(/~\s*에서/g, "어디에서");
+  s = s.replace(/~\s*으로/g, "무엇으로");
+  s = s.replace(/~\s*로/g, "무엇로");
+  s = s.replace(/~\s*을/g, "무엇을");
+  s = s.replace(/~\s*를/g, "무엇를");
+  s = s.replace(/~\s*이/g, "무엇이");
+  s = s.replace(/~\s*가/g, "무엇가");
+  s = s.replace(/~\s*의/g, "무엇의");
+  s = s.replace(/~\s*와/g, "무엇와");
+  s = s.replace(/~\s*과/g, "무엇과");
+  s = s.replace(/~\s*에/g, "무엇에");
   s = s.replace(/~\s*하는\s*것/g, "뭐뭐하는 것");
-  s = s.replace(/~\s*을\s*삼가/g, "무엇을 삼가");
-  s = s.replace(/~\s*를\s*삼가/g, "무엇을 삼가");
   s = s.replace(/~\s*않다/g, "않다");
-  s = s.replace(/~/g, " 무엇을 ");
+  s = s.replace(/~/g, "무엇");
   s = s.replace(/\s{2,}/g, " ").trim();
   return s;
 }
@@ -4275,7 +4283,7 @@ function buildServicePayload(list) {
     koSpeak: sanitizeKoreanForTts(formatKoSpeak(w)),
     letters: formatSpelledLetters(w.word),
     exEn: (w.meanings && w.meanings[0] && w.meanings[0].en) ? w.meanings[0].en : "",
-    exKo: (w.meanings && w.meanings[0] && w.meanings[0].en_ko) ? sanitizeKoreanForTts(w.meanings[0].en_ko) : ""
+    exKo: (w.meanings && w.meanings[0] && w.meanings[0].en_ko) ? w.meanings[0].en_ko : ""
   }));
 }
 
