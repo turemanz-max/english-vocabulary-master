@@ -375,7 +375,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수업, 교훈",
-        "en": "Todays science lesson was about clean energy.",
+        "en": "Today's science lesson was about clean energy.",
         "en_ko": "오늘 과학 수업은 청정 에너지에 관한 것이었다."
       }
     ]
@@ -1224,8 +1224,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "깨다, 깨우다",
-        "en": "She decided to wake the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 깨기로 했다."
+        "en": "Please wake me up at seven tomorrow morning.",
+        "en_ko": "내일 아침 7시에 나를 깨워 줘."
       }
     ]
   },
@@ -1661,7 +1661,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "큰, 넓은",
-        "en": "A large map hangs next to the teachers desk.",
+        "en": "A large map hangs next to the teacher's desk.",
         "en_ko": "선생님 책상 옆에 큰 지도가 걸려 있다."
       }
     ]
@@ -3295,7 +3295,7 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "만들다",
-        "en": "Make a list of key words from todays unit.",
+        "en": "Make a list of key words from today's unit.",
         "en_ko": "오늘 단원의 핵심 단어 목록을 만들어 보세요."
       }
     ]
@@ -3352,7 +3352,7 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "가져오다",
-        "en": "Bring your workbook to tomorrows review class.",
+        "en": "Bring your workbook to tomorrow's review class.",
         "en_ko": "내일 복습 수업에 문제집을 가져오세요."
       }
     ]
@@ -3371,7 +3371,7 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "보내다",
-        "en": "Send the finished file before five oclock.",
+        "en": "Send the finished file before five o'clock.",
         "en_ko": "다섯 시 전에 완성된 파일을 보내세요."
       }
     ]
@@ -5347,8 +5347,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "것, 사물",
-        "en": "Paying attention to thing helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 것에 주의를 기울이면 도움이 된다."
+        "en": "Put every heavy thing on the bottom shelf.",
+        "en_ko": "무거운 물건은 모두 맨 아래 선반에 두세요."
       }
     ]
   },
@@ -5404,7 +5404,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "친절한 행동",
-        "en": "A kind thing in class brightens everyones day.",
+        "en": "A kind thing in class brightens everyone's day.",
         "en_ko": "수업 시간의 친절한 행동은 모두의 하루를 밝게 한다."
       }
     ]
@@ -5708,8 +5708,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "차분한, 고요한",
-        "en": "We noticed a calm change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 차분한 변화를 알아차렸다."
+        "en": "Stay calm and take a deep breath before speaking.",
+        "en_ko": "말하기 전에 침착함을 유지하고 심호흡을 하세요."
       }
     ]
   },
@@ -5765,8 +5765,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "정직한, 솔직한",
-        "en": "The speaker gave a honest example in todays class.",
-        "en_ko": "발표자는 오늘 수업에서 정직한 예시를 들어 주었다."
+        "en": "Thank you for giving me an honest answer.",
+        "en_ko": "솔직한 대답을 해 주어서 고마워."
       }
     ]
   },
@@ -5784,8 +5784,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "쾌활한, 명랑한",
-        "en": "It is cheerful to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 쾌활하다."
+        "en": "Her cheerful smile brightened the whole classroom.",
+        "en_ko": "그녀의 밝은 미소가 교실 전체를 환하게 만들었다."
       }
     ]
   },
@@ -5803,8 +5803,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "호기심이 많은",
-        "en": "We noticed a curious change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 호기심이 많은 변화를 알아차렸다."
+        "en": "Young kids are naturally curious about how things work.",
+        "en_ko": "어린아이들은 사물이 작동하는 원리에 원래 호기심이 많다."
       }
     ]
   },
@@ -5860,8 +5860,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "수줍어하는",
-        "en": "The speaker gave a shy example in todays class.",
-        "en_ko": "발표자는 오늘 수업에서 수줍어하는 예시를 들어 주었다."
+        "en": "He was too shy to speak in front of the class.",
+        "en_ko": "그는 반 친구들 앞에서 말하기에는 너무 수줍음이 많았다."
       }
     ]
   },
@@ -5879,8 +5879,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "단정한, 깔끔한",
-        "en": "It is neat to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 단정하다."
+        "en": "Keep your handwriting neat on the test paper.",
+        "en_ko": "시험지에는 글씨를 단정하게 쓰세요."
       }
     ]
   },
@@ -5898,8 +5898,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "어수선한",
-        "en": "We noticed a messy change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 어수선한 변화를 알아차렸다."
+        "en": "My bedroom gets messy when I rush in the morning.",
+        "en_ko": "아침에 서두르다 보면 내 방이 어수선해진다."
       }
     ]
   },
@@ -5955,8 +5955,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "깊은",
-        "en": "The speaker gave a deep example in todays class.",
-        "en_ko": "발표자는 오늘 수업에서 깊은 예시를 들어 주었다."
+        "en": "Do not swim in the deep end of the pool.",
+        "en_ko": "수영장의 깊은 쪽에서는 수영하지 마세요."
       }
     ]
   },
@@ -5974,8 +5974,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "얕은",
-        "en": "It is shallow to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 얕다."
+        "en": "Little kids can play safely in the shallow water.",
+        "en_ko": "어린아이들은 얕은 물에서 안전하게 놀 수 있다."
       }
     ]
   },
@@ -5993,8 +5993,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "두꺼운",
-        "en": "We noticed a thick change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 두꺼운 변화를 알아차렸다."
+        "en": "Wear a thick coat because it is freezing outside.",
+        "en_ko": "밖이 몹시 추우니 두꺼운 외투를 입으세요."
       }
     ]
   },
@@ -6050,8 +6050,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "돕다, 도움이 되다",
-        "en": "Students should help new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 도와야 한다."
+        "en": "Can you help me carry these heavy books?",
+        "en_ko": "이 무거운 책들을 나르는 것 좀 도와줄래?"
       }
     ]
   },
@@ -6069,8 +6069,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "배우다, 익히다",
-        "en": "She decided to learn the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 배우기로 했다."
+        "en": "We learn five new English words every morning.",
+        "en_ko": "우리는 매일 아침 새 영어 단어 다섯 개를 배운다."
       }
     ]
   },
@@ -6088,8 +6088,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "공부하다, 연구하다",
-        "en": "It takes steady effort to study well in English.",
-        "en_ko": "영어에서 잘 공부하려면 꾸준한 노력이 필요하다."
+        "en": "I usually study at the library after school.",
+        "en_ko": "나는 보통 방과 후에 도서관에서 공부한다."
       }
     ]
   },
@@ -6107,8 +6107,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "연습하다",
-        "en": "They helped each other practice the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 연습하도록 서로 도왔다."
+        "en": "You need to practice speaking out loud every day.",
+        "en_ko": "매일 큰 소리로 말하는 연습을 해야 한다."
       }
     ]
   },
@@ -6126,8 +6126,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "확인하다, 점검하다",
-        "en": "We try to check carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 확인하려고 노력한다."
+        "en": "Always check your answers before turning in the test.",
+        "en_ko": "시험지를 내기 전에 항상 답을 확인하세요."
       }
     ]
   },
@@ -6145,8 +6145,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "노력하다, 시도하다",
-        "en": "Students should try new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 노력해야 한다."
+        "en": "Try your best even when a question looks hard.",
+        "en_ko": "문제가 어려워 보여도 최선을 다해 보세요."
       }
     ]
   },
@@ -6164,8 +6164,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "사용하다, 쓰다",
-        "en": "She decided to use the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 사용하기로 했다."
+        "en": "May I use your red pen for a second?",
+        "en_ko": "잠깐 네 빨간 펜 좀 써도 될까?"
       }
     ]
   },
@@ -6183,8 +6183,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "알아내다",
-        "en": "It takes steady effort to find out well in English.",
-        "en_ko": "영어에서 잘 알아내려면 꾸준한 노력이 필요하다."
+        "en": "Let us find out what time the museum opens.",
+        "en_ko": "박물관이 몇 시에 여는지 알아보자."
       }
     ]
   },
@@ -6202,8 +6202,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "찾다, 구하다",
-        "en": "They helped each other look for the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 찾도록 서로 도왔다."
+        "en": "I am looking for my lost house key.",
+        "en_ko": "나는 잃어버린 집 열쇠를 찾고 있다."
       }
     ]
   },
@@ -6221,8 +6221,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "바라보다",
-        "en": "We try to look at carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 바라보려고 노력한다."
+        "en": "Look at the map on page ten.",
+        "en_ko": "10쪽에 있는 지도를 보세요."
       }
     ]
   },
@@ -6240,8 +6240,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "입다, 착용하다",
-        "en": "Students should put on new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 입어야 한다."
+        "en": "Put on your jacket before going outside.",
+        "en_ko": "밖에 나가기 전에 재킷을 입으세요."
       }
     ]
   },
@@ -6259,8 +6259,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "벗다, 이륙하다",
-        "en": "She decided to take off the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 벗기로 했다."
+        "en": "Please take off your muddy shoes at the door.",
+        "en_ko": "현관에서 진흙 묻은 신발을 벗어 주세요."
       }
     ]
   },
@@ -6278,8 +6278,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "집어 들다, 데리러 가다",
-        "en": "It takes steady effort to pick up well in English.",
-        "en_ko": "영어에서 잘 집어 들려면 꾸준한 노력이 필요하다."
+        "en": "Could you pick up the pencil on the floor?",
+        "en_ko": "바닥에 떨어진 연필 좀 집어 줄래?"
       }
     ]
   },
@@ -6297,8 +6297,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "치우다, 정리하다",
-        "en": "They helped each other put away the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 치우도록 서로 도왔다."
+        "en": "Put away your toys before dinner.",
+        "en_ko": "저녁 먹기 전에 장난감을 정리하세요."
       }
     ]
   },
@@ -6316,8 +6316,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "켜다",
-        "en": "We try to turn on carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 켜려고 노력한다."
+        "en": "Please turn on the light because it is getting dark.",
+        "en_ko": "어두워지고 있으니 불을 켜 주세요."
       }
     ]
   },
@@ -6335,8 +6335,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "끄다",
-        "en": "Students should turn off new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 꺼야 한다."
+        "en": "Remember to turn off the TV before bed.",
+        "en_ko": "잠자리에 들기 전에 TV 끄는 것을 잊지 마세요."
       }
     ]
   },
@@ -6354,8 +6354,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "일어나다",
-        "en": "She decided to get up the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 일어나기로 했다."
+        "en": "I get up at six thirty on school days.",
+        "en_ko": "학교에 가는 날에는 6시 30분에 일어난다."
       }
     ]
   },
@@ -6373,8 +6373,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "나가다, 외출하다",
-        "en": "It takes steady effort to go out well in English.",
-        "en_ko": "영어에서 잘 나가려면 꾸준한 노력이 필요하다."
+        "en": "We rarely go out on rainy evenings.",
+        "en_ko": "우리는 비 오는 저녁에는 거의 외출하지 않는다."
       }
     ]
   },
@@ -6392,8 +6392,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "돌아오다",
-        "en": "They helped each other come back the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 돌아오도록 서로 도왔다."
+        "en": "What time will your parents come back home?",
+        "en_ko": "부모님께서 몇 시에 집에 돌아오시니?"
       }
     ]
   },
@@ -6411,8 +6411,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "자라다, 성장하다",
-        "en": "We try to grow up carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 자라려고 노력한다."
+        "en": "I want to be a scientist when I grow up.",
+        "en_ko": "나는 커서 과학자가 되고 싶다."
       }
     ]
   },
@@ -6430,8 +6430,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아침 햇살",
-        "en": "The teacher wrote morning sun on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 아침 햇살을 적으셨다."
+        "en": "The warm morning sun shone through the bedroom window.",
+        "en_ko": "따뜻한 아침 햇살이 침실 창문으로 비쳤다."
       }
     ]
   },
@@ -6449,8 +6449,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "봄날",
-        "en": "We read a short paragraph about spring day in the workbook.",
-        "en_ko": "우리는 문제집에서 봄날에 관한 짧은 문단을 읽었다."
+        "en": "We went on a picnic on a bright spring day.",
+        "en_ko": "우리는 화창한 봄날에 소풍을 갔다."
       }
     ]
   },
@@ -6468,8 +6468,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "여름 캠프",
-        "en": "Having good summer camp makes daily study much easier.",
-        "en_ko": "좋은 여름 캠프를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "She made many new friends at summer camp.",
+        "en_ko": "그녀는 여름 캠프에서 새 친구들을 많이 사귀었다."
       }
     ]
   },
@@ -6487,8 +6487,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가을바람",
-        "en": "Many students talked about autumn breeze after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 가을바람에 대해 이야기했다."
+        "en": "A cool autumn breeze blew across the playground.",
+        "en_ko": "시원한 가을바람이 운동장을 가로질러 불었다."
       }
     ]
   },
@@ -6506,8 +6506,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "겨울 코트",
-        "en": "You can notice winter coat in everyday conversations.",
-        "en_ko": "일상 대화에서도 겨울 코트를 쉽게 찾아볼 수 있다."
+        "en": "He hung his heavy winter coat in the closet.",
+        "en_ko": "그는 두꺼운 겨울 외투를 옷장에 걸었다."
       }
     ]
   },
@@ -6525,8 +6525,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "학교 가방",
-        "en": "Our group included school bag in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 학교 가방을 포함했다."
+        "en": "Put your lunch box inside your school bag.",
+        "en_ko": "도시락을 책가방 안에 넣으세요."
       }
     ]
   },
@@ -6544,8 +6544,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "공부 책상",
-        "en": "Paying attention to study desk helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 공부 책상에 주의를 기울이면 도움이 된다."
+        "en": "Keep only what you need on your study desk.",
+        "en_ko": "공부 책상 위에는 필요한 것만 두세요."
       }
     ]
   },
@@ -6563,8 +6563,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "독서 시간",
-        "en": "The teacher wrote reading time on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 독서 시간을 적으셨다."
+        "en": "Our class has twenty minutes of quiet reading time.",
+        "en_ko": "우리 반에는 20분간의 조용한 독서 시간이 있다."
       }
     ]
   },
@@ -6582,8 +6582,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수업 노트",
-        "en": "We read a short paragraph about class note in the workbook.",
-        "en_ko": "우리는 문제집에서 수업 노트에 관한 짧은 문단을 읽었다."
+        "en": "I borrowed Minsu's class note because I was absent.",
+        "en_ko": "결석해서 민수의 수업 필기를 빌렸다."
       }
     ]
   },
@@ -6601,8 +6601,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시험지",
-        "en": "Having good test paper makes daily study much easier.",
-        "en_ko": "좋은 시험지를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Write your student number at the top of the test paper.",
+        "en_ko": "시험지 맨 위에 학번을 적으세요."
       }
     ]
   },
@@ -6620,8 +6620,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "버스정류장",
-        "en": "Many students talked about bus stop after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 버스정류장에 대해 이야기했다."
+        "en": "People lined up neatly at the bus stop.",
+        "en_ko": "사람들이 버스정류장에 질서 있게 줄을 섰다."
       }
     ]
   },
@@ -6639,8 +6639,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기차 타기",
-        "en": "You can notice train ride in everyday conversations.",
-        "en_ko": "일상 대화에서도 기차 타기를 쉽게 찾아볼 수 있다."
+        "en": "We enjoyed the scenic train ride along the coast.",
+        "en_ko": "우리는 해안을 따라가는 경치 좋은 기차 여행을 즐겼다."
       }
     ]
   },
@@ -6658,8 +6658,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "공원 벤치",
-        "en": "Our group included park bench in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 공원 벤치를 포함했다."
+        "en": "An old man was reading a newspaper on a park bench.",
+        "en_ko": "한 노인이 공원 벤치에서 신문을 읽고 계셨다."
       }
     ]
   },
@@ -6677,8 +6677,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "강둑",
-        "en": "Paying attention to river bank helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 강둑에 주의를 기울이면 도움이 된다."
+        "en": "Ducks rested quietly along the grassy river bank.",
+        "en_ko": "오리들이 풀밭이 우거진 강둑을 따라 조용히 쉬고 있었다."
       }
     ]
   },
@@ -6696,8 +6696,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "언덕 꼭대기",
-        "en": "The teacher wrote hill top on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 언덕 꼭대기를 적으셨다."
+        "en": "You can see the whole town from the hill top.",
+        "en_ko": "언덕 꼭대기에서 마을 전체가 내려다보인다."
       }
     ]
   },
@@ -6715,8 +6715,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "바닷바람",
-        "en": "We read a short paragraph about sea breeze in the workbook.",
-        "en_ko": "우리는 문제집에서 바닷바람에 관한 짧은 문단을 읽었다."
+        "en": "A fresh sea breeze cooled us down at the beach.",
+        "en_ko": "상쾌한 바닷바람이 해변에서 우리의 더위를 식혀 주었다."
       }
     ]
   },
@@ -6734,8 +6734,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "빗방울",
-        "en": "Having good rain drop makes daily study much easier.",
-        "en_ko": "좋은 빗방울을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "A cold rain drop landed right on my nose.",
+        "en_ko": "차가운 빗방울 하나가 내 코끝에 똑 떨어졌다."
       }
     ]
   },
@@ -6753,8 +6753,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "눈송이",
-        "en": "Many students talked about snow flake after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 눈송이에 대해 이야기했다."
+        "en": "Each snow flake has a tiny six-sided pattern.",
+        "en_ko": "눈송이마다 작은 육각형 무늬가 있다."
       }
     ]
   },
@@ -6772,8 +6772,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "밤하늘",
-        "en": "You can notice night sky in everyday conversations.",
-        "en_ko": "일상 대화에서도 밤하늘을 쉽게 찾아볼 수 있다."
+        "en": "Thousands of stars sparkled in the clear night sky.",
+        "en_ko": "맑은 밤하늘에 수천 개의 별이 반짝였다."
       }
     ]
   },
@@ -6791,8 +6791,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "별빛",
-        "en": "Our group included star light in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 별빛을 포함했다."
+        "en": "We walked down the trail under soft star light.",
+        "en_ko": "우리는 은은한 별빛 아래 오솔길을 걸었다."
       }
     ]
   },
@@ -6810,8 +6810,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "행동하다",
-        "en": "Students should act new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 행동해야 한다."
+        "en": "You must act quickly during a fire drill.",
+        "en_ko": "화재 대피 훈련 중에는 신속하게 행동해야 한다."
       }
     ]
   },
@@ -6829,8 +6829,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "더하다",
-        "en": "She decided to add the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 더하기로 했다."
+        "en": "Add a pinch of salt to the soup.",
+        "en_ko": "수프에 소금을 한 꼬집 더하세요."
       }
     ]
   },
@@ -6848,8 +6848,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "목표",
-        "en": "We read a short paragraph about aim in the workbook.",
-        "en_ko": "우리는 문제집에서 목표에 관한 짧은 문단을 읽었다."
+        "en": "Our main aim is to finish the project on time.",
+        "en_ko": "우리의 주된 목표는 제시간에 프로젝트를 끝내는 것이다."
       }
     ]
   },
@@ -6867,8 +6867,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "굽다",
-        "en": "They helped each other bake the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 굽도록 서로 도왔다."
+        "en": "My mom likes to bake chocolate chip cookies on weekends.",
+        "en_ko": "우리 엄마는 주말에 초코칩 쿠키 굽는 것을 좋아하신다."
       }
     ]
   },
@@ -6886,8 +6886,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "은행, 강둑",
-        "en": "Many students talked about bank after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 은행에 대해 이야기했다."
+        "en": "The bank closes at four o'clock in the afternoon.",
+        "en_ko": "은행은 오후 4시에 문을 닫는다."
       }
     ]
   },
@@ -6905,8 +6905,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "종",
-        "en": "You can notice bell in everyday conversations.",
-        "en_ko": "일상 대화에서도 종을 쉽게 찾아볼 수 있다."
+        "en": "The school bell rings at eight forty every morning.",
+        "en_ko": "학교 종은 매일 아침 8시 40분에 울린다."
       }
     ]
   },
@@ -6924,8 +6924,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "허리띠",
-        "en": "Our group included belt in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 허리띠를 포함했다."
+        "en": "Fasten your seat belt before the car moves.",
+        "en_ko": "차가 출발하기 전에 안전벨트를 매세요."
       }
     ]
   },
@@ -6943,8 +6943,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "구부리다",
-        "en": "It takes steady effort to bend well in English.",
-        "en_ko": "영어에서 잘 구부리려면 꾸준한 노력이 필요하다."
+        "en": "Bend your knees when you pick up heavy boxes.",
+        "en_ko": "무거운 상자를 들어 올릴 때는 무릎을 굽히세요."
       }
     ]
   },
@@ -6962,8 +6962,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "요금, 청구서",
-        "en": "The teacher wrote bill on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 요금을 적으셨다."
+        "en": "My dad paid the electricity bill online.",
+        "en_ko": "아빠는 온라인으로 전기 요금을 납부하셨다."
       }
     ]
   },
@@ -6981,8 +6981,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "새",
-        "en": "We read a short paragraph about bird in the workbook.",
-        "en_ko": "우리는 문제집에서 새에 관한 짧은 문단을 읽었다."
+        "en": "A small blue bird landed on the balcony railing.",
+        "en_ko": "작은 파란 새 한 마리가 발코니 난간에 내려앉았다."
       }
     ]
   },
@@ -7000,8 +7000,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "물다",
-        "en": "Students should bite new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 물어야 한다."
+        "en": "Be careful not to bite your tongue while eating.",
+        "en_ko": "밥을 먹을 때 혀를 깨물지 않도록 조심하세요."
       }
     ]
   },
@@ -7019,8 +7019,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "불다",
-        "en": "She decided to blow the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 불기로 했다."
+        "en": "Blow on the hot soup before taking a spoonful.",
+        "en_ko": "한 숟가락 뜨기 전에 뜨거운 수프를 후 불어 식히세요."
       }
     ]
   },
@@ -7038,8 +7038,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뱃놀이",
-        "en": "You can notice boat trip in everyday conversations.",
-        "en_ko": "일상 대화에서도 뱃놀이를 쉽게 찾아볼 수 있다."
+        "en": "We took a relaxing boat trip across the lake.",
+        "en_ko": "우리는 호수를 가로지르는 여유로운 뱃놀이를 즐겼다."
       }
     ]
   },
@@ -7057,8 +7057,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "끓이다",
-        "en": "They helped each other boil the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 끓이도록 서로 도왔다."
+        "en": "Boil the water for three minutes before adding noodles.",
+        "en_ko": "면을 넣기 전에 물을 3분 동안 끓이세요."
       }
     ]
   },
@@ -7076,8 +7076,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뼈",
-        "en": "Paying attention to bone helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 뼈에 주의를 기울이면 도움이 된다."
+        "en": "The puppy happily chewed on its rubber bone.",
+        "en_ko": "강아지가 고무 뼈다귀를 신나게 씹고 있었다."
       }
     ]
   },
@@ -7095,8 +7095,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부츠, 장화",
-        "en": "The teacher wrote boot on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 부츠를 적으셨다."
+        "en": "One rain boot was missing from the shoe rack.",
+        "en_ko": "신발장에 장화 한 짝이 보이지 않았다."
       }
     ]
   },
@@ -7114,8 +7114,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "태어난",
-        "en": "It is born to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 태어난 편이다."
+        "en": "My little sister was born in the middle of winter.",
+        "en_ko": "내 여동생은 한겨울에 태어났다."
       }
     ]
   },
@@ -7133,8 +7133,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "그릇, 사발",
-        "en": "Having good bowl makes daily study much easier.",
-        "en_ko": "좋은 그릇을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Pour the warm cereal into a ceramic bowl.",
+        "en_ko": "따뜻한 시리얼을 도자기 그릇에 부으세요."
       }
     ]
   },
@@ -7152,8 +7152,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상자",
-        "en": "Many students talked about box after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 상자에 대해 이야기했다."
+        "en": "We packed old books into a cardboard box.",
+        "en_ko": "우리는 오래된 책들을 골판지 상자에 담았다."
       }
     ]
   },
@@ -7171,8 +7171,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "타다, 태우다",
-        "en": "We try to burn carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 타려고 노력한다."
+        "en": "Dry wood burns easily in a campfire.",
+        "en_ko": "마른 장작은 모닥불에서 쉽게 탄다."
       }
     ]
   },
@@ -7190,8 +7190,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "캠프, 야영",
-        "en": "Our group included camp in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 캠프를 포함했다."
+        "en": "We pitched our tent near the lake at camp.",
+        "en_ko": "우리는 야영장에서 호수 근처에 텐트를 쳤다."
       }
     ]
   },
@@ -7209,8 +7209,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "카드",
-        "en": "Paying attention to card helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 카드에 주의를 기울이면 도움이 된다."
+        "en": "She wrote a thank-you card for her teacher.",
+        "en_ko": "그녀는 선생님을 위해 감사 카드를 썼다."
       }
     ]
   },
@@ -7228,8 +7228,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "보살핌, 주의",
-        "en": "The teacher wrote care on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 보살핌을 적으셨다."
+        "en": "Handle the glass vase with great care.",
+        "en_ko": "유리 꽃병을 아주 조심스럽게 다루세요."
       }
     ]
   },
@@ -7247,8 +7247,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경우, 상자",
-        "en": "We read a short paragraph about case in the workbook.",
-        "en_ko": "우리는 문제집에서 경우에 관한 짧은 문단을 읽었다."
+        "en": "Bring an umbrella in case it rains later.",
+        "en_ko": "나중에 비가 올 경우를 대비해 우산을 챙기세요."
       }
     ]
   },
@@ -7266,8 +7266,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동굴",
-        "en": "Having good cave makes daily study much easier.",
-        "en_ko": "좋은 동굴을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Bats often sleep inside dark caves during the day.",
+        "en_ko": "박쥐는 낮 동안 어두운 동굴 안에서 자는 경우가 많다."
       }
     ]
   },
@@ -7285,8 +7285,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "센트",
-        "en": "Many students talked about cent after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 센트에 대해 이야기했다."
+        "en": "One hundred cents make one US dollar.",
+        "en_ko": "100센트가 모이면 미국 1달러가 된다."
       }
     ]
   },
@@ -7304,8 +7304,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사슬, 연쇄",
-        "en": "You can notice chain in everyday conversations.",
-        "en_ko": "일상 대화에서도 사슬을 쉽게 찾아볼 수 있다."
+        "en": "He locked his bicycle with a thick metal chain.",
+        "en_ko": "그는 두꺼운 쇠사슬로 자전거를 잠갔다."
       }
     ]
   },
@@ -7323,8 +7323,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "분필",
-        "en": "Our group included chalk in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 분필을 포함했다."
+        "en": "The teacher drew a circle with white chalk.",
+        "en_ko": "선생님은 흰 분필로 원을 그리셨다."
       }
     ]
   },
@@ -7342,8 +7342,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "도표, 차트",
-        "en": "Paying attention to chart helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 도표에 주의를 기울이면 도움이 된다."
+        "en": "Look at the weather chart on the classroom wall.",
+        "en_ko": "교실 벽에 붙은 날씨 도표를 보세요."
       }
     ]
   },
@@ -7361,8 +7361,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "수다 떨다",
-        "en": "We try to chat carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 수다 떨려고 노력한다."
+        "en": "We like to chat with friends during lunch break.",
+        "en_ko": "우리는 점심시간에 친구들과 수다 떠는 것을 좋아한다."
       }
     ]
   },
@@ -7380,8 +7380,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "싼, 저렴한",
-        "en": "The speaker gave a cheap example in todays class.",
-        "en_ko": "발표자는 오늘 수업에서 싼 예시를 들어 주었다."
+        "en": "Fresh vegetables are cheap at the morning market.",
+        "en_ko": "아침 시장에서는 신선한 채소가 저렴하다."
       }
     ]
   },
@@ -7399,8 +7399,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가슴, 상자",
-        "en": "Having good chest makes daily study much easier.",
-        "en_ko": "좋은 가슴을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Take a deep breath and feel your chest rise.",
+        "en_ko": "숨을 깊이 들이마시며 가슴이 부풀어 오르는 것을 느껴 보세요."
       }
     ]
   },
@@ -7418,8 +7418,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "턱",
-        "en": "Many students talked about chin after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 턱에 대해 이야기했다."
+        "en": "He rested his chin on his hands while thinking.",
+        "en_ko": "그는 생각에 잠겨 두 손에 턱을 괴었다."
       }
     ]
   },
@@ -7437,8 +7437,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조각, 칩",
-        "en": "You can notice chip in everyday conversations.",
-        "en_ko": "일상 대화에서도 조각을 쉽게 찾아볼 수 있다."
+        "en": "There is a small chip on the edge of this cup.",
+        "en_ko": "이 컵 가장자리에 작게 이가 빠진 부분이 있다."
       }
     ]
   },
@@ -7456,8 +7456,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동아리, 클럽",
-        "en": "Our group included club in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 동아리를 포함했다."
+        "en": "I joined the school science club this semester.",
+        "en_ko": "나는 이번 학기에 학교 과학 동아리에 가입했다."
       }
     ]
   },
@@ -7475,8 +7475,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코트",
-        "en": "Paying attention to coat helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 코트에 주의를 기울이면 도움이 된다."
+        "en": "Button up your coat before stepping into the snow.",
+        "en_ko": "눈밭으로 나가기 전에 코트 단추를 채우세요."
       }
     ]
   },
@@ -7494,8 +7494,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동전",
-        "en": "The teacher wrote coin on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 동전을 적으셨다."
+        "en": "I found a shiny silver coin under the sofa.",
+        "en_ko": "나는 소파 밑에서 반짝이는 은색 동전을 발견했다."
       }
     ]
   },
@@ -7513,8 +7513,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "빗",
-        "en": "We read a short paragraph about comb in the workbook.",
-        "en_ko": "우리는 문제집에서 빗에 관한 짧은 문단을 읽었다."
+        "en": "Use a clean comb to tidy your hair.",
+        "en_ko": "깨끗한 빗으로 머리를 단정하게 빗으세요."
       }
     ]
   },
@@ -7532,8 +7532,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "요리책",
-        "en": "Having good cook book makes daily study much easier.",
-        "en_ko": "좋은 요리책을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "We found an easy pancake recipe in the cook book.",
+        "en_ko": "우리는 요리책에서 쉬운 팬케이크 조리법을 찾았다."
       }
     ]
   },
@@ -7551,8 +7551,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시원한 날",
-        "en": "Many students talked about cool day after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 시원한 날에 대해 이야기했다."
+        "en": "A cool day in October is perfect for hiking.",
+        "en_ko": "10월의 선선한 날은 등산하기에 딱 좋다."
       }
     ]
   },
@@ -7570,8 +7570,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "옥수수",
-        "en": "You can notice corn in everyday conversations.",
-        "en_ko": "일상 대화에서도 옥수수를 쉽게 찾아볼 수 있다."
+        "en": "Sweet yellow corn tastes great in summer.",
+        "en_ko": "달콤한 노란 옥수수는 여름에 맛이 아주 좋다."
       }
     ]
   },
@@ -7589,8 +7589,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "세다, 계산하다",
-        "en": "She decided to count the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 세기로 했다."
+        "en": "Count the chairs to make sure everyone has a seat.",
+        "en_ko": "모두 앉을 자리가 있는지 의자 수를 세어 보세요."
       }
     ]
   },
@@ -7608,8 +7608,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "덮다",
-        "en": "It takes steady effort to cover well in English.",
-        "en_ko": "영어에서 잘 덮으려면 꾸준한 노력이 필요하다."
+        "en": "Cover the leftover food with plastic wrap.",
+        "en_ko": "남은 음식은 랩으로 덮어 두세요."
       }
     ]
   },
@@ -7627,8 +7627,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소",
-        "en": "The teacher wrote cow on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 소를 적으셨다."
+        "en": "A spotted cow grazed peacefully in the green field.",
+        "en_ko": "얼룩무늬 소 한 마리가 푸른 들판에서 평화롭게 풀을 뜯고 있었다."
       }
     ]
   },
@@ -7646,8 +7646,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "게",
-        "en": "We read a short paragraph about crab in the workbook.",
-        "en_ko": "우리는 문제집에서 게에 관한 짧은 문단을 읽었다."
+        "en": "A small crab scuttled sideways across the wet sand.",
+        "en_ko": "작은 게 한 마리가 젖은 모래 위를 옆으로 종종걸음쳤다."
       }
     ]
   },
@@ -7665,8 +7665,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "까마귀",
-        "en": "Having good crow makes daily study much easier.",
-        "en_ko": "좋은 까마귀를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "A black crow perched on the top branch of the tree.",
+        "en_ko": "검은 까마귀 한 마리가 나무 맨 꼭대기 가지에 앉아 있었다."
       }
     ]
   },
@@ -7684,8 +7684,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "울다, 외치다",
-        "en": "She decided to cry the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 울기로 했다."
+        "en": "Babies often cry when they are hungry or sleepy.",
+        "en_ko": "아기들은 배가 고프거나 졸릴 때 자주 운다."
       }
     ]
   },
@@ -7703,8 +7703,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "컵",
-        "en": "You can notice cup in everyday conversations.",
-        "en_ko": "일상 대화에서도 컵을 쉽게 찾아볼 수 있다."
+        "en": "Would you like a cup of warm herbal tea?",
+        "en_ko": "따뜻한 허브차 한 잔 마실래?"
       }
     ]
   },
@@ -7722,8 +7722,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "날짜",
-        "en": "Our group included date in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 날짜를 포함했다."
+        "en": "What is today's date on the calendar?",
+        "en_ko": "달력으로 오늘 날짜가 며칠이니?"
       }
     ]
   },
@@ -7741,8 +7741,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "날, 낮",
-        "en": "Paying attention to day helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 날에 주의를 기울이면 도움이 된다."
+        "en": "Saturday is my favorite day of the week.",
+        "en_ko": "토요일은 일주일 중 내가 가장 좋아하는 날이다."
       }
     ]
   },
@@ -7760,8 +7760,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "친애하는, 소중한",
-        "en": "The speaker gave a dear example in todays class.",
-        "en_ko": "발표자는 오늘 수업에서 친애하는 예시를 들어 주었다."
+        "en": "This handmade scarf is a dear gift from my grandmother.",
+        "en_ko": "이 손뜨개 목도리는 할머니께서 주신 소중한 선물이다."
       }
     ]
   },
@@ -7779,8 +7779,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사슴",
-        "en": "We read a short paragraph about deer in the workbook.",
-        "en_ko": "우리는 문제집에서 사슴에 관한 짧은 문단을 읽었다."
+        "en": "We spotted a young deer near the forest trail.",
+        "en_ko": "우리는 숲길 근처에서 어린 사슴 한 마리를 발견했다."
       }
     ]
   },
@@ -7798,8 +7798,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "책상 스탠드",
-        "en": "Having good desk lamp makes daily study much easier.",
-        "en_ko": "좋은 책상 스탠드를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Turn on the desk lamp when you read at night.",
+        "en_ko": "밤에 책을 읽을 때는 책상 스탠드를 켜세요."
       }
     ]
   },
@@ -7817,8 +7817,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "파다",
-        "en": "They helped each other dig the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 파도록 서로 도왔다."
+        "en": "Let us dig a small hole to plant the flower.",
+        "en_ko": "꽃을 심기 위해 작은 구멍을 파자."
       }
     ]
   },
@@ -7836,8 +7836,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "접시, 요리",
-        "en": "You can notice dish in everyday conversations.",
-        "en_ko": "일상 대화에서도 접시를 쉽게 찾아볼 수 있다."
+        "en": "Put the sliced apples on a clean white dish.",
+        "en_ko": "썬 사과를 깨끗한 흰 접시에 담으세요."
       }
     ]
   },
@@ -7855,8 +7855,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "뛰어들다, 잠수하다",
-        "en": "Students should dive new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 뛰어들어야 한다."
+        "en": "Never dive into shallow swimming pools.",
+        "en_ko": "얕은 수영장에는 절대 다이빙하지 마세요."
       }
     ]
   },
@@ -7874,8 +7874,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "인형",
-        "en": "Paying attention to doll helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 인형에 주의를 기울이면 도움이 된다."
+        "en": "She sewed a tiny blue dress for her doll.",
+        "en_ko": "그녀는 인형을 위해 작은 파란 드레스를 바느질해 만들었다."
       }
     ]
   },
@@ -7893,8 +7893,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "점",
-        "en": "The teacher wrote dot on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 점을 적으셨다."
+        "en": "Connect each dot with a straight pencil line.",
+        "en_ko": "연필로 직선을 그어 각 점을 연결하세요."
       }
     ]
   },
@@ -7912,8 +7912,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비둘기",
-        "en": "We read a short paragraph about dove in the workbook.",
-        "en_ko": "우리는 문제집에서 비둘기에 관한 짧은 문단을 읽었다."
+        "en": "A white dove landed gently on the park roof.",
+        "en_ko": "흰 비둘기 한 마리가 공원 지붕 위에 사뿐히 내려앉았다."
       }
     ]
   },
@@ -7931,8 +7931,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "선을 긋다",
-        "en": "We try to draw line carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 선을 긋으려고 노력한다."
+        "en": "Use a ruler to draw a straight line.",
+        "en_ko": "자를 사용해서 똑바른 선을 그으세요."
       }
     ]
   },
@@ -7950,8 +7950,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "꿈",
-        "en": "Many students talked about dream after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 꿈에 대해 이야기했다."
+        "en": "I had a funny dream about flying over our school.",
+        "en_ko": "나는 우리 학교 위를 날아다니는 재미있는 꿈을 꾸었다."
       }
     ]
   },
@@ -7969,8 +7969,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "옷, 드레스",
-        "en": "You can notice dress in everyday conversations.",
-        "en_ko": "일상 대화에서도 옷을 쉽게 찾아볼 수 있다."
+        "en": "She wore a yellow dress to her cousin's party.",
+        "en_ko": "그녀는 사촌 파티에 노란색 드레스를 입고 갔다."
       }
     ]
   },
@@ -7988,8 +7988,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연습, 드릴",
-        "en": "Our group included drill in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 연습을 포함했다."
+        "en": "Everyone walked outside calmly during the fire drill.",
+        "en_ko": "화재 대피 훈련 동안 모두가 침착하게 밖으로 걸어 나갔다."
       }
     ]
   },
@@ -8007,8 +8007,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "북, 드럼",
-        "en": "Paying attention to drum helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 북에 주의를 기울이면 도움이 된다."
+        "en": "He kept the beat by tapping on a small drum.",
+        "en_ko": "그는 작은 북을 두드리며 박자를 맞췄다."
       }
     ]
   },
@@ -8045,8 +8045,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오리",
-        "en": "We read a short paragraph about duck in the workbook.",
-        "en_ko": "우리는 문제집에서 오리에 관한 짧은 문단을 읽었다."
+        "en": "A mother duck led five ducklings across the pond.",
+        "en_ko": "어미 오리가 새끼 오리 다섯 마리를 이끌고 연못을 건넜다."
       }
     ]
   },
@@ -8064,8 +8064,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "먼지",
-        "en": "Having good dust makes daily study much easier.",
-        "en_ko": "좋은 먼지를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Wipe the dust off the bookshelf with a damp cloth.",
+        "en_ko": "젖은 천으로 책장의 먼지를 닦아 내세요."
       }
     ]
   },
@@ -8083,8 +8083,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "귀",
-        "en": "Many students talked about ear after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 귀에 대해 이야기했다."
+        "en": "Rabbits have long ears that help them hear well.",
+        "en_ko": "토끼는 소리를 잘 듣도록 도와주는 긴 귀를 가지고 있다."
       }
     ]
   },
@@ -8102,8 +8102,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동쪽",
-        "en": "You can notice east in everyday conversations.",
-        "en_ko": "일상 대화에서도 동쪽을 쉽게 찾아볼 수 있다."
+        "en": "The sun always rises in the east.",
+        "en_ko": "태양은 항상 동쪽에서 뜬다."
       }
     ]
   },
@@ -8121,8 +8121,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "쉬운 방법",
-        "en": "Our group included easy way in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 쉬운 방법을 포함했다."
+        "en": "Using flashcards is an easy way to review words.",
+        "en_ko": "단어 카드를 활용하는 것은 단어를 복습하는 쉬운 방법이다."
       }
     ]
   },
@@ -8140,8 +8140,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가장자리",
-        "en": "Paying attention to edge helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 가장자리에 주의를 기울이면 도움이 된다."
+        "en": "Do not put your glass too close to the edge of the table.",
+        "en_ko": "탁자 가장자리에 너무 가깝게 컵을 두지 마세요."
       }
     ]
   },
@@ -8159,8 +8159,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "끝",
-        "en": "The teacher wrote end on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 끝을 적으셨다."
+        "en": "We cheered loudly at the end of the school play.",
+        "en_ko": "우리는 학예회 연극이 끝났을 때 크게 환호했다."
       }
     ]
   },
@@ -8178,8 +8178,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "눈",
-        "en": "We read a short paragraph about eye in the workbook.",
-        "en_ko": "우리는 문제집에서 눈에 관한 짧은 문단을 읽었다."
+        "en": "Rest your eyes every thirty minutes when using a screen.",
+        "en_ko": "화면을 볼 때는 30분마다 눈을 쉬게 해 주세요."
       }
     ]
   },
@@ -8197,8 +8197,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "얼굴",
-        "en": "Having good face makes daily study much easier.",
-        "en_ko": "좋은 얼굴을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Wash your face with cool water after running.",
+        "en_ko": "달리기를 한 뒤에는 시원한 물로 세수하세요."
       }
     ]
   },
@@ -8216,8 +8216,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사실",
-        "en": "Many students talked about fact after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 사실에 대해 이야기했다."
+        "en": "It is a well-known fact that water freezes at zero degrees.",
+        "en_ko": "물이 0도에서 언다는 것은 잘 알려진 사실이다."
       }
     ]
   },
@@ -8235,8 +8235,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "실패하다",
-        "en": "Students should fail new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 실패해야 한다."
+        "en": "Do not give up even if you fail on your first try.",
+        "en_ko": "첫 시도에 실패하더라도 포기하지 마세요."
       }
     ]
   },
@@ -8254,8 +8254,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "공정한, 맑은",
-        "en": "It is fair to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 공정하다."
+        "en": "A good referee makes fair calls for both teams.",
+        "en_ko": "훌륭한 심판은 양 팀 모두에게 공정한 판정을 내린다."
       }
     ]
   },
@@ -8273,8 +8273,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "떨어지다, 가을이 오다",
-        "en": "It takes steady effort to fall well in English.",
-        "en_ko": "영어에서 잘 떨어지려면 꾸준한 노력이 필요하다."
+        "en": "Colorful leaves fall from the trees in October.",
+        "en_ko": "10월에는 나무에서 알록달록한 나뭇잎이 떨어진다."
       }
     ]
   },
@@ -8292,8 +8292,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선풍기, 팬",
-        "en": "The teacher wrote fan on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 선풍기를 적으셨다."
+        "en": "Turn on the electric fan when the room feels stuffy.",
+        "en_ko": "방이 답답하게 느껴질 때는 선풍기를 켜세요."
       }
     ]
   },
@@ -8330,8 +8330,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "농장",
-        "en": "Having good farm makes daily study much easier.",
-        "en_ko": "좋은 농장을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "We fed apples to horses on my uncle's farm.",
+        "en_ko": "우리는 삼촌 농장에서 말들에게 사과를 먹이로 주었다."
       }
     ]
   },
@@ -8349,8 +8349,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "빠른 열차",
-        "en": "Many students talked about fast train after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 빠른 열차에 대해 이야기했다."
+        "en": "The fast train reaches Seoul in less than two hours.",
+        "en_ko": "고속열차는 2시간도 걸리지 않아 서울에 도착한다."
       }
     ]
   },
@@ -8368,8 +8368,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "뚱뚱한, 기름진",
-        "en": "We noticed a fat change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 뚱뚱한 변화를 알아차렸다."
+        "en": "Our neighbor's fat orange cat loves sleeping in the sun.",
+        "en_ko": "이웃집의 뚱뚱한 주황색 고양이는 햇볕 아래서 자는 것을 좋아한다."
       }
     ]
   },
@@ -8387,8 +8387,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "두려움",
-        "en": "Our group included fear in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 두려움을 포함했다."
+        "en": "Practice helps you overcome the fear of speaking English.",
+        "en_ko": "연습은 영어로 말하는 두려움을 극복하도록 도와준다."
       }
     ]
   },
@@ -8406,8 +8406,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "먹이를 주다",
-        "en": "We try to feed carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 먹이를 주려고 노력한다."
+        "en": "Remember to feed the goldfish every morning.",
+        "en_ko": "매일 아침 금붕어에게 먹이 주는 것을 잊지 마세요."
       }
     ]
   },
@@ -8425,8 +8425,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "느끼다",
-        "en": "Students should feel new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 느껴야 한다."
+        "en": "I feel refreshed after taking a short walk.",
+        "en_ko": "짧은 산책을 하고 나니 기분이 상쾌하다."
       }
     ]
   },
@@ -8444,8 +8444,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발들",
-        "en": "We read a short paragraph about feet in the workbook.",
-        "en_ko": "우리는 문제집에서 발들에 관한 짧은 문단을 읽었다."
+        "en": "Warm socks keep my feet cozy in winter.",
+        "en_ko": "따뜻한 양말은 겨울에 내 발을 포근하게 해 준다."
       }
     ]
   },
@@ -8463,8 +8463,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "들판, 분야",
-        "en": "Having good field makes daily study much easier.",
-        "en_ko": "좋은 들판을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Children flew kites in the open grassy field.",
+        "en_ko": "아이들이 탁 트인 풀밭에서 연을 날렸다."
       }
     ]
   },
@@ -8482,8 +8482,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "채우다",
-        "en": "They helped each other fill the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 채우도록 서로 도왔다."
+        "en": "Fill your water bottle before gym class starts.",
+        "en_ko": "체육 수업이 시작되기 전에 물병을 채우세요."
       }
     ]
   },
@@ -8501,8 +8501,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "영화, 필름",
-        "en": "You can notice film in everyday conversations.",
-        "en_ko": "일상 대화에서도 영화를 쉽게 찾아볼 수 있다."
+        "en": "We watched an animated film in English class today.",
+        "en_ko": "우리는 오늘 영어 수업 시간에 애니메이션 영화를 보았다."
       }
     ]
   },
@@ -8539,8 +8539,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "좋은, 괜찮은",
-        "en": "It is fine to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 좋다."
+        "en": "The weather looks fine for our afternoon picnic.",
+        "en_ko": "오후 소풍을 가기에 날씨가 좋아 보인다."
       }
     ]
   },
@@ -8558,8 +8558,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "반딧불이",
-        "en": "The teacher wrote fire fly on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 반딧불이를 적으셨다."
+        "en": "A glowing fire fly floated above the summer stream.",
+        "en_ko": "반짝이는 반딧불이 한 마리가 여름 시냇물 위를 날아다녔다."
       }
     ]
   },
@@ -8577,8 +8577,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "깃발",
-        "en": "We read a short paragraph about flag in the workbook.",
-        "en_ko": "우리는 문제집에서 깃발에 관한 짧은 문단을 읽었다."
+        "en": "The national flag waved gently in the morning breeze.",
+        "en_ko": "국기가 아침 산들바람에 부드럽게 나부꼈다."
       }
     ]
   },
@@ -8634,8 +8634,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "뒤집다",
-        "en": "She decided to flip the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 뒤집기로 했다."
+        "en": "Flip the pancake over once bubbles appear on top.",
+        "en_ko": "위에 기포가 올라오면 팬케이크를 뒤집으세요."
       }
     ]
   },
@@ -8653,8 +8653,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "뜨다, 떠다니다",
-        "en": "It takes steady effort to float well in English.",
-        "en_ko": "영어에서 잘 뜨려면 꾸준한 노력이 필요하다."
+        "en": "Dry leaves float easily on the surface of the pond.",
+        "en_ko": "마른 나뭇잎은 연못 수면 위에 쉽게 뜬다."
       }
     ]
   },
@@ -8672,8 +8672,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "홍수",
-        "en": "Paying attention to flood helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 홍수에 주의를 기울이면 도움이 된다."
+        "en": "Heavy summer rain caused a small flood near the bridge.",
+        "en_ko": "여름 폭우로 다리 근처에 작은 홍수가 났다."
       }
     ]
   },
@@ -8691,8 +8691,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "바닥 매트",
-        "en": "The teacher wrote floor mat on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 바닥 매트를 적으셨다."
+        "en": "Wipe your wet shoes on the floor mat by the door.",
+        "en_ko": "문 앞 바닥 매트에 젖은 신발을 닦으세요."
       }
     ]
   },
@@ -8710,8 +8710,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "흐르다",
-        "en": "Students should flow new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 흐러야 한다."
+        "en": "Many small streams flow into the main river.",
+        "en_ko": "많은 작은 시냇물이 큰 강으로 흘러든다."
       }
     ]
   },
@@ -8729,8 +8729,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "날다",
-        "en": "She decided to fly the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 날기로 했다."
+        "en": "Swallows fly south before the cold winter arrives.",
+        "en_ko": "제비는 추운 겨울이 오기 전에 남쪽으로 날아간다."
       }
     ]
   },
@@ -8748,8 +8748,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "접다",
-        "en": "It takes steady effort to fold well in English.",
-        "en_ko": "영어에서 잘 접으려면 꾸준한 노력이 필요하다."
+        "en": "Fold your clothes neatly and put them in the drawer.",
+        "en_ko": "옷을 깔끔하게 개어 서랍에 넣으세요."
       }
     ]
   },
@@ -8767,8 +8767,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사람들, 민속의",
-        "en": "You can notice folk in everyday conversations.",
-        "en_ko": "일상 대화에서도 사람들을 쉽게 찾아볼 수 있다."
+        "en": "Local folk songs tell stories about village life.",
+        "en_ko": "지역 민요는 마을 생활에 관한 이야기를 전해 준다."
       }
     ]
   },
@@ -8786,8 +8786,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "따르다, 뒤따르다",
-        "en": "We try to follow carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 따르려고 노력한다."
+        "en": "Follow the signs to find the subway exit.",
+        "en_ko": "지하철 출구를 찾으려면 표지판을 따라가세요."
       }
     ]
   },
@@ -8805,8 +8805,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "좋아하는, 다정한",
-        "en": "The speaker gave a fond example in todays class.",
-        "en_ko": "발표자는 오늘 수업에서 좋아하는 예시를 들어 주었다."
+        "en": "My grandmother is very fond of gardening.",
+        "en_ko": "우리 할머니는 정원 가꾸기를 매우 좋아하신다."
       }
     ]
   },
@@ -8824,8 +8824,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발, 피트",
-        "en": "The teacher wrote foot on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 발을 적으셨다."
+        "en": "He hurt his left foot while playing soccer.",
+        "en_ko": "그는 축구를 하다가 왼발을 다쳤다."
       }
     ]
   },
@@ -8843,8 +8843,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "형태, 양식",
-        "en": "We read a short paragraph about form in the workbook.",
-        "en_ko": "우리는 문제집에서 형태에 관한 짧은 문단을 읽었다."
+        "en": "Please fill out this application form in black pen.",
+        "en_ko": "이 신청서 양식을 검은색 펜으로 작성해 주세요."
       }
     ]
   },
@@ -8862,8 +8862,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "여우",
-        "en": "Having good fox makes daily study much easier.",
-        "en_ko": "좋은 여우를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "A red fox ran quickly across the snowy trail.",
+        "en_ko": "붉은 여우 한 마리가 눈 덮인 오솔길을 재빠르게 가로질러 달렸다."
       }
     ]
   },
@@ -8900,8 +8900,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개구리",
-        "en": "You can notice frog in everyday conversations.",
-        "en_ko": "일상 대화에서도 개구리를 쉽게 찾아볼 수 있다."
+        "en": "A green frog jumped from the rock into the pond.",
+        "en_ko": "초록색 개구리 한 마리가 바위에서 연못으로 뛰어내렸다."
       }
     ]
   },
@@ -8919,8 +8919,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "앞, 전면",
-        "en": "Our group included front in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 앞을 포함했다."
+        "en": "Sit near the front so you can see the board clearly.",
+        "en_ko": "칠판이 잘 보이도록 앞쪽에 앉으세요."
       }
     ]
   },
@@ -8938,8 +8938,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "과일 그릇",
-        "en": "Paying attention to fruit bowl helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 과일 그릇에 주의를 기울이면 도움이 된다."
+        "en": "There are fresh apples and bananas in the fruit bowl.",
+        "en_ko": "과일 그릇에 신선한 사과와 바나나가 담겨 있다."
       }
     ]
   },
@@ -8976,8 +8976,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재미, 즐거움",
-        "en": "We read a short paragraph about fun in the workbook.",
-        "en_ko": "우리는 문제집에서 재미에 관한 짧은 문단을 읽었다."
+        "en": "We had a lot of fun at the science museum.",
+        "en_ko": "우리는 과학관에서 아주 즐거운 시간을 보냈다."
       }
     ]
   },
@@ -8995,8 +8995,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "문, 대문",
-        "en": "Having good gate makes daily study much easier.",
-        "en_ko": "좋은 문을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Meet me in front of the school gate at four.",
+        "en_ko": "4시에 교문 앞에서 만나자."
       }
     ]
   },
@@ -9014,8 +9014,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선물, 재능",
-        "en": "Many students talked about gift after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 선물에 대해 이야기했다."
+        "en": "She wrapped the birthday gift in bright blue paper.",
+        "en_ko": "그녀는 생일 선물을 밝은 파란색 포장지로 쌌다."
       }
     ]
   },
@@ -9033,8 +9033,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소녀",
-        "en": "You can notice girl in everyday conversations.",
-        "en_ko": "일상 대화에서도 소녀를 쉽게 찾아볼 수 있다."
+        "en": "The little girl waved goodbye from the bus window.",
+        "en_ko": "어린 소녀가 버스 창문에서 손을 흔들며 작별 인사를 했다."
       }
     ]
   },
@@ -9071,8 +9071,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유리, 컵",
-        "en": "Paying attention to glass helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 유리에 주의를 기울이면 도움이 된다."
+        "en": "Be careful not to drop that drinking glass.",
+        "en_ko": "그 유리컵을 떨어뜨리지 않도록 조심하세요."
       }
     ]
   },
@@ -9090,8 +9090,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "염소",
-        "en": "The teacher wrote goat on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 염소를 적으셨다."
+        "en": "A white goat climbed up the rocky hillside.",
+        "en_ko": "흰 염소 한 마리가 바위가 많은 언덕 비탈을 올라갔다."
       }
     ]
   },
@@ -9109,8 +9109,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "금반지",
-        "en": "We read a short paragraph about gold ring in the workbook.",
-        "en_ko": "우리는 문제집에서 금반지에 관한 짧은 문단을 읽었다."
+        "en": "My mother keeps her gold ring in a small jewelry box.",
+        "en_ko": "어머니는 금반지를 작은 보석함에 보관하신다."
       }
     ]
   },
@@ -9128,8 +9128,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "좋은",
-        "en": "We noticed a good change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 좋은 변화를 알아차렸다."
+        "en": "Getting enough sleep is good for your memory.",
+        "en_ko": "충분한 수면을 취하는 것은 기억력에 좋다."
       }
     ]
   },
@@ -9147,8 +9147,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거위",
-        "en": "Many students talked about goose after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 거위에 대해 이야기했다."
+        "en": "A white goose swam across the quiet farm pond.",
+        "en_ko": "흰 거위 한 마리가 조용한 농장 연못을 헤엄쳐 건넜다."
       }
     ]
   },
@@ -9185,8 +9185,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "포도",
-        "en": "Our group included grape in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 포도를 포함했다."
+        "en": "Each purple grape tasted sweet and juicy.",
+        "en_ko": "보라색 포도알마다 달콤하고 과즙이 풍부했다."
       }
     ]
   },
@@ -9204,8 +9204,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "회색의",
-        "en": "It is gray to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 회색에 해당한다."
+        "en": "Thick gray clouds covered the sky before the rain.",
+        "en_ko": "비가 오기 전에 짙은 회색 구름이 하늘을 덮었다."
       }
     ]
   },
@@ -9223,8 +9223,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "훌륭한, 큰",
-        "en": "We noticed a great change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 훌륭한 변화를 알아차렸다."
+        "en": "You did a great job on your English presentation.",
+        "en_ko": "영어 발표를 정말 훌륭하게 잘했어."
       }
     ]
   },
@@ -9261,8 +9261,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "자랐다",
-        "en": "We try to grew carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 자랐으려고 노력한다."
+        "en": "The sunflower grew taller than the garden fence.",
+        "en_ko": "해바라기가 정원 울타리보다 더 크게 자랐다."
       }
     ]
   },
@@ -9280,8 +9280,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모둠 활동",
-        "en": "Many students talked about group work after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 모둠 활동에 대해 이야기했다."
+        "en": "Group work helps students share different ideas.",
+        "en_ko": "모둠 활동은 학생들이 서로 다른 생각을 나누는 데 도움이 된다."
       }
     ]
   },
@@ -9299,8 +9299,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "자라다, 재배하다",
-        "en": "She decided to grow the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 자라기로 했다."
+        "en": "Tomatoes grow fast when they get plenty of sunlight.",
+        "en_ko": "토마토는 햇빛을 충분히 받으면 빨리 자란다."
       }
     ]
   },
@@ -9318,8 +9318,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경비원, 보호",
-        "en": "Our group included guard in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 경비원을 포함했다."
+        "en": "The security guard greeted students at the front gate.",
+        "en_ko": "경비원 아저씨께서 정문에서 학생들에게 인사하셨다."
       }
     ]
   },
@@ -9337,8 +9337,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "손님",
-        "en": "Paying attention to guest helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 손님에 주의를 기울이면 도움이 된다."
+        "en": "We prepared clean towels for our weekend guest.",
+        "en_ko": "우리는 주말 손님을 위해 깨끗한 수건을 준비했다."
       }
     ]
   },
@@ -9356,8 +9356,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "안내서, 안내자",
-        "en": "The teacher wrote guide on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 안내서를 적으셨다."
+        "en": "The museum guide explained the history of the painting.",
+        "en_ko": "박물관 안내원이 그 그림의 역사를 설명해 주었다."
       }
     ]
   },
@@ -9375,8 +9375,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "껌, 잇몸",
-        "en": "We read a short paragraph about gum in the workbook.",
-        "en_ko": "우리는 문제집에서 껌에 관한 짧은 문단을 읽었다."
+        "en": "Do not chew gum during class.",
+        "en_ko": "수업 시간에는 껌을 씹지 마세요."
       }
     ]
   },
@@ -9394,8 +9394,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "체육관",
-        "en": "Having good gym makes daily study much easier.",
-        "en_ko": "좋은 체육관을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "We play indoor basketball in the school gym on rainy days.",
+        "en_ko": "비 오는 날에는 학교 체육관에서 실내 농구를 한다."
       }
     ]
   },
@@ -9413,8 +9413,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "머리카락",
-        "en": "Many students talked about hair after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 머리카락에 대해 이야기했다."
+        "en": "Brush your hair before taking the class photo.",
+        "en_ko": "학급 사진을 찍기 전에 머리를 빗으세요."
       }
     ]
   },
@@ -9432,8 +9432,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "절반, 반",
-        "en": "You can notice half in everyday conversations.",
-        "en_ko": "일상 대화에서도 절반을 쉽게 찾아볼 수 있다."
+        "en": "Cut the sandwich in half so we can share it.",
+        "en_ko": "나눠 먹을 수 있도록 샌드위치를 반으로 자르세요."
       }
     ]
   },
@@ -9451,8 +9451,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복도, 회관",
-        "en": "Our group included hall in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 복도를 포함했다."
+        "en": "Walk quietly down the school hall during classes.",
+        "en_ko": "수업 중에는 학교 복도를 조용히 걸으세요."
       }
     ]
   },
@@ -9470,8 +9470,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "손",
-        "en": "Paying attention to hand helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 손에 주의를 기울이면 도움이 된다."
+        "en": "Raise your hand before asking a question.",
+        "en_ko": "질문하기 전에 손을 드세요."
       }
     ]
   },
@@ -9489,8 +9489,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "걸다, 매달다",
-        "en": "She decided to hang the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 걸기로 했다."
+        "en": "Hang your wet umbrella on the rack by the entrance.",
+        "en_ko": "젖은 우산은 입구 옆 거치대에 걸어 두세요."
       }
     ]
   },
@@ -9508,8 +9508,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모자",
-        "en": "We read a short paragraph about hat in the workbook.",
-        "en_ko": "우리는 문제집에서 모자에 관한 짧은 문단을 읽었다."
+        "en": "Wear a sun hat when you hike in the summer.",
+        "en_ko": "여름에 등산할 때는 햇빛 가리개 모자를 쓰세요."
       }
     ]
   },
@@ -9527,8 +9527,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "소음을 싫어하다",
-        "en": "They helped each other hate noise the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 소음을 싫어하도록 서로 도왔다."
+        "en": "I hate noise when I am trying to read a book.",
+        "en_ko": "나는 책을 읽으려고 할 때 시끄러운 소리가 싫다."
       }
     ]
   },
@@ -9545,8 +9545,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "군대",
-        "en": "Paying attention to army helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 군대에 주의를 기울이면 도움이 된다."
+        "en": "An army of ants marched across the garden path.",
+        "en_ko": "개미 떼가 줄지어 정원 길을 행진했다."
       }
     ]
   },
@@ -9563,8 +9563,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "넓은, 폭넓은",
-        "en": "We noticed a broad change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 넓은 변화를 알아차렸다."
+        "en": "A broad river flows through the center of the city.",
+        "en_ko": "넓은 강이 도시의 중심을 가로질러 흐른다."
       }
     ]
   },
@@ -9581,8 +9581,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "정확하게",
-        "en": "The team finished the project correctly than we expected.",
-        "en_ko": "팀은 우리가 예상한 것보다 더 정확하게 과제를 끝냈다."
+        "en": "She spelled every single word correctly on the quiz.",
+        "en_ko": "그녀는 퀴즈에서 모든 단어를 정확하게 철자했다."
       }
     ]
   },
@@ -9599,8 +9599,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "앞으로, 미리",
-        "en": "Please listen ahead to every line of the recording.",
-        "en_ko": "녹음의 모든 문장을 앞으로 들어 주세요."
+        "en": "Look straight ahead while riding your bicycle.",
+        "en_ko": "자전거를 탈 때는 똑바로 앞을 보세요."
       }
     ]
   },
@@ -9617,8 +9617,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "믿다",
-        "en": "It takes steady effort to believe well in English.",
-        "en_ko": "영어에서 잘 믿으려면 꾸준한 노력이 필요하다."
+        "en": "I believe you can pass the test if you keep practicing.",
+        "en_ko": "꾸준히 연습하면 네가 시험에 합격할 수 있다고 믿어."
       }
     ]
   },
@@ -9635,8 +9635,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "박수 치다",
-        "en": "She decided to clap the idea with her partner.",
-        "en_ko": "그녀는 짝과 함께 그 생각을 박수 치기로 했다."
+        "en": "Everyone began to clap after the piano performance.",
+        "en_ko": "피아노 연주가 끝나자 모두가 박수를 치기 시작했다."
       }
     ]
   },
@@ -9653,8 +9653,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "나타나다",
-        "en": "It takes steady effort to appear well in English.",
-        "en_ko": "영어에서 잘 나타나려면 꾸준한 노력이 필요하다."
+        "en": "Bright stars appear in the sky after sunset.",
+        "en_ko": "해가 진 뒤 하늘에 밝은 별들이 나타난다."
       }
     ]
   },
@@ -9671,8 +9671,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "바닥, 아래",
-        "en": "You can notice bottom in everyday conversations.",
-        "en_ko": "일상 대화에서도 바닥을 쉽게 찾아볼 수 있다."
+        "en": "Write your name at the bottom of the page.",
+        "en_ko": "페이지 맨 아래에 이름을 적으세요."
       }
     ]
   },
@@ -9689,8 +9689,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "굴뚝",
-        "en": "You can notice chimney in everyday conversations.",
-        "en_ko": "일상 대화에서도 굴뚝을 쉽게 찾아볼 수 있다."
+        "en": "White smoke rose slowly from the cabin chimney.",
+        "en_ko": "오두막 굴뚝에서 흰 연기가 천천히 피어올랐다."
       }
     ]
   },
@@ -9707,8 +9707,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비슷한, 닮은",
-        "en": "It is alike to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 비슷하다."
+        "en": "The twin sisters look very much alike.",
+        "en_ko": "그 쌍둥이 자매는 매우 닮았다."
       }
     ]
   },
@@ -9761,8 +9761,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "소리 내어",
-        "en": "The team finished the project aloud than we expected.",
-        "en_ko": "팀은 우리가 예상한 것보다 더 소리 내어 과제를 끝냈다."
+        "en": "Reading English sentences aloud improves your pronunciation.",
+        "en_ko": "영어 문장을 소리 내어 읽으면 발음이 좋아진다."
       }
     ]
   },
@@ -9779,8 +9779,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "빵집",
-        "en": "Our group included bakery in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 빵집을 포함했다."
+        "en": "The neighborhood bakery smells like fresh bread every morning.",
+        "en_ko": "동네 빵집에서는 매일 아침 갓 구운 빵 냄새가 난다."
       }
     ]
   },
@@ -9797,8 +9797,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "절벽",
-        "en": "Many students talked about cliff after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 절벽에 대해 이야기했다."
+        "en": "Waves crashed against the steep rocky cliff.",
+        "en_ko": "파도가 가파른 바위 절벽에 부딪쳤다."
       }
     ]
   },
@@ -9815,8 +9815,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "허락하다",
-        "en": "They helped each other allow the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 허락하도록 서로 도왔다."
+        "en": "My parents allow me to play games after finishing homework.",
+        "en_ko": "부모님은 숙제를 끝낸 뒤에 게임을 하도록 허락해 주신다."
       }
     ]
   },
@@ -9833,8 +9833,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "아름다운",
-        "en": "The speaker gave a beautiful example in todays class.",
-        "en_ko": "발표자는 오늘 수업에서 아름다운 예시를 들어 주었다."
+        "en": "The sunset looked beautiful over the calm lake.",
+        "en_ko": "잔잔한 호수 위로 지는 노을이 아름다웠다."
       }
     ]
   },
@@ -9851,8 +9851,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "으스러뜨리다",
-        "en": "We try to crush carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 으스러뜨리려고 노력한다."
+        "en": "Do not crush the soft berries at the bottom of the bag.",
+        "en_ko": "가방 바닥에 있는 무른 딸기들을 으깨지 마세요."
       }
     ]
   },
@@ -9869,8 +9869,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "거의",
-        "en": "He explained the rule almost so everyone could follow.",
-        "en_ko": "그는 모두가 따라올 수 있도록 규칙을 거의 설명했다."
+        "en": "Hurry up, because the school bus is almost here.",
+        "en_ko": "서둘러, 통학버스가 거의 다 왔어."
       }
     ]
   },
@@ -9887,8 +9887,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "사이에",
-        "en": "Please listen between to every line of the recording.",
-        "en_ko": "녹음의 모든 문장을 사이에 들어 주세요."
+        "en": "Our school sits right between the park and the library.",
+        "en_ko": "우리 학교는 공원과 도서관 바로 사이에 자리 잡고 있다."
       }
     ]
   },
@@ -9905,8 +9905,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아이들",
-        "en": "Many students talked about children after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 아이들에 대해 이야기했다."
+        "en": "Children played happily on the swings after school.",
+        "en_ko": "아이들이 방과 후에 그네를 타며 즐겁게 놀았다."
       }
     ]
   },
@@ -9923,8 +9923,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "이미, 벌써",
-        "en": "He explained the rule already so everyone could follow.",
-        "en_ko": "그는 모두가 따라올 수 있도록 규칙을 이미 설명했다."
+        "en": "I have already finished all my math homework.",
+        "en_ko": "나는 이미 수학 숙제를 다 끝냈다."
       }
     ]
   },
@@ -9941,8 +9941,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "담요",
-        "en": "The teacher wrote blanket on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 담요를 적으셨다."
+        "en": "Pull a warm blanket over yourself if you feel cold.",
+        "en_ko": "추우면 따뜻한 담요를 덮으세요."
       }
     ]
   },
@@ -9959,8 +9959,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "만들어 내다, 창조하다",
-        "en": "They helped each other create the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 만들어 내도록 서로 도왔다."
+        "en": "Students worked together to create a colorful poster.",
+        "en_ko": "학생들은 힘을 합쳐 다채로운 포스터를 만들어 냈다."
       }
     ]
   },
@@ -9977,8 +9977,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "다시, 또",
-        "en": "The team finished the project again than we expected.",
-        "en_ko": "팀은 우리가 예상한 것보다 더 다시 과제를 끝냈다."
+        "en": "Could you say that sentence again more slowly?",
+        "en_ko": "그 문장을 조금 더 천천히 다시 말해 줄래?"
       }
     ]
   },
@@ -9995,8 +9995,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "아래에",
-        "en": "She answered the question below during the review session.",
-        "en_ko": "그녀는 복습 시간에 그 질문에 아래에 대답했다."
+        "en": "Sign your name on the line below.",
+        "en_ko": "아래 줄에 서명하세요."
       }
     ]
   },
@@ -10013,8 +10013,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "찰흙, 점토",
-        "en": "Our group included clay in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 찰흙을 포함했다."
+        "en": "We shaped small animals out of soft clay in art class.",
+        "en_ko": "우리는 미술 시간에 부드러운 찰흙으로 작은 동물들을 빚었다."
       }
     ]
   },
@@ -10031,8 +10031,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아파트",
-        "en": "Having good apartment makes daily study much easier.",
-        "en_ko": "좋은 아파트를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Our apartment has a sunny balcony facing south.",
+        "en_ko": "우리 아파트에는 남향으로 햇볕이 잘 드는 발코니가 있다."
       }
     ]
   },
@@ -10049,8 +10049,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "부딪치다",
-        "en": "It takes steady effort to bump well in English.",
-        "en_ko": "영어에서 잘 부딪치려면 꾸준한 노력이 필요하다."
+        "en": "Watch your head so you do not bump into the low shelf.",
+        "en_ko": "낮은 선반에 부딪치지 않도록 머리 조심하세요."
       }
     ]
   },
@@ -10067,8 +10067,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "오르다, 등반하다",
-        "en": "We try to climb carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 오르려고 노력한다."
+        "en": "We plan to climb the mountain early Saturday morning.",
+        "en_ko": "우리는 토요일 이른 아침에 그 산에 오를 계획이다."
       }
     ]
   },
@@ -10085,8 +10085,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사이, 무리",
-        "en": "You can notice among in everyday conversations.",
-        "en_ko": "일상 대화에서도 사이를 쉽게 찾아볼 수 있다."
+        "en": "Share the snacks equally among all team members.",
+        "en_ko": "모든 팀원 사이에 간식을 똑같이 나누세요."
       }
     ]
   },
@@ -10103,8 +10103,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "나쁜",
-        "en": "We noticed a bad change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 나쁜 변화를 알아차렸다."
+        "en": "Eating too much candy is bad for your teeth.",
+        "en_ko": "사탕을 너무 많이 먹는 것은 치아에 해롭다."
       }
     ]
   },
@@ -10121,8 +10121,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관습, 습관",
-        "en": "Paying attention to custom helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 관습에 주의를 기울이면 도움이 된다."
+        "en": "Bowing is a common greeting custom in Korea.",
+        "en_ko": "고개 숙여 인사하는 것은 한국의 흔한 인사 관습이다."
       }
     ]
   },
@@ -10139,8 +10139,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~을 따라",
-        "en": "Please listen along to every line of the recording.",
-        "en_ko": "녹음의 모든 문장을 을 따라 들어 주세요."
+        "en": "We walked along the river path after dinner.",
+        "en_ko": "우리는 저녁 식사 후에 강변 길을 따라 걸었다."
       }
     ]
   },
@@ -10157,8 +10157,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "전에, 앞서",
-        "en": "Please listen before to every line of the recording.",
-        "en_ko": "녹음의 모든 문장을 전에 들어 주세요."
+        "en": "Wash your hands with soap before eating lunch.",
+        "en_ko": "점심을 먹기 전에 비누로 손을 씻으세요."
       }
     ]
   },
@@ -10175,8 +10175,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "바꾸다, 변하다",
-        "en": "We try to change carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 바꾸려고 노력한다."
+        "en": "Leaves change color from green to gold in autumn.",
+        "en_ko": "가을에는 나뭇잎 색깔이 초록빛에서 황금빛으로 변한다."
       }
     ]
   },
@@ -10193,8 +10193,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "동의하다",
-        "en": "It takes steady effort to agree well in English.",
-        "en_ko": "영어에서 잘 동의하려면 꾸준한 노력이 필요하다."
+        "en": "I completely agree with your idea for the project.",
+        "en_ko": "프로젝트에 대한 네 생각에 전적으로 동의해."
       }
     ]
   },
@@ -10211,8 +10211,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "갈색의",
-        "en": "The speaker gave a brown example in todays class.",
-        "en_ko": "발표자는 오늘 수업에서 갈색의 예시를 들어 주었다."
+        "en": "A small brown puppy wagged its tail at the gate.",
+        "en_ko": "작은 갈색 강아지가 대문에서 꼬리를 흔들었다."
       }
     ]
   },
@@ -10229,8 +10229,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "올바른, 정확한",
-        "en": "We noticed a correct change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 올바른 변화를 알아차렸다."
+        "en": "Check whether your answer is correct on the last page.",
+        "en_ko": "마지막 쪽에서 네 답이 맞는지 확인해 보세요."
       }
     ]
   },
@@ -10247,8 +10247,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "깨어 있는",
-        "en": "We noticed a awake change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 깨어 있는 변화를 알아차렸다."
+        "en": "I stayed awake until midnight to finish the book.",
+        "en_ko": "나는 그 책을 끝까지 읽으려고 자정까지 깨어 있었다."
       }
     ]
   },
@@ -10265,8 +10265,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "바쁜",
-        "en": "It is busy to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 바쁘다."
+        "en": "The main street gets very busy on weekend afternoons.",
+        "en_ko": "큰길은 주말 오후에 매우 붐빈다."
       }
     ]
   },
@@ -10283,8 +10283,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "오다",
-        "en": "We try to come carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 오려고 노력한다."
+        "en": "Come over to my house after school tomorrow.",
+        "en_ko": "내일 방과 후에 우리 집에 놀러 와."
       }
     ]
   },
@@ -10301,8 +10301,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "또한, 역시",
-        "en": "She answered the question also during the review session.",
-        "en_ko": "그녀는 복습 시간에 그 질문에 또한 대답했다."
+        "en": "She plays the piano and also sings in the school choir.",
+        "en_ko": "그녀는 피아노도 치고 학교 합창단에서 노래도 부른다."
       }
     ]
   },
@@ -10319,8 +10319,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "큰",
-        "en": "The speaker gave a big example in todays class.",
-        "en_ko": "발표자는 오늘 수업에서 큰 예시를 들어 주었다."
+        "en": "A big yellow school bus stopped at the corner.",
+        "en_ko": "커다란 노란색 통학버스가 모퉁이에 멈춰 섰다."
       }
     ]
   },
@@ -10337,8 +10337,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "어린이, 아이",
-        "en": "Having good child makes daily study much easier.",
-        "en_ko": "좋은 어린이를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Every child in the class received a new storybook.",
+        "en_ko": "반의 모든 어린이가 새 이야기책을 한 권씩 받았다."
       }
     ]
   },
@@ -10355,8 +10355,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "살아 있는",
-        "en": "We noticed a alive change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 살아 있는 변화를 알아차렸다."
+        "en": "Water the plants regularly to keep them alive.",
+        "en_ko": "식물이 계속 살아 있도록 규칙적으로 물을 주세요."
       }
     ]
   },
@@ -10373,8 +10373,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "옆에",
-        "en": "The team finished the project beside than we expected.",
-        "en_ko": "팀은 우리가 예상한 것보다 더 옆에 과제를 끝냈다."
+        "en": "Put your backpack on the chair beside your desk.",
+        "en_ko": "책상 옆 의자 위에 배낭을 두세요."
       }
     ]
   },
@@ -10391,8 +10391,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "과정, 강좌",
-        "en": "We read a short paragraph about course in the workbook.",
-        "en_ko": "우리는 문제집에서 과정에 관한 짧은 문단을 읽었다."
+        "en": "This beginner course covers basic English grammar.",
+        "en_ko": "이 초급 강좌는 기초 영문법을 다룬다."
       }
     ]
   },
@@ -10409,8 +10409,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "주위에, 약",
-        "en": "She answered the question around during the review session.",
-        "en_ko": "그녀는 복습 시간에 그 질문에 주위에 대답했다."
+        "en": "Look around the room before leaving to check your belongings.",
+        "en_ko": "나가기 전에 방 주위를 둘러보며 소지품을 확인하세요."
       }
     ]
   },
@@ -10445,8 +10445,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "부르다, 전화하다",
-        "en": "They helped each other call the difficult part.",
-        "en_ko": "그들은 어려운 부분을 함께 부르도록 서로 도왔다."
+        "en": "Please call me as soon as you arrive home.",
+        "en_ko": "집에 도착하자마자 나에게 전화해 줘."
       }
     ]
   },
@@ -10463,8 +10463,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~ 전에",
-        "en": "He explained the rule ago so everyone could follow.",
-        "en_ko": "그는 모두가 따라올 수 있도록 규칙을 전에 설명했다."
+        "en": "We visited that science museum two weeks ago.",
+        "en_ko": "우리는 2주 전에 그 과학관에 다녀왔다."
       }
     ]
   },
@@ -10481,8 +10481,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "이기다, 뛰다",
-        "en": "We try to beat carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 이기려고 노력한다."
+        "en": "Our school soccer team beat the rival team two to one.",
+        "en_ko": "우리 학교 축구팀이 라이벌 팀을 2 대 1로 이겼다."
       }
     ]
   },
@@ -10499,8 +10499,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뺨, 볼",
-        "en": "Our group included cheek in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 뺨을 포함했다."
+        "en": "The cold winter wind turned her cheeks bright red.",
+        "en_ko": "차가운 겨울바람에 그녀의 두 뺨이 빨개졌다."
       }
     ]
   },
@@ -10517,8 +10517,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "항상, 언제나",
-        "en": "Please listen always to every line of the recording.",
-        "en_ko": "녹음의 모든 문장을 항상 들어 주세요."
+        "en": "He always arrives ten minutes early for morning practice.",
+        "en_ko": "그는 아침 연습에 항상 10분 일찍 도착한다."
       }
     ]
   },
@@ -10553,8 +10553,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "기침하다",
-        "en": "Students should cough new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 기침해야 한다."
+        "en": "Cover your mouth with your elbow when you cough.",
+        "en_ko": "기침할 때는 팔꿈치로 입을 가리세요."
       }
     ]
   },
@@ -10571,8 +10571,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "혼자서",
-        "en": "She answered the question alone during the review session.",
-        "en_ko": "그녀는 복습 시간에 그 질문에 혼자서 대답했다."
+        "en": "She likes studying alone in a quiet corner of the library.",
+        "en_ko": "그녀는 도서관의 조용한 구석에서 혼자 공부하는 것을 좋아한다."
       }
     ]
   },
@@ -10589,8 +10589,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "뒤에",
-        "en": "The team finished the project behind than we expected.",
-        "en_ko": "팀은 우리가 예상한 것보다 더 뒤에 과제를 끝냈다."
+        "en": "The cat hid behind the living room curtain.",
+        "en_ko": "고양이가 거실 커튼 뒤에 숨었다."
       }
     ]
   },
@@ -10607,8 +10607,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "군중, 인파",
-        "en": "Paying attention to crowd helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 군중에 주의를 기울이면 도움이 된다."
+        "en": "A large crowd gathered in front of the concert hall.",
+        "en_ko": "연주회장 앞에 많은 인파가 모였다."
       }
     ]
   },
@@ -10625,8 +10625,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "멀리, 떨어져",
-        "en": "He explained the rule away so everyone could follow.",
-        "en_ko": "그는 모두가 따라올 수 있도록 규칙을 멀리 설명했다."
+        "en": "Do not walk away while someone is talking to you.",
+        "en_ko": "누군가 너에게 말하고 있을 때 자리를 뜨지 마라."
       }
     ]
   },
@@ -10643,8 +10643,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "황소",
-        "en": "The teacher wrote bull on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 황소를 적으셨다."
+        "en": "A strong bull stood near the wooden farm fence.",
+        "en_ko": "힘센 황소 한 마리가 나무 농장 울타리 근처에 서 있었다."
       }
     ]
   },
@@ -10697,8 +10697,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "더 나은",
-        "en": "We noticed a better change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 더 나은 변화를 알아차렸다."
+        "en": "Your English pronunciation sounds much better today.",
+        "en_ko": "오늘 네 영어 발음이 훨씬 더 좋아졌어."
       }
     ]
   },
@@ -10715,8 +10715,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "건너다, 가로지르다",
-        "en": "We try to cross carefully before the test begins.",
-        "en_ko": "우리는 시험이 시작되기 전에 신중하게 건너려고 노력한다."
+        "en": "Look both ways before you cross the street.",
+        "en_ko": "길을 건너기 전에 양쪽을 살피세요."
       }
     ]
   },
@@ -10733,8 +10733,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가을",
-        "en": "Our group included autumn in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 가을을 포함했다."
+        "en": "Autumn is the best season for walking in the park.",
+        "en_ko": "가을은 공원을 산책하기에 가장 좋은 계절이다."
       }
     ]
   },
@@ -10751,8 +10751,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "짧은, 간결한",
-        "en": "It is brief to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 짧다."
+        "en": "Our teacher gave a brief explanation before the quiz.",
+        "en_ko": "선생님께서 퀴즈 전에 간단한 설명을 해 주셨다."
       }
     ]
   },
@@ -10769,8 +10769,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시골",
-        "en": "Our group included countryside in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 시골을 포함했다."
+        "en": "The air in the countryside feels clean and peaceful.",
+        "en_ko": "시골 공기는 맑고 평화롭게 느껴진다."
       }
     ]
   },
@@ -10787,8 +10787,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성인, 어른",
-        "en": "Paying attention to adult helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 성인에 주의를 기울이면 도움이 된다."
+        "en": "An adult must accompany young children in the pool.",
+        "en_ko": "수영장에서는 성인이 어린아이를 반드시 동반해야 한다."
       }
     ]
   },
@@ -10805,8 +10805,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "검은색의",
-        "en": "We noticed a black change in the teams progress.",
-        "en_ko": "우리는 팀의 진척에서 검은색의 변화를 알아차렸다."
+        "en": "He wore black sneakers to gym class today.",
+        "en_ko": "그는 오늘 체육 수업에 검은색 운동화를 신고 왔다."
       }
     ]
   },
@@ -10823,8 +10823,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "흔한, 공통의",
-        "en": "It is common to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 흔하다."
+        "en": "Catching a cold is very common in winter.",
+        "en_ko": "겨울에는 감기에 걸리는 일이 매우 흔하다."
       }
     ]
   },
@@ -10841,8 +10841,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "미술, 예술",
-        "en": "We read a short paragraph about art in the workbook.",
-        "en_ko": "우리는 문제집에서 미술에 관한 짧은 문단을 읽었다."
+        "en": "We painted watercolor landscapes in art class.",
+        "en_ko": "우리는 미술 시간에 수채화 풍경화를 그렸다."
       }
     ]
   },
@@ -10859,8 +10859,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발코니",
-        "en": "Paying attention to balcony helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 발코니에 주의를 기울이면 도움이 된다."
+        "en": "My mom grows small herb pots on the balcony.",
+        "en_ko": "우리 엄마는 발코니에서 작은 허브 화분들을 키우신다."
       }
     ]
   },
@@ -10877,8 +10877,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "주장하다",
-        "en": "Students should claim new words every week.",
-        "en_ko": "학생들은 매주 새 단어를 주장해야 한다."
+        "en": "Both teams claimed victory after the close match.",
+        "en_ko": "접전 끝에 양 팀 모두 승리를 주장했다."
       }
     ]
   },
@@ -10895,8 +10895,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "분노, 화",
-        "en": "Paying attention to anger helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 분노에 주의를 기울이면 도움이 된다."
+        "en": "Take a slow breath to calm your anger.",
+        "en_ko": "화를 가라앉히려면 천천히 숨을 들이마시세요."
       }
     ]
   },
@@ -10913,8 +10913,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "묶음, 다발",
-        "en": "Having good bunch makes daily study much easier.",
-        "en_ko": "좋은 묶음을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "She bought a fresh bunch of grapes at the market.",
+        "en_ko": "그녀는 시장에서 신선한 포도 한 송이를 샀다."
       }
     ]
   },
@@ -10931,8 +10931,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "조심스럽게",
-        "en": "The team finished the project carefully than we expected.",
-        "en_ko": "팀은 우리가 예상한 것보다 더 조심스럽게 과제를 끝냈다."
+        "en": "Read each sentence carefully before choosing an answer.",
+        "en_ko": "답을 고르기 전에 각 문장을 주의 깊게 읽으세요."
       }
     ]
   },
@@ -10949,8 +10949,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발목",
-        "en": "We read a short paragraph about ankle in the workbook.",
-        "en_ko": "우리는 문제집에서 발목에 관한 짧은 문단을 읽었다."
+        "en": "He twisted his left ankle while running down the stairs.",
+        "en_ko": "그는 계단을 뛰어 내려가다가 왼쪽 발목을 삐었다."
       }
     ]
   },
@@ -10967,8 +10967,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "최고의",
-        "en": "It is best to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 최고에 해당한다."
+        "en": "Morning is the best time for me to memorize words.",
+        "en_ko": "아침은 내가 단어를 외우기에 가장 좋은 시간이다."
       }
     ]
   },
@@ -10985,8 +10985,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "치즈",
-        "en": "Paying attention to cheese helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 치즈에 주의를 기울이면 도움이 된다."
+        "en": "I put a slice of cheese on my warm toast.",
+        "en_ko": "나는 따뜻한 토스트 위에 치즈 한 장을 올렸다."
       }
     ]
   },
@@ -11003,8 +11003,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조언, 충고",
-        "en": "We read a short paragraph about advice in the workbook.",
-        "en_ko": "우리는 문제집에서 조언에 관한 짧은 문단을 읽었다."
+        "en": "Thank you for your helpful advice on studying English.",
+        "en_ko": "영어 공부에 대한 유익한 조언 고마워."
       }
     ]
   },
@@ -11021,8 +11021,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뇌",
-        "en": "Paying attention to brain helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 뇌에 주의를 기울이면 도움이 된다."
+        "en": "Getting enough sleep helps your brain remember new facts.",
+        "en_ko": "충분한 수면은 뇌가 새로운 사실을 기억하도록 돕는다."
       }
     ]
   },
@@ -11039,8 +11039,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "차분하게",
-        "en": "He explained the rule calmly so everyone could follow.",
-        "en_ko": "그는 모두가 따라올 수 있도록 규칙을 차분하게 설명했다."
+        "en": "Speak calmly even when you feel nervous.",
+        "en_ko": "긴장될 때도 차분하게 말하세요."
       }
     ]
   },
@@ -11057,8 +11057,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배우",
-        "en": "You can notice actor in everyday conversations.",
-        "en_ko": "일상 대화에서도 배우를 쉽게 찾아볼 수 있다."
+        "en": "The young actor practiced his lines every evening.",
+        "en_ko": "그 젊은 배우는 매일 저녁 대사를 연습했다."
       }
     ]
   },
@@ -11075,8 +11075,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "곰",
-        "en": "The teacher wrote bear on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 곰을 적으셨다."
+        "en": "A brown bear caught a fish in the mountain stream.",
+        "en_ko": "갈색 곰 한 마리가 산골짜기 시냇물에서 물고기를 잡았다."
       }
     ]
   },
@@ -11093,8 +11093,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "요금, 책임",
-        "en": "You can notice charge in everyday conversations.",
-        "en_ko": "일상 대화에서도 요금을 쉽게 찾아볼 수 있다."
+        "en": "There is no entrance charge for students at this museum.",
+        "en_ko": "이 박물관은 학생 입장료가 없다."
       }
     ]
   },
@@ -11111,8 +11111,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기사, 글",
-        "en": "Having good article makes daily study much easier.",
-        "en_ko": "좋은 기사를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "We read an interesting newspaper article about space.",
+        "en_ko": "우리는 우주에 관한 흥미로운 신문 기사를 읽었다."
       }
     ]
   },
@@ -11129,8 +11129,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "산들바람",
-        "en": "Having good breeze makes daily study much easier.",
-        "en_ko": "좋은 산들바람을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "A gentle breeze cooled the classroom in the afternoon.",
+        "en_ko": "오후에 부드러운 산들바람이 교실을 시원하게 식혀 주었다."
       }
     ]
   },
@@ -11165,8 +11165,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "팔",
-        "en": "Our group included arm in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 팔을 포함했다."
+        "en": "He carried a stack of notebooks under his right arm.",
+        "en_ko": "그는 오른팔에 공책 한 무더기를 끼고 날랐다."
       }
     ]
   },
@@ -11183,8 +11183,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자전거",
-        "en": "Many students talked about bicycle after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 자전거에 대해 이야기했다."
+        "en": "She rides her bicycle to school every sunny morning.",
+        "en_ko": "그녀는 맑은 날 아침마다 자전거를 타고 등교한다."
       }
     ]
   },
@@ -11201,8 +11201,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원인, 이유",
-        "en": "You can notice cause in everyday conversations.",
-        "en_ko": "일상 대화에서도 원인을 쉽게 찾아볼 수 있다."
+        "en": "Heavy rain was the main cause of the traffic jam.",
+        "en_ko": "폭우가 교통 체증의 주된 원인이었다."
       }
     ]
   },
@@ -11219,8 +11219,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "블라우스",
-        "en": "You can notice blouse in everyday conversations.",
-        "en_ko": "일상 대화에서도 블라우스를 쉽게 찾아볼 수 있다."
+        "en": "She ironed her white blouse before the concert.",
+        "en_ko": "그녀는 연주회 전에 흰색 블라우스를 다림질했다."
       }
     ]
   },
@@ -11237,8 +11237,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "알람, 경보",
-        "en": "Paying attention to alarm helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 알람에 주의를 기울이면 도움이 된다."
+        "en": "My phone alarm wakes me up at seven every day.",
+        "en_ko": "내 휴대전화 알람은 매일 7시에 나를 깨운다."
       }
     ]
   },
@@ -11255,8 +11255,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "구름 낀",
-        "en": "It is cloudy to check key words before reading.",
-        "en_ko": "읽기 전에 핵심 단어를 확인하는 것은 구름 낀 편이다."
+        "en": "The sky looks cloudy, so bring your umbrella.",
+        "en_ko": "하늘이 구름이 꼈으니 우산을 챙기세요."
       }
     ]
   },
@@ -11273,8 +11273,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "등, 뒤",
-        "en": "Having good back makes daily study much easier.",
-        "en_ko": "좋은 등을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Carry your backpack on both shoulders to protect your back.",
+        "en_ko": "허리와 등을 보호하려면 배낭을 양쪽 어깨에 메세요."
       }
     ]
   },
@@ -11291,8 +11291,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "영리하게",
-        "en": "Please listen cleverly to every line of the recording.",
-        "en_ko": "녹음의 모든 문장을 영리하게 들어 주세요."
+        "en": "She cleverly solved the puzzle in under a minute.",
+        "en_ko": "그녀는 1분도 안 되어 영리하게 퍼즐을 풀었다."
       }
     ]
   },
@@ -11309,8 +11309,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소년",
-        "en": "Our group included boy in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 소년을 포함했다."
+        "en": "A tall boy helped the teacher carry the boxes.",
+        "en_ko": "키 큰 소년이 선생님이 상자 나르는 것을 도와드렸다."
       }
     ]
   },
@@ -11327,8 +11327,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "여배우",
-        "en": "Our group included actress in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 여배우를 포함했다."
+        "en": "The lead actress bowed to the cheering audience.",
+        "en_ko": "주연 여배우가 환호하는 관객들에게 허리 숙여 인사했다."
       }
     ]
   },
@@ -11345,8 +11345,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선장, 주장",
-        "en": "Our group included captain in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 선장을 포함했다."
+        "en": "Our soccer team captain encouraged everyone before the game.",
+        "en_ko": "우리 축구팀 주장이 경기 전에 모두를 격려했다."
       }
     ]
   },
@@ -11363,8 +11363,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "야구",
-        "en": "Having good baseball makes daily study much easier.",
-        "en_ko": "좋은 야구를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "My brother plays baseball with his friends every Saturday.",
+        "en_ko": "내 남동생은 매주 토요일 친구들과 야구를 한다."
       }
     ]
   },
@@ -11381,8 +11381,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신용, 학점",
-        "en": "The teacher wrote credit on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 신용을 적으셨다."
+        "en": "She earned extra credit by finishing the bonus report.",
+        "en_ko": "그녀는 추가 보고서를 완성해 추가 학점을 받았다."
       }
     ]
   },
@@ -11399,8 +11399,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "피, 혈액",
-        "en": "Many students talked about blood after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 피에 대해 이야기했다."
+        "en": "The heart pumps blood to every part of the body.",
+        "en_ko": "심장은 몸의 모든 부분으로 혈액을 내보낸다."
       }
     ]
   },
@@ -11435,8 +11435,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모험",
-        "en": "The teacher wrote adventure on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 모험을 적으셨다."
+        "en": "The novel tells the story of a thrilling island adventure.",
+        "en_ko": "그 소설은 스릴 넘치는 섬 모험 이야기를 들려준다."
       }
     ]
   },
@@ -11453,8 +11453,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "바나나",
-        "en": "The teacher wrote banana on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 바나나를 적으셨다."
+        "en": "I sliced a ripe banana into my morning cereal.",
+        "en_ko": "나는 아침 시리얼에 잘 익은 바나나를 썰어 넣었다."
       }
     ]
   },
@@ -11471,8 +11471,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "분명하게",
-        "en": "He explained the rule clearly so everyone could follow.",
-        "en_ko": "그는 모두가 따라올 수 있도록 규칙을 분명하게 설명했다."
+        "en": "Please write your answers clearly in pencil.",
+        "en_ko": "연필로 답을 분명하게 적어 주세요."
       }
     ]
   },
@@ -11489,8 +11489,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "양, 총액",
-        "en": "Our group included amount in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 양을 포함했다."
+        "en": "Use only a small amount of glue on the paper.",
+        "en_ko": "종이에 풀을 소량만 바르세요."
       }
     ]
   },
@@ -11507,8 +11507,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "단추, 버튼",
-        "en": "The teacher wrote button on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 단추를 적으셨다."
+        "en": "One button fell off my winter coat yesterday.",
+        "en_ko": "어제 내 겨울 외투에서 단추 하나가 떨어졌다."
       }
     ]
   },
@@ -11525,8 +11525,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "닭, 닭고기",
-        "en": "We read a short paragraph about chicken in the workbook.",
-        "en_ko": "우리는 문제집에서 닭에 관한 짧은 문단을 읽었다."
+        "en": "We had grilled chicken and salad for dinner.",
+        "en_ko": "우리는 저녁으로 구운 닭고기와 샐러드를 먹었다."
       }
     ]
   },
@@ -11543,8 +11543,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "벽돌",
-        "en": "Many students talked about brick after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 벽돌에 대해 이야기했다."
+        "en": "The old library was built with red bricks.",
+        "en_ko": "그 오래된 도서관은 붉은 벽돌로 지어졌다."
       }
     ]
   },
@@ -11561,8 +11561,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "면, 솜",
-        "en": "Many students talked about cotton after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 면에 대해 이야기했다."
+        "en": "This soft cotton T-shirt is very comfortable in summer.",
+        "en_ko": "이 부드러운 면 티셔츠는 여름에 입기 매우 편하다."
       }
     ]
   },
@@ -11579,8 +11579,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "책장",
-        "en": "We read a short paragraph about bookcase in the workbook.",
-        "en_ko": "우리는 문제집에서 책장에 관한 짧은 문단을 읽었다."
+        "en": "Arrange your books by size on the wooden bookcase.",
+        "en_ko": "나무 책장에 책을 크기순으로 정리하세요."
       }
     ]
   },
@@ -11597,8 +11597,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "송아지, 종아리",
-        "en": "You can notice calf in everyday conversations.",
-        "en_ko": "일상 대화에서도 송아지를 쉽게 찾아볼 수 있다."
+        "en": "A newborn calf stood closely beside its mother.",
+        "en_ko": "갓 태어난 송아지가 어미 옆에 바짝 서 있었다."
       }
     ]
   },
@@ -11615,8 +11615,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "앨범",
-        "en": "The teacher wrote album on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 앨범을 적으셨다."
+        "en": "We looked through old family photos in the album.",
+        "en_ko": "우리는 앨범 속 오래된 가족사진들을 살펴보았다."
       }
     ]
   },
@@ -11633,8 +11633,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칠판, 판자",
-        "en": "Paying attention to board helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 칠판에 주의를 기울이면 도움이 된다."
+        "en": "Copy the homework assignment from the board.",
+        "en_ko": "칠판에 적힌 숙제를 옮겨 적으세요."
       }
     ]
   },
@@ -11651,8 +11651,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "범죄",
-        "en": "Having good crime makes daily study much easier.",
-        "en_ko": "좋은 범죄를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Police officers work hard to prevent crime in the city.",
+        "en_ko": "경찰관들은 도시의 범죄를 예방하기 위해 열심히 일한다."
       }
     ]
   },
@@ -11669,8 +11669,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "버터",
-        "en": "Paying attention to butter helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 버터에 주의를 기울이면 도움이 된다."
+        "en": "Spread a little butter on the warm toast.",
+        "en_ko": "따뜻한 토스트에 버터를 조금 바르세요."
       }
     ]
   },
@@ -11687,8 +11687,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성",
-        "en": "Having good castle makes daily study much easier.",
-        "en_ko": "좋은 성을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "The stone castle stood high on top of the hill.",
+        "en_ko": "그 돌성은 언덕 꼭대기 높은 곳에 우뚝 서 있었다."
       }
     ]
   },
@@ -11705,8 +11705,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "목욕",
-        "en": "You can notice bath in everyday conversations.",
-        "en_ko": "일상 대화에서도 목욕을 쉽게 찾아볼 수 있다."
+        "en": "A warm bath helps me relax after a long day.",
+        "en_ko": "긴 하루를 보낸 뒤 따뜻한 목욕을 하면 피로가 풀린다."
       }
     ]
   },
@@ -11723,8 +11723,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장, 단원",
-        "en": "Having good chapter makes daily study much easier.",
-        "en_ko": "좋은 장을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Read chapter three before tomorrow's history class.",
+        "en_ko": "내일 역사 수업 전까지 3장을 읽어 오세요."
       }
     ]
   },
@@ -11741,8 +11741,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "몸, 신체",
-        "en": "The teacher wrote body on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 몸을 적으셨다."
+        "en": "Regular exercise keeps your body strong and healthy.",
+        "en_ko": "규칙적인 운동은 몸을 튼튼하고 건강하게 유지해 준다."
       }
     ]
   },
@@ -11759,8 +11759,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해안, 해변",
-        "en": "Having good coast makes daily study much easier.",
-        "en_ko": "좋은 해안을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Many small fishing villages lie along the east coast.",
+        "en_ko": "동해안을 따라 많은 작은 어촌 마을이 자리 잡고 있다."
       }
     ]
   },
@@ -11777,8 +11777,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "욕실, 화장실",
-        "en": "Our group included bathroom in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 욕실을 포함했다."
+        "en": "Please hang your wet towel in the bathroom.",
+        "en_ko": "젖은 수건은 욕실에 걸어 두세요."
       }
     ]
   },
@@ -11795,8 +11795,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사탕",
-        "en": "Having good candy makes daily study much easier.",
-        "en_ko": "좋은 사탕을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Do not eat too much candy before dinner.",
+        "en_ko": "저녁 식사 전에 사탕을 너무 많이 먹지 마세요."
       }
     ]
   },
@@ -11813,8 +11813,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "블록, 구역",
-        "en": "Having good block makes daily study much easier.",
-        "en_ko": "좋은 블록을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "The post office is just two blocks down the street.",
+        "en_ko": "우체국은 이 거리를 따라 두 블록만 내려가면 있다."
       }
     ]
   },
@@ -11831,8 +11831,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오두막, 선실",
-        "en": "We read a short paragraph about cabin in the workbook.",
-        "en_ko": "우리는 문제집에서 오두막에 관한 짧은 문단을 읽었다."
+        "en": "We stayed in a cozy wooden cabin in the woods.",
+        "en_ko": "우리는 숲속의 아늑한 나무 오두막에서 묵었다."
       }
     ]
   },
@@ -11849,8 +11849,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상사, 사장",
-        "en": "Having good boss makes daily study much easier.",
-        "en_ko": "좋은 상사를 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Her boss praised her for finishing the work early.",
+        "en_ko": "그녀의 상사는 일을 일찍 마친 것에 대해 그녀를 칭찬했다."
       }
     ]
   },
@@ -11867,8 +11867,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "케이크",
-        "en": "Many students talked about cake after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 케이크에 대해 이야기했다."
+        "en": "We baked a strawberry cake for my dad's birthday.",
+        "en_ko": "우리는 아빠 생신을 맞아 딸기 케이크를 구웠다."
       }
     ]
   },
@@ -11885,8 +11885,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가지, 지점",
-        "en": "The teacher wrote branch on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 가지를 적으셨다."
+        "en": "A squirrel jumped from one tree branch to another.",
+        "en_ko": "다람쥐 한 마리가 나뭇가지에서 다른 가지로 뛰어옮겼다."
       }
     ]
   },
@@ -11903,8 +11903,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "농작물, 수확",
-        "en": "Many students talked about crop after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 농작물에 대해 이야기했다."
+        "en": "Rice is the most important food crop in Korea.",
+        "en_ko": "쌀은 한국에서 가장 중요한 식량 작물이다."
       }
     ]
   },
@@ -11921,8 +11921,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "바구니",
-        "en": "Many students talked about basket after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 바구니에 대해 이야기했다."
+        "en": "She carried fresh apples in a woven basket.",
+        "en_ko": "그녀는 엮은 바구니에 신선한 사과를 담아 날랐다."
       }
     ]
   },
@@ -11939,8 +11939,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대학",
-        "en": "Our group included college in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 대학을 포함했다."
+        "en": "My older brother plans to study engineering in college.",
+        "en_ko": "우리 형은 대학에서 공학을 전공할 계획이다."
       }
     ]
   },
@@ -11957,8 +11957,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "양동이",
-        "en": "You can notice bucket in everyday conversations.",
-        "en_ko": "일상 대화에서도 양동이를 쉽게 찾아볼 수 있다."
+        "en": "Fill the bucket with water to wash the car.",
+        "en_ko": "세차를 하기 위해 양동이에 물을 채우세요."
       }
     ]
   },
@@ -11975,8 +11975,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "점원, 사무원",
-        "en": "We read a short paragraph about clerk in the workbook.",
-        "en_ko": "우리는 문제집에서 점원에 관한 짧은 문단을 읽었다."
+        "en": "The store clerk politely helped us find the right size.",
+        "en_ko": "가게 점원이 친절하게 우리가 알맞은 치수를 찾도록 도와주었다."
       }
     ]
   },
@@ -11993,8 +11993,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동물",
-        "en": "The teacher wrote animal on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 동물을 적으셨다."
+        "en": "The elephant is the largest land animal on Earth.",
+        "en_ko": "코끼리는 지구상에서 가장 큰 육지 동물이다."
       }
     ]
   },
@@ -12011,8 +12011,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "전구",
-        "en": "Paying attention to bulb helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 전구에 주의를 기울이면 도움이 된다."
+        "en": "We replaced the burned-out light bulb in the hallway.",
+        "en_ko": "우리는 복도의 다 탄 전구를 새것으로 갈아 끼웠다."
       }
     ]
   },
@@ -12029,8 +12029,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수도, 대문자",
-        "en": "You can notice capital in everyday conversations.",
-        "en_ko": "일상 대화에서도 수도를 쉽게 찾아볼 수 있다."
+        "en": "Seoul is the capital city of South Korea.",
+        "en_ko": "서울은 대한민국의 수도이다."
       }
     ]
   },
@@ -12047,8 +12047,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아침 식사",
-        "en": "We read a short paragraph about breakfast in the workbook.",
-        "en_ko": "우리는 문제집에서 아침 식사에 관한 짧은 문단을 읽었다."
+        "en": "Never skip breakfast on busy school mornings.",
+        "en_ko": "바쁜 등굣길 아침에도 아침 식사를 거르지 마세요."
       }
     ]
   },
@@ -12065,8 +12065,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발톱, 집게",
-        "en": "You can notice claw in everyday conversations.",
-        "en_ko": "일상 대화에서도 발톱을 쉽게 찾아볼 수 있다."
+        "en": "A crab uses its strong claws to hold onto rocks.",
+        "en_ko": "게는 바위를 꽉 잡기 위해 튼튼한 집게발을 사용한다."
       }
     ]
   },
@@ -12083,8 +12083,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "예산",
-        "en": "Our group included budget in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 예산을 포함했다."
+        "en": "We planned our class party within a small budget.",
+        "en_ko": "우리는 빠듯한 예산 안에서 학급 파티를 계획했다."
       }
     ]
   },
@@ -12101,8 +12101,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "양초",
-        "en": "We read a short paragraph about candle in the workbook.",
-        "en_ko": "우리는 문제집에서 양초에 관한 짧은 문단을 읽었다."
+        "en": "She lit a scented candle on the dining table.",
+        "en_ko": "그녀는 식탁 위에 향초를 켰다."
       }
     ]
   },
@@ -12119,8 +12119,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배터리, 전지",
-        "en": "Paying attention to battery helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 배터리에 주의를 기울이면 도움이 된다."
+        "en": "Charge your phone battery before going on a trip.",
+        "en_ko": "여행을 떠나기 전에 휴대전화 배터리를 충전하세요."
       }
     ]
   },
@@ -12137,8 +12137,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "채널, 해협",
-        "en": "We read a short paragraph about channel in the workbook.",
-        "en_ko": "우리는 문제집에서 채널에 관한 짧은 문단을 읽었다."
+        "en": "Switch to the news channel to check the weather.",
+        "en_ko": "날씨를 확인하려면 뉴스 채널로 돌리세요."
       }
     ]
   },
@@ -12155,8 +12155,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "침실",
-        "en": "Our group included bedroom in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 침실을 포함했다."
+        "en": "Make your bed neatly as soon as you wake up.",
+        "en_ko": "일어나자마자 침대를 깔끔하게 정돈하세요."
       }
     ]
   },
@@ -12173,8 +12173,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "카메라",
-        "en": "The teacher wrote camera on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 카메라를 적으셨다."
+        "en": "Bring your camera to take photos of the autumn leaves.",
+        "en_ko": "단풍 사진을 찍을 수 있게 카메라를 가져오세요."
       }
     ]
   },
@@ -12191,8 +12191,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "턱수염",
-        "en": "We read a short paragraph about beard in the workbook.",
-        "en_ko": "우리는 문제집에서 턱수염에 관한 짧은 문단을 읽었다."
+        "en": "Santa Claus is famous for his long white beard.",
+        "en_ko": "산타클로스는 길고 하얀 턱수염으로 유명하다."
       }
     ]
   },
@@ -12209,8 +12209,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "크림",
-        "en": "You can notice cream in everyday conversations.",
-        "en_ko": "일상 대화에서도 크림을 쉽게 찾아볼 수 있다."
+        "en": "Put some sunscreen cream on your face before going out.",
+        "en_ko": "밖에 나가기 전에 얼굴에 자외선 차단 크림을 좀 바르세요."
       }
     ]
   },
@@ -12227,8 +12227,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "벤치",
-        "en": "Our group included bench in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 벤치를 포함했다."
+        "en": "We sat on a wooden bench under the shade tree.",
+        "en_ko": "우리는 그늘나무 아래 나무 벤치에 앉았다."
       }
     ]
   },
@@ -12245,8 +12245,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "승무원, 팀",
-        "en": "We read a short paragraph about crew in the workbook.",
-        "en_ko": "우리는 문제집에서 승무원에 관한 짧은 문단을 읽었다."
+        "en": "The flight crew welcomed passengers onto the plane.",
+        "en_ko": "승무원들이 비행기에 오르는 승객들을 맞이했다."
       }
     ]
   },
@@ -12263,8 +12263,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아기",
-        "en": "We read a short paragraph about baby in the workbook.",
-        "en_ko": "우리는 문제집에서 아기에 관한 짧은 문단을 읽었다."
+        "en": "Speak softly so you do not wake the sleeping baby.",
+        "en_ko": "자고 있는 아기가 깨지 않도록 조용히 말하세요."
       }
     ]
   },
@@ -12281,8 +12281,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지역, 면적",
-        "en": "You can notice area in everyday conversations.",
-        "en_ko": "일상 대화에서도 지역을 쉽게 찾아볼 수 있다."
+        "en": "This park is a popular picnic area for families.",
+        "en_ko": "이 공원은 가족들에게 인기 있는 소풍 장소이다."
       }
     ]
   },
@@ -12299,8 +12299,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중심, 중앙",
-        "en": "Our group included center in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 중심을 포함했다."
+        "en": "A fountain stands right in the center of the square.",
+        "en_ko": "광장 한가운데에 분수가 자리 잡고 있다."
       }
     ]
   },
@@ -12317,8 +12317,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "병",
-        "en": "Many students talked about bottle after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 병에 대해 이야기했다."
+        "en": "Bring a reusable water bottle to school every day.",
+        "en_ko": "매일 학교에 다회용 물병을 가져오세요."
       }
     ]
   },
@@ -12335,8 +12335,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "쿠션",
-        "en": "Our group included cushion in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 쿠션을 포함했다."
+        "en": "Put a soft cushion behind your back on the chair.",
+        "en_ko": "의자 등받이에 부드러운 쿠션을 대세요."
       }
     ]
   },
@@ -12353,8 +12353,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "빗자루",
-        "en": "The teacher wrote broom on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 빗자루를 적으셨다."
+        "en": "Use a broom to sweep the fallen leaves off the porch.",
+        "en_ko": "현관에 떨어진 낙엽을 빗자루로 쓸어 내세요."
       }
     ]
   },
@@ -12371,8 +12371,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "벽장, 옷장",
-        "en": "Our group included closet in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 벽장을 포함했다."
+        "en": "Hang your clean uniforms inside the bedroom closet.",
+        "en_ko": "깨끗한 교복을 침실 옷장 안에 걸어 두세요."
       }
     ]
   },
@@ -12389,8 +12389,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이모, 고모",
-        "en": "You can notice aunt in everyday conversations.",
-        "en_ko": "일상 대화에서도 이모를 쉽게 찾아볼 수 있다."
+        "en": "My aunt sent me a birthday card from Busan.",
+        "en_ko": "이모가 부산에서 나에게 생일 카드를 보내셨다."
       }
     ]
   },
@@ -12407,8 +12407,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "밴드, 띠",
-        "en": "We read a short paragraph about band in the workbook.",
-        "en_ko": "우리는 문제집에서 밴드에 관한 짧은 문단을 읽었다."
+        "en": "Our school band practiced hard for the autumn concert.",
+        "en_ko": "우리 학교 밴드는 가을 연주회를 위해 열심히 연습했다."
       }
     ]
   },
@@ -12425,8 +12425,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "크레용",
-        "en": "Many students talked about crayon after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 크레용에 대해 이야기했다."
+        "en": "She colored the sky blue with a wax crayon.",
+        "en_ko": "그녀는 크레용으로 하늘을 파랗게 칠했다."
       }
     ]
   },
@@ -12443,8 +12443,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "생일",
-        "en": "Our group included birthday in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 생일을 포함했다."
+        "en": "We sang Happy Birthday before cutting the cake.",
+        "en_ko": "우리는 케이크를 자르기 전에 생일 축하 노래를 불렀다."
       }
     ]
   },
@@ -12461,8 +12461,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "생물, 피조물",
-        "en": "Paying attention to creature helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 생물에 주의를 기울이면 도움이 된다."
+        "en": "Every living creature needs clean water to survive.",
+        "en_ko": "모든 살아 있는 생물은 생존하기 위해 깨끗한 물이 필요하다."
       }
     ]
   },
@@ -12479,8 +12479,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "벌",
-        "en": "Paying attention to bee helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 벌에 주의를 기울이면 도움이 된다."
+        "en": "A busy bee landed on the bright yellow sunflower.",
+        "en_ko": "부지런한 벌 한 마리가 밝은 노란 해바라기 위에 앉았다."
       }
     ]
   },
@@ -12497,8 +12497,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "컵케이크",
-        "en": "Many students talked about cupcake after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 컵케이크에 대해 이야기했다."
+        "en": "Each student received a chocolate cupcake at the party.",
+        "en_ko": "파티에서 모든 학생이 초콜릿 컵케이크를 하나씩 받았다."
       }
     ]
   },
@@ -12515,8 +12515,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "침대",
-        "en": "You can notice bed in everyday conversations.",
-        "en_ko": "일상 대화에서도 침대를 쉽게 찾아볼 수 있다."
+        "en": "Go to bed early so you feel fresh tomorrow.",
+        "en_ko": "내일 상쾌하게 일어날 수 있도록 일찍 잠자리에 드세요."
       }
     ]
   },
@@ -12533,8 +12533,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "교회",
-        "en": "The teacher wrote church on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 교회를 적으셨다."
+        "en": "The old stone church has a tall bell tower.",
+        "en_ko": "그 오래된 돌 교회에는 높은 종탑이 있다."
       }
     ]
   },
@@ -12551,8 +12551,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소고기",
-        "en": "The teacher wrote beef on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 소고기를 적으셨다."
+        "en": "My dad cooked spicy beef soup for Sunday dinner.",
+        "en_ko": "아빠는 일요일 저녁 식사로 얼큰한 소고기국을 끓이셨다."
       }
     ]
   },
@@ -12569,8 +12569,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사촌",
-        "en": "Having good cousin makes daily study much easier.",
-        "en_ko": "좋은 사촌을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "My cousin and I are in the same sixth-grade class.",
+        "en_ko": "내 사촌과 나는 같은 6학년 반이다."
       }
     ]
   },
@@ -12587,8 +12587,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "솔, 붓",
-        "en": "Having good brush makes daily study much easier.",
-        "en_ko": "좋은 솔을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Wash your paint brush with water right after art class.",
+        "en_ko": "미술 수업이 끝나자마자 물로 붓을 깨끗이 씻으세요."
       }
     ]
   },
@@ -12605,8 +12605,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "왕관",
-        "en": "The teacher wrote crown on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 왕관을 적으셨다."
+        "en": "The king wore a golden crown at the ceremony.",
+        "en_ko": "왕은 의식에서 황금 왕관을 썼다."
       }
     ]
   },
@@ -12623,8 +12623,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "덤불, 관목",
-        "en": "You can notice bush in everyday conversations.",
-        "en_ko": "일상 대화에서도 덤불을 쉽게 찾아볼 수 있다."
+        "en": "Red roses bloomed on the garden bush in May.",
+        "en_ko": "5월에 정원 덤불에 빨간 장미가 피었다."
       }
     ]
   },
@@ -12641,8 +12641,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모자, 뚜껑",
-        "en": "Many students talked about cap after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 모자에 대해 이야기했다."
+        "en": "Put on your baseball cap to block the bright sun.",
+        "en_ko": "눈부신 햇빛을 가리려면 야구 모자를 쓰세요."
       }
     ]
   },
@@ -12659,8 +12659,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거품",
-        "en": "Many students talked about bubble after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 거품에 대해 이야기했다."
+        "en": "The child blew soap bubbles into the sunny yard.",
+        "en_ko": "아이가 햇살 가득한 마당으로 비눗방울을 불었다."
       }
     ]
   },
@@ -12677,8 +12677,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "새장, 우리",
-        "en": "Having good cage makes daily study much easier.",
-        "en_ko": "좋은 새장을 갖추면 매일의 공부가 훨씬 쉬워진다."
+        "en": "Clean the hamster cage once a week.",
+        "en_ko": "일주일에 한 번씩 햄스터 우리를 청소해 주세요."
       }
     ]
   },
@@ -12695,8 +12695,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배낭",
-        "en": "Many students talked about backpack after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 배낭에 대해 이야기했다."
+        "en": "Check that your homework folder is inside your backpack.",
+        "en_ko": "배낭 안에 숙제 파일이 들어 있는지 확인하세요."
       }
     ]
   },
@@ -12713,8 +12713,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "용기",
-        "en": "The teacher wrote courage on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 용기를 적으셨다."
+        "en": "It takes courage to speak in front of a large audience.",
+        "en_ko": "많은 청중 앞에서 말하려면 용기가 필요하다."
       }
     ]
   },
@@ -12731,8 +12731,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "토끼",
-        "en": "Many students talked about bunny after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 토끼에 대해 이야기했다."
+        "en": "A white bunny hopped across the green clover patch.",
+        "en_ko": "흰 토끼 한 마리가 푸른 토끼풀 밭을 깡충깡충 뛰어다녔다."
       }
     ]
   },
@@ -12749,8 +12749,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성격, 등장인물",
-        "en": "Many students talked about character after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 성격에 대해 이야기했다."
+        "en": "Who is your favorite character in this story?",
+        "en_ko": "이 이야기에서 네가 가장 좋아하는 등장인물은 누구니?"
       }
     ]
   },
@@ -12767,8 +12767,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "초콜릿",
-        "en": "Our group included chocolate in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 초콜릿을 포함했다."
+        "en": "We drank hot chocolate after playing in the snow.",
+        "en_ko": "우리는 눈밭에서 논 뒤에 따뜻한 핫초코를 마셨다."
       }
     ]
   },
@@ -12785,8 +12785,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선택",
-        "en": "Paying attention to choice helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 선택에 주의를 기울이면 도움이 된다."
+        "en": "Choosing fresh fruit over candy is a healthy choice.",
+        "en_ko": "사탕 대신 신선한 과일을 고르는 것은 건강한 선택이다."
       }
     ]
   },
@@ -12803,8 +12803,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원, 동그라미",
-        "en": "We read a short paragraph about circle in the workbook.",
-        "en_ko": "우리는 문제집에서 원에 관한 짧은 문단을 읽었다."
+        "en": "Everyone sat in a big circle on the gym floor.",
+        "en_ko": "모두가 체육관 바닥에 큰 원을 그리며 둘러앉았다."
       }
     ]
   },
@@ -12821,8 +12821,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "체리",
-        "en": "The teacher wrote cherry on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 체리를 적으셨다."
+        "en": "She put a red cherry on top of the ice cream.",
+        "en_ko": "그녀는 아이스크림 맨 위에 빨간 체리 하나를 올렸다."
       }
     ]
   },
@@ -12839,8 +12839,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기회, 가능성",
-        "en": "Paying attention to chance helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 기회에 주의를 기울이면 도움이 된다."
+        "en": "Do not miss your chance to ask questions in class.",
+        "en_ko": "수업 시간에 질문할 기회를 놓치지 마세요."
       }
     ]
   },
@@ -12857,8 +12857,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코치, 버스",
-        "en": "We read a short paragraph about coach in the workbook.",
-        "en_ko": "우리는 문제집에서 코치에 관한 짧은 문단을 읽었다."
+        "en": "Our basketball coach taught us a new passing drill.",
+        "en_ko": "우리 농구 코치님께서 새로운 패스 훈련을 가르쳐 주셨다."
       }
     ]
   },
@@ -12875,8 +12875,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고양이",
-        "en": "Many students talked about cat after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 고양이에 대해 이야기했다."
+        "en": "Our cat loves napping on the warm sunny windowsill.",
+        "en_ko": "우리 고양이는 따뜻하고 햇볕이 드는 창턱에서 낮잠 자는 것을 좋아한다."
       }
     ]
   },
@@ -12893,8 +12893,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "콘서트, 연주회",
-        "en": "Our group included concert in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 콘서트를 포함했다."
+        "en": "The school orchestra gave a wonderful winter concert.",
+        "en_ko": "학교 오케스트라가 멋진 겨울 연주회를 열었다."
       }
     ]
   },
@@ -12911,8 +12911,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고객, 손님",
-        "en": "The teacher wrote customer on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 고객을 적으셨다."
+        "en": "The baker smiled warmly at every customer.",
+        "en_ko": "제빵사는 모든 손님에게 따뜻하게 미소 지었다."
       }
     ]
   },
@@ -12929,8 +12929,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "광대",
-        "en": "The teacher wrote clown on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 광대를 적으셨다."
+        "en": "A funny clown juggled five colorful balls at the festival.",
+        "en_ko": "웃긴 광대가 축제에서 알록달록한 공 다섯 개로 저글링을 했다."
       }
     ]
   },
@@ -12947,8 +12947,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "커튼",
-        "en": "You can notice curtain in everyday conversations.",
-        "en_ko": "일상 대화에서도 커튼을 쉽게 찾아볼 수 있다."
+        "en": "Open the bedroom curtain to let in the morning light.",
+        "en_ko": "아침 햇살이 들어오도록 침실 커튼을 여세요."
       }
     ]
   },
@@ -12965,8 +12965,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수레, 카트",
-        "en": "We read a short paragraph about cart in the workbook.",
-        "en_ko": "우리는 문제집에서 수레에 관한 짧은 문단을 읽었다."
+        "en": "We pushed the shopping cart down the fruit aisle.",
+        "en_ko": "우리는 과일 통로를 따라 쇼핑 카트를 밀고 갔다."
       }
     ]
   },
@@ -12983,8 +12983,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "쿠키",
-        "en": "Paying attention to cookie helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 쿠키에 주의를 기울이면 도움이 된다."
+        "en": "Have a warm oatmeal cookie with a glass of milk.",
+        "en_ko": "우유 한 잔과 함께 따뜻한 오트밀 쿠키를 드세요."
       }
     ]
   },
@@ -13001,8 +13001,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "암호, 코드",
-        "en": "Many students talked about code after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 암호에 대해 이야기했다."
+        "en": "Enter the four-digit code to unlock the library locker.",
+        "en_ko": "도서관 사물함을 열려면 네 자리 비밀번호를 입력하세요."
       }
     ]
   },
@@ -13019,8 +13019,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칼라, 목줄",
-        "en": "You can notice collar in everyday conversations.",
-        "en_ko": "일상 대화에서도 칼라를 쉽게 찾아볼 수 있다."
+        "en": "Our dog wears a blue collar with a small name tag.",
+        "en_ko": "우리 강아지는 작은 이름표가 달린 파란 목줄을 차고 있다."
       }
     ]
   },
@@ -13037,8 +13037,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "당근",
-        "en": "The teacher wrote carrot on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 당근을 적으셨다."
+        "en": "The rabbit crunched happily on a fresh orange carrot.",
+        "en_ko": "토끼가 신선한 주황색 당근을 아삭아삭 맛있게 먹었다."
       }
     ]
   },
@@ -13055,8 +13055,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "만화",
-        "en": "We read a short paragraph about comic in the workbook.",
-        "en_ko": "우리는 문제집에서 만화에 관한 짧은 문단을 읽었다."
+        "en": "He likes reading funny comic books after finishing homework.",
+        "en_ko": "그는 숙제를 끝낸 뒤 재미있는 만화책 읽는 것을 좋아한다."
       }
     ]
   },
@@ -13073,8 +13073,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "회사, 함께 있음",
-        "en": "Many students talked about company after the lesson.",
-        "en_ko": "수업이 끝난 뒤 많은 학생이 회사에 대해 이야기했다."
+        "en": "My dad works for a clean-energy company.",
+        "en_ko": "우리 아빠는 청정에너지 회사에서 일하신다."
       }
     ]
   },
@@ -13091,8 +13091,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "횡단보도",
-        "en": "Our group included crosswalk in todays summary note.",
-        "en_ko": "우리 모둠은 오늘 요약 노트에 횡단보도를 포함했다."
+        "en": "Always use the crosswalk when crossing the main road.",
+        "en_ko": "큰길을 건널 때는 항상 횡단보도를 이용하세요."
       }
     ]
   },
@@ -13109,8 +13109,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모퉁이, 구석",
-        "en": "The teacher wrote corner on the board during class.",
-        "en_ko": "선생님은 수업 시간에 칠판에 모퉁이를 적으셨다."
+        "en": "Turn right at the corner next to the post office.",
+        "en_ko": "우체국 옆 모퉁이에서 오른쪽으로 도세요."
       }
     ]
   },
@@ -13127,8 +13127,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "둘, 한 쌍",
-        "en": "Paying attention to couple helps when reading new passages.",
-        "en_ko": "새 지문을 읽을 때 둘에 주의를 기울이면 도움이 된다."
+        "en": "Wait a couple of minutes for the soup to cool down.",
+        "en_ko": "수프가 식을 때까지 2~3분만 기다리세요."
       }
     ]
   },
@@ -13163,7 +13163,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "내부의",
-        "en": "The speaker gave a interior example in todays class.",
+        "en": "The speaker gave a interior example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 내부의 예시를 들어 주었다."
       }
     ]
@@ -13253,7 +13253,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "쓸쓸한, 외로운",
-        "en": "The speaker gave a lonesome example in todays class.",
+        "en": "The speaker gave a lonesome example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 쓸쓸한 예시를 들어 주었다."
       }
     ]
@@ -13307,7 +13307,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "다른, 색다른",
-        "en": "We noticed a different change in the teams progress.",
+        "en": "We noticed a different change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 다른 변화를 알아차렸다."
       }
     ]
@@ -13685,7 +13685,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "잦은, 빈번한",
-        "en": "We noticed a frequent change in the teams progress.",
+        "en": "We noticed a frequent change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 잦은 변화를 알아차렸다."
       }
     ]
@@ -13793,7 +13793,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "멜론",
-        "en": "Our group included melon in todays summary note.",
+        "en": "Our group included melon in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 멜론을 포함했다."
       }
     ]
@@ -13811,7 +13811,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "겸손한, 초라한",
-        "en": "The speaker gave a humble example in todays class.",
+        "en": "The speaker gave a humble example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 겸손한 예시를 들어 주었다."
       }
     ]
@@ -14117,7 +14117,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "다수의, 복합적인",
-        "en": "The speaker gave a multiple example in todays class.",
+        "en": "The speaker gave a multiple example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 다수의 예시를 들어 주었다."
       }
     ]
@@ -14226,7 +14226,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "최대의",
-        "en": "We noticed a maximum change in the teams progress.",
+        "en": "We noticed a maximum change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 최대의 변화를 알아차렸다."
       }
     ]
@@ -14352,7 +14352,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "합법적인",
-        "en": "The speaker gave a lawful example in todays class.",
+        "en": "The speaker gave a lawful example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 합법적인 예시를 들어 주었다."
       }
     ]
@@ -14820,7 +14820,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "내부의, 국내의",
-        "en": "We noticed a internal change in the teams progress.",
+        "en": "We noticed a internal change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 내부의 변화를 알아차렸다."
       }
     ]
@@ -14982,7 +14982,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "이동할 수 있는, 모바일의",
-        "en": "The speaker gave a mobile example in todays class.",
+        "en": "The speaker gave a mobile example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 이동할 수 있는 예시를 들어 주었다."
       }
     ]
@@ -15019,7 +15019,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "색인, 지수",
-        "en": "Our group included index in todays summary note.",
+        "en": "Our group included index in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 색인을 포함했다."
       }
     ]
@@ -15091,7 +15091,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비참한, 불쌍한",
-        "en": "We noticed a miserable change in the teams progress.",
+        "en": "We noticed a miserable change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 비참한 변화를 알아차렸다."
       }
     ]
@@ -15110,7 +15110,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "편리한, 이용하기 쉬운",
-        "en": "We noticed a convenient change in the teams progress.",
+        "en": "We noticed a convenient change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 편리한 변화를 알아차렸다."
       }
     ]
@@ -15182,7 +15182,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "논리적인",
-        "en": "We noticed a logical change in the teams progress.",
+        "en": "We noticed a logical change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 논리적인 변화를 알아차렸다."
       }
     ]
@@ -15254,7 +15254,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "금빛의, 황금기의",
-        "en": "The speaker gave a golden example in todays class.",
+        "en": "The speaker gave a golden example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 금빛의 예시를 들어 주었다."
       }
     ]
@@ -15452,7 +15452,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매듭",
-        "en": "Our group included knot in todays summary note.",
+        "en": "Our group included knot in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 매듭을 포함했다."
       }
     ]
@@ -15578,7 +15578,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "강력한, 거대한",
-        "en": "We noticed a mighty change in the teams progress.",
+        "en": "We noticed a mighty change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 강력한 변화를 알아차렸다."
       }
     ]
@@ -15596,7 +15596,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "감사하는, 고마워하는",
-        "en": "We noticed a grateful change in the teams progress.",
+        "en": "We noticed a grateful change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 감사하는 변화를 알아차렸다."
       }
     ]
@@ -15686,7 +15686,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "동일한, 똑같은",
-        "en": "The speaker gave a identical example in todays class.",
+        "en": "The speaker gave a identical example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 동일한 예시를 들어 주었다."
       }
     ]
@@ -15740,7 +15740,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무한한",
-        "en": "The speaker gave a infinite example in todays class.",
+        "en": "The speaker gave a infinite example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 무한한 예시를 들어 주었다."
       }
     ]
@@ -15794,7 +15794,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재료, 성분",
-        "en": "Our group included ingredient in todays summary note.",
+        "en": "Our group included ingredient in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 재료를 포함했다."
       }
     ]
@@ -15891,7 +15891,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "환자",
-        "en": "The nurse checked the patients chart before rounds.",
+        "en": "The nurse checked the patient's chart before rounds.",
         "en_ko": "간호사는 회진 전에 환자의 차트를 확인했다."
       }
     ]
@@ -15963,7 +15963,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "늦은, 최근의",
-        "en": "The speaker gave a late example in todays class.",
+        "en": "The speaker gave a late example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 늦은 예시를 들어 주었다."
       }
     ]
@@ -16053,7 +16053,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "제한된, 한정된",
-        "en": "We noticed a limited change in the teams progress.",
+        "en": "We noticed a limited change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 제한된 변화를 알아차렸다."
       }
     ]
@@ -16125,7 +16125,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "어지러운",
-        "en": "We noticed a dizzy change in the teams progress.",
+        "en": "We noticed a dizzy change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 어지러운 변화를 알아차렸다."
       }
     ]
@@ -16251,7 +16251,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "흥미진진한",
-        "en": "We noticed a exciting change in the teams progress.",
+        "en": "We noticed a exciting change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 흥미진진한 변화를 알아차렸다."
       }
     ]
@@ -16341,7 +16341,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "즐거운, 유쾌한",
-        "en": "The speaker gave a merry example in todays class.",
+        "en": "The speaker gave a merry example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 즐거운 예시를 들어 주었다."
       }
     ]
@@ -16485,7 +16485,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "희망찬",
-        "en": "We noticed a hopeful change in the teams progress.",
+        "en": "We noticed a hopeful change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 희망찬 변화를 알아차렸다."
       }
     ]
@@ -16521,7 +16521,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "얼어붙은, 냉동의",
-        "en": "The speaker gave a frozen example in todays class.",
+        "en": "The speaker gave a frozen example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 얼어붙은 예시를 들어 주었다."
       }
     ]
@@ -16630,7 +16630,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "낮은",
-        "en": "The speaker gave a low example in todays class.",
+        "en": "The speaker gave a low example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 낮은 예시를 들어 주었다."
       }
     ]
@@ -16666,7 +16666,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기억할 만한, 잊지 못할",
-        "en": "We noticed a memorable change in the teams progress.",
+        "en": "We noticed a memorable change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 기억할 만한 변화를 알아차렸다."
       }
     ]
@@ -16774,7 +16774,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "도덕적인",
-        "en": "The speaker gave a moral example in todays class.",
+        "en": "The speaker gave a moral example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 도덕적인 예시를 들어 주었다."
       }
     ]
@@ -16793,7 +16793,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "노력, 수고",
-        "en": "Our group included effort in todays summary note.",
+        "en": "Our group included effort in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 노력을 포함했다."
       }
     ]
@@ -16811,7 +16811,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "끔찍한",
-        "en": "We noticed a horrible change in the teams progress.",
+        "en": "We noticed a horrible change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 끔찍한 변화를 알아차렸다."
       }
     ]
@@ -17027,7 +17027,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "일반적인, 전반적인",
-        "en": "The speaker gave a general example in todays class.",
+        "en": "The speaker gave a general example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 일반적인 예시를 들어 주었다."
       }
     ]
@@ -17045,7 +17045,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "움직임, 운동",
-        "en": "Our group included movement in todays summary note.",
+        "en": "Our group included movement in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 움직임을 포함했다."
       }
     ]
@@ -17099,7 +17099,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "최소의",
-        "en": "We noticed a minimum change in the teams progress.",
+        "en": "We noticed a minimum change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 최소의 변화를 알아차렸다."
       }
     ]
@@ -17135,7 +17135,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "어리석은",
-        "en": "The speaker gave a foolish example in todays class.",
+        "en": "The speaker gave a foolish example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 어리석은 예시를 들어 주었다."
       }
     ]
@@ -17280,7 +17280,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상호 작용",
-        "en": "Our group included interaction in todays summary note.",
+        "en": "Our group included interaction in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 상호 작용을 포함했다."
       }
     ]
@@ -17298,7 +17298,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "게으른",
-        "en": "The speaker gave a lazy example in todays class.",
+        "en": "The speaker gave a lazy example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 게으른 예시를 들어 주었다."
       }
     ]
@@ -17316,7 +17316,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "제트기",
-        "en": "Our group included jet in todays summary note.",
+        "en": "Our group included jet in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 제트기를 포함했다."
       }
     ]
@@ -17460,7 +17460,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "닮음, 초상",
-        "en": "Our group included likeness in todays summary note.",
+        "en": "Our group included likeness in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 닮음을 포함했다."
       }
     ]
@@ -17496,7 +17496,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "열렬한, 예리한",
-        "en": "We noticed a keen change in the teams progress.",
+        "en": "We noticed a keen change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 열렬한 변화를 알아차렸다."
       }
     ]
@@ -17514,7 +17514,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "마스크, 가면",
-        "en": "Our group included mask in todays summary note.",
+        "en": "Our group included mask in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 마스크를 포함했다."
       }
     ]
@@ -17568,7 +17568,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "해양의, 바다의",
-        "en": "We noticed a marine change in the teams progress.",
+        "en": "We noticed a marine change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 해양의 변화를 알아차렸다."
       }
     ]
@@ -17658,7 +17658,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자유",
-        "en": "Our group included freedom in todays summary note.",
+        "en": "Our group included freedom in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 자유를 포함했다."
       }
     ]
@@ -17712,7 +17712,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "최종의, 마지막의",
-        "en": "We noticed a final change in the teams progress.",
+        "en": "We noticed a final change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 최종의 변화를 알아차렸다."
       }
     ]
@@ -17748,7 +17748,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "실내의",
-        "en": "We noticed a indoor change in the teams progress.",
+        "en": "We noticed a indoor change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 실내의 변화를 알아차렸다."
       }
     ]
@@ -17802,7 +17802,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "관심이 있는",
-        "en": "We noticed a interested change in the teams progress.",
+        "en": "We noticed a interested change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 관심이 있는 변화를 알아차렸다."
       }
     ]
@@ -17820,7 +17820,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "거대한",
-        "en": "The speaker gave a enormous example in todays class.",
+        "en": "The speaker gave a enormous example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 거대한 예시를 들어 주었다."
       }
     ]
@@ -17874,7 +17874,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지리, 지리학",
-        "en": "Our group included geography in todays summary note.",
+        "en": "Our group included geography in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 지리를 포함했다."
       }
     ]
@@ -17892,7 +17892,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복권, 추첨",
-        "en": "Our group included lottery in todays summary note.",
+        "en": "Our group included lottery in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 복권을 포함했다."
       }
     ]
@@ -17928,7 +17928,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "가장 좋아하는",
-        "en": "The speaker gave a favorite example in todays class.",
+        "en": "The speaker gave a favorite example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 가장 좋아하는 예시를 들어 주었다."
       }
     ]
@@ -17946,7 +17946,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자유주의적인, 관대한",
-        "en": "We noticed a liberal change in the teams progress.",
+        "en": "We noticed a liberal change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 자유주의적인 변화를 알아차렸다."
       }
     ]
@@ -17983,7 +17983,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "판단, 판결",
-        "en": "Our group included judgment in todays summary note.",
+        "en": "Our group included judgment in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 판단을 포함했다."
       }
     ]
@@ -18001,7 +18001,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "즉각적인",
-        "en": "The speaker gave a immediate example in todays class.",
+        "en": "The speaker gave a immediate example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 즉각적인 예시를 들어 주었다."
       }
     ]
@@ -18200,7 +18200,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "화로, 가정",
-        "en": "Our group included hearth in todays summary note.",
+        "en": "Our group included hearth in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 화로를 포함했다."
       }
     ]
@@ -18273,7 +18273,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "더 적은",
-        "en": "We noticed a fewer change in the teams progress.",
+        "en": "We noticed a fewer change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 더 적은 변화를 알아차렸다."
       }
     ]
@@ -18543,7 +18543,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성장, 발전",
-        "en": "Our group included growth in todays summary note.",
+        "en": "Our group included growth in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 성장을 포함했다."
       }
     ]
@@ -18579,7 +18579,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "헐거운, 느슨한",
-        "en": "The speaker gave a loose example in todays class.",
+        "en": "The speaker gave a loose example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 헐거운 예시를 들어 주었다."
       }
     ]
@@ -18633,7 +18633,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전설적인",
-        "en": "We noticed a legendary change in the teams progress.",
+        "en": "We noticed a legendary change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 전설적인 변화를 알아차렸다."
       }
     ]
@@ -18723,7 +18723,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "놀라운, 훌륭한",
-        "en": "The speaker gave a marvelous example in todays class.",
+        "en": "The speaker gave a marvelous example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 놀라운 예시를 들어 주었다."
       }
     ]
@@ -18777,7 +18777,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "영광",
-        "en": "Our group included glory in todays summary note.",
+        "en": "Our group included glory in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 영광을 포함했다."
       }
     ]
@@ -19101,7 +19101,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "금속의, 금속성의",
-        "en": "The speaker gave a metallic example in todays class.",
+        "en": "The speaker gave a metallic example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 금속의 예시를 들어 주었다."
       }
     ]
@@ -19119,7 +19119,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코끼리",
-        "en": "Our group included elephant in todays summary note.",
+        "en": "Our group included elephant in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 코끼리를 포함했다."
       }
     ]
@@ -19290,7 +19290,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "도움이 되는",
-        "en": "We noticed a helpful change in the teams progress.",
+        "en": "We noticed a helpful change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 도움이 되는 변화를 알아차렸다."
       }
     ]
@@ -19398,7 +19398,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "곤충",
-        "en": "Our group included insect in todays summary note.",
+        "en": "Our group included insect in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 곤충을 포함했다."
       }
     ]
@@ -19434,7 +19434,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "미터법의",
-        "en": "The speaker gave a metric example in todays class.",
+        "en": "The speaker gave a metric example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 미터법의 예시를 들어 주었다."
       }
     ]
@@ -19650,7 +19650,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "탐욕스러운",
-        "en": "We noticed a greedy change in the teams progress.",
+        "en": "We noticed a greedy change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 탐욕스러운 변화를 알아차렸다."
       }
     ]
@@ -19704,7 +19704,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "관대한, 넉넉한",
-        "en": "We noticed a generous change in the teams progress.",
+        "en": "We noticed a generous change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 관대한 변화를 알아차렸다."
       }
     ]
@@ -19776,7 +19776,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "수평의, 가로의",
-        "en": "The speaker gave a horizontal example in todays class.",
+        "en": "The speaker gave a horizontal example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 수평의 예시를 들어 주었다."
       }
     ]
@@ -19884,7 +19884,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "역사적으로 중요한",
-        "en": "The speaker gave a historic example in todays class.",
+        "en": "The speaker gave a historic example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 역사적으로 중요한 예시를 들어 주었다."
       }
     ]
@@ -19902,7 +19902,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "지적인",
-        "en": "We noticed a intellectual change in the teams progress.",
+        "en": "We noticed a intellectual change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 지적인 변화를 알아차렸다."
       }
     ]
@@ -19920,7 +19920,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "법적인, 합법의",
-        "en": "The speaker gave a legal example in todays class.",
+        "en": "The speaker gave a legal example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 법적인 예시를 들어 주었다."
       }
     ]
@@ -20010,7 +20010,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "내부의, 내면의",
-        "en": "We noticed a inner change in the teams progress.",
+        "en": "We noticed a inner change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 내부의 변화를 알아차렸다."
       }
     ]
@@ -20100,7 +20100,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유치원",
-        "en": "Our group included kindergarten in todays summary note.",
+        "en": "Our group included kindergarten in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 유치원을 포함했다."
       }
     ]
@@ -20190,7 +20190,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "충성스러운",
-        "en": "We noticed a loyal change in the teams progress.",
+        "en": "We noticed a loyal change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 충성스러운 변화를 알아차렸다."
       }
     ]
@@ -20479,7 +20479,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "축축한, 촉촉한",
-        "en": "The speaker gave a moist example in todays class.",
+        "en": "The speaker gave a moist example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 축축한 예시를 들어 주었다."
       }
     ]
@@ -20659,7 +20659,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불법적인",
-        "en": "We noticed a illegal change in the teams progress.",
+        "en": "We noticed a illegal change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 불법적인 변화를 알아차렸다."
       }
     ]
@@ -20677,7 +20677,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "농가",
-        "en": "Our group included farmhouse in todays summary note.",
+        "en": "Our group included farmhouse in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 농가를 포함했다."
       }
     ]
@@ -20767,7 +20767,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "사소한, 미성년의",
-        "en": "The speaker gave a minor example in todays class.",
+        "en": "The speaker gave a minor example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 사소한 예시를 들어 주었다."
       }
     ]
@@ -20911,7 +20911,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "중요한",
-        "en": "The speaker gave a important example in todays class.",
+        "en": "The speaker gave a important example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 중요한 예시를 들어 주었다."
       }
     ]
@@ -21037,7 +21037,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "중세의",
-        "en": "We noticed a medieval change in the teams progress.",
+        "en": "We noticed a medieval change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 중세의 변화를 알아차렸다."
       }
     ]
@@ -21145,7 +21145,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "단조로운",
-        "en": "We noticed a monotonous change in the teams progress.",
+        "en": "We noticed a monotonous change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 단조로운 변화를 알아차렸다."
       }
     ]
@@ -21488,7 +21488,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "익숙한, 친숙한",
-        "en": "The speaker gave a familiar example in todays class.",
+        "en": "The speaker gave a familiar example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 익숙한 예시를 들어 주었다."
       }
     ]
@@ -21632,7 +21632,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "적당한, 온건한",
-        "en": "The speaker gave a moderate example in todays class.",
+        "en": "The speaker gave a moderate example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 적당한 예시를 들어 주었다."
       }
     ]
@@ -21758,7 +21758,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "더 적은",
-        "en": "We noticed a less change in the teams progress.",
+        "en": "We noticed a less change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 더 적은 변화를 알아차렸다."
       }
     ]
@@ -21831,7 +21831,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "산이 많은",
-        "en": "The speaker gave a mountainous example in todays class.",
+        "en": "The speaker gave a mountainous example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 산이 많은 예시를 들어 주었다."
       }
     ]
@@ -21849,7 +21849,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불꽃",
-        "en": "Our group included flame in todays summary note.",
+        "en": "Our group included flame in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 불꽃을 포함했다."
       }
     ]
@@ -21939,7 +21939,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "통화의, 금전적인",
-        "en": "We noticed a monetary change in the teams progress.",
+        "en": "We noticed a monetary change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 통화의 변화를 알아차렸다."
       }
     ]
@@ -21957,7 +21957,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전기의",
-        "en": "We noticed a electric change in the teams progress.",
+        "en": "We noticed a electric change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 전기의 변화를 알아차렸다."
       }
     ]
@@ -21993,7 +21993,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이민자",
-        "en": "Our group included immigrant in todays summary note.",
+        "en": "Our group included immigrant in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 이민자를 포함했다."
       }
     ]
@@ -22048,7 +22048,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "깃털",
-        "en": "Our group included feather in todays summary note.",
+        "en": "Our group included feather in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 깃털을 포함했다."
       }
     ]
@@ -22066,7 +22066,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "같은, 동등한",
-        "en": "The speaker gave a equal example in todays class.",
+        "en": "The speaker gave a equal example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 같은 예시를 들어 주었다."
       }
     ]
@@ -22120,7 +22120,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무딘, 지루한",
-        "en": "We noticed a dull change in the teams progress.",
+        "en": "We noticed a dull change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 무딘 변화를 알아차렸다."
       }
     ]
@@ -22264,7 +22264,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "초기의, 처음의",
-        "en": "The speaker gave a initial example in todays class.",
+        "en": "The speaker gave a initial example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 초기의 예시를 들어 주었다."
       }
     ]
@@ -22282,7 +22282,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "의학의, 의료의",
-        "en": "The speaker gave a medical example in todays class.",
+        "en": "The speaker gave a medical example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 의학의 예시를 들어 주었다."
       }
     ]
@@ -22445,7 +22445,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "정신의, 마음의",
-        "en": "We noticed a mental change in the teams progress.",
+        "en": "We noticed a mental change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 정신의 변화를 알아차렸다."
       }
     ]
@@ -22463,7 +22463,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "안개 낀",
-        "en": "We noticed a foggy change in the teams progress.",
+        "en": "We noticed a foggy change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 안개 낀 변화를 알아차렸다."
       }
     ]
@@ -22499,7 +22499,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "진흙투성이의",
-        "en": "We noticed a muddy change in the teams progress.",
+        "en": "We noticed a muddy change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 진흙투성이의 변화를 알아차렸다."
       }
     ]
@@ -22535,7 +22535,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "웃기는, 재미있는",
-        "en": "The speaker gave a funny example in todays class.",
+        "en": "The speaker gave a funny example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 웃기는 예시를 들어 주었다."
       }
     ]
@@ -22607,7 +22607,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "질투하는, 부러워하는",
-        "en": "The speaker gave a jealous example in todays class.",
+        "en": "The speaker gave a jealous example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 질투하는 예시를 들어 주었다."
       }
     ]
@@ -22661,7 +22661,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "막대한, 엄청난",
-        "en": "We noticed a immense change in the teams progress.",
+        "en": "We noticed a immense change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 막대한 변화를 알아차렸다."
       }
     ]
@@ -22715,7 +22715,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지시, 설명서",
-        "en": "Our group included instruction in todays summary note.",
+        "en": "Our group included instruction in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 지시를 포함했다."
       }
     ]
@@ -22770,7 +22770,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "믿을 수 없는, 대단한",
-        "en": "The speaker gave a incredible example in todays class.",
+        "en": "The speaker gave a incredible example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 믿을 수 없는 예시를 들어 주었다."
       }
     ]
@@ -22842,7 +22842,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수도사",
-        "en": "Our group included monk in todays summary note.",
+        "en": "Our group included monk in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 수도사를 포함했다."
       }
     ]
@@ -22914,7 +22914,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "장엄한, 훌륭한",
-        "en": "We noticed a magnificent change in the teams progress.",
+        "en": "We noticed a magnificent change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 장엄한 변화를 알아차렸다."
       }
     ]
@@ -22968,7 +22968,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "신성한, 성스러운",
-        "en": "We noticed a holy change in the teams progress.",
+        "en": "We noticed a holy change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 신성한 변화를 알아차렸다."
       }
     ]
@@ -23256,7 +23256,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "포도나무",
-        "en": "Our group included grapevine in todays summary note.",
+        "en": "Our group included grapevine in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 포도나무를 포함했다."
       }
     ]
@@ -23274,7 +23274,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "평생의",
-        "en": "The speaker gave a lifelong example in todays class.",
+        "en": "The speaker gave a lifelong example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 평생의 예시를 들어 주었다."
       }
     ]
@@ -23292,7 +23292,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "갈기",
-        "en": "Our group included mane in todays summary note.",
+        "en": "Our group included mane in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 갈기를 포함했다."
       }
     ]
@@ -23400,7 +23400,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "온화한, 순한",
-        "en": "The speaker gave a mild example in todays class.",
+        "en": "The speaker gave a mild example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 온화한 예시를 들어 주었다."
       }
     ]
@@ -23581,7 +23581,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "성숙한, 다 자란",
-        "en": "The speaker gave a mature example in todays class.",
+        "en": "The speaker gave a mature example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 성숙한 예시를 들어 주었다."
       }
     ]
@@ -23877,7 +23877,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기관차",
-        "en": "Our group included locomotive in todays summary note.",
+        "en": "Our group included locomotive in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 기관차를 포함했다."
       }
     ]
@@ -23913,7 +23913,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "우아한",
-        "en": "We noticed a graceful change in the teams progress.",
+        "en": "We noticed a graceful change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 우아한 변화를 알아차렸다."
       }
     ]
@@ -23949,7 +23949,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "하녀, 메이드",
-        "en": "Our group included maid in todays summary note.",
+        "en": "Our group included maid in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 하녀를 포함했다."
       }
     ]
@@ -23985,7 +23985,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가사",
-        "en": "Our group included lyrics in todays summary note.",
+        "en": "Our group included lyrics in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 가사를 포함했다."
       }
     ]
@@ -24147,7 +24147,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "해로운",
-        "en": "The speaker gave a harmful example in todays class.",
+        "en": "The speaker gave a harmful example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 해로운 예시를 들어 주었다."
       }
     ]
@@ -24165,7 +24165,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "손위의, 연장자의",
-        "en": "The speaker gave a elder example in todays class.",
+        "en": "The speaker gave a elder example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 손위의 예시를 들어 주었다."
       }
     ]
@@ -24219,7 +24219,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "일상의, 매일의",
-        "en": "The speaker gave a everyday example in todays class.",
+        "en": "The speaker gave a everyday example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 일상의 예시를 들어 주었다."
       }
     ]
@@ -24273,7 +24273,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "농담",
-        "en": "Our group included joke in todays summary note.",
+        "en": "Our group included joke in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 농담을 포함했다."
       }
     ]
@@ -24291,7 +24291,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "조급한, 참을성 없는",
-        "en": "The speaker gave a impatient example in todays class.",
+        "en": "The speaker gave a impatient example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 조급한 예시를 들어 주었다."
       }
     ]
@@ -24327,7 +24327,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "소리가 큰",
-        "en": "The speaker gave a loud example in todays class.",
+        "en": "The speaker gave a loud example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 소리가 큰 예시를 들어 주었다."
       }
     ]
@@ -24363,7 +24363,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비싼",
-        "en": "We noticed a expensive change in the teams progress.",
+        "en": "We noticed a expensive change in the team's progress.",
         "en_ko": "우리는 팀의 진척에서 비싼 변화를 알아차렸다."
       }
     ]
@@ -24399,7 +24399,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "운이 좋은",
-        "en": "The speaker gave a lucky example in todays class.",
+        "en": "The speaker gave a lucky example in today's class.",
         "en_ko": "발표자는 오늘 수업에서 운이 좋은 예시를 들어 주었다."
       }
     ]
@@ -24687,7 +24687,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장례식",
-        "en": "Our group included funeral in todays summary note.",
+        "en": "Our group included funeral in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 장례식을 포함했다."
       }
     ]
@@ -24741,7 +24741,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재킷, 외투",
-        "en": "Our group included jacket in todays summary note.",
+        "en": "Our group included jacket in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 재킷을 포함했다."
       }
     ]
@@ -24795,7 +24795,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "세부 사항",
-        "en": "Our group included detail in todays summary note.",
+        "en": "Our group included detail in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 세부 사항을 포함했다."
       }
     ]
@@ -25065,7 +25065,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "영웅",
-        "en": "Our group included hero in todays summary note.",
+        "en": "Our group included hero in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 영웅을 포함했다."
       }
     ]
@@ -25137,7 +25137,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "핸드백",
-        "en": "Our group included handbag in todays summary note.",
+        "en": "Our group included handbag in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 핸드백을 포함했다."
       }
     ]
@@ -25227,7 +25227,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지능, 정보",
-        "en": "Our group included intelligence in todays summary note.",
+        "en": "Our group included intelligence in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 지능을 포함했다."
       }
     ]
@@ -25245,7 +25245,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "음악가",
-        "en": "Our group included musician in todays summary note.",
+        "en": "Our group included musician in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 음악가를 포함했다."
       }
     ]
@@ -25371,7 +25371,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정도, 학위",
-        "en": "Our group included degree in todays summary note.",
+        "en": "Our group included degree in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 정도를 포함했다."
       }
     ]
@@ -26128,7 +26128,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의미, 뜻",
-        "en": "Our group included meaning in todays summary note.",
+        "en": "Our group included meaning in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 의미를 포함했다."
       }
     ]
@@ -26164,7 +26164,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소설, 허구",
-        "en": "Our group included fiction in todays summary note.",
+        "en": "Our group included fiction in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 소설을 포함했다."
       }
     ]
@@ -26200,7 +26200,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수확",
-        "en": "Our group included harvest in todays summary note.",
+        "en": "Our group included harvest in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 수확을 포함했다."
       }
     ]
@@ -26506,7 +26506,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "분자",
-        "en": "Our group included molecule in todays summary note.",
+        "en": "Our group included molecule in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 분자를 포함했다."
       }
     ]
@@ -26560,7 +26560,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "금속",
-        "en": "Our group included metal in todays summary note.",
+        "en": "Our group included metal in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 금속을 포함했다."
       }
     ]
@@ -26596,7 +26596,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시험",
-        "en": "Our group included exam in todays summary note.",
+        "en": "Our group included exam in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 시험을 포함했다."
       }
     ]
@@ -26614,7 +26614,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "직무 태만, 의료 과실",
-        "en": "Our group included malpractice in todays summary note.",
+        "en": "Our group included malpractice in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 직무 태만을 포함했다."
       }
     ]
@@ -26632,7 +26632,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "갤러리, 화랑",
-        "en": "Our group included gallery in todays summary note.",
+        "en": "Our group included gallery in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 갤러리를 포함했다."
       }
     ]
@@ -26668,7 +26668,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "백만",
-        "en": "Our group included million in todays summary note.",
+        "en": "Our group included million in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 백만을 포함했다."
       }
     ]
@@ -26722,7 +26722,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "마커, 표지",
-        "en": "Our group included marker in todays summary note.",
+        "en": "Our group included marker in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 마커를 포함했다."
       }
     ]
@@ -26794,7 +26794,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유머, 해학",
-        "en": "Our group included humor in todays summary note.",
+        "en": "Our group included humor in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 유머를 포함했다."
       }
     ]
@@ -26866,7 +26866,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "빙산",
-        "en": "Our group included iceberg in todays summary note.",
+        "en": "Our group included iceberg in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 빙산을 포함했다."
       }
     ]
@@ -27046,7 +27046,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "갈고리",
-        "en": "Our group included hook in todays summary note.",
+        "en": "Our group included hook in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 갈고리를 포함했다."
       }
     ]
@@ -27190,7 +27190,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "현미경",
-        "en": "Our group included microscope in todays summary note.",
+        "en": "Our group included microscope in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 현미경을 포함했다."
       }
     ]
@@ -27244,7 +27244,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "측정, 치수",
-        "en": "Our group included measurement in todays summary note.",
+        "en": "Our group included measurement in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 측정을 포함했다."
       }
     ]
@@ -27298,7 +27298,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "약, 의학",
-        "en": "Our group included medicine in todays summary note.",
+        "en": "Our group included medicine in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 약을 포함했다."
       }
     ]
@@ -27532,7 +27532,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "마법, 마술",
-        "en": "Our group included magic in todays summary note.",
+        "en": "Our group included magic in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 마법을 포함했다."
       }
     ]
@@ -27802,7 +27802,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무용수",
-        "en": "Our group included dancer in todays summary note.",
+        "en": "Our group included dancer in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 무용수를 포함했다."
       }
     ]
@@ -28054,7 +28054,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "축구, 미식축구",
-        "en": "Our group included football in todays summary note.",
+        "en": "Our group included football in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 축구를 포함했다."
       }
     ]
@@ -28126,7 +28126,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "단풍나무",
-        "en": "Our group included maple in todays summary note.",
+        "en": "Our group included maple in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 단풍나무를 포함했다."
       }
     ]
@@ -28252,7 +28252,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "골프",
-        "en": "Our group included golf in todays summary note.",
+        "en": "Our group included golf in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 골프를 포함했다."
       }
     ]
@@ -28288,7 +28288,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "어머니",
-        "en": "Our group included mother in todays summary note.",
+        "en": "Our group included mother in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 어머니를 포함했다."
       }
     ]
@@ -28306,7 +28306,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "숙녀, 여성",
-        "en": "Our group included lady in todays summary note.",
+        "en": "Our group included lady in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 숙녀를 포함했다."
       }
     ]
@@ -28360,7 +28360,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "남은 음식, 잔여물",
-        "en": "Our group included leftover in todays summary note.",
+        "en": "Our group included leftover in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 남은 음식을 포함했다."
       }
     ]
@@ -28378,7 +28378,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "결승선",
-        "en": "Our group included finish line in todays summary note.",
+        "en": "Our group included finish line in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 결승선을 포함했다."
       }
     ]
@@ -28432,7 +28432,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유아",
-        "en": "Our group included infant in todays summary note.",
+        "en": "Our group included infant in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 유아를 포함했다."
       }
     ]
@@ -28450,7 +28450,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연",
-        "en": "Our group included kite in todays summary note.",
+        "en": "Our group included kite in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 연을 포함했다."
       }
     ]
@@ -28630,7 +28630,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모두, 누구나",
-        "en": "Our group included everybody in todays summary note.",
+        "en": "Our group included everybody in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 모두를 포함했다."
       }
     ]
@@ -28739,7 +28739,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오토바이",
-        "en": "Our group included motorcycle in todays summary note.",
+        "en": "Our group included motorcycle in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 오토바이를 포함했다."
       }
     ]
@@ -29045,7 +29045,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조국, 고향",
-        "en": "Our group included homeland in todays summary note.",
+        "en": "Our group included homeland in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 조국을 포함했다."
       }
     ]
@@ -29117,7 +29117,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상속인, 후계자",
-        "en": "Our group included heir in todays summary note.",
+        "en": "Our group included heir in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 상속인을 포함했다."
       }
     ]
@@ -29351,7 +29351,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "변명, 양해",
-        "en": "Our group included excuse in todays summary note.",
+        "en": "Our group included excuse in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 변명을 포함했다."
       }
     ]
@@ -29387,7 +29387,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "차선, 좁은 길",
-        "en": "Our group included lane in todays summary note.",
+        "en": "Our group included lane in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 차선을 포함했다."
       }
     ]
@@ -29676,7 +29676,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "층, 겹",
-        "en": "Our group included layer in todays summary note.",
+        "en": "Our group included layer in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 층을 포함했다."
       }
     ]
@@ -29839,7 +29839,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자유",
-        "en": "Our group included liberty in todays summary note.",
+        "en": "Our group included liberty in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 자유를 포함했다."
       }
     ]
@@ -29911,7 +29911,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "목재",
-        "en": "Our group included lumber in todays summary note.",
+        "en": "Our group included lumber in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 목재를 포함했다."
       }
     ]
@@ -29929,7 +29929,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "표제, 헤드라인",
-        "en": "Our group included headline in todays summary note.",
+        "en": "Our group included headline in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 표제를 포함했다."
       }
     ]
@@ -30001,7 +30001,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "방향, 지시",
-        "en": "Our group included direction in todays summary note.",
+        "en": "Our group included direction in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 방향을 포함했다."
       }
     ]
@@ -30055,7 +30055,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부상, 상처",
-        "en": "Our group included injury in todays summary note.",
+        "en": "Our group included injury in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 부상을 포함했다."
       }
     ]
@@ -30145,7 +30145,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매트",
-        "en": "Our group included mat in todays summary note.",
+        "en": "Our group included mat in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 매트를 포함했다."
       }
     ]
@@ -30271,7 +30271,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "여가, 한가한 시간",
-        "en": "Our group included leisure in todays summary note.",
+        "en": "Our group included leisure in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 여가를 포함했다."
       }
     ]
@@ -30379,7 +30379,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "평생, 일생",
-        "en": "Our group included lifetime in todays summary note.",
+        "en": "Our group included lifetime in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 평생을 포함했다."
       }
     ]
@@ -30487,7 +30487,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "리터",
-        "en": "Our group included liter in todays summary note.",
+        "en": "Our group included liter in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 리터를 포함했다."
       }
     ]
@@ -30559,7 +30559,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "12개, 한 타스",
-        "en": "Our group included dozen in todays summary note.",
+        "en": "Our group included dozen in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 12개를 포함했다."
       }
     ]
@@ -30631,7 +30631,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기억, 기억력",
-        "en": "Our group included memory in todays summary note.",
+        "en": "Our group included memory in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 기억을 포함했다."
       }
     ]
@@ -31045,7 +31045,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개구리뜀",
-        "en": "Our group included frog jump in todays summary note.",
+        "en": "Our group included frog jump in today's summary note.",
         "en_ko": "우리 모둠은 오늘 요약 노트에 개구리뜀을 포함했다."
       }
     ]
@@ -31297,7 +31297,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "신체적인, 물리적인",
-        "en": "The speaker gave a physical example during todays English class.",
+        "en": "The speaker gave a physical example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 신체적으로 예시를 들어 주었다."
       }
     ]
@@ -31460,7 +31460,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "당파적인",
-        "en": "The speaker gave a partisan example during todays English class.",
+        "en": "The speaker gave a partisan example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 당파적으로 예시를 들어 주었다."
       }
     ]
@@ -31622,7 +31622,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "장난기 많은, 쾌활한",
-        "en": "The speaker gave a playful example during todays English class.",
+        "en": "The speaker gave a playful example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 장난기 많게 예시를 들어 주었다."
       }
     ]
@@ -31712,7 +31712,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "보통의, 정상적인",
-        "en": "The speaker gave a normal example during todays English class.",
+        "en": "The speaker gave a normal example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 보통 방식으로 예시를 들어 주었다."
       }
     ]
@@ -32198,7 +32198,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "이상한, 홀수의",
-        "en": "The speaker gave an odd example during todays English class.",
+        "en": "The speaker gave an odd example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 이상하게 예시를 들어 주었다."
       }
     ]
@@ -32756,7 +32756,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비례하는",
-        "en": "The speaker gave a proportional example during todays English class.",
+        "en": "The speaker gave a proportional example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 비례하는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -32774,7 +32774,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "정통의, 전통적인",
-        "en": "The speaker gave an orthodox example during todays English class.",
+        "en": "The speaker gave an orthodox example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 정통 방식으로 예시를 들어 주었다."
       }
     ]
@@ -32828,7 +32828,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "공식적인",
-        "en": "The speaker gave an official example during todays English class.",
+        "en": "The speaker gave an official example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 공식적으로 예시를 들어 주었다."
       }
     ]
@@ -33008,7 +33008,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "괜찮은, 좋은",
-        "en": "The speaker gave an okay example during todays English class.",
+        "en": "The speaker gave an okay example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 괜찮게 예시를 들어 주었다."
       }
     ]
@@ -33839,7 +33839,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "합리적인, 타당한",
-        "en": "The speaker gave a reasonable example during todays English class.",
+        "en": "The speaker gave a reasonable example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 합리적으로 예시를 들어 주었다."
       }
     ]
@@ -33983,7 +33983,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "마지못해 하는, 꺼리는",
-        "en": "The speaker gave a reluctant example during todays English class.",
+        "en": "The speaker gave a reluctant example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 마지못해 하는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -34001,7 +34001,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "허세 부리는, 잘난 체하는",
-        "en": "The speaker gave a pretentious example during todays English class.",
+        "en": "The speaker gave a pretentious example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 허세 부리는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -34127,7 +34127,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "인기 있는, 대중적인",
-        "en": "The speaker gave a popular example during todays English class.",
+        "en": "The speaker gave a popular example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 인기 있는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -34290,7 +34290,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "더 바람직한",
-        "en": "The speaker gave a preferable example during todays English class.",
+        "en": "The speaker gave a preferable example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 더 바람직하게 예시를 들어 주었다."
       }
     ]
@@ -34561,7 +34561,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~에 관하여",
-        "en": "I have a quick question regarding tomorrows field trip.",
+        "en": "I have a quick question regarding tomorrow's field trip.",
         "en_ko": "내일 현장 체험학습에 관해 궁금한 점이 하나 있습니다."
       }
     ]
@@ -34903,7 +34903,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "위험한",
-        "en": "The speaker gave a perilous example during todays English class.",
+        "en": "The speaker gave a perilous example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 위험하게 예시를 들어 주었다."
       }
     ]
@@ -35245,7 +35245,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "애처로운, 한심한",
-        "en": "The speaker gave a pathetic example during todays English class.",
+        "en": "The speaker gave a pathetic example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 애처로운 방식으로 예시를 들어 주었다."
       }
     ]
@@ -35426,7 +35426,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "철학적인",
-        "en": "The speaker gave a philosophical example during todays English class.",
+        "en": "The speaker gave a philosophical example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 철학적으로 예시를 들어 주었다."
       }
     ]
@@ -35678,7 +35678,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "쾌적한, 기분 좋은",
-        "en": "The speaker gave a pleasant example during todays English class.",
+        "en": "The speaker gave a pleasant example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 쾌적하게 예시를 들어 주었다."
       }
     ]
@@ -36506,7 +36506,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "토착의, 모국의",
-        "en": "The speaker gave a native example during todays English class.",
+        "en": "The speaker gave a native example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 토착 방식으로 예시를 들어 주었다."
       }
     ]
@@ -36668,7 +36668,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "객관적인",
-        "en": "The speaker gave an objective example during todays English class.",
+        "en": "The speaker gave an objective example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 객관적으로 예시를 들어 주었다."
       }
     ]
@@ -36830,7 +36830,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "긴장된, 신경질적인",
-        "en": "The speaker gave a nervous example during todays English class.",
+        "en": "The speaker gave a nervous example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 긴장된 방식으로 예시를 들어 주었다."
       }
     ]
@@ -37100,7 +37100,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "선택적인",
-        "en": "The speaker gave an optional example during todays English class.",
+        "en": "The speaker gave an optional example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 선택적으로 예시를 들어 주었다."
       }
     ]
@@ -37226,7 +37226,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "규칙적인, 정기적인",
-        "en": "The speaker gave a regular example during todays English class.",
+        "en": "The speaker gave a regular example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 규칙적으로 예시를 들어 주었다."
       }
     ]
@@ -37496,7 +37496,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전문적인, 프로의",
-        "en": "The speaker gave a professional example during todays English class.",
+        "en": "The speaker gave a professional example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 전문적으로 예시를 들어 주었다."
       }
     ]
@@ -37532,7 +37532,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "구두의, 구강의",
-        "en": "The speaker gave an oral example during todays English class.",
+        "en": "The speaker gave an oral example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 구두 방식으로 예시를 들어 주었다."
       }
     ]
@@ -37730,7 +37730,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "지역의",
-        "en": "The speaker gave a regional example during todays English class.",
+        "en": "The speaker gave a regional example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 지역 방식으로 예시를 들어 주었다."
       }
     ]
@@ -37856,7 +37856,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "실용적인, 현실적인",
-        "en": "The speaker gave a practical example during todays English class.",
+        "en": "The speaker gave a practical example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 실용적으로 예시를 들어 주었다."
       }
     ]
@@ -38108,7 +38108,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "풍부한",
-        "en": "The speaker gave a plentiful example during todays English class.",
+        "en": "The speaker gave a plentiful example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 풍부하게 예시를 들어 주었다."
       }
     ]
@@ -38234,7 +38234,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "명백한, 소박한, 평원",
-        "en": "The speaker gave a plain example during todays English class.",
+        "en": "The speaker gave a plain example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 명백하게 예시를 들어 주었다."
       }
     ]
@@ -38505,7 +38505,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "고통 없는",
-        "en": "The speaker gave a painless example during todays English class.",
+        "en": "The speaker gave a painless example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 고통 없는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -39191,7 +39191,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기한이 지난",
-        "en": "The speaker gave an overdue example during todays English class.",
+        "en": "The speaker gave an overdue example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 기한이 지난 방식으로 예시를 들어 주었다."
       }
     ]
@@ -39462,7 +39462,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상쾌한, 신선한",
-        "en": "The speaker gave a refreshing example during todays English class.",
+        "en": "The speaker gave a refreshing example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 상쾌하게 예시를 들어 주었다."
       }
     ]
@@ -39570,7 +39570,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "이름 없는",
-        "en": "The speaker gave a nameless example during todays English class.",
+        "en": "The speaker gave a nameless example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 이름 없는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -39805,7 +39805,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상호 간의, 호혜적인",
-        "en": "The speaker gave a reciprocal example during todays English class.",
+        "en": "The speaker gave a reciprocal example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 상호 간 방식으로 예시를 들어 주었다."
       }
     ]
@@ -39931,7 +39931,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "수직의",
-        "en": "The speaker gave a perpendicular example during todays English class.",
+        "en": "The speaker gave a perpendicular example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 수직 방식으로 예시를 들어 주었다."
       }
     ]
@@ -40129,7 +40129,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불투명한",
-        "en": "The speaker gave an opaque example during todays English class.",
+        "en": "The speaker gave an opaque example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 불투명하게 예시를 들어 주었다."
       }
     ]
@@ -40417,7 +40417,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "정치적인",
-        "en": "The speaker gave a political example during todays English class.",
+        "en": "The speaker gave a political example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 정치적으로 예시를 들어 주었다."
       }
     ]
@@ -40471,7 +40471,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자격이 있는",
-        "en": "The speaker gave a qualified example during todays English class.",
+        "en": "The speaker gave a qualified example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 자격이 있는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -40525,7 +40525,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "말을 못하는, 음소거된",
-        "en": "The speaker gave a mute example during todays English class.",
+        "en": "The speaker gave a mute example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 말을 못하는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -40687,7 +40687,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "낭비하는, 방탕한",
-        "en": "The speaker gave a prodigal example during todays English class.",
+        "en": "The speaker gave a prodigal example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 낭비하는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -41175,7 +41175,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "만연하는, 스며드는",
-        "en": "The speaker gave a pervasive example during todays English class.",
+        "en": "The speaker gave a pervasive example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 만연하는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -41319,7 +41319,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "눈에 띄는",
-        "en": "The speaker gave a noticeable example during todays English class.",
+        "en": "The speaker gave a noticeable example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 눈에 띄는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -41538,7 +41538,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "명망 있는, 일류의",
-        "en": "The speaker gave a prestigious example during todays English class.",
+        "en": "The speaker gave a prestigious example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 명망 있는 모습으로 예시를 들어 주었다."
       }
     ]
@@ -41700,7 +41700,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "지불해야 할",
-        "en": "The speaker gave a payable example during todays English class.",
+        "en": "The speaker gave a payable example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 지불해야 할 방식으로 예시를 들어 주었다."
       }
     ]
@@ -41808,7 +41808,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부정적인, 음수의",
-        "en": "The speaker gave a negative example during todays English class.",
+        "en": "The speaker gave a negative example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 부정적으로 예시를 들어 주었다."
       }
     ]
@@ -41934,7 +41934,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "능숙한, 숙달된",
-        "en": "The speaker gave a proficient example during todays English class.",
+        "en": "The speaker gave a proficient example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 능숙하게 예시를 들어 주었다."
       }
     ]
@@ -42024,7 +42024,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "빨간색의",
-        "en": "The speaker gave a red example during todays English class.",
+        "en": "The speaker gave a red example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 빨간색 방식으로 예시를 들어 주었다."
       }
     ]
@@ -42078,7 +42078,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "적절한, 타당한",
-        "en": "The speaker gave a pertinent example during todays English class.",
+        "en": "The speaker gave a pertinent example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 적절하게 예시를 들어 주었다."
       }
     ]
@@ -42655,7 +42655,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부계의, 아버지다운",
-        "en": "The speaker gave a paternal example during todays English class.",
+        "en": "The speaker gave a paternal example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 부계 방식으로 예시를 들어 주었다."
       }
     ]
@@ -42673,7 +42673,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "최근의",
-        "en": "The speaker gave a recent example during todays English class.",
+        "en": "The speaker gave a recent example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 최근 방식으로 예시를 들어 주었다."
       }
     ]
@@ -43143,7 +43143,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "당황한, 어리둥절한",
-        "en": "The speaker gave a puzzled example during todays English class.",
+        "en": "The speaker gave a puzzled example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 당황하게 예시를 들어 주었다."
       }
     ]
@@ -43161,7 +43161,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유감스러운",
-        "en": "The speaker gave a regrettable example during todays English class.",
+        "en": "The speaker gave a regrettable example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 유감스러운 방식으로 예시를 들어 주었다."
       }
     ]
@@ -43716,7 +43716,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불쾌한, 심술궂은",
-        "en": "The speaker gave a nasty example during todays English class.",
+        "en": "The speaker gave a nasty example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 불쾌하게 예시를 들어 주었다."
       }
     ]
@@ -43914,7 +43914,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "인종의",
-        "en": "The speaker gave a racial example during todays English class.",
+        "en": "The speaker gave a racial example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 인종 방식으로 예시를 들어 주었다."
       }
     ]
@@ -44257,7 +44257,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "외향적인, 퇴임하는",
-        "en": "The speaker gave an outgoing example during todays English class.",
+        "en": "The speaker gave an outgoing example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 외향적으로 예시를 들어 주었다."
       }
     ]
@@ -44329,7 +44329,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "영구적인",
-        "en": "The speaker gave a permanent example during todays English class.",
+        "en": "The speaker gave a permanent example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 영구적으로 예시를 들어 주었다."
       }
     ]
@@ -44545,7 +44545,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "완벽한",
-        "en": "The speaker gave a perfect example during todays English class.",
+        "en": "The speaker gave a perfect example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 완벽하게 예시를 들어 주었다."
       }
     ]
@@ -44707,7 +44707,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "종교적인",
-        "en": "The speaker gave a religious example during todays English class.",
+        "en": "The speaker gave a religious example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 종교적으로 예시를 들어 주었다."
       }
     ]
@@ -45506,7 +45506,7 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "적절한, 알맞은",
-        "en": "The speaker gave a proper example during todays English class.",
+        "en": "The speaker gave a proper example during today's English class.",
         "en_ko": "발표자는 오늘 영어 수업 중에 적절하게 예시를 들어 주었다."
       }
     ]
@@ -53049,7 +53049,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "묘지",
-        "en": "I wrote down cemetery in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cemetery in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cemetery(묘지)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -53103,7 +53103,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "큰 동굴",
-        "en": "I wrote down cavern in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cavern in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cavern(큰 동굴)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -53265,7 +53265,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "캡슐",
-        "en": "I wrote down capsule in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down capsule in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 capsule(캡슐)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -53895,7 +53895,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "흠, 결점",
-        "en": "I wrote down blemish in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down blemish in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 blemish(흠)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -53967,7 +53967,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "세기, 100년",
-        "en": "I wrote down century in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down century in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 century(세기)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -54075,7 +54075,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "침팬지",
-        "en": "I wrote down chimpanzee in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down chimpanzee in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 chimpanzee(침팬지)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -54129,7 +54129,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "밤, 밤나무",
-        "en": "I wrote down chestnut in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down chestnut in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 chestnut(밤)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -54363,7 +54363,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "청소년, 청소년기의",
-        "en": "I wrote down adolescent in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down adolescent in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 adolescent(청소년)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -54399,7 +54399,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대성당",
-        "en": "I wrote down cathedral in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cathedral in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cathedral(대성당)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -54435,7 +54435,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기압계, 지표",
-        "en": "I wrote down barometer in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down barometer in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 barometer(기압계)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -54525,7 +54525,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "애정, 호감",
-        "en": "I wrote down affection in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down affection in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 affection(애정)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -54597,7 +54597,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "브레이크, 제동장치",
-        "en": "I wrote down brake in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down brake in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 brake(브레이크)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -55083,7 +55083,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "우려, 관심, 관련되다",
-        "en": "I wrote down concern in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down concern in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 concern(우려)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -55505,7 +55505,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고장, 붕괴, 세부 분석",
-        "en": "I wrote down breakdown in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down breakdown in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 breakdown(고장)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -56245,7 +56245,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수혜자",
-        "en": "I wrote down beneficiary in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down beneficiary in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 beneficiary(수혜자)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -56731,7 +56731,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개념, 구상",
-        "en": "I wrote down conception in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down conception in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 conception(개념)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -56839,7 +56839,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "식민지, 군집",
-        "en": "I wrote down colony in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down colony in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 colony(식민지)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -57128,7 +57128,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통로, 복도",
-        "en": "I wrote down aisle in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down aisle in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 aisle(통로)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -57146,7 +57146,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "믿음, 신념",
-        "en": "I wrote down belief in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down belief in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 belief(믿음)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -57668,7 +57668,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중독자",
-        "en": "I wrote down addict in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down addict in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 addict(중독자)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -57740,7 +57740,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뻣뻣한 털, 곤두서다",
-        "en": "I wrote down bristle in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bristle in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bristle(뻣뻣한 털)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -57776,7 +57776,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "음향학, 음향 효과",
-        "en": "I wrote down acoustics in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down acoustics in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 acoustics(음향학)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -57794,7 +57794,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "더없는 행복",
-        "en": "I wrote down bliss in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bliss in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bliss(더없는 행복)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -57938,7 +57938,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수하물",
-        "en": "I wrote down baggage in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down baggage in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 baggage(수하물)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -57956,7 +57956,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "확실성",
-        "en": "I wrote down certainty in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down certainty in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 certainty(확실성)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -58046,7 +58046,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "보리",
-        "en": "I wrote down barley in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down barley in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 barley(보리)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -58226,7 +58226,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "회로, 순회",
-        "en": "I wrote down circuit in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down circuit in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 circuit(회로)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -58514,7 +58514,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "괴롭히는 사람, 괴롭히다",
-        "en": "I wrote down bully in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bully in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bully(괴롭히는 사람)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -58712,7 +58712,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지도책",
-        "en": "I wrote down atlas in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down atlas in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 atlas(지도책)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -58928,7 +58928,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불안, 염려, 열망",
-        "en": "I wrote down anxiety in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down anxiety in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 anxiety(불안)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -59000,7 +59000,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "숯",
-        "en": "I wrote down charcoal in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down charcoal in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 charcoal(숯)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -59540,7 +59540,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코코아",
-        "en": "I wrote down cocoa in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cocoa in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cocoa(코코아)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -59612,7 +59612,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "야만인",
-        "en": "I wrote down barbarian in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down barbarian in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 barbarian(야만인)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -59702,7 +59702,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "포로, 사로잡힌",
-        "en": "I wrote down captive in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down captive in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 captive(포로)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -59918,7 +59918,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "준수, 순응",
-        "en": "I wrote down compliance in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down compliance in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 compliance(준수)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -60206,7 +60206,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유물, 인공물",
-        "en": "I wrote down artifact in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down artifact in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 artifact(유물)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -60368,7 +60368,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "변경, 개조",
-        "en": "I wrote down alteration in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down alteration in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 alteration(변경)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -60926,7 +60926,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "종이 상자, 팩",
-        "en": "I wrote down carton in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down carton in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 carton(종이 상자)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -60962,7 +60962,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "협력, 공동 작업",
-        "en": "I wrote down collaboration in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down collaboration in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 collaboration(협력)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -61124,7 +61124,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "능력, 재능",
-        "en": "I wrote down ability in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down ability in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 ability(능력)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -61502,7 +61502,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "흥정, 싼 물건, 협상하다",
-        "en": "I wrote down bargain in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bargain in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bargain(흥정)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -61862,7 +61862,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "박쥐, 방망이",
-        "en": "I wrote down bat in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bat in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bat(박쥐)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -61970,7 +61970,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "명령, 지휘, 구사력, 명령하다",
-        "en": "I wrote down command in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down command in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 command(명령)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -62042,7 +62042,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선인장",
-        "en": "I wrote down cactus in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cactus in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cactus(선인장)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -62114,7 +62114,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "논평, 의견, 언급하다",
-        "en": "I wrote down comment in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down comment in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 comment(논평)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -62276,7 +62276,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이점, 장점, 유리함",
-        "en": "I wrote down advantage in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down advantage in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 advantage(이점)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -62906,7 +62906,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "폭, 너비",
-        "en": "I wrote down breadth in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down breadth in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 breadth(폭)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -62978,7 +62978,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "도래, 출현",
-        "en": "I wrote down advent in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down advent in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 advent(도래)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -63374,7 +63374,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "평가, 판단",
-        "en": "I wrote down assessment in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down assessment in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 assessment(평가)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -63536,7 +63536,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "덩어리, 무더기",
-        "en": "I wrote down clump in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down clump in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 clump(덩어리)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -63806,7 +63806,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "건강 검진, 점검",
-        "en": "I wrote down checkup in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down checkup in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 checkup(건강 검진)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -63896,7 +63896,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "활동",
-        "en": "I wrote down activity in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down activity in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 activity(활동)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -63914,7 +63914,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조항, 절",
-        "en": "I wrote down clause in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down clause in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 clause(조항)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -63986,7 +63986,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "출생지, 발상지",
-        "en": "I wrote down birthplace in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down birthplace in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 birthplace(출생지)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -64058,7 +64058,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "간결함, 짧음",
-        "en": "I wrote down brevity in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down brevity in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 brevity(간결함)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -64094,7 +64094,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원한, 쓴맛",
-        "en": "I wrote down bitterness in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bitterness in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bitterness(원한)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -64112,7 +64112,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소질, 적성",
-        "en": "I wrote down aptitude in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down aptitude in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 aptitude(소질)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -64166,7 +64166,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조금, 조각, 비트",
-        "en": "I wrote down bit in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bit in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bit(조금)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -64472,7 +64472,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "적용, 지원서, 애플리케이션",
-        "en": "I wrote down application in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down application in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 application(적용)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -64580,7 +64580,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코미디언, 희극 배우",
-        "en": "I wrote down comedian in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down comedian in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 comedian(코미디언)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -64670,7 +64670,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "집안일, 잡일",
-        "en": "I wrote down chore in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down chore in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 chore(집안일)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -64706,7 +64706,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관",
-        "en": "I wrote down coffin in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down coffin in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 coffin(관)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -64832,7 +64832,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "형제애, 동지애",
-        "en": "I wrote down brotherhood in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down brotherhood in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 brotherhood(형제애)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -65048,7 +65048,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "황동, 놋쇠",
-        "en": "I wrote down brass in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down brass in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 brass(황동)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -65354,7 +65354,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "일관성, 통일성",
-        "en": "I wrote down coherence in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down coherence in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 coherence(일관성)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -65534,7 +65534,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거지",
-        "en": "I wrote down beggar in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down beggar in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 beggar(거지)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -65660,7 +65660,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "만화, 애니메이션",
-        "en": "I wrote down cartoon in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cartoon in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cartoon(만화)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -65696,7 +65696,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "집중, 농도",
-        "en": "I wrote down concentration in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down concentration in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 concentration(집중)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -65768,7 +65768,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "검열",
-        "en": "I wrote down censorship in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down censorship in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 censorship(검열)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -65786,7 +65786,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사업가",
-        "en": "I wrote down businessman in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down businessman in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 businessman(사업가)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -65948,7 +65948,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조종석",
-        "en": "I wrote down cockpit in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cockpit in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cockpit(조종석)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -65966,7 +65966,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매장",
-        "en": "I wrote down burial in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down burial in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 burial(매장)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -66002,7 +66002,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의류",
-        "en": "I wrote down clothing in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down clothing in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 clothing(의류)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -66038,7 +66038,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "박테리아, 세균",
-        "en": "I wrote down bacteria in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bacteria in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bacteria(박테리아)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -66092,7 +66092,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대량, 크기, 대부분",
-        "en": "I wrote down bulk in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bulk in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bulk(대량)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -66146,7 +66146,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의식, 식전",
-        "en": "I wrote down ceremony in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down ceremony in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 ceremony(의식)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -66362,7 +66362,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관료제",
-        "en": "I wrote down bureaucracy in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bureaucracy in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bureaucracy(관료제)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -66470,7 +66470,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신자, 신봉자",
-        "en": "I wrote down believer in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down believer in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 believer(신자)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -66561,7 +66561,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성취, 업적",
-        "en": "I wrote down achievement in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down achievement in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 achievement(성취)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -66831,7 +66831,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "분석",
-        "en": "I wrote down analysis in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down analysis in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 analysis(분석)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -66903,7 +66903,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "마름병, 악영향",
-        "en": "I wrote down blight in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down blight in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 blight(마름병)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -66975,7 +66975,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계피, 시나몬",
-        "en": "I wrote down cinnamon in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cinnamon in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cinnamon(계피)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67011,7 +67011,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "축하, 기념행사",
-        "en": "I wrote down celebration in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down celebration in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 celebration(축하)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67173,7 +67173,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대구",
-        "en": "I wrote down cod in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cod in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cod(대구)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67317,7 +67317,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "암",
-        "en": "I wrote down cancer in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cancer in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cancer(암)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67371,7 +67371,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자비심, 선행",
-        "en": "I wrote down benevolence in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down benevolence in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 benevolence(자비심)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67443,7 +67443,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "평균, 보통의",
-        "en": "I wrote down average in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down average in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 average(평균)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67497,7 +67497,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조정, 적응",
-        "en": "I wrote down adjustment in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down adjustment in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 adjustment(조정)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67569,7 +67569,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "태도, 사고방식",
-        "en": "I wrote down attitude in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down attitude in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 attitude(태도)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67605,7 +67605,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "협박, 갈취",
-        "en": "I wrote down blackmail in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down blackmail in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 blackmail(협박)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67641,7 +67641,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원주, 둘레",
-        "en": "I wrote down circumference in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down circumference in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 circumference(원주)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67659,7 +67659,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배지, 표식",
-        "en": "I wrote down badge in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down badge in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 badge(배지)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67695,7 +67695,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "섭씨",
-        "en": "I wrote down centigrade in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down centigrade in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 centigrade(섭씨)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67713,7 +67713,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "달러, 수사슴",
-        "en": "I wrote down buck in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down buck in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 buck(달러)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67731,7 +67731,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오디션",
-        "en": "I wrote down audition in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down audition in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 audition(오디션)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67793,7 +67793,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조상, 선조",
-        "en": "I wrote down ancestor in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down ancestor in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 ancestor(조상)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67901,7 +67901,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "저자, 작가",
-        "en": "I wrote down author in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down author in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 author(저자)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -67937,7 +67937,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "번식, 사육",
-        "en": "I wrote down breeding in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down breeding in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 breeding(번식)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68009,7 +68009,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사과, 사죄",
-        "en": "I wrote down apology in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down apology in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 apology(사과)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68099,7 +68099,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "채택, 입양",
-        "en": "I wrote down adoption in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down adoption in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 adoption(채택)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68171,7 +68171,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "팔찌",
-        "en": "I wrote down bracelet in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bracelet in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bracelet(팔찌)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68279,7 +68279,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소지품",
-        "en": "I wrote down belongings in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down belongings in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 belongings(소지품)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68297,7 +68297,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "회계 감사, 심사",
-        "en": "I wrote down audit in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down audit in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 audit(회계 감사)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68369,7 +68369,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "현수막, 배너",
-        "en": "I wrote down banner in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down banner in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 banner(현수막)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68477,7 +68477,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "풍자화",
-        "en": "I wrote down caricature in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down caricature in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 caricature(풍자화)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68585,7 +68585,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상황, 환경, 사정",
-        "en": "I wrote down circumstance in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down circumstance in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 circumstance(상황)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68783,7 +68783,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상, 수여하다",
-        "en": "I wrote down award in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down award in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 award(상)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68837,7 +68837,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "다락방",
-        "en": "I wrote down attic in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down attic in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 attic(다락방)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68855,7 +68855,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매력, 부적, 매료시키다",
-        "en": "I wrote down charm in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down charm in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 charm(매력)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -68945,7 +68945,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오디오, 음향",
-        "en": "I wrote down audio in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down audio in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 audio(오디오)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69035,7 +69035,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뇌물 수수",
-        "en": "I wrote down bribery in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bribery in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bribery(뇌물 수수)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69179,7 +69179,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "서커스",
-        "en": "I wrote down circus in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down circus in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 circus(서커스)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69233,7 +69233,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "혼돈, 무질서",
-        "en": "I wrote down chaos in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down chaos in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 chaos(혼돈)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69269,7 +69269,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정렬, 제휴",
-        "en": "I wrote down alignment in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down alignment in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 alignment(정렬)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69305,7 +69305,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "측면, 양상, 관점",
-        "en": "I wrote down aspect in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down aspect in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 aspect(측면)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69413,7 +69413,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "망명, 보호소",
-        "en": "I wrote down asylum in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down asylum in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 asylum(망명)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69431,7 +69431,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "씨족, 일족",
-        "en": "I wrote down clan in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down clan in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 clan(씨족)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69485,7 +69485,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "세례",
-        "en": "I wrote down baptism in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down baptism in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 baptism(세례)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69665,7 +69665,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "폐쇄, 종료",
-        "en": "I wrote down closure in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down closure in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 closure(폐쇄)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69773,7 +69773,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대안, 대체 가능한",
-        "en": "I wrote down alternative in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down alternative in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 alternative(대안)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69917,7 +69917,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "편안함, 위로, 위로하다",
-        "en": "I wrote down comfort in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down comfort in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 comfort(편안함)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69935,7 +69935,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수락, 수용",
-        "en": "I wrote down acceptance in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down acceptance in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 acceptance(수락)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69971,7 +69971,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "알레르기",
-        "en": "I wrote down allergy in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down allergy in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 allergy(알레르기)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -69989,7 +69989,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사업, 업무, 기업",
-        "en": "I wrote down business in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down business in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 business(사업)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -70007,7 +70007,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "곶, 망토",
-        "en": "I wrote down cape in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cape in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cape(곶)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -70025,7 +70025,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "승인, 찬성",
-        "en": "I wrote down approval in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down approval in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 approval(승인)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -70151,7 +70151,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "용돈, 수당, 허용량",
-        "en": "I wrote down allowance in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down allowance in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 allowance(용돈)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -70187,7 +70187,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "형용사",
-        "en": "I wrote down adjective in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down adjective in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 adjective(형용사)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -70313,7 +70313,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "방갈로",
-        "en": "I wrote down bungalow in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bungalow in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bungalow(방갈로)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -70367,7 +70367,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "생명공학",
-        "en": "I wrote down biotechnology in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down biotechnology in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 biotechnology(생명공학)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -70565,7 +70565,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "회피",
-        "en": "I wrote down avoidance in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down avoidance in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 avoidance(회피)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -70619,7 +70619,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "산, 산성의",
-        "en": "I wrote down acid in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down acid in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 acid(산)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -70799,7 +70799,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시작, 처음",
-        "en": "I wrote down beginning in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down beginning in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 beginning(시작)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -70835,7 +70835,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해독제, 해결책",
-        "en": "I wrote down antidote in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down antidote in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 antidote(해독제)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71033,7 +71033,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "카페",
-        "en": "I wrote down cafe in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down cafe in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 cafe(카페)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71105,7 +71105,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "열망, 포부",
-        "en": "I wrote down aspiration in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down aspiration in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 aspiration(열망)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71267,7 +71267,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "행동, 조치, 작용",
-        "en": "I wrote down action in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down action in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 action(행동)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71321,7 +71321,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "합의, 협정, 동의",
-        "en": "I wrote down agreement in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down agreement in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 agreement(합의)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71339,7 +71339,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "행동, 행실",
-        "en": "I wrote down behavior in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down behavior in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 behavior(행동)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71429,7 +71429,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "앞치마",
-        "en": "I wrote down apron in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down apron in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 apron(앞치마)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71447,7 +71447,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칠판",
-        "en": "I wrote down blackboard in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down blackboard in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 blackboard(칠판)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71519,7 +71519,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통근자",
-        "en": "I wrote down commuter in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down commuter in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 commuter(통근자)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71645,7 +71645,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "광선, 들보, 활짝 웃다",
-        "en": "I wrote down beam in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down beam in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 beam(광선)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71699,7 +71699,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칼슘",
-        "en": "I wrote down calcium in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down calcium in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 calcium(칼슘)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71717,7 +71717,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "싹, 꽃봉오리",
-        "en": "I wrote down bud in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bud in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bud(싹)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71825,7 +71825,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "책갈피, 북마크",
-        "en": "I wrote down bookmark in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bookmark in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bookmark(책갈피)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71897,7 +71897,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수정, 개정안",
-        "en": "I wrote down amendment in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down amendment in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 amendment(수정)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -71933,7 +71933,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "브리핑, 요약 보고",
-        "en": "I wrote down briefing in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down briefing in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 briefing(브리핑)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72041,7 +72041,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자작나무",
-        "en": "I wrote down birch in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down birch in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 birch(자작나무)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72077,7 +72077,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "어린 시절",
-        "en": "I wrote down childhood in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down childhood in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 childhood(어린 시절)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72095,7 +72095,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "꽃, 꽃이 피다",
-        "en": "I wrote down blossom in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down blossom in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 blossom(꽃)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72113,7 +72113,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아치, 무지개 모양",
-        "en": "I wrote down arch in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down arch in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 arch(아치)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72131,7 +72131,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이해, 독해력",
-        "en": "I wrote down comprehension in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down comprehension in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 comprehension(이해)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72203,7 +72203,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기초, 기지, 기반을 두다",
-        "en": "I wrote down base in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down base in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 base(기초)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72293,7 +72293,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "컴퓨터",
-        "en": "I wrote down computer in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down computer in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 computer(컴퓨터)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72329,7 +72329,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동의, 찬성",
-        "en": "I wrote down assent in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down assent in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 assent(동의)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72419,7 +72419,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비난, 고발",
-        "en": "I wrote down accusation in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down accusation in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 accusation(비난)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72437,7 +72437,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코미디, 희극",
-        "en": "I wrote down comedy in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down comedy in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 comedy(코미디)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72491,7 +72491,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대령",
-        "en": "I wrote down colonel in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down colonel in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 colonel(대령)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72653,7 +72653,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "항공사",
-        "en": "I wrote down airline in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down airline in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 airline(항공사)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72887,7 +72887,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "큰 꾸러미",
-        "en": "I wrote down bale in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bale in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bale(큰 꾸러미)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -72905,7 +72905,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경쟁자, 경쟁업체",
-        "en": "I wrote down competitor in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down competitor in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 competitor(경쟁자)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -73013,7 +73013,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "촉매, 기폭제",
-        "en": "I wrote down catalyst in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down catalyst in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 catalyst(촉매)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -73211,7 +73211,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칭찬, 칭찬하다",
-        "en": "I wrote down compliment in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down compliment in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 compliment(칭찬)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -73373,7 +73373,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "한기, 냉기, 식히다",
-        "en": "I wrote down chill in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down chill in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 chill(한기)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -73481,7 +73481,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "점성술",
-        "en": "I wrote down astrology in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down astrology in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 astrology(점성술)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -73499,7 +73499,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통, 배럴",
-        "en": "I wrote down barrel in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down barrel in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 barrel(통)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -73517,7 +73517,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "행정, 관리, 정부",
-        "en": "I wrote down administration in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down administration in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 administration(행정)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -73697,7 +73697,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "짐승, 야수",
-        "en": "I wrote down beast in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down beast in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 beast(짐승)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -73805,7 +73805,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통, 쓰레기통",
-        "en": "I wrote down bin in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bin in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bin(통)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -73877,7 +73877,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "막대, 장벽, 금지하다",
-        "en": "I wrote down bar in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down bar in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 bar(막대)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -73895,7 +73895,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "억양, 강조, 강세",
-        "en": "I wrote down accent in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down accent in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 accent(억양)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -74021,7 +74021,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가계, 혈통",
-        "en": "I wrote down ancestry in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down ancestry in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 ancestry(가계)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -74057,7 +74057,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해부학, 구조",
-        "en": "I wrote down anatomy in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down anatomy in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 anatomy(해부학)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -74075,7 +74075,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "천문학",
-        "en": "I wrote down astronomy in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down astronomy in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 astronomy(천문학)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -74165,7 +74165,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유추, 비유",
-        "en": "I wrote down analogy in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down analogy in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 analogy(유추)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -74237,7 +74237,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "건축, 건축학, 구조",
-        "en": "I wrote down architecture in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down architecture in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 architecture(건축)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -74255,7 +74255,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조언자, 고문",
-        "en": "I wrote down adviser in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down adviser in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 adviser(조언자)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -74345,7 +74345,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발표, 공고",
-        "en": "I wrote down announcement in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down announcement in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 announcement(발표)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -74381,7 +74381,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "골목길",
-        "en": "I wrote down alley in my vocabulary notebook after seeing it in todays text.",
+        "en": "I wrote down alley in my vocabulary notebook after seeing it in today's text.",
         "en_ko": "오늘 읽은 글에서 alley(골목길)를 보고 단어장에 적어 두었다."
       }
     ]
@@ -74755,7 +74755,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "노력, 시도, 노력하다",
-        "en": "I noted endeavor in my study log after encountering it in todays reading.",
+        "en": "I noted endeavor in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 endeavor(노력)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -74935,7 +74935,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "딜레마, 진퇴양난",
-        "en": "I noted dilemma in my study log after encountering it in todays reading.",
+        "en": "I noted dilemma in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dilemma(딜레마)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -75043,7 +75043,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "드론, 윙윙거리는 소리",
-        "en": "I noted drone in my study log after encountering it in todays reading.",
+        "en": "I noted drone in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 drone(드론)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -75619,7 +75619,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "요람, 발상지",
-        "en": "I noted cradle in my study log after encountering it in todays reading.",
+        "en": "I noted cradle in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 cradle(요람)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -75799,7 +75799,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "결심, 투지, 결정",
-        "en": "I noted determination in my study log after encountering it in todays reading.",
+        "en": "I noted determination in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 determination(결심)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -76051,7 +76051,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "안뜰, 마당",
-        "en": "I noted courtyard in my study log after encountering it in todays reading.",
+        "en": "I noted courtyard in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 courtyard(안뜰)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -76627,7 +76627,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "세대, 발생, 발전",
-        "en": "I noted generation in my study log after encountering it in todays reading.",
+        "en": "I noted generation in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 generation(세대)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -77311,7 +77311,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "일탈, 편차",
-        "en": "I noted deviation in my study log after encountering it in todays reading.",
+        "en": "I noted deviation in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 deviation(일탈)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -77365,7 +77365,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "디자이너",
-        "en": "I noted designer in my study log after encountering it in todays reading.",
+        "en": "I noted designer in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 designer(디자이너)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -77455,7 +77455,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "방어, 수비, 변호",
-        "en": "I noted defense in my study log after encountering it in todays reading.",
+        "en": "I noted defense in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 defense(방어)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -77527,7 +77527,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상관관계",
-        "en": "I noted correlation in my study log after encountering it in todays reading.",
+        "en": "I noted correlation in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 correlation(상관관계)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -78229,7 +78229,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성취, 이행, 만족감",
-        "en": "I noted fulfillment in my study log after encountering it in todays reading.",
+        "en": "I noted fulfillment in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 fulfillment(성취)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -78301,7 +78301,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경멸, 모욕",
-        "en": "I noted contempt in my study log after encountering it in todays reading.",
+        "en": "I noted contempt in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 contempt(경멸)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -78481,7 +78481,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모래 언덕, 사구",
-        "en": "I noted dune in my study log after encountering it in todays reading.",
+        "en": "I noted dune in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dune(모래 언덕)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -78607,7 +78607,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "측면, 옆구리",
-        "en": "I noted flank in my study log after encountering it in todays reading.",
+        "en": "I noted flank in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 flank(측면)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -78733,7 +78733,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "용서",
-        "en": "I noted forgiveness in my study log after encountering it in todays reading.",
+        "en": "I noted forgiveness in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 forgiveness(용서)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -78769,7 +78769,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "심부름, 볼일",
-        "en": "I noted errand in my study log after encountering it in todays reading.",
+        "en": "I noted errand in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 errand(심부름)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -79165,7 +79165,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "윤리학, 윤리",
-        "en": "I noted ethics in my study log after encountering it in todays reading.",
+        "en": "I noted ethics in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 ethics(윤리학)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -79237,7 +79237,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중단, 혼란",
-        "en": "I noted disruption in my study log after encountering it in todays reading.",
+        "en": "I noted disruption in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 disruption(중단)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -79615,7 +79615,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대표자, 위임하다",
-        "en": "I noted delegate in my study log after encountering it in todays reading.",
+        "en": "I noted delegate in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 delegate(대표자)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -80319,7 +80319,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지름, 직경",
-        "en": "I noted diameter in my study log after encountering it in todays reading.",
+        "en": "I noted diameter in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 diameter(지름)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -80607,7 +80607,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정도, 범위, 규모",
-        "en": "I noted extent in my study log after encountering it in todays reading.",
+        "en": "I noted extent in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 extent(정도)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -80841,7 +80841,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "양심",
-        "en": "I noted conscience in my study log after encountering it in todays reading.",
+        "en": "I noted conscience in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 conscience(양심)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -81003,7 +81003,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관문, 출입구",
-        "en": "I noted gateway in my study log after encountering it in todays reading.",
+        "en": "I noted gateway in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 gateway(관문)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -81563,7 +81563,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "규율, 훈련, 학문 분야",
-        "en": "I noted discipline in my study log after encountering it in todays reading.",
+        "en": "I noted discipline in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 discipline(규율)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -81761,7 +81761,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장르, 유형",
-        "en": "I noted genre in my study log after encountering it in todays reading.",
+        "en": "I noted genre in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 genre(장르)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -81797,7 +81797,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계약자, 도급업자",
-        "en": "I noted contractor in my study log after encountering it in todays reading.",
+        "en": "I noted contractor in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 contractor(계약자)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -81977,7 +81977,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "교육자",
-        "en": "I noted educator in my study log after encountering it in todays reading.",
+        "en": "I noted educator in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 educator(교육자)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -82283,7 +82283,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "입장, 출품작, 항목",
-        "en": "I noted entry in my study log after encountering it in todays reading.",
+        "en": "I noted entry in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 entry(입장)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -82499,7 +82499,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경제학",
-        "en": "I noted economics in my study log after encountering it in todays reading.",
+        "en": "I noted economics in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 economics(경제학)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -82607,7 +82607,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "향상, 강화",
-        "en": "I noted enhancement in my study log after encountering it in todays reading.",
+        "en": "I noted enhancement in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 enhancement(향상)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -83039,7 +83039,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "광신자, 열광자",
-        "en": "I noted fanatic in my study log after encountering it in todays reading.",
+        "en": "I noted fanatic in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 fanatic(광신자)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -83147,7 +83147,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발전기, 발생기",
-        "en": "I noted generator in my study log after encountering it in todays reading.",
+        "en": "I noted generator in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 generator(발전기)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -83796,7 +83796,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "결과, 중요성",
-        "en": "I noted consequence in my study log after encountering it in todays reading.",
+        "en": "I noted consequence in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 consequence(결과)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -83886,7 +83886,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이혼, 분리하다",
-        "en": "I noted divorce in my study log after encountering it in todays reading.",
+        "en": "I noted divorce in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 divorce(이혼)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -84048,7 +84048,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대홍수, 쇄도",
-        "en": "I noted deluge in my study log after encountering it in todays reading.",
+        "en": "I noted deluge in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 deluge(대홍수)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -84212,7 +84212,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재난, 재앙",
-        "en": "I noted disaster in my study log after encountering it in todays reading.",
+        "en": "I noted disaster in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 disaster(재난)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -84644,7 +84644,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "안내 책자, 디렉터리",
-        "en": "I noted directory in my study log after encountering it in todays reading.",
+        "en": "I noted directory in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 directory(안내 책자)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -84914,7 +84914,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "논란, 논쟁",
-        "en": "I noted controversy in my study log after encountering it in todays reading.",
+        "en": "I noted controversy in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 controversy(논란)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -85508,7 +85508,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정육면체, 입방체",
-        "en": "I noted cube in my study log after encountering it in todays reading.",
+        "en": "I noted cube in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 cube(정육면체)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -85616,7 +85616,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비옥함, 출산율",
-        "en": "I noted fertility in my study log after encountering it in todays reading.",
+        "en": "I noted fertility in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 fertility(비옥함)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -85634,7 +85634,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "문화, 교양",
-        "en": "I noted culture in my study log after encountering it in todays reading.",
+        "en": "I noted culture in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 culture(문화)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -86264,7 +86264,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "순응, 일치",
-        "en": "I noted conformity in my study log after encountering it in todays reading.",
+        "en": "I noted conformity in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 conformity(순응)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -86534,7 +86534,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "창의성, 독창성",
-        "en": "I noted creativity in my study log after encountering it in todays reading.",
+        "en": "I noted creativity in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 creativity(창의성)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -86642,7 +86642,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "귀뚜라미, 크리켓",
-        "en": "I noted cricket in my study log after encountering it in todays reading.",
+        "en": "I noted cricket in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 cricket(귀뚜라미)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -87255,7 +87255,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "창조, 창작물",
-        "en": "I noted creation in my study log after encountering it in todays reading.",
+        "en": "I noted creation in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 creation(창조)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -87309,7 +87309,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "나무 상자",
-        "en": "I noted crate in my study log after encountering it in todays reading.",
+        "en": "I noted crate in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 crate(나무 상자)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -87363,7 +87363,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "일관성, 농도",
-        "en": "I noted consistency in my study log after encountering it in todays reading.",
+        "en": "I noted consistency in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 consistency(일관성)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -87507,7 +87507,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "흥분, 설렘",
-        "en": "I noted excitement in my study log after encountering it in todays reading.",
+        "en": "I noted excitement in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 excitement(흥분)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -87688,7 +87688,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선거",
-        "en": "I noted election in my study log after encountering it in todays reading.",
+        "en": "I noted election in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 election(선거)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -87994,7 +87994,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "국경, 개척지, 최전선",
-        "en": "I noted frontier in my study log after encountering it in todays reading.",
+        "en": "I noted frontier in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 frontier(국경)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -88048,7 +88048,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "플루트",
-        "en": "I noted flute in my study log after encountering it in todays reading.",
+        "en": "I noted flute in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 flute(플루트)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -88354,7 +88354,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의존, 의지",
-        "en": "I noted dependence in my study log after encountering it in todays reading.",
+        "en": "I noted dependence in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dependence(의존)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -88498,7 +88498,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "향기",
-        "en": "I noted fragrance in my study log after encountering it in todays reading.",
+        "en": "I noted fragrance in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 fragrance(향기)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -88516,7 +88516,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "공작",
-        "en": "I noted duke in my study log after encountering it in todays reading.",
+        "en": "I noted duke in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 duke(공작)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -88642,7 +88642,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "빵 껍질, 지각",
-        "en": "I noted crust in my study log after encountering it in todays reading.",
+        "en": "I noted crust in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 crust(빵 껍질)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -89020,7 +89020,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통화, 화폐, 통용",
-        "en": "I noted currency in my study log after encountering it in todays reading.",
+        "en": "I noted currency in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 currency(통화)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90010,7 +90010,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "야단법석, 소란",
-        "en": "I noted fuss in my study log after encountering it in todays reading.",
+        "en": "I noted fuss in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 fuss(야단법석)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90118,7 +90118,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "작별, 작별 인사",
-        "en": "I noted farewell in my study log after encountering it in todays reading.",
+        "en": "I noted farewell in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 farewell(작별)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90244,7 +90244,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기부자, 기증자",
-        "en": "I noted donor in my study log after encountering it in todays reading.",
+        "en": "I noted donor in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 donor(기부자)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90316,7 +90316,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "마찰, 불화",
-        "en": "I noted friction in my study log after encountering it in todays reading.",
+        "en": "I noted friction in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 friction(마찰)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90478,7 +90478,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "끈, 전선",
-        "en": "I noted cord in my study log after encountering it in todays reading.",
+        "en": "I noted cord in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 cord(끈)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90532,7 +90532,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시설, 편의, 재능",
-        "en": "I noted facility in my study log after encountering it in todays reading.",
+        "en": "I noted facility in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 facility(시설)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90568,7 +90568,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시연, 입증, 시위",
-        "en": "I noted demonstration in my study log after encountering it in todays reading.",
+        "en": "I noted demonstration in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 demonstration(시연)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90712,7 +90712,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "강조, 중점",
-        "en": "I noted emphasis in my study log after encountering it in todays reading.",
+        "en": "I noted emphasis in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 emphasis(강조)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90802,7 +90802,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연맹, 연합",
-        "en": "I noted federation in my study log after encountering it in todays reading.",
+        "en": "I noted federation in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 federation(연맹)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90892,7 +90892,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불일치, 차이",
-        "en": "I noted discrepancy in my study log after encountering it in todays reading.",
+        "en": "I noted discrepancy in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 discrepancy(불일치)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -90964,7 +90964,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구성 요소, 유권자",
-        "en": "I noted constituent in my study log after encountering it in todays reading.",
+        "en": "I noted constituent in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 constituent(구성 요소)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91018,7 +91018,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의회, 위원회",
-        "en": "I noted council in my study log after encountering it in todays reading.",
+        "en": "I noted council in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 council(의회)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91108,7 +91108,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이슬",
-        "en": "I noted dew in my study log after encountering it in todays reading.",
+        "en": "I noted dew in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dew(이슬)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91126,7 +91126,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동의, 허락, 동의하다",
-        "en": "I noted consent in my study log after encountering it in todays reading.",
+        "en": "I noted consent in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 consent(동의)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91144,7 +91144,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "도망자",
-        "en": "I noted fugitive in my study log after encountering it in todays reading.",
+        "en": "I noted fugitive in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 fugitive(도망자)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91198,7 +91198,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경제, 절약",
-        "en": "I noted economy in my study log after encountering it in todays reading.",
+        "en": "I noted economy in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 economy(경제)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91360,7 +91360,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소득, 수익",
-        "en": "I noted earnings in my study log after encountering it in todays reading.",
+        "en": "I noted earnings in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 earnings(소득)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91630,7 +91630,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장인, 공예가",
-        "en": "I noted craftsman in my study log after encountering it in todays reading.",
+        "en": "I noted craftsman in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 craftsman(장인)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91684,7 +91684,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "윤곽, 등고선",
-        "en": "I noted contour in my study log after encountering it in todays reading.",
+        "en": "I noted contour in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 contour(윤곽)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91720,7 +91720,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "탐험, 탐구",
-        "en": "I noted exploration in my study log after encountering it in todays reading.",
+        "en": "I noted exploration in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 exploration(탐험)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91738,7 +91738,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원통, 실린더",
-        "en": "I noted cylinder in my study log after encountering it in todays reading.",
+        "en": "I noted cylinder in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 cylinder(원통)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91792,7 +91792,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "별자리",
-        "en": "I noted constellation in my study log after encountering it in todays reading.",
+        "en": "I noted constellation in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 constellation(별자리)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91810,7 +91810,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "독재 정치",
-        "en": "I noted dictatorship in my study log after encountering it in todays reading.",
+        "en": "I noted dictatorship in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dictatorship(독재 정치)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91828,7 +91828,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자아, 자존심",
-        "en": "I noted ego in my study log after encountering it in todays reading.",
+        "en": "I noted ego in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 ego(자아)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91900,7 +91900,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "숙고, 명상",
-        "en": "I noted contemplation in my study log after encountering it in todays reading.",
+        "en": "I noted contemplation in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 contemplation(숙고)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91936,7 +91936,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "적, 반대자",
-        "en": "I noted foe in my study log after encountering it in todays reading.",
+        "en": "I noted foe in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 foe(적)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -91954,7 +91954,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기중기, 두루미",
-        "en": "I noted crane in my study log after encountering it in todays reading.",
+        "en": "I noted crane in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 crane(기중기)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92008,7 +92008,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연락, 접촉, 연락하다",
-        "en": "I noted contact in my study log after encountering it in todays reading.",
+        "en": "I noted contact in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 contact(연락)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92062,7 +92062,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수정, 결정체",
-        "en": "I noted crystal in my study log after encountering it in todays reading.",
+        "en": "I noted crystal in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 crystal(수정)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92098,7 +92098,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "등록, 입학",
-        "en": "I noted enrollment in my study log after encountering it in todays reading.",
+        "en": "I noted enrollment in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 enrollment(등록)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92170,7 +92170,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "협력, 협동",
-        "en": "I noted cooperation in my study log after encountering it in todays reading.",
+        "en": "I noted cooperation in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 cooperation(협력)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92332,7 +92332,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "숭배, 이단",
-        "en": "I noted cult in my study log after encountering it in todays reading.",
+        "en": "I noted cult in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 cult(숭배)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92350,7 +92350,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구역, 지구, 지역",
-        "en": "I noted district in my study log after encountering it in todays reading.",
+        "en": "I noted district in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 district(구역)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92404,7 +92404,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "감독, 이사, 책임자",
-        "en": "I noted director in my study log after encountering it in todays reading.",
+        "en": "I noted director in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 director(감독)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92458,7 +92458,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경악, 실망",
-        "en": "I noted dismay in my study log after encountering it in todays reading.",
+        "en": "I noted dismay in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dismay(경악)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92548,7 +92548,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "축하",
-        "en": "I noted congratulation in my study log after encountering it in todays reading.",
+        "en": "I noted congratulation in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 congratulation(축하)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92638,7 +92638,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불화, 반목",
-        "en": "I noted feud in my study log after encountering it in todays reading.",
+        "en": "I noted feud in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 feud(불화)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92710,7 +92710,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관대함, 너그러움",
-        "en": "I noted generosity in my study log after encountering it in todays reading.",
+        "en": "I noted generosity in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 generosity(관대함)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92728,7 +92728,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경멸, 멸시하다",
-        "en": "I noted disdain in my study log after encountering it in todays reading.",
+        "en": "I noted disdain in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 disdain(경멸)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92800,7 +92800,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "출현, 발생",
-        "en": "I noted emergence in my study log after encountering it in todays reading.",
+        "en": "I noted emergence in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 emergence(출현)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92854,7 +92854,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수비대, 주둔지",
-        "en": "I noted garrison in my study log after encountering it in todays reading.",
+        "en": "I noted garrison in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 garrison(수비대)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -92998,7 +92998,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "드라마, 연극, 극적인 사건",
-        "en": "I noted drama in my study log after encountering it in todays reading.",
+        "en": "I noted drama in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 drama(드라마)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93016,7 +93016,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "건강, 적합성",
-        "en": "I noted fitness in my study log after encountering it in todays reading.",
+        "en": "I noted fitness in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 fitness(건강)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93178,7 +93178,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "백과사전",
-        "en": "I noted encyclopedia in my study log after encountering it in todays reading.",
+        "en": "I noted encyclopedia in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 encyclopedia(백과사전)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93196,7 +93196,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고랑, 주름",
-        "en": "I noted furrow in my study log after encountering it in todays reading.",
+        "en": "I noted furrow in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 furrow(고랑)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93250,7 +93250,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "서사시, 대서사시의",
-        "en": "I noted epic in my study log after encountering it in todays reading.",
+        "en": "I noted epic in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 epic(서사시)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93304,7 +93304,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "탁월함, 우수성",
-        "en": "I noted excellence in my study log after encountering it in todays reading.",
+        "en": "I noted excellence in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 excellence(탁월함)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93340,7 +93340,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "좌절감, 불만",
-        "en": "I noted frustration in my study log after encountering it in todays reading.",
+        "en": "I noted frustration in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 frustration(좌절감)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93430,7 +93430,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "하강, 침체",
-        "en": "I noted downturn in my study log after encountering it in todays reading.",
+        "en": "I noted downturn in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 downturn(하강)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93502,7 +93502,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "우발 사태, 대비책",
-        "en": "I noted contingency in my study log after encountering it in todays reading.",
+        "en": "I noted contingency in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 contingency(우발 사태)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93556,7 +93556,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관습, 대회, 협약",
-        "en": "I noted convention in my study log after encountering it in todays reading.",
+        "en": "I noted convention in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 convention(관습)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93574,7 +93574,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유연성, 융통성",
-        "en": "I noted flexibility in my study log after encountering it in todays reading.",
+        "en": "I noted flexibility in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 flexibility(유연성)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93592,7 +93592,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "차이, 다름",
-        "en": "I noted difference in my study log after encountering it in todays reading.",
+        "en": "I noted difference in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 difference(차이)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93844,7 +93844,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사기, 사기꾼",
-        "en": "I noted fraud in my study log after encountering it in todays reading.",
+        "en": "I noted fraud in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 fraud(사기)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93916,7 +93916,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사랑하는 사람",
-        "en": "I noted darling in my study log after encountering it in todays reading.",
+        "en": "I noted darling in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 darling(사랑하는 사람)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93934,7 +93934,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "평가",
-        "en": "I noted evaluation in my study log after encountering it in todays reading.",
+        "en": "I noted evaluation in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 evaluation(평가)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -93988,7 +93988,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "내용물, 콘텐츠, 만족하는",
-        "en": "I noted content in my study log after encountering it in todays reading.",
+        "en": "I noted content in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 content(내용물)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94150,7 +94150,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "운동, 캠페인",
-        "en": "I noted crusade in my study log after encountering it in todays reading.",
+        "en": "I noted crusade in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 crusade(운동)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94168,7 +94168,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연회, 잔치, 즐기다",
-        "en": "I noted feast in my study log after encountering it in todays reading.",
+        "en": "I noted feast in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 feast(연회)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94222,7 +94222,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "능력, 교수진, 학부",
-        "en": "I noted faculty in my study log after encountering it in todays reading.",
+        "en": "I noted faculty in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 faculty(능력)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94276,7 +94276,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "광란, 열광",
-        "en": "I noted frenzy in my study log after encountering it in todays reading.",
+        "en": "I noted frenzy in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 frenzy(광란)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94294,7 +94294,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "민주주의",
-        "en": "I noted democracy in my study log after encountering it in todays reading.",
+        "en": "I noted democracy in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 democracy(민주주의)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94312,7 +94312,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "참여, 약속, 약혼",
-        "en": "I noted engagement in my study log after encountering it in todays reading.",
+        "en": "I noted engagement in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 engagement(참여)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94438,7 +94438,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "판, 에디션",
-        "en": "I noted edition in my study log after encountering it in todays reading.",
+        "en": "I noted edition in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 edition(판)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94618,7 +94618,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "질병, 병",
-        "en": "I noted disease in my study log after encountering it in todays reading.",
+        "en": "I noted disease in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 disease(질병)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94780,7 +94780,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "작은 방울",
-        "en": "I noted droplet in my study log after encountering it in todays reading.",
+        "en": "I noted droplet in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 droplet(작은 방울)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94798,7 +94798,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비상사태, 응급",
-        "en": "I noted emergency in my study log after encountering it in todays reading.",
+        "en": "I noted emergency in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 emergency(비상사태)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94942,7 +94942,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "식단, 다이어트",
-        "en": "I noted diet in my study log after encountering it in todays reading.",
+        "en": "I noted diet in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 diet(식단)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -94960,7 +94960,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매력, 매혹",
-        "en": "I noted fascination in my study log after encountering it in todays reading.",
+        "en": "I noted fascination in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 fascination(매력)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -95158,7 +95158,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "댐, 둑",
-        "en": "I noted dam in my study log after encountering it in todays reading.",
+        "en": "I noted dam in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dam(댐)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -95248,7 +95248,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "확장, 팽창",
-        "en": "I noted expansion in my study log after encountering it in todays reading.",
+        "en": "I noted expansion in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 expansion(확장)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -95266,7 +95266,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부인, 거부",
-        "en": "I noted denial in my study log after encountering it in todays reading.",
+        "en": "I noted denial in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 denial(부인)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -95284,7 +95284,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비평, 평론",
-        "en": "I noted critique in my study log after encountering it in todays reading.",
+        "en": "I noted critique in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 critique(비평)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -95320,7 +95320,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "다이얼, 전화를 걸다",
-        "en": "I noted dial in my study log after encountering it in todays reading.",
+        "en": "I noted dial in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dial(다이얼)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -95374,7 +95374,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주의 산만, 기분 전환",
-        "en": "I noted distraction in my study log after encountering it in todays reading.",
+        "en": "I noted distraction in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 distraction(주의 산만)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -95554,7 +95554,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신입생, 1학년",
-        "en": "I noted freshman in my study log after encountering it in todays reading.",
+        "en": "I noted freshman in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 freshman(신입생)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -95644,7 +95644,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "분쟁, 논쟁, 반박하다",
-        "en": "I noted dispute in my study log after encountering it in todays reading.",
+        "en": "I noted dispute in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dispute(분쟁)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -95662,7 +95662,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오락, 연예",
-        "en": "I noted entertainment in my study log after encountering it in todays reading.",
+        "en": "I noted entertainment in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 entertainment(오락)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -95896,7 +95896,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "황혼, 땅거미",
-        "en": "I noted dusk in my study log after encountering it in todays reading.",
+        "en": "I noted dusk in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dusk(황혼)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -96004,7 +96004,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "왕조",
-        "en": "I noted dynasty in my study log after encountering it in todays reading.",
+        "en": "I noted dynasty in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 dynasty(왕조)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -96058,7 +96058,7 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "결점, 불리한 점",
-        "en": "I noted drawback in my study log after encountering it in todays reading.",
+        "en": "I noted drawback in my study log after encountering it in today's reading.",
         "en_ko": "오늘 독해에서 drawback(결점)를 접한 뒤 학습 기록지에 적어 두었다."
       }
     ]
@@ -96590,7 +96590,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "끊임없이, 영구히",
-        "en": "Read the passage perpetually to catch subtle shifts in the authors stance.",
+        "en": "Read the passage perpetually to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 끊임없이 읽어 보세요."
       }
     ]
@@ -96856,7 +96856,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "의도적으로, 일부러",
-        "en": "Read the passage intentionally to catch subtle shifts in the authors stance.",
+        "en": "Read the passage intentionally to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 의도적으로 읽어 보세요."
       }
     ]
@@ -97103,7 +97103,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "리듬감 있게",
-        "en": "Read the passage rhythmically to catch subtle shifts in the authors stance.",
+        "en": "Read the passage rhythmically to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 리듬감 있게 읽어 보세요."
       }
     ]
@@ -97844,7 +97844,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "전 세계적으로",
-        "en": "Read the passage globally to catch subtle shifts in the authors stance.",
+        "en": "Read the passage globally to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 전 세계적으로 읽어 보세요."
       }
     ]
@@ -97863,7 +97863,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무심코, 부주의로",
-        "en": "Read the passage inadvertently to catch subtle shifts in the authors stance.",
+        "en": "Read the passage inadvertently to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 무심코 읽어 보세요."
       }
     ]
@@ -98186,7 +98186,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "행복하게, 기꺼이",
-        "en": "Read the passage happily to catch subtle shifts in the authors stance.",
+        "en": "Read the passage happily to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 행복하게 읽어 보세요."
       }
     ]
@@ -98756,7 +98756,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "수동적으로",
-        "en": "Read the passage passively to catch subtle shifts in the authors stance.",
+        "en": "Read the passage passively to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 수동적으로 읽어 보세요."
       }
     ]
@@ -98870,7 +98870,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "심리적으로",
-        "en": "Read the passage psychologically to catch subtle shifts in the authors stance.",
+        "en": "Read the passage psychologically to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 심리적으로 읽어 보세요."
       }
     ]
@@ -99003,7 +99003,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "가혹하게, 거칠게",
-        "en": "Read the passage harshly to catch subtle shifts in the authors stance.",
+        "en": "Read the passage harshly to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 가혹하게 읽어 보세요."
       }
     ]
@@ -99269,7 +99269,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "사적으로, 은밀히",
-        "en": "Read the passage privately to catch subtle shifts in the authors stance.",
+        "en": "Read the passage privately to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 사적으로 읽어 보세요."
       }
     ]
@@ -99307,7 +99307,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "이상하게도",
-        "en": "Read the passage oddly to catch subtle shifts in the authors stance.",
+        "en": "Read the passage oddly to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 이상하게도 읽어 보세요."
       }
     ]
@@ -99630,7 +99630,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "예리하게, 간절히",
-        "en": "Read the passage keenly to catch subtle shifts in the authors stance.",
+        "en": "Read the passage keenly to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 예리하게 읽어 보세요."
       }
     ]
@@ -100105,7 +100105,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "보통, 대개",
-        "en": "Read the passage ordinarily to catch subtle shifts in the authors stance.",
+        "en": "Read the passage ordinarily to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 보통 읽어 보세요."
       }
     ]
@@ -100295,7 +100295,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "개별적으로",
-        "en": "Read the passage individually to catch subtle shifts in the authors stance.",
+        "en": "Read the passage individually to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 개별적으로 읽어 보세요."
       }
     ]
@@ -100333,7 +100333,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "도덕적으로",
-        "en": "Read the passage morally to catch subtle shifts in the authors stance.",
+        "en": "Read the passage morally to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 도덕적으로 읽어 보세요."
       }
     ]
@@ -100504,7 +100504,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무모하게",
-        "en": "Read the passage recklessly to catch subtle shifts in the authors stance.",
+        "en": "Read the passage recklessly to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 무모하게 읽어 보세요."
       }
     ]
@@ -100599,7 +100599,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "빈정거리며",
-        "en": "Read the passage sarcastically to catch subtle shifts in the authors stance.",
+        "en": "Read the passage sarcastically to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 빈정거리며 읽어 보세요."
       }
     ]
@@ -101131,7 +101131,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "공개적으로, 공공연히",
-        "en": "Read the passage publicly to catch subtle shifts in the authors stance.",
+        "en": "Read the passage publicly to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 공개적으로 읽어 보세요."
       }
     ]
@@ -101207,7 +101207,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "거의 ~하지 않다",
-        "en": "Read the passage scarcely ever to catch subtle shifts in the authors stance.",
+        "en": "Read the passage scarcely ever to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 거의 ~하지 않다 읽어 보세요."
       }
     ]
@@ -101397,7 +101397,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "전국적으로, 국가적으로",
-        "en": "Read the passage nationally to catch subtle shifts in the authors stance.",
+        "en": "Read the passage nationally to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 전국적으로 읽어 보세요."
       }
     ]
@@ -101454,7 +101454,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "객관적으로",
-        "en": "Read the passage objectively to catch subtle shifts in the authors stance.",
+        "en": "Read the passage objectively to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 객관적으로 읽어 보세요."
       }
     ]
@@ -102138,7 +102138,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "온화하게, 약간",
-        "en": "Read the passage mildly to catch subtle shifts in the authors stance.",
+        "en": "Read the passage mildly to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 온화하게 읽어 보세요."
       }
     ]
@@ -102594,7 +102594,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "성대하게, 당당하게",
-        "en": "Read the passage royally to catch subtle shifts in the authors stance.",
+        "en": "Read the passage royally to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 성대하게 읽어 보세요."
       }
     ]
@@ -102670,7 +102670,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "열정적으로",
-        "en": "Read the passage passionately to catch subtle shifts in the authors stance.",
+        "en": "Read the passage passionately to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 열정적으로 읽어 보세요."
       }
     ]
@@ -102822,7 +102822,7 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무턱대고, 곤두박질쳐",
-        "en": "Read the passage headlong to catch subtle shifts in the authors stance.",
+        "en": "Read the passage headlong to catch subtle shifts in the author's stance.",
         "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 무턱대고 읽어 보세요."
       }
     ]
