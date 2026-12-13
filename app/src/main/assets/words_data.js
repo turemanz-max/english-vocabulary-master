@@ -96077,8 +96077,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "체격",
-        "en": "Regular strength training gradually builds a leaner physique.",
-        "en_ko": "규칙적인 근력 운동은 점차 더 탄탄한 체격을 만들어 준다."
+        "en": "Understanding a physique helps trace how the writer builds a nuanced argument.",
+        "en_ko": "체격을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -96096,8 +96096,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "현명한, 통찰력 있는",
-        "en": "The committee made a sagacious decision after weighing long-term risks.",
-        "en_ko": "위원회는 장기적 위험을 따져 본 뒤 현명한 결정을 내렸다."
+        "en": "The passage presents a sagacious perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 현명한 관점을 제시한다."
       }
     ]
   },
@@ -96115,8 +96115,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무자비하게",
-        "en": "The editor cut unnecessary repetition ruthlessly to sharpen the argument.",
-        "en_ko": "편집자는 논지를 날카롭게 다듬기 위해 불필요한 반복을 가차 없이 덜어 냈다."
+        "en": "Public attitudes have shifted ruthlessly in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 무자비하게 변화해 왔다."
       }
     ]
   },
@@ -96134,8 +96134,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "의인화하다, 상징하다",
-        "en": "The author personifies winter as a patient guest arriving at dusk.",
-        "en_ko": "그 작가는 해 질 녘에 찾아오는 참을성 있는 손님으로 겨울을 의인화한다."
+        "en": "We decided to personify the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 의인화했다."
       }
     ]
   },
@@ -96153,8 +96153,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신혼부부",
-        "en": "Many newlywed couples look for compact homes near transit lines.",
-        "en_ko": "많은 신혼부부가 대중교통 노선 근처의 아담한 집을 찾는다."
+        "en": "Understanding a newlywed helps trace how the writer builds a nuanced argument.",
+        "en_ko": "신혼부부를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -96172,8 +96172,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "호화로운, 사치스러운",
-        "en": "The hotel lobby featured marble floors and luxurious seating.",
-        "en_ko": "그 호텔 로비는 대리석 바닥과 호화로운 좌석으로 꾸며져 있었다."
+        "en": "The passage presents a luxurious perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 호화로운 관점을 제시한다."
       }
     ]
   },
@@ -96191,8 +96191,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "지나치게 하다, 과장하다",
-        "en": "Do not overdo high-intensity intervals if your muscles still feel sore.",
-        "en_ko": "근육에 아직 뻐근함이 남아 있다면 고강도 인터벌 운동을 과하게 하지 마세요."
+        "en": "Careful analysis helps test-takers overdo subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 지나치게 한다 돕는다."
       }
     ]
   },
@@ -96210,8 +96210,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무한히, 대단히",
-        "en": "A clear structure makes complex passages infinitely easier to follow.",
-        "en_ko": "명확한 구조가 있으면 복잡한 지문을 훨씬 더 쉽게 따라갈 수 있다."
+        "en": "We examined the evidence infinitely before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 무한히 검토했다."
       }
     ]
   },
@@ -96229,8 +96229,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위도, 여지",
-        "en": "In 수능 reading passages, latitude often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 latitude(위도)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a latitude helps trace how the writer builds a nuanced argument.",
+        "en_ko": "위도를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -96248,8 +96248,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "선구적인, 개척적인",
-        "en": "The passage presents a pioneering viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 선구적으로 관점을 제시한다."
+        "en": "The passage presents a pioneering perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 선구적인 관점을 제시한다."
       }
     ]
   },
@@ -96267,8 +96267,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "중화시키다, 무력화하다",
-        "en": "Strong readers learn to neutralize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 중화시키다 법을 익힌다."
+        "en": "Careful analysis helps test-takers neutralize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 중화시키는다 돕는다."
       }
     ]
   },
@@ -96286,8 +96286,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "중간에",
-        "en": "We reviewed the key terms midway before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 중간에 복습했다."
+        "en": "We examined the evidence midway before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 중간에 검토했다."
       }
     ]
   },
@@ -96305,8 +96305,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "실용주의",
-        "en": "I added pragmatism to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 pragmatism(실용주의)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a pragmatism helps trace how the writer builds a nuanced argument.",
+        "en_ko": "실용주의를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -96324,8 +96324,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "호화로운, 아낌없는",
-        "en": "The passage presents a lavish viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 호화로운 방식으로 관점을 제시한다."
+        "en": "The passage presents a lavish perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 호화로운 관점을 제시한다."
       }
     ]
   },
@@ -96343,8 +96343,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "본질적으로",
-        "en": "The writer responded to the objection inherently in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 본질적으로 대응했다."
+        "en": "Public attitudes have shifted inherently in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 본질적으로 변화해 왔다."
       }
     ]
   },
@@ -96362,8 +96362,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "가루로 만들다, 분쇄하다",
-        "en": "Knowing how to pulverize core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 가루로 만들다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "We decided to pulverize the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 가루로 만들했다."
       }
     ]
   },
@@ -96381,8 +96381,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가축",
-        "en": "Careful readers note how livestock shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 livestock(가축)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a livestock helps trace how the writer builds a nuanced argument.",
+        "en_ko": "가축을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -96400,8 +96400,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "훌륭하게, 상당히",
-        "en": "The writer responded to the objection respectably in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 훌륭하게 대응했다."
+        "en": "She responded respectably during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 훌륭하게 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -96419,8 +96419,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "맛있는, 마음에 드는",
-        "en": "The passage presents a palatable viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 맛있는 모습으로 관점을 제시한다."
+        "en": "We noticed a palatable contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 맛있는 대조를 확인했다."
       }
     ]
   },
@@ -96438,8 +96438,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "사법의, 재판의",
-        "en": "The author cited a judicial example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 사법 방식으로 사례를 들었다."
+        "en": "Taking a judicial stance helps clarify the author's main point.",
+        "en_ko": "사법의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -96457,8 +96457,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "~을 삼가다",
-        "en": "Researchers observed when refrain froms under changing experimental conditions.",
-        "en_ko": "연구자들은 실험 조건이 바뀔 때 언제 ~을 삼가는 현상이 일어나는지 관찰했다."
+        "en": "Strong readers learn to refrain from key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 ~을 삼가는다."
       }
     ]
   },
@@ -96476,8 +96476,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "석화시키다, 몹시 놀라게 하다",
-        "en": "We petrified the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 석화시키다."
+        "en": "Yesterday afternoon, the researcher petrified the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 석화시키았다/었다."
       }
     ]
   },
@@ -96495,8 +96495,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지침, 가이드라인",
-        "en": "Understanding guideline helps trace how the writer builds a nuanced argument.",
-        "en_ko": "guideline(지침)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a guideline often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 지침이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -96514,8 +96514,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "탄력적으로, 회복력 있게",
-        "en": "We reviewed the key terms resiliently before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 탄력적으로 복습했다."
+        "en": "We examined the evidence resiliently before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 탄력적으로 검토했다."
       }
     ]
   },
@@ -96533,8 +96533,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "전제 조건, 필수 조건",
-        "en": "Understanding prerequisite helps trace how the writer builds a nuanced argument.",
-        "en_ko": "prerequisite(전제 조건)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a prerequisite helps trace how the writer builds a nuanced argument.",
+        "en_ko": "전제 조건을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -96552,8 +96552,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "녹는, 감동적인",
-        "en": "We examined a melting dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 녹는 모습으로 차원을 살펴보았다."
+        "en": "The passage presents a melting perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 녹는 관점을 제시한다."
       }
     ]
   },
@@ -96571,8 +96571,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "발아하다, 싹트다",
-        "en": "Context clues help test-takers germinate subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 발아하다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers germinate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 발아한다 돕는다."
       }
     ]
   },
@@ -96590,8 +96590,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "끊임없이, 영구히",
-        "en": "Read the passage perpetually to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 끊임없이 읽어 보세요."
+        "en": "We examined the evidence perpetually before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 끊임없이 검토했다."
       }
     ]
   },
@@ -96609,8 +96609,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "거시경제의",
-        "en": "The passage presents a macroeconomic viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 거시경제 방식으로 관점을 제시한다."
+        "en": "Researchers identified a macroeconomic pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 거시경제의 양상을 포착했다."
       }
     ]
   },
@@ -96628,8 +96628,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지도, 안내",
-        "en": "I added guidance to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 guidance(지도)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a guidance shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 지도가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -96647,8 +96647,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "낙관적으로",
-        "en": "The writer responded to the objection optimistically in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 낙관적으로 대응했다."
+        "en": "Public attitudes have shifted optimistically in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 낙관적으로 변화해 왔다."
       }
     ]
   },
@@ -96666,8 +96666,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "소외시키다",
-        "en": "Knowing how to marginalize core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 소외시키다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "We decided to marginalize the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 소외시키았다/었다."
       }
     ]
   },
@@ -96685,8 +96685,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "허점, 빠져나갈 구멍",
-        "en": "In 수능 reading passages, loophole often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 loophole(허점)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a loophole helps trace how the writer builds a nuanced argument.",
+        "en_ko": "허점을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -96704,8 +96704,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "몰두한, 마음이 팔린",
-        "en": "The passage presents a preoccupied viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 몰두하게 관점을 제시한다."
+        "en": "The passage presents a preoccupied perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 몰두한 관점을 제시한다."
       }
     ]
   },
@@ -96723,8 +96723,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "다시 나타나다, 재포장하다",
-        "en": "The study notes how resurfaces when underlying conditions shift.",
-        "en_ko": "그 연구는 기저 조건이 달라질 때 다시 나타나는 현상이 어떻게 나타나는지 보여 준다."
+        "en": "Careful analysis helps test-takers resurface subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 다시 나타나는다 돕는다."
       }
     ]
   },
@@ -96742,8 +96742,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정당성, 합법성",
-        "en": "Understanding legitimacy helps trace how the writer builds a nuanced argument.",
-        "en_ko": "legitimacy(정당성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a legitimacy carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 정당성을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -96761,8 +96761,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "끈질기게",
-        "en": "We reviewed the key terms persistently before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 끈질기게 복습했다."
+        "en": "The editor revised the paragraph persistently to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 끈질기게 수정했다."
       }
     ]
   },
@@ -96780,8 +96780,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "상쾌하게, 신선하게",
-        "en": "The writer responded to the objection refreshingly in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 상쾌하게 대응했다."
+        "en": "She responded refreshingly during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 상쾌하게 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -96799,8 +96799,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무능력, ~할 수 없음",
-        "en": "Understanding inability helps trace how the writer builds a nuanced argument.",
-        "en_ko": "inability(무능력)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, an inability often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 무능력이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -96818,8 +96818,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "창백한, 생기가 없는",
-        "en": "The passage presents a pallid viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 창백하게 관점을 제시한다."
+        "en": "Taking a pallid stance helps clarify the author's main point.",
+        "en_ko": "창백한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -96837,8 +96837,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "샅샅이 뒤지다, 문질러 닦다",
-        "en": "We examined scouring carefully while analyzing the passage.",
-        "en_ko": "우리는 지문을 분석하면서 샅샅이 뒤지다 흐름을 주의 깊게 살펴보았다."
+        "en": "Strong readers learn to scour key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 샅샅이 뒤지는다."
       }
     ]
   },
@@ -96856,8 +96856,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "의도적으로, 일부러",
-        "en": "Read the passage intentionally to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 의도적으로 읽어 보세요."
+        "en": "She responded intentionally during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 의도적으로 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -96875,8 +96875,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "관련되다, 속하다",
-        "en": "We examined pertaining carefully while analyzing the passage.",
-        "en_ko": "우리는 지문을 분석하면서 관련되다 흐름을 주의 깊게 살펴보았다."
+        "en": "Careful analysis helps test-takers pertain subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 관련된다 돕는다."
       }
     ]
   },
@@ -96894,8 +96894,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "퇴보, 회귀",
-        "en": "Understanding regression helps trace how the writer builds a nuanced argument.",
-        "en_ko": "regression(퇴보)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a regression carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 퇴보를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -96913,8 +96913,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "토착의, 원주민의",
-        "en": "The author cited an indigenous example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 토착 방식으로 사례를 들었다."
+        "en": "Researchers identified an indigenous pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 토착의 양상을 포착했다."
       }
     ]
   },
@@ -96932,8 +96932,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "투과성의, 스며드는",
-        "en": "The author cited a permeable example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 투과성 방식으로 사례를 들었다."
+        "en": "The passage presents a permeable perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 투과성의 관점을 제시한다."
       }
     ]
   },
@@ -96951,8 +96951,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "부정적으로",
-        "en": "We reviewed the key terms negatively before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 부정적으로 복습했다."
+        "en": "Public attitudes have shifted negatively in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 부정적으로 변화해 왔다."
       }
     ]
   },
@@ -96970,8 +96970,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중복, 잉여, 정리해고",
-        "en": "In 수능 reading passages, redundancy often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 redundancy(중복)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a redundancy carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 중복을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -96989,8 +96989,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "스며들다, 퍼지다",
-        "en": "Researchers observed when percolates under changing experimental conditions.",
-        "en_ko": "연구자들은 실험 조건이 바뀔 때 언제 스며들는 현상이 일어나는지 관찰했다."
+        "en": "Strong readers learn to percolate key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 스며들한다."
       }
     ]
   },
@@ -97008,8 +97008,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "보이지 않는",
-        "en": "The passage presents an invisible viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 보이지 않는 모습으로 관점을 제시한다."
+        "en": "The passage presents an invisible perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 보이지 않는 관점을 제시한다."
       }
     ]
   },
@@ -97027,8 +97027,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "애통해하다, 한탄하다",
-        "en": "Knowing how to lament core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 애통해하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers lament subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 애통해한다 돕는다."
       }
     ]
   },
@@ -97046,8 +97046,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "서로, 상호 간에",
-        "en": "The writer responded to the objection mutually in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 서로 대응했다."
+        "en": "We examined the evidence mutually before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 서로 검토했다."
       }
     ]
   },
@@ -97065,8 +97065,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "과잉, 지나친 풍부함",
-        "en": "Understanding overabundance helps trace how the writer builds a nuanced argument.",
-        "en_ko": "overabundance(과잉)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an overabundance helps trace how the writer builds a nuanced argument.",
+        "en_ko": "과잉을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -97084,8 +97084,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "제도의, 기관의",
-        "en": "We examined an institutional dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 제도 방식으로 차원을 살펴보았다."
+        "en": "The passage presents an institutional perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 제도의 관점을 제시한다."
       }
     ]
   },
@@ -97103,8 +97103,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "리듬감 있게",
-        "en": "Read the passage rhythmically to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 리듬감 있게 읽어 보세요."
+        "en": "Public attitudes have shifted rhythmically in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 리듬감 있게 변화해 왔다."
       }
     ]
   },
@@ -97122,8 +97122,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "늦잠 자다",
-        "en": "Knowing how to oversleep core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 늦잠 자다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "We decided to oversleep the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 늦잠 자았다/었다."
       }
     ]
   },
@@ -97141,8 +97141,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "애국심",
-        "en": "Understanding patriotism helps trace how the writer builds a nuanced argument.",
-        "en_ko": "patriotism(애국심)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a patriotism helps trace how the writer builds a nuanced argument.",
+        "en_ko": "애국심을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -97160,8 +97160,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "교차하다",
-        "en": "Knowing how to intersect core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 교차하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher intersected the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 교차했다."
       }
     ]
   },
@@ -97179,8 +97179,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "공공연히, 노골적으로",
-        "en": "The writer responded to the objection overtly in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 공공연히 대응했다."
+        "en": "Public attitudes have shifted overtly in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 공공연히 변화해 왔다."
       }
     ]
   },
@@ -97198,8 +97198,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "수심에 잠긴, 깊이 생각하는",
-        "en": "The passage presents a pensive viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 수심에 잠긴 방식으로 관점을 제시한다."
+        "en": "Taking a pensive stance helps clarify the author's main point.",
+        "en_ko": "수심에 잠긴 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -97217,8 +97217,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "야만성, 잔인함",
-        "en": "Understanding savagery helps trace how the writer builds a nuanced argument.",
-        "en_ko": "savagery(야만성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a savagery helps trace how the writer builds a nuanced argument.",
+        "en_ko": "야만성을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -97236,8 +97236,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "분자의",
-        "en": "Analysts noted a molecular pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 분자 방식으로 패턴을 주목했다."
+        "en": "The passage presents a molecular perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 분자의 관점을 제시한다."
       }
     ]
   },
@@ -97255,8 +97255,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "귀화시키다, 순화시키다",
-        "en": "We naturalized the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 귀화시키다."
+        "en": "Careful analysis helps test-takers naturalize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 귀화시키는다 돕는다."
       }
     ]
   },
@@ -97274,8 +97274,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "필연적으로, 불가피하게",
-        "en": "We reviewed the key terms inevitably before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 필연적으로 복습했다."
+        "en": "We examined the evidence inevitably before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 필연적으로 검토했다."
       }
     ]
   },
@@ -97293,8 +97293,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "전문 용어, 은어",
-        "en": "I added jargon to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 jargon(전문 용어)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a jargon helps trace how the writer builds a nuanced argument.",
+        "en_ko": "전문 용어를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -97312,8 +97312,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "돌연변이하다, 변형되다",
-        "en": "Knowing how to mutate core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 돌연변이하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher mutated the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 돌연변이했다."
       }
     ]
   },
@@ -97331,8 +97331,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "고유한, 본질적인",
-        "en": "Analysts noted an intrinsic pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 고유하게 패턴을 주목했다."
+        "en": "We noticed an intrinsic contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 고유한 대조를 확인했다."
       }
     ]
   },
@@ -97350,8 +97350,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "일상적으로, 정기적으로",
-        "en": "We reviewed the key terms routinely before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 일상적으로 복습했다."
+        "en": "We examined the evidence routinely before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 일상적으로 검토했다."
       }
     ]
   },
@@ -97369,8 +97369,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "당혹스러운, 난처한",
-        "en": "The author cited a perplexed example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 당혹스러운 방식으로 사례를 들었다."
+        "en": "Researchers identified a perplexed pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 당혹스러운 양상을 포착했다."
       }
     ]
   },
@@ -97388,8 +97388,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "개입하다, 중재하다",
-        "en": "Knowing how to intervene core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 개입하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher intervened the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 개입했다."
       }
     ]
   },
@@ -97407,8 +97407,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불안한 마음",
-        "en": "I added restless mind to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 restless mind(불안한 마음)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a restless mind often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 불안한 마음이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -97426,8 +97426,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "대단히, 크게",
-        "en": "The speaker addressed the issue greatly during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 대단히 다루었다."
+        "en": "We examined the evidence greatly before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 대단히 검토했다."
       }
     ]
   },
@@ -97445,8 +97445,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "감당할 수 있는, 다루기 쉬운",
-        "en": "The passage presents a manageable viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 감당할 수 있는 모습으로 관점을 제시한다."
+        "en": "Researchers identified a manageable pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 감당할 수 있는 양상을 포착했다."
       }
     ]
   },
@@ -97464,8 +97464,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "현실주의, 사실주의",
-        "en": "I added realism to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 realism(현실주의)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a realism shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 현실주의가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -97483,8 +97483,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "유발하다, 설득하다",
-        "en": "Context clues help test-takers induce subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 유발하다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers induce subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 유발한다 돕는다."
       }
     ]
   },
@@ -97502,8 +97502,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "서둘러, 급히",
-        "en": "The writer responded to the objection hurriedly in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 서둘러 대응했다."
+        "en": "We examined the evidence hurriedly before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 서둘러 검토했다."
       }
     ]
   },
@@ -97521,8 +97521,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연락, 연결",
-        "en": "Careful readers note how liaison shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 liaison(연락)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a liaison helps trace how the writer builds a nuanced argument.",
+        "en_ko": "연락을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -97540,8 +97540,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "필수적인, 통합된",
-        "en": "Analysts noted an integral pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 필수적으로 패턴을 주목했다."
+        "en": "The passage presents an integral perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 필수적인 관점을 제시한다."
       }
     ]
   },
@@ -97559,8 +97559,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "조화를 이루다",
-        "en": "Context clues help test-takers harmonize subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 조화를 이루다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers harmonize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 조화를 이루는다 돕는다."
       }
     ]
   },
@@ -97578,8 +97578,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "긴장하여, 초조하게",
-        "en": "The speaker addressed the issue nervously during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 긴장하여 다루었다."
+        "en": "We examined the evidence nervously before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 긴장하여 검토했다."
       }
     ]
   },
@@ -97597,8 +97597,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매력, 화려함",
-        "en": "In 수능 reading passages, glamour often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 glamour(매력)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a glamour helps trace how the writer builds a nuanced argument.",
+        "en_ko": "매력을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -97616,8 +97616,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "지루하게 반복되는",
-        "en": "The author cited a repetitious example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 지루하게 반복되는 모습으로 사례를 들었다."
+        "en": "The passage presents a repetitious perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 지루하게 반복되는 관점을 제시한다."
       }
     ]
   },
@@ -97635,8 +97635,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "후원하다, 가르치려 들다",
-        "en": "Strong readers learn to patronize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 후원하다 법을 익힌다."
+        "en": "Careful analysis helps test-takers patronize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 후원한다 돕는다."
       }
     ]
   },
@@ -97654,8 +97654,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "미로",
-        "en": "In 수능 reading passages, labyrinth often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 labyrinth(미로)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a labyrinth carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 미로를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -97673,8 +97673,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "일관성 있는, 조리 있는",
-        "en": "We examined a coherent dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 일관성 있는 모습으로 차원을 살펴보았다."
+        "en": "Researchers identified a coherent pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 일관성 있는 양상을 포착했다."
       }
     ]
   },
@@ -97692,8 +97692,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "고통스럽게, 몹시",
-        "en": "The speaker addressed the issue painfully during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 고통스럽게 다루었다."
+        "en": "She responded painfully during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 고통스럽게 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -97711,8 +97711,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "눈을 휘둥그레 뜨다, 물안경",
-        "en": "We goggled the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 눈을 휘둥그레 뜨다."
+        "en": "Careful analysis helps test-takers goggle subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 눈을 휘둥그레 뜨는다 돕는다."
       }
     ]
   },
@@ -97730,8 +97730,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "근본적으로, 급진적으로",
-        "en": "The speaker addressed the issue radically during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 근본적으로 다루었다."
+        "en": "We examined the evidence radically before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 근본적으로 검토했다."
       }
     ]
   },
@@ -97749,8 +97749,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "설치, 설비",
-        "en": "In 수능 reading passages, installation often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 installation(설치)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding an installation helps trace how the writer builds a nuanced argument.",
+        "en_ko": "설치를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -97768,8 +97768,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비만인",
-        "en": "We examined an obese dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 비만으로 차원을 살펴보았다."
+        "en": "The passage presents an obese perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 비만인 관점을 제시한다."
       }
     ]
   },
@@ -97787,8 +97787,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조작, 조종",
-        "en": "Understanding manipulation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "manipulation(조작)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a manipulation often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 조작이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -97806,8 +97806,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "짜증 나게 하다, 자극하다",
-        "en": "Strong readers learn to irritate implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 짜증 나게 하다 법을 익힌다."
+        "en": "We decided to irritate the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 짜증 나게 했다."
       }
     ]
   },
@@ -97825,8 +97825,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재활성화하다, 활력을 불어넣다",
-        "en": "Knowing how to revitalize core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 재활성화하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Strong readers learn to revitalize key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 재활성화한다."
       }
     ]
   },
@@ -97844,8 +97844,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "전 세계적으로",
-        "en": "Read the passage globally to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 전 세계적으로 읽어 보세요."
+        "en": "She responded globally during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 전 세계적으로 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -97863,8 +97863,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무심코, 부주의로",
-        "en": "Read the passage inadvertently to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 무심코 읽어 보세요."
+        "en": "Public attitudes have shifted inadvertently in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 무심코 변화해 왔다."
       }
     ]
   },
@@ -97882,8 +97882,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수익성",
-        "en": "I added profitability to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 profitability(수익성)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a profitability carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 수익성을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -97901,8 +97901,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "킥킥 웃다",
-        "en": "Context clues help test-takers giggle subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 킥킥 웃다 데 도움이 된다."
+        "en": "Strong readers learn to giggle key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 킥킥 웃한다."
       }
     ]
   },
@@ -97920,8 +97920,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무관심한",
-        "en": "Analysts noted an indifferent pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 무관심하게 패턴을 주목했다."
+        "en": "The passage presents an indifferent perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 무관심한 관점을 제시한다."
       }
     ]
   },
@@ -97939,8 +97939,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비뚤어진, 고집 센",
-        "en": "We examined a perverse dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 비뚤어진 방식으로 차원을 살펴보았다."
+        "en": "We noticed a perverse contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 비뚤어진 대조를 확인했다."
       }
     ]
   },
@@ -97958,8 +97958,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "악의, 원한",
-        "en": "I added malice to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 malice(악의)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a malice carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 악의를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -97977,8 +97977,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "절제된, 차분한",
-        "en": "The author cited a restrained example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 절제된 방식으로 사례를 들었다."
+        "en": "Researchers identified a restrained pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 절제된 양상을 포착했다."
       }
     ]
   },
@@ -97996,8 +97996,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "역설적으로",
-        "en": "We reviewed the key terms paradoxically before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 역설적으로 복습했다."
+        "en": "She responded paradoxically during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 역설적으로 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -98015,8 +98015,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "풀을 뜯다, 스치다",
-        "en": "Context clues help test-takers graze subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 풀을 뜯다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers graze subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 풀을 뜯한다 돕는다."
       }
     ]
   },
@@ -98034,8 +98034,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "합리적으로",
-        "en": "The speaker addressed the issue rationally during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 합리적으로 다루었다."
+        "en": "We examined the evidence rationally before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 합리적으로 검토했다."
       }
     ]
   },
@@ -98053,8 +98053,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "산화물",
-        "en": "Understanding oxide helps trace how the writer builds a nuanced argument.",
-        "en_ko": "oxide(산화물)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an oxide helps trace how the writer builds a nuanced argument.",
+        "en_ko": "산화물을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -98072,8 +98072,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불멸의, 영원한",
-        "en": "The passage presents an immortal viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 불멸 방식으로 관점을 제시한다."
+        "en": "The passage presents an immortal perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 불멸의 관점을 제시한다."
       }
     ]
   },
@@ -98091,8 +98091,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "딸랑거리다, CM송",
-        "en": "Context clues help test-takers jingle subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 딸랑거리다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers jingle subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 딸랑거리는다 돕는다."
       }
     ]
   },
@@ -98110,8 +98110,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "북쪽으로",
-        "en": "The speaker addressed the issue northward during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 북쪽으로 다루었다."
+        "en": "We examined the evidence northward before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 북쪽으로 검토했다."
       }
     ]
   },
@@ -98129,8 +98129,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "과묵함, 말수가 적음",
-        "en": "Careful readers note how reticence shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 reticence(과묵함)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a reticence helps trace how the writer builds a nuanced argument.",
+        "en_ko": "과묵함을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -98148,8 +98148,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "날카로운, 통찰력 있는",
-        "en": "We examined a penetrating dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 날카로운 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a penetrating perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 날카로운 관점을 제시한다."
       }
     ]
   },
@@ -98167,8 +98167,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "~보다 오래 살다",
-        "en": "Context clues help test-takers outlive subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 ~보다 오래 살다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers outlive subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 ~보다 오래 살한다 돕는다."
       }
     ]
   },
@@ -98186,8 +98186,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "행복하게, 기꺼이",
-        "en": "Read the passage happily to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 행복하게 읽어 보세요."
+        "en": "We examined the evidence happily before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 행복하게 검토했다."
       }
     ]
   },
@@ -98205,8 +98205,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "한 입 가득",
-        "en": "In 수능 reading passages, mouthful often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 mouthful(한 입 가득)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a mouthful helps trace how the writer builds a nuanced argument.",
+        "en_ko": "한 입 가득을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -98224,8 +98224,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "영향력 있는",
-        "en": "We examined an influential dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 영향력 있는 모습으로 차원을 살펴보았다."
+        "en": "The passage presents an influential perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 영향력 있는 관점을 제시한다."
       }
     ]
   },
@@ -98243,8 +98243,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "단단히, 안전하게",
-        "en": "The speaker addressed the issue securely during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 단단히 다루었다."
+        "en": "Public attitudes have shifted securely in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 단단히 변화해 왔다."
       }
     ]
   },
@@ -98262,8 +98262,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "반사경",
-        "en": "In 수능 reading passages, reflector often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 reflector(반사경)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a reflector carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 반사경을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -98281,8 +98281,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "뒤집다, 도치시키다",
-        "en": "We inverted the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 뒤집다."
+        "en": "Strong readers learn to invert key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 뒤집한다."
       }
     ]
   },
@@ -98300,8 +98300,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중립, 중립성",
-        "en": "I added neutrality to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 neutrality(중립)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a neutrality shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 중립이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -98319,8 +98319,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "분개하여, 원망스럽게",
-        "en": "We reviewed the key terms resentfully before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 분개하여 복습했다."
+        "en": "Public attitudes have shifted resentfully in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 분개하여 변화해 왔다."
       }
     ]
   },
@@ -98338,8 +98338,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부적절한",
-        "en": "Analysts noted an inappropriate pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 부적절하게 패턴을 주목했다."
+        "en": "Taking an inappropriate stance helps clarify the author's main point.",
+        "en_ko": "부적절한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -98357,8 +98357,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "원시 그대로의, 오염되지 않은",
-        "en": "The passage presents a pristine viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 원시 그대로 방식으로 관점을 제시한다."
+        "en": "Researchers identified a pristine pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 원시 그대로의 양상을 포착했다."
       }
     ]
   },
@@ -98376,8 +98376,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "나타내다, 명백한",
-        "en": "Context clues help test-takers manifest subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 나타내다 데 도움이 된다."
+        "en": "Yesterday afternoon, the researcher manifested the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 나타내았다/었다."
       }
     ]
   },
@@ -98395,8 +98395,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "초래하다, 입다",
-        "en": "Context clues help test-takers incur subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 초래하다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers incur subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 초래한다 돕는다."
       }
     ]
   },
@@ -98414,8 +98414,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "평화롭게",
-        "en": "The writer responded to the objection peacefully in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 평화롭게 대응했다."
+        "en": "We examined the evidence peacefully before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 평화롭게 검토했다."
       }
     ]
   },
@@ -98433,8 +98433,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "과적하다, 과부하를 주다",
-        "en": "Strong readers learn to overload implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 과적하다 법을 익힌다."
+        "en": "Strong readers learn to overload key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 과적한다."
       }
     ]
   },
@@ -98452,8 +98452,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유산, 상속",
-        "en": "I added inheritance to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 inheritance(유산)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how an inheritance shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 유산이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -98471,8 +98471,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전원의, 목가적인",
-        "en": "The passage presents a pastoral viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 전원 방식으로 관점을 제시한다."
+        "en": "We noticed a pastoral contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 전원의 대조를 확인했다."
       }
     ]
   },
@@ -98490,8 +98490,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "핵, 중심",
-        "en": "Careful readers note how nucleus shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 nucleus(핵)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a nucleus carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 핵을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -98509,8 +98509,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전체론적인, 종합적인",
-        "en": "The passage presents a holistic viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 전체론적으로 관점을 제시한다."
+        "en": "Researchers identified a holistic pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 전체론적인 양상을 포착했다."
       }
     ]
   },
@@ -98528,8 +98528,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "현재, 곧",
-        "en": "The speaker addressed the issue presently during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 현재 다루었다."
+        "en": "She responded presently during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 현재 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -98547,8 +98547,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "빛을 잃게 하다, 그늘지게 하다",
-        "en": "Knowing how to overshadow core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 빛을 잃게 하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers overshadow subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 빛을 잃게 한다 돕는다."
       }
     ]
   },
@@ -98566,8 +98566,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수은, 수성",
-        "en": "Careful readers note how mercury shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 mercury(수은)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a mercury carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 수은을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -98585,8 +98585,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "분명히, 솔직히",
-        "en": "We reviewed the key terms plainly before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 분명히 복습했다."
+        "en": "The editor revised the paragraph plainly to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 분명히 수정했다."
       }
     ]
   },
@@ -98604,8 +98604,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "끊임없이, 가차 없이",
-        "en": "The speaker addressed the issue relentlessly during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 끊임없이 다루었다."
+        "en": "She responded relentlessly during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 끊임없이 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -98623,8 +98623,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무자비한",
-        "en": "Analysts noted a merciless pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 무자비하게 패턴을 주목했다."
+        "en": "We noticed a merciless contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 무자비한 대조를 확인했다."
       }
     ]
   },
@@ -98642,8 +98642,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "징조가 되다, 예고하다",
-        "en": "Researchers observed when portends under changing experimental conditions.",
-        "en_ko": "연구자들은 실험 조건이 바뀔 때 언제 징조가 되는 현상이 일어나는지 관찰했다."
+        "en": "We decided to portend the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 징조가 됐다."
       }
     ]
   },
@@ -98661,8 +98661,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "빚진, 신세를 진",
-        "en": "The author cited an indebted example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 빚진 방식으로 사례를 들었다."
+        "en": "Researchers identified an indebted pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 빚진 양상을 포착했다."
       }
     ]
   },
@@ -98680,8 +98680,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "도금하다, 꾸미다",
-        "en": "Knowing how to gild core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 도금하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher gilded the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 도금했다."
       }
     ]
   },
@@ -98699,8 +98699,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경향, 성향",
-        "en": "I added propensity to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 propensity(경향)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a propensity often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 경향이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -98718,8 +98718,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재확립하다",
-        "en": "Strong readers learn to reestablish implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 재확립하다 법을 익힌다."
+        "en": "We decided to reestablish the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 재확립했다."
       }
     ]
   },
@@ -98737,8 +98737,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "식료품",
-        "en": "Careful readers note how groceries shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 groceries(식료품)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Accurate groceries help trace how an argument develops in academic texts.",
+        "en_ko": "정확한 식료품이 학술 글에서 논증이 전개되는 과정을 따라가는 데 도움이 된다."
       }
     ]
   },
@@ -98756,8 +98756,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "수동적으로",
-        "en": "Read the passage passively to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 수동적으로 읽어 보세요."
+        "en": "She responded passively during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 수동적으로 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -98775,8 +98775,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "멈추다, 정지",
-        "en": "Context clues help test-takers halt subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 멈추다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers halt subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 멈추는다 돕는다."
       }
     ]
   },
@@ -98794,8 +98794,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "간접적으로",
-        "en": "The writer responded to the objection indirectly in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 간접적으로 대응했다."
+        "en": "We examined the evidence indirectly before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 간접적으로 검토했다."
       }
     ]
   },
@@ -98813,8 +98813,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "탁 트인, 전경의",
-        "en": "The passage presents a panoramic viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 탁 트으로 관점을 제시한다."
+        "en": "Researchers identified a panoramic pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 탁 트인 양상을 포착했다."
       }
     ]
   },
@@ -98832,8 +98832,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "민병대",
-        "en": "Careful readers note how militia shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 militia(민병대)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a militia shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 민병대가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -98851,8 +98851,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전국적인",
-        "en": "We examined a nationwide dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 전국적으로 차원을 살펴보았다."
+        "en": "We noticed a nationwide contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 전국적인 대조를 확인했다."
       }
     ]
   },
@@ -98870,8 +98870,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "심리적으로",
-        "en": "Read the passage psychologically to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 심리적으로 읽어 보세요."
+        "en": "We examined the evidence psychologically before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 심리적으로 검토했다."
       }
     ]
   },
@@ -98889,8 +98889,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "일어나다, 발생하다, 우연히 ~하다",
-        "en": "The passage explains why happens in specific contexts.",
-        "en_ko": "그 지문은 특정 맥락에서 왜 일어나는 현상이 생기는지 설명한다."
+        "en": "Strong readers learn to happen key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 일어나는다."
       }
     ]
   },
@@ -98908,8 +98908,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "전하는 바에 의하면",
-        "en": "The speaker addressed the issue reportedly during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 전하는 바에 의하면 다루었다."
+        "en": "She responded reportedly during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 전하는 바에 의하면 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -98927,8 +98927,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경건함, 효성",
-        "en": "In 수능 reading passages, piety often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 piety(경건함)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a piety often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 경건함이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -98946,8 +98946,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "절제, 온건",
-        "en": "Understanding moderation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "moderation(절제)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a moderation carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 절제를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -98965,8 +98965,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "칭송하다",
-        "en": "We lauded the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 칭송하다."
+        "en": "Strong readers learn to laud key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 칭송한다."
       }
     ]
   },
@@ -98984,8 +98984,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "역설적인",
-        "en": "The author cited a paradoxical example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 역설적으로 사례를 들었다."
+        "en": "The passage presents a paradoxical perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 역설적인 관점을 제시한다."
       }
     ]
   },
@@ -99003,8 +99003,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "가혹하게, 거칠게",
-        "en": "Read the passage harshly to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 가혹하게 읽어 보세요."
+        "en": "Public attitudes have shifted harshly in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 가혹하게 변화해 왔다."
       }
     ]
   },
@@ -99022,8 +99022,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이민, 입국",
-        "en": "In 수능 reading passages, immigration often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 immigration(이민)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined an immigration carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 이민을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -99041,8 +99041,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "긴급한, 절박한",
-        "en": "The passage presents a pressing viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 긴급하게 관점을 제시한다."
+        "en": "Researchers identified a pressing pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 긴급한 양상을 포착했다."
       }
     ]
   },
@@ -99060,8 +99060,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "현미경으로 봐야 보이는, 미세한",
-        "en": "We examined a microscopic dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 현미경으로 봐야 보이는 모습으로 차원을 살펴보았다."
+        "en": "The passage presents a microscopic perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 현미경으로 봐야 보이는 관점을 제시한다."
       }
     ]
   },
@@ -99079,8 +99079,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사회 기반 시설, 인프라",
-        "en": "Understanding infrastructure helps trace how the writer builds a nuanced argument.",
-        "en_ko": "infrastructure(사회 기반 시설)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, an infrastructure often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 사회 기반 시설이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -99098,8 +99098,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "덮치다",
-        "en": "Strong readers learn to pounce implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 덮치다 법을 익힌다."
+        "en": "We decided to pounce the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 덮치았다/었다."
       }
     ]
   },
@@ -99117,8 +99117,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "풍자하다",
-        "en": "We satirized the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 풍자하다."
+        "en": "Strong readers learn to satirize key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 풍자한다."
       }
     ]
   },
@@ -99136,8 +99136,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "믿을 수 없을 만큼, 엄청나게",
-        "en": "We reviewed the key terms incredibly before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 믿을 수 없을 만큼 복습했다."
+        "en": "She responded incredibly during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 믿을 수 없을 만큼 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -99155,8 +99155,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "주로, 대개",
-        "en": "We reviewed the key terms predominantly before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 주로 복습했다."
+        "en": "Public attitudes have shifted predominantly in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 주로 변화해 왔다."
       }
     ]
   },
@@ -99174,8 +99174,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "확대, 배율",
-        "en": "I added magnification to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 magnification(확대)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a magnification carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 확대를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -99193,8 +99193,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "윤이 나는, 광택이 있는",
-        "en": "The passage presents a glossy viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 윤이 나는 모습으로 관점을 제시한다."
+        "en": "Researchers identified a glossy pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 윤이 나는 양상을 포착했다."
       }
     ]
   },
@@ -99212,8 +99212,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "편견을 가진",
-        "en": "We examined a prejudiced dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 편견을 가진 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a prejudiced perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 편견을 가진 관점을 제시한다."
       }
     ]
   },
@@ -99231,8 +99231,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "흥미를 끌다, 음모",
-        "en": "We intrigued the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 흥미를 끌다."
+        "en": "Careful analysis helps test-takers intrigue subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 흥미를 끌한다 돕는다."
       }
     ]
   },
@@ -99250,8 +99250,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "염분, 염도",
-        "en": "Understanding salinity helps trace how the writer builds a nuanced argument.",
-        "en_ko": "salinity(염분)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a salinity carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 염분을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -99269,8 +99269,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "사적으로, 은밀히",
-        "en": "Read the passage privately to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 사적으로 읽어 보세요."
+        "en": "The editor revised the paragraph privately to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 사적으로 수정했다."
       }
     ]
   },
@@ -99288,8 +99288,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비싸지 않은, 저렴한",
-        "en": "We examined an inexpensive dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 비싸지 않게 차원을 살펴보았다."
+        "en": "The passage presents an inexpensive perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 비싸지 않은 관점을 제시한다."
       }
     ]
   },
@@ -99307,8 +99307,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "이상하게도",
-        "en": "Read the passage oddly to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 이상하게도 읽어 보세요."
+        "en": "Public attitudes have shifted oddly in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 이상하게도 변화해 왔다."
       }
     ]
   },
@@ -99326,8 +99326,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "친밀한 관계, 유대",
-        "en": "I added rapport to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 rapport(친밀한 관계)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a rapport carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 친밀한 관계를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -99345,8 +99345,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "억제하다, 저해하다",
-        "en": "Strong readers learn to inhibit implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 억제하다 법을 익힌다."
+        "en": "Strong readers learn to inhibit key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 억제한다."
       }
     ]
   },
@@ -99364,8 +99364,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "주의를 기울이다, 유념하다",
-        "en": "Knowing how to heed core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 주의를 기울이다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher heeded the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 주의를 기울이았다/었다."
       }
     ]
   },
@@ -99383,8 +99383,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "깔끔하게, 단정히",
-        "en": "We reviewed the key terms neatly before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 깔끔하게 복습했다."
+        "en": "Public attitudes have shifted neatly in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 깔끔하게 변화해 왔다."
       }
     ]
   },
@@ -99402,8 +99402,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상호 작용하는, 쌍방향의",
-        "en": "The author cited an interactive example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 상호 작용하는 모습으로 사례를 들었다."
+        "en": "Taking an interactive stance helps clarify the author's main point.",
+        "en_ko": "상호 작용하는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -99421,8 +99421,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "검사",
-        "en": "In 수능 reading passages, prosecutor often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 prosecutor(검사)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a prosecutor helps trace how the writer builds a nuanced argument.",
+        "en_ko": "검사를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -99440,8 +99440,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "남아 있는",
-        "en": "Analysts noted a remaining pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 남아 있는 모습으로 패턴을 주목했다."
+        "en": "The passage presents a remaining perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 남아 있는 관점을 제시한다."
       }
     ]
   },
@@ -99459,8 +99459,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "방해하다, 저해하다",
-        "en": "We hamperred the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 방해하다."
+        "en": "Careful analysis helps test-takers hamper subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 방해한다 돕는다."
       }
     ]
   },
@@ -99478,8 +99478,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "당당한, 인상적인",
-        "en": "We examined an imposing dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 당당하게 차원을 살펴보았다."
+        "en": "Taking an imposing stance helps clarify the author's main point.",
+        "en_ko": "당당한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -99497,8 +99497,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "공손하게",
-        "en": "The speaker addressed the issue respectfully during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 공손하게 다루었다."
+        "en": "The editor revised the paragraph respectfully to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 공손하게 수정했다."
       }
     ]
   },
@@ -99516,8 +99516,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복도, 현관",
-        "en": "Understanding hallway helps trace how the writer builds a nuanced argument.",
-        "en_ko": "hallway(복도)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a hallway shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 복도가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -99535,8 +99535,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "독창성",
-        "en": "Understanding originality helps trace how the writer builds a nuanced argument.",
-        "en_ko": "originality(독창성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, an originality often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 독창성이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -99554,8 +99554,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재발견하다",
-        "en": "Context clues help test-takers rediscover subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 재발견하다 데 도움이 된다."
+        "en": "We decided to rediscover the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 재발견했다."
       }
     ]
   },
@@ -99573,8 +99573,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자선의, 박애의",
-        "en": "Analysts noted a philanthropic pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 자선 방식으로 패턴을 주목했다."
+        "en": "Researchers identified a philanthropic pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 자선의 양상을 포착했다."
       }
     ]
   },
@@ -99592,8 +99592,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "위태롭게 하다",
-        "en": "Knowing how to jeopardize core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 위태롭게 하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher jeopardized the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 위태롭게 했다."
       }
     ]
   },
@@ -99611,8 +99611,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "멀리서, 조금이라도",
-        "en": "The writer responded to the objection remotely in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 멀리서 대응했다."
+        "en": "Public attitudes have shifted remotely in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 멀리서 변화해 왔다."
       }
     ]
   },
@@ -99630,8 +99630,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "예리하게, 간절히",
-        "en": "Read the passage keenly to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 예리하게 읽어 보세요."
+        "en": "We examined the evidence keenly before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 예리하게 검토했다."
       }
     ]
   },
@@ -99649,8 +99649,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연맹, 리그",
-        "en": "I added league to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 league(연맹)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a league helps trace how the writer builds a nuanced argument.",
+        "en_ko": "연맹을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -99668,8 +99668,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "몹시 바쁜, 정신없는",
-        "en": "Analysts noted a hectic pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 몹시 바쁜 방식으로 패턴을 주목했다."
+        "en": "The passage presents a hectic perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 몹시 바쁜 관점을 제시한다."
       }
     ]
   },
@@ -99687,8 +99687,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "기계화하다",
-        "en": "Context clues help test-takers mechanize subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 기계화하다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers mechanize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 기계화한다 돕는다."
       }
     ]
   },
@@ -99706,8 +99706,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "감사하게",
-        "en": "The speaker addressed the issue gratefully during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 감사하게 다루었다."
+        "en": "We examined the evidence gratefully before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 감사하게 검토했다."
       }
     ]
   },
@@ -99725,8 +99725,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "탁월한, 걸출한",
-        "en": "The author cited a preeminent example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 탁월하게 사례를 들었다."
+        "en": "Researchers identified a preeminent pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 탁월한 양상을 포착했다."
       }
     ]
   },
@@ -99744,8 +99744,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지방 자치 단체",
-        "en": "Careful readers note how municipality shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 municipality(지방 자치 단체)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a municipality shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 지방 자치 단체가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -99763,8 +99763,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재조정하다, 재편하다",
-        "en": "Strong readers learn to realign implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 재조정하다 법을 익힌다."
+        "en": "Careful analysis helps test-takers realign subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 재조정한다 돕는다."
       }
     ]
   },
@@ -99782,8 +99782,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "깊이, 대단히",
-        "en": "We reviewed the key terms profoundly before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 깊이 복습했다."
+        "en": "We examined the evidence profoundly before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 깊이 검토했다."
       }
     ]
   },
@@ -99801,8 +99801,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "안식처, 피난처",
-        "en": "I added haven to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 haven(안식처)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a haven helps trace how the writer builds a nuanced argument.",
+        "en_ko": "안식처를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -99820,8 +99820,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "솟아오른",
-        "en": "Analysts noted a risen pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 솟아오른 방식으로 패턴을 주목했다."
+        "en": "The passage presents a risen perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 솟아오른 관점을 제시한다."
       }
     ]
   },
@@ -99839,8 +99839,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "속도를 앞지르다",
-        "en": "We outpaced the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 속도를 앞지르다."
+        "en": "Careful analysis helps test-takers outpace subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 속도를 앞지르는다 돕는다."
       }
     ]
   },
@@ -99858,8 +99858,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "점진적으로",
-        "en": "We reviewed the key terms progressively before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 점진적으로 복습했다."
+        "en": "We examined the evidence progressively before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 점진적으로 검토했다."
       }
     ]
   },
@@ -99877,8 +99877,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "우울, 우울한",
-        "en": "Understanding melancholy helps trace how the writer builds a nuanced argument.",
-        "en_ko": "melancholy(우울)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a melancholy helps trace how the writer builds a nuanced argument.",
+        "en_ko": "우울을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -99896,8 +99896,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "총계의, 끔찍한",
-        "en": "The passage presents a gross viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 총계 방식으로 관점을 제시한다."
+        "en": "The passage presents a gross perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 총계의 관점을 제시한다."
       }
     ]
   },
@@ -99915,8 +99915,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "비난하다, 꾸짖다",
-        "en": "We rebuked the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 비난하다."
+        "en": "Careful analysis helps test-takers rebuke subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 비난한다 돕는다."
       }
     ]
   },
@@ -99934,8 +99934,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "1인당",
-        "en": "The writer responded to the objection per capita in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 1인당 대응했다."
+        "en": "We examined the evidence per capita before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 1인당 검토했다."
       }
     ]
   },
@@ -99953,8 +99953,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비만",
-        "en": "I added obesity to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 obesity(비만)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding an obesity helps trace how the writer builds a nuanced argument.",
+        "en_ko": "비만을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -99972,8 +99972,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "야행성의",
-        "en": "We examined a nocturnal dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 야행성 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a nocturnal perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 야행성의 관점을 제시한다."
       }
     ]
   },
@@ -99991,8 +99991,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "구멍을 뚫다",
-        "en": "Knowing how to perforate core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 구멍을 뚫다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers perforate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 구멍을 뚫한다 돕는다."
       }
     ]
   },
@@ -100010,8 +100010,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "본질적으로",
-        "en": "The speaker addressed the issue intrinsically during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 본질적으로 다루었다."
+        "en": "We examined the evidence intrinsically before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 본질적으로 검토했다."
       }
     ]
   },
@@ -100029,8 +100029,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "반박, 논박",
-        "en": "Understanding refutation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "refutation(반박)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a refutation helps trace how the writer builds a nuanced argument.",
+        "en_ko": "반박을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -100048,8 +100048,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "능가하다, 더 나은 성과를 내다",
-        "en": "Knowing how to outperform core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 능가하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher outperformed the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 능가했다."
       }
     ]
   },
@@ -100067,8 +100067,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비현실적인, 비실용적인",
-        "en": "We examined an impractical dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 비현실적으로 차원을 살펴보았다."
+        "en": "We noticed an impractical contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 비현실적인 대조를 확인했다."
       }
     ]
   },
@@ -100086,8 +100086,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "주기적으로, 정기적으로",
-        "en": "We reviewed the key terms periodically before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 주기적으로 복습했다."
+        "en": "We examined the evidence periodically before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 주기적으로 검토했다."
       }
     ]
   },
@@ -100105,8 +100105,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "보통, 대개",
-        "en": "Read the passage ordinarily to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 보통 읽어 보세요."
+        "en": "The editor revised the paragraph ordinarily to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 보통 수정했다."
       }
     ]
   },
@@ -100124,8 +100124,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "추론, 추측",
-        "en": "I added inference to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 inference(추론)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how an inference shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 추론이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -100143,8 +100143,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매개변수, 한계, 기준",
-        "en": "Understanding parameter helps trace how the writer builds a nuanced argument.",
-        "en_ko": "parameter(매개변수)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a parameter often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 매개변수가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -100162,8 +100162,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "언어의, 언어학의",
-        "en": "We examined a linguistic dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 언어 방식으로 차원을 살펴보았다."
+        "en": "Taking a linguistic stance helps clarify the author's main point.",
+        "en_ko": "언어의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -100181,8 +100181,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전염성의",
-        "en": "The passage presents an infectious viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 전염성 방식으로 관점을 제시한다."
+        "en": "Researchers identified an infectious pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 전염성의 양상을 포착했다."
       }
     ]
   },
@@ -100200,8 +100200,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "갉아먹다, 괴롭히다",
-        "en": "We gnawed the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 갉아먹다."
+        "en": "Yesterday afternoon, the researcher gnawed the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 갉아먹했다."
       }
     ]
   },
@@ -100219,8 +100219,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "알림, 통지",
-        "en": "I added notification to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 notification(알림)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a notification often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 알림이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -100238,8 +100238,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "부과하다, 강요하다",
-        "en": "Strong readers learn to impose implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 부과하다 법을 익힌다."
+        "en": "We decided to impose the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 부과했다."
       }
     ]
   },
@@ -100257,8 +100257,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "이전에 알려진",
-        "en": "We examined a previously known dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 이전에 알려진 방식으로 차원을 살펴보았다."
+        "en": "Researchers identified a previously known pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 이전에 알려진 양상을 포착했다."
       }
     ]
   },
@@ -100276,8 +100276,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "추론, 논리적 사고",
-        "en": "I added reasoning to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 reasoning(추론)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a reasoning shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 추론이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -100295,8 +100295,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "개별적으로",
-        "en": "Read the passage individually to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 개별적으로 읽어 보세요."
+        "en": "Public attitudes have shifted individually in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 개별적으로 변화해 왔다."
       }
     ]
   },
@@ -100314,8 +100314,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "반대하는, 대립하는",
-        "en": "The author cited an opposing example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 반대하는 모습으로 사례를 들었다."
+        "en": "Taking an opposing stance helps clarify the author's main point.",
+        "en_ko": "반대하는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -100333,8 +100333,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "도덕적으로",
-        "en": "Read the passage morally to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 도덕적으로 읽어 보세요."
+        "en": "The editor revised the paragraph morally to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 도덕적으로 수정했다."
       }
     ]
   },
@@ -100352,8 +100352,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "점화하다, 불을 붙이다, 촉발하다",
-        "en": "We ignited the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 점화하다."
+        "en": "Yesterday afternoon, the researcher ignited the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 점화했다."
       }
     ]
   },
@@ -100371,8 +100371,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "기각하다, 무효로 하다",
-        "en": "We overruled the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 기각하다."
+        "en": "Careful analysis helps test-takers overrule subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 기각한다 돕는다."
       }
     ]
   },
@@ -100390,8 +100390,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개혁, 개선",
-        "en": "Understanding reformation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "reformation(개혁)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a reformation carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 개혁을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -100409,8 +100409,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "역설적으로, 얄궂게도",
-        "en": "The writer responded to the objection ironically in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 역설적으로 대응했다."
+        "en": "The editor revised the paragraph ironically to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 역설적으로 수정했다."
       }
     ]
   },
@@ -100428,8 +100428,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "거만한, 오만한",
-        "en": "Analysts noted a haughty pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 거만하게 패턴을 주목했다."
+        "en": "The passage presents a haughty perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 거만한 관점을 제시한다."
       }
     ]
   },
@@ -100447,8 +100447,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재생하다, 재건하다",
-        "en": "We regenerated the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 재생하다."
+        "en": "Careful analysis helps test-takers regenerate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 재생한다 돕는다."
       }
     ]
   },
@@ -100466,8 +100466,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "애도, 상복",
-        "en": "Understanding mourning helps trace how the writer builds a nuanced argument.",
-        "en_ko": "mourning(애도)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a mourning carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 애도를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -100485,8 +100485,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "알아차릴 수 있는",
-        "en": "The passage presents a perceptible viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 알아차릴 수 있는 모습으로 관점을 제시한다."
+        "en": "Researchers identified a perceptible pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 알아차릴 수 있는 양상을 포착했다."
       }
     ]
   },
@@ -100504,8 +100504,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무모하게",
-        "en": "Read the passage recklessly to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 무모하게 읽어 보세요."
+        "en": "She responded recklessly during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 무모하게 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -100523,8 +100523,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "적당히, 어느 정도",
-        "en": "The writer responded to the objection moderately in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 적당히 대응했다."
+        "en": "Public attitudes have shifted moderately in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 적당히 변화해 왔다."
       }
     ]
   },
@@ -100542,8 +100542,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "부과하다, 징수하다",
-        "en": "Context clues help test-takers levy subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 부과하다 데 도움이 된다."
+        "en": "We decided to levy the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 부과했다."
       }
     ]
   },
@@ -100561,8 +100561,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "몹시 배고픈, 탐욕스러운",
-        "en": "The passage presents a ravenous viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 몹시 배고픈 방식으로 관점을 제시한다."
+        "en": "Researchers identified a ravenous pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 몹시 배고픈 양상을 포착했다."
       }
     ]
   },
@@ -100580,8 +100580,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "언덕, 더미",
-        "en": "In 수능 reading passages, mound often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 mound(언덕)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a mound shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 언덕이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -100599,8 +100599,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "빈정거리며",
-        "en": "Read the passage sarcastically to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 빈정거리며 읽어 보세요."
+        "en": "Public attitudes have shifted sarcastically in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 빈정거리며 변화해 왔다."
       }
     ]
   },
@@ -100618,8 +100618,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "격하시키다, 좌천시키다",
-        "en": "Knowing how to relegate core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 격하시키다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "We decided to relegate the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 격하시키았다/었다."
       }
     ]
   },
@@ -100637,8 +100637,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "날카로운, 꿰뚫는",
-        "en": "Analysts noted a piercing pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 날카로운 방식으로 패턴을 주목했다."
+        "en": "Researchers identified a piercing pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 날카로운 양상을 포착했다."
       }
     ]
   },
@@ -100656,8 +100656,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "양립할 수 없는, 호환되지 않는",
-        "en": "We examined an incompatible dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 양립할 수 없는 모습으로 차원을 살펴보았다."
+        "en": "The passage presents an incompatible perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 양립할 수 없는 관점을 제시한다."
       }
     ]
   },
@@ -100675,8 +100675,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "방사선 수치",
-        "en": "Careful readers note how radiation level shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 radiation level(방사선 수치)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a radiation level often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 방사선 수치가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -100694,8 +100694,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "조금씩, 단편적으로",
-        "en": "The writer responded to the objection piecemeal in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 조금씩 대응했다."
+        "en": "We examined the evidence piecemeal before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 조금씩 검토했다."
       }
     ]
   },
@@ -100713,8 +100713,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "겁주다, 위협하다",
-        "en": "Context clues help test-takers intimidate subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 겁주다 데 도움이 된다."
+        "en": "Strong readers learn to intimidate key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 겁주는다."
       }
     ]
   },
@@ -100732,8 +100732,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "구조 조정을 하다, 재구성하다",
-        "en": "Strong readers learn to restructure implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 구조 조정을 하다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher restructured the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 구조 조정을 했다."
       }
     ]
   },
@@ -100751,8 +100751,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "현저하게, 두드러지게",
-        "en": "We reviewed the key terms markedly before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 현저하게 복습했다."
+        "en": "Public attitudes have shifted markedly in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 현저하게 변화해 왔다."
       }
     ]
   },
@@ -100770,8 +100770,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "그램",
-        "en": "In 수능 reading passages, gram often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 gram(그램)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a gram carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 그램을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -100789,8 +100789,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조절 장치, 규제 기관",
-        "en": "I added regulator to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 regulator(조절 장치)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a regulator helps trace how the writer builds a nuanced argument.",
+        "en_ko": "조절 장치를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -100808,8 +100808,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "태만한, 부주의한",
-        "en": "We examined a negligent dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 태만하게 차원을 살펴보았다."
+        "en": "The passage presents a negligent perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 태만한 관점을 제시한다."
       }
     ]
   },
@@ -100827,8 +100827,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "풍부하게, 아낌없이",
-        "en": "We reviewed the key terms profusely before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 풍부하게 복습했다."
+        "en": "Public attitudes have shifted profusely in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 풍부하게 변화해 왔다."
       }
     ]
   },
@@ -100846,8 +100846,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경첩, ~에 달려 있다",
-        "en": "Understanding hinge helps trace how the writer builds a nuanced argument.",
-        "en_ko": "hinge(경첩)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a hinge carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 경첩을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -100865,8 +100865,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "무효화하다",
-        "en": "We nullified the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 무효화하다."
+        "en": "Strong readers learn to nullify key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 무효화한다."
       }
     ]
   },
@@ -100884,8 +100884,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "의식하지 못하는, 잊어버린",
-        "en": "The author cited an oblivious example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 의식하지 못하는 모습으로 사례를 들었다."
+        "en": "The passage presents an oblivious perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 의식하지 못하는 관점을 제시한다."
       }
     ]
   },
@@ -100903,8 +100903,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "창피를 주다, 굴욕감을 주다",
-        "en": "Strong readers learn to humiliate implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 창피를 주다 법을 익힌다."
+        "en": "Careful analysis helps test-takers humiliate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 창피를 주는다 돕는다."
       }
     ]
   },
@@ -100922,8 +100922,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "둘째로",
-        "en": "We reviewed the key terms secondly before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 둘째로 복습했다."
+        "en": "We examined the evidence secondly before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 둘째로 검토했다."
       }
     ]
   },
@@ -100941,8 +100941,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부활, 재생",
-        "en": "Understanding rebirth helps trace how the writer builds a nuanced argument.",
-        "en_ko": "rebirth(부활)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a rebirth helps trace how the writer builds a nuanced argument.",
+        "en_ko": "부활을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -100960,8 +100960,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "도발적인, 자극적인",
-        "en": "The author cited a provocative example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 도발적으로 사례를 들었다."
+        "en": "The passage presents a provocative perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 도발적인 관점을 제시한다."
       }
     ]
   },
@@ -100979,8 +100979,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "면밀히 조사하다",
-        "en": "We scrutinize closelied the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 면밀히 조사하다."
+        "en": "Careful analysis helps test-takers scrutinize closely subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 면밀히 조사한다 돕는다."
       }
     ]
   },
@@ -100998,8 +100998,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "외투, 오버코트",
-        "en": "Careful readers note how overcoat shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 overcoat(외투)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined an overcoat carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 외투를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -101017,8 +101017,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "일반적으로, 대중적으로",
-        "en": "The writer responded to the objection popularly in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 일반적으로 대응했다."
+        "en": "The editor revised the paragraph popularly to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 일반적으로 수정했다."
       }
     ]
   },
@@ -101036,8 +101036,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "향수를 불러일으키는",
-        "en": "The author cited a nostalgic example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 향수를 불러일으키는 모습으로 사례를 들었다."
+        "en": "The passage presents a nostalgic perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 향수를 불러일으키는 관점을 제시한다."
       }
     ]
   },
@@ -101055,8 +101055,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "풍부하게, 호화롭게",
-        "en": "We reviewed the key terms richly before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 풍부하게 복습했다."
+        "en": "Public attitudes have shifted richly in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 풍부하게 변화해 왔다."
       }
     ]
   },
@@ -101074,8 +101074,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "철학적으로 사색하다",
-        "en": "Context clues help test-takers philosophize subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 철학적으로 사색하다 데 도움이 된다."
+        "en": "We decided to philosophize the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 철학적으로 사색했다."
       }
     ]
   },
@@ -101093,8 +101093,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유전, 세습",
-        "en": "Understanding heredity helps trace how the writer builds a nuanced argument.",
-        "en_ko": "heredity(유전)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a heredity helps trace how the writer builds a nuanced argument.",
+        "en_ko": "유전을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -101112,8 +101112,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "최초의, 처녀의",
-        "en": "Analysts noted a maiden pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 최초 방식으로 패턴을 주목했다."
+        "en": "The passage presents a maiden perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 최초의 관점을 제시한다."
       }
     ]
   },
@@ -101131,8 +101131,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "공개적으로, 공공연히",
-        "en": "Read the passage publicly to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 공개적으로 읽어 보세요."
+        "en": "Public attitudes have shifted publicly in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 공개적으로 변화해 왔다."
       }
     ]
   },
@@ -101150,8 +101150,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "암묵적인, 내포된",
-        "en": "The passage presents an implicit viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 암묵적으로 관점을 제시한다."
+        "en": "Taking an implicit stance helps clarify the author's main point.",
+        "en_ko": "암묵적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -101169,8 +101169,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "실현되다, 구체화되다",
-        "en": "The passage explains why materializes in specific contexts.",
-        "en_ko": "그 지문은 특정 맥락에서 왜 실현되는 현상이 생기는지 설명한다."
+        "en": "Strong readers learn to materialize key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 실현된다."
       }
     ]
   },
@@ -101188,8 +101188,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "더듬어 찾다",
-        "en": "Knowing how to grope core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 더듬어 찾다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher groped the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 더듬어 찾했다."
       }
     ]
   },
@@ -101207,8 +101207,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "거의 ~하지 않다",
-        "en": "Read the passage scarcely ever to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 거의 ~하지 않다 읽어 보세요."
+        "en": "Public attitudes have shifted scarcely ever in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 거의 ~하지 않다 변화해 왔다."
       }
     ]
   },
@@ -101226,8 +101226,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이정표, 획기적 사건",
-        "en": "Careful readers note how milestone shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 milestone(이정표)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a milestone carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 이정표를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -101245,8 +101245,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "향상, 개선",
-        "en": "In 수능 reading passages, improvement often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 improvement(향상)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding an improvement helps trace how the writer builds a nuanced argument.",
+        "en_ko": "향상을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -101264,8 +101264,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "아주 멋진, 화려한",
-        "en": "We examined a gorgeous dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 아주 멋진 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a gorgeous perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 아주 멋진 관점을 제시한다."
       }
     ]
   },
@@ -101283,8 +101283,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "맥박 치다, 고동치다",
-        "en": "We pulsated the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 맥박 치다."
+        "en": "Careful analysis helps test-takers pulsate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 맥박 치는다 돕는다."
       }
     ]
   },
@@ -101302,8 +101302,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "지나치게, 몹시",
-        "en": "We reviewed the key terms overly before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 지나치게 복습했다."
+        "en": "We examined the evidence overly before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 지나치게 검토했다."
       }
     ]
   },
@@ -101321,8 +101321,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중간고사, 임기 중반",
-        "en": "Understanding midterm helps trace how the writer builds a nuanced argument.",
-        "en_ko": "midterm(중간고사)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a midterm helps trace how the writer builds a nuanced argument.",
+        "en_ko": "중간고사를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -101340,8 +101340,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "수의, 숫자로 나타낸",
-        "en": "The passage presents a numerical viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 수 방식으로 관점을 제시한다."
+        "en": "The passage presents a numerical perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 수의 관점을 제시한다."
       }
     ]
   },
@@ -101359,8 +101359,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "막다, 방해하다",
-        "en": "Strong readers learn to obstruct implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 막다 법을 익힌다."
+        "en": "Careful analysis helps test-takers obstruct subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 막한다 돕는다."
       }
     ]
   },
@@ -101378,8 +101378,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "밀렵꾼",
-        "en": "I added poacher to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 poacher(밀렵꾼)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a poacher carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 밀렵꾼을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -101397,8 +101397,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "전국적으로, 국가적으로",
-        "en": "Read the passage nationally to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 전국적으로 읽어 보세요."
+        "en": "The editor revised the paragraph nationally to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 전국적으로 수정했다."
       }
     ]
   },
@@ -101416,8 +101416,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "진심 어린",
-        "en": "The passage presents a heartfelt viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 진심 어린 방식으로 관점을 제시한다."
+        "en": "The passage presents a heartfelt perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 진심 어린 관점을 제시한다."
       }
     ]
   },
@@ -101435,8 +101435,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "기쁘게 하다, 만족시키다",
-        "en": "We gratified the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 기쁘게 하다."
+        "en": "Careful analysis helps test-takers gratify subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 기쁘게 한다 돕는다."
       }
     ]
   },
@@ -101454,8 +101454,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "객관적으로",
-        "en": "Read the passage objectively to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 객관적으로 읽어 보세요."
+        "en": "We examined the evidence objectively before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 객관적으로 검토했다."
       }
     ]
   },
@@ -101473,8 +101473,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이단",
-        "en": "In 수능 reading passages, heresy often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 heresy(이단)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a heresy helps trace how the writer builds a nuanced argument.",
+        "en_ko": "이단을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -101492,8 +101492,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재평가하다",
-        "en": "Context clues help test-takers reevaluate subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 재평가하다 데 도움이 된다."
+        "en": "Yesterday afternoon, the researcher reevaluated the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 재평가했다."
       }
     ]
   },
@@ -101511,8 +101511,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "육지의, 해안의",
-        "en": "The author cited an onshore example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 육지 방식으로 사례를 들었다."
+        "en": "We noticed an onshore contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 육지의 대조를 확인했다."
       }
     ]
   },
@@ -101530,8 +101530,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통합",
-        "en": "Careful readers note how integration shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 integration(통합)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined an integration carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 통합을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -101549,8 +101549,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "이전의, 앞선",
-        "en": "Analysts noted a preceding pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 이전 방식으로 패턴을 주목했다."
+        "en": "Researchers identified a preceding pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 이전의 양상을 포착했다."
       }
     ]
   },
@@ -101568,8 +101568,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "겉으로는, 표면상",
-        "en": "We reviewed the key terms outwardly before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 겉으로는 복습했다."
+        "en": "She responded outwardly during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 겉으로는 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -101587,8 +101587,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "정상화하다, 표준화하다",
-        "en": "Strong readers learn to normalize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 정상화하다 법을 익힌다."
+        "en": "Careful analysis helps test-takers normalize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 정상화한다 돕는다."
       }
     ]
   },
@@ -101606,8 +101606,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "광합성",
-        "en": "I added photosynthesis to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 photosynthesis(광합성)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a photosynthesis carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 광합성을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -101625,8 +101625,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "분명히, 명백하게",
-        "en": "We reviewed the key terms obviously before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 분명히 복습했다."
+        "en": "The editor revised the paragraph obviously to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 분명히 수정했다."
       }
     ]
   },
@@ -101644,8 +101644,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "보상을 거두다",
-        "en": "Strong readers learn to reap reward implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 보상을 거두다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher reaped reward the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 보상을 거두았다/었다."
       }
     ]
   },
@@ -101663,8 +101663,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "엄청난, 경이로운",
-        "en": "We examined a prodigious dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 엄청난 방식으로 차원을 살펴보았다."
+        "en": "We noticed a prodigious contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 엄청난 대조를 확인했다."
       }
     ]
   },
@@ -101682,8 +101682,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무기한으로",
-        "en": "The writer responded to the objection indefinitely in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 무기한으로 대응했다."
+        "en": "We examined the evidence indefinitely before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 무기한으로 검토했다."
       }
     ]
   },
@@ -101701,8 +101701,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "약효가 있는, 의약의",
-        "en": "We examined a medicinal dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 약효가 있는 모습으로 차원을 살펴보았다."
+        "en": "Researchers identified a medicinal pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 약효가 있는 양상을 포착했다."
       }
     ]
   },
@@ -101720,8 +101720,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "일정을 변경하다",
-        "en": "We rescheduled the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 일정을 변경하다."
+        "en": "Yesterday afternoon, the researcher rescheduled the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 일정을 변경했다."
       }
     ]
   },
@@ -101739,8 +101739,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재고, 목록",
-        "en": "In 수능 reading passages, inventory often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 inventory(재고)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, an inventory often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 재고가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -101758,8 +101758,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소유권리",
-        "en": "Understanding ownership right helps trace how the writer builds a nuanced argument.",
-        "en_ko": "ownership right(소유권리)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined an ownership right carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 소유권리를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -101777,8 +101777,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "단호하게",
-        "en": "The writer responded to the objection resolutely in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 단호하게 대응했다."
+        "en": "The editor revised the paragraph resolutely to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 단호하게 수정했다."
       }
     ]
   },
@@ -101796,8 +101796,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "최소한의, 아주 적은",
-        "en": "Analysts noted a minimal pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 최소하게 패턴을 주목했다."
+        "en": "The passage presents a minimal perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 최소한의 관점을 제시한다."
       }
     ]
   },
@@ -101815,8 +101815,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "깊이 슬퍼하다",
-        "en": "Knowing how to grieve core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 깊이 슬퍼하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers grieve subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 깊이 슬퍼한다 돕는다."
       }
     ]
   },
@@ -101834,8 +101834,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "성급하게, 일찍",
-        "en": "The writer responded to the objection prematurely in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 성급하게 대응했다."
+        "en": "We examined the evidence prematurely before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 성급하게 검토했다."
       }
     ]
   },
@@ -101853,8 +101853,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "측정할 수 있는, 상당한",
-        "en": "We examined a measurable dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 측정할 수 있는 모습으로 차원을 살펴보았다."
+        "en": "Researchers identified a measurable pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 측정할 수 있는 양상을 포착했다."
       }
     ]
   },
@@ -101872,8 +101872,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "닮은 점을 지니다",
-        "en": "Context clues help test-takers resemblance bear subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 닮은 점을 지니다 데 도움이 된다."
+        "en": "Yesterday afternoon, the researcher resemblanced bear the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 닮은 점을 지니았다/었다."
       }
     ]
   },
@@ -101891,8 +101891,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동요, 불안",
-        "en": "I added perturbation to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 perturbation(동요)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a perturbation often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 동요가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -101910,8 +101910,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "의미 있게",
-        "en": "The speaker addressed the issue meaningfully during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 의미 있게 다루었다."
+        "en": "We examined the evidence meaningfully before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 의미 있게 검토했다."
       }
     ]
   },
@@ -101929,8 +101929,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "귀족, 고결함",
-        "en": "In 수능 reading passages, nobility often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 nobility(귀족)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a nobility helps trace how the writer builds a nuanced argument.",
+        "en_ko": "귀족을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -101948,8 +101948,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "빛나는, 명쾌한",
-        "en": "The author cited a luminous example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 빛나는 모습으로 사례를 들었다."
+        "en": "The passage presents a luminous perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 빛나는 관점을 제시한다."
       }
     ]
   },
@@ -101967,8 +101967,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "제자리에 두지 않아 잃어버리다",
-        "en": "Strong readers learn to misplace implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 제자리에 두지 않아 잃어버리다 법을 익힌다."
+        "en": "Careful analysis helps test-takers misplace subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 제자리에 두지 않아 잃어버리는다 돕는다."
       }
     ]
   },
@@ -101986,8 +101986,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "국제적으로",
-        "en": "The speaker addressed the issue internationally during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 국제적으로 다루었다."
+        "en": "We examined the evidence internationally before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 국제적으로 검토했다."
       }
     ]
   },
@@ -102005,8 +102005,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계급, 위계질서",
-        "en": "I added hierarchy to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 hierarchy(계급)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a hierarchy helps trace how the writer builds a nuanced argument.",
+        "en_ko": "계급을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -102024,8 +102024,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "해양의, 해사의",
-        "en": "The passage presents a maritime viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 해양 방식으로 관점을 제시한다."
+        "en": "The passage presents a maritime perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 해양의 관점을 제시한다."
       }
     ]
   },
@@ -102043,8 +102043,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "충동적인",
-        "en": "The author cited an impulsive example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 충동적으로 사례를 들었다."
+        "en": "We noticed an impulsive contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 충동적인 대조를 확인했다."
       }
     ]
   },
@@ -102062,8 +102062,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "굴욕, 수치심",
-        "en": "In 수능 reading passages, humiliation often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 humiliation(굴욕)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a humiliation carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 굴욕을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -102081,8 +102081,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "조절하다, 변조하다",
-        "en": "Context clues help test-takers modulate subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 조절하다 데 도움이 된다."
+        "en": "Strong readers learn to modulate key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 조절한다."
       }
     ]
   },
@@ -102100,8 +102100,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "포함하다, 통합하다",
-        "en": "Strong readers learn to incorporate implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 포함하다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher incorporated the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 포함했다."
       }
     ]
   },
@@ -102119,8 +102119,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "유감스럽게도",
-        "en": "The writer responded to the objection regrettably in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 유감스럽게도 대응했다."
+        "en": "Public attitudes have shifted regrettably in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 유감스럽게도 변화해 왔다."
       }
     ]
   },
@@ -102138,8 +102138,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "온화하게, 약간",
-        "en": "Read the passage mildly to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 온화하게 읽어 보세요."
+        "en": "We examined the evidence mildly before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 온화하게 검토했다."
       }
     ]
   },
@@ -102157,8 +102157,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주민, 서식 동물",
-        "en": "I added inhabitant to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 inhabitant(주민)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding an inhabitant helps trace how the writer builds a nuanced argument.",
+        "en_ko": "주민을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -102176,8 +102176,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "가슴 아픈, 신랄한",
-        "en": "We examined a poignant dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 가슴 아픈 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a poignant perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 가슴 아픈 관점을 제시한다."
       }
     ]
   },
@@ -102195,8 +102195,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "동면하다, 겨울잠을 자다",
-        "en": "We hibernated the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 동면하다."
+        "en": "Careful analysis helps test-takers hibernate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 동면한다 돕는다."
       }
     ]
   },
@@ -102214,8 +102214,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "세밀하게, 상세히",
-        "en": "We reviewed the key terms minutely before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 세밀하게 복습했다."
+        "en": "We examined the evidence minutely before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 세밀하게 검토했다."
       }
     ]
   },
@@ -102233,8 +102233,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "약국, 약학",
-        "en": "Careful readers note how pharmacy shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 pharmacy(약국)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a pharmacy helps trace how the writer builds a nuanced argument.",
+        "en_ko": "약국을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -102252,8 +102252,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전형적인, 본질적인",
-        "en": "Analysts noted a quintessential pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 전형적으로 패턴을 주목했다."
+        "en": "The passage presents a quintessential perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 전형적인 관점을 제시한다."
       }
     ]
   },
@@ -102271,8 +102271,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "묻다, 문의하다",
-        "en": "Context clues help test-takers inquire subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 묻다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers inquire subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 묻한다 돕는다."
       }
     ]
   },
@@ -102290,8 +102290,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "현실적으로",
-        "en": "The writer responded to the objection realistically in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 현실적으로 대응했다."
+        "en": "We examined the evidence realistically before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 현실적으로 검토했다."
       }
     ]
   },
@@ -102309,8 +102309,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비할 데 없는",
-        "en": "We examined a matchless dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 비할 데 없는 모습으로 차원을 살펴보았다."
+        "en": "Researchers identified a matchless pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 비할 데 없는 양상을 포착했다."
       }
     ]
   },
@@ -102328,8 +102328,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "간섭, 방해",
-        "en": "In 수능 reading passages, interference often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 interference(간섭)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how an interference shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 간섭이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -102347,8 +102347,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "혐오하다",
-        "en": "Context clues help test-takers loathe subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 혐오하다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers loathe subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 혐오한다 돕는다."
       }
     ]
   },
@@ -102366,8 +102366,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "전문적으로",
-        "en": "The writer responded to the objection professionally in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 전문적으로 대응했다."
+        "en": "We examined the evidence professionally before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 전문적으로 검토했다."
       }
     ]
   },
@@ -102385,8 +102385,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무계획적인, 되는대로의",
-        "en": "We examined a haphazard dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 무계획적으로 차원을 살펴보았다."
+        "en": "Researchers identified a haphazard pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 무계획적인 양상을 포착했다."
       }
     ]
   },
@@ -102404,8 +102404,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "레이스, 끈",
-        "en": "Careful readers note how lace shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 lace(레이스)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a lace shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 레이스가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -102423,8 +102423,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "솔직히 말하다",
-        "en": "Knowing how to openly speak core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 솔직히 말하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers openly speak subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 솔직히 말한다 돕는다."
       }
     ]
   },
@@ -102442,8 +102442,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "선택적으로",
-        "en": "We reviewed the key terms selectively before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 선택적으로 복습했다."
+        "en": "We examined the evidence selectively before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 선택적으로 검토했다."
       }
     ]
   },
@@ -102461,8 +102461,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장수, 오래 지속됨",
-        "en": "Understanding longevity helps trace how the writer builds a nuanced argument.",
-        "en_ko": "longevity(장수)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a longevity helps trace how the writer builds a nuanced argument.",
+        "en_ko": "장수를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -102480,8 +102480,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "분별 있는, 현명한",
-        "en": "The author cited a judicious example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 분별 있는 모습으로 사례를 들었다."
+        "en": "The passage presents a judicious perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 분별 있는 관점을 제시한다."
       }
     ]
   },
@@ -102499,8 +102499,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "과열되다, 과열시키다",
-        "en": "Researchers observed when overheats under changing experimental conditions.",
-        "en_ko": "연구자들은 실험 조건이 바뀔 때 언제 과열되는 현상이 일어나는지 관찰했다."
+        "en": "Careful analysis helps test-takers overheat subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 과열된다 돕는다."
       }
     ]
   },
@@ -102518,8 +102518,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "우연히, 그런데",
-        "en": "We reviewed the key terms incidentally before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 우연히 복습했다."
+        "en": "We examined the evidence incidentally before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 우연히 검토했다."
       }
     ]
   },
@@ -102537,8 +102537,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "견고함, 강건함",
-        "en": "Understanding robustness helps trace how the writer builds a nuanced argument.",
-        "en_ko": "robustness(견고함)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a robustness helps trace how the writer builds a nuanced argument.",
+        "en_ko": "견고함을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -102556,8 +102556,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "조직의",
-        "en": "The author cited an organizational example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 조직 방식으로 사례를 들었다."
+        "en": "The passage presents an organizational perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 조직의 관점을 제시한다."
       }
     ]
   },
@@ -102575,8 +102575,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "내면화하다",
-        "en": "Strong readers learn to internalize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 내면화하다 법을 익힌다."
+        "en": "Careful analysis helps test-takers internalize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 내면화한다 돕는다."
       }
     ]
   },
@@ -102594,8 +102594,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "성대하게, 당당하게",
-        "en": "Read the passage royally to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 성대하게 읽어 보세요."
+        "en": "We examined the evidence royally before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 성대하게 검토했다."
       }
     ]
   },
@@ -102613,8 +102613,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장난",
-        "en": "Understanding prank helps trace how the writer builds a nuanced argument.",
-        "en_ko": "prank(장난)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a prank helps trace how the writer builds a nuanced argument.",
+        "en_ko": "장난을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -102632,8 +102632,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "궤도의",
-        "en": "We examined an orbital dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 궤도 방식으로 차원을 살펴보았다."
+        "en": "The passage presents an orbital perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 궤도의 관점을 제시한다."
       }
     ]
   },
@@ -102651,8 +102651,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "활력을 되찾게 하다, 젊어지게 하다",
-        "en": "Knowing how to rejuvenate core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 활력을 되찾게 하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers rejuvenate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 활력을 되찾게 한다 돕는다."
       }
     ]
   },
@@ -102670,8 +102670,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "열정적으로",
-        "en": "Read the passage passionately to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 열정적으로 읽어 보세요."
+        "en": "We examined the evidence passionately before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 열정적으로 검토했다."
       }
     ]
   },
@@ -102689,8 +102689,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "단조로움, 지루함",
-        "en": "In 수능 reading passages, monotony often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 monotony(단조로움)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a monotony helps trace how the writer builds a nuanced argument.",
+        "en_ko": "단조로움을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -102708,8 +102708,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "단열하다, 절연하다, 격리하다",
-        "en": "We insulated the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 단열하다."
+        "en": "Yesterday afternoon, the researcher insulated the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 단열했다."
       }
     ]
   },
@@ -102727,8 +102727,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "여유로운, 한가한",
-        "en": "Analysts noted a leisurely pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 여유로운 방식으로 패턴을 주목했다."
+        "en": "We noticed a leisurely contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 여유로운 대조를 확인했다."
       }
     ]
   },
@@ -102746,8 +102746,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "이주하는, 회유성의",
-        "en": "The passage presents a migratory viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 이주하는 모습으로 관점을 제시한다."
+        "en": "Taking a migratory stance helps clarify the author's main point.",
+        "en_ko": "이주하는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -102765,8 +102765,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "독립적으로, 독자적으로",
-        "en": "The speaker addressed the issue independently during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 독립적으로 다루었다."
+        "en": "The editor revised the paragraph independently to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 독립적으로 수정했다."
       }
     ]
   },
@@ -102784,8 +102784,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재확인하다",
-        "en": "Context clues help test-takers reaffirm subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 재확인하다 데 도움이 된다."
+        "en": "Yesterday afternoon, the researcher reaffirmed the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 재확인했다."
       }
     ]
   },
@@ -102803,8 +102803,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유지, 보수, 생계비",
-        "en": "Careful readers note how maintenance shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 maintenance(유지)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a maintenance often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 유지가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -102822,8 +102822,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무턱대고, 곤두박질쳐",
-        "en": "Read the passage headlong to catch subtle shifts in the author's stance.",
-        "en_ko": "글쓴이 입장의 미묘한 변화를 잡으려면 그 지문을 무턱대고 읽어 보세요."
+        "en": "We examined the evidence headlong before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 무턱대고 검토했다."
       }
     ]
   },
@@ -102841,8 +102841,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "입자 물리학",
-        "en": "In 수능 reading passages, particle physics often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 particle physics(입자 물리학)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Accurate particle physics help trace how an argument develops in academic texts.",
+        "en_ko": "정확한 입자 물리학이 학술 글에서 논증이 전개되는 과정을 따라가는 데 도움이 된다."
       }
     ]
   },
@@ -102860,8 +102860,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "다자간의",
-        "en": "We examined a multilateral dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 다자간 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a multilateral perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 다자간의 관점을 제시한다."
       }
     ]
   },
@@ -102879,8 +102879,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "부정하다, 무효화하다",
-        "en": "We negated the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 부정하다."
+        "en": "Careful analysis helps test-takers negate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 부정한다 돕는다."
       }
     ]
   },
@@ -102898,8 +102898,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "유기적으로, 자연스럽게",
-        "en": "The speaker addressed the issue organically during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 유기적으로 다루었다."
+        "en": "We examined the evidence organically before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 유기적으로 검토했다."
       }
     ]
   },
@@ -102917,8 +102917,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "영광스러운, 눈부신",
-        "en": "The author cited a glorious example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 영광스러운 방식으로 사례를 들었다."
+        "en": "Researchers identified a glorious pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 영광스러운 양상을 포착했다."
       }
     ]
   },
@@ -102936,8 +102936,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "숫자",
-        "en": "I added numeral to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 numeral(숫자)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a numeral shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 숫자가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -102955,8 +102955,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "자극하다, 불쾌감",
-        "en": "We piqued the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 자극하다."
+        "en": "Careful analysis helps test-takers pique subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 자극한다 돕는다."
       }
     ]
   },
@@ -102974,8 +102974,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "암묵적으로",
-        "en": "The writer responded to the objection implicitly in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 암묵적으로 대응했다."
+        "en": "We examined the evidence implicitly before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 암묵적으로 검토했다."
       }
     ]
   },
@@ -102993,8 +102993,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무명, 모호함",
-        "en": "In 수능 reading passages, obscurity often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 obscurity(무명)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding an obscurity helps trace how the writer builds a nuanced argument.",
+        "en_ko": "무명을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -103012,8 +103012,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "근면한, 열심히 일하는",
-        "en": "The author cited a hardworking example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 근면하게 사례를 들었다."
+        "en": "The passage presents a hardworking perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 근면한 관점을 제시한다."
       }
     ]
   },
@@ -103031,8 +103031,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "완화하다, 경감시키다",
-        "en": "Knowing how to palliate core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 완화하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers palliate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 완화한다 돕는다."
       }
     ]
   },
@@ -103050,8 +103050,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "알맹이, 핵심",
-        "en": "Careful readers note how kernel shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 kernel(알맹이)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a kernel carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 알맹이를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -103069,8 +103069,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "목이 쉰",
-        "en": "The author cited a hoarse example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 목이 쉰 방식으로 사례를 들었다."
+        "en": "Researchers identified a hoarse pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 목이 쉰 양상을 포착했다."
       }
     ]
   },
@@ -103088,8 +103088,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "유난히, 기이하게",
-        "en": "The speaker addressed the issue peculiarly during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 유난히 다루었다."
+        "en": "She responded peculiarly during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 유난히 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -103107,8 +103107,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "추방하다, 따돌리다",
-        "en": "Strong readers learn to ostracize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 추방하다 법을 익힌다."
+        "en": "Careful analysis helps test-takers ostracize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 추방한다 돕는다."
       }
     ]
   },
@@ -103126,8 +103126,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "영웅적인, 용감한",
-        "en": "The passage presents a heroic viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 영웅적으로 관점을 제시한다."
+        "en": "Taking a heroic stance helps clarify the author's main point.",
+        "en_ko": "영웅적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -103145,8 +103145,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "정치적으로",
-        "en": "The writer responded to the objection politically in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 정치적으로 대응했다."
+        "en": "The editor revised the paragraph politically to make the argument sharper.",
+        "en_ko": "편집자는 논지를 더 선명하게 다듬기 위해 문단을 정치적으로 수정했다."
       }
     ]
   },
@@ -103164,8 +103164,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "압도적으로",
-        "en": "The speaker addressed the issue overwhelmingly during the discussion.",
-        "en_ko": "발표자는 토론 중에 그 문제를 압도적으로 다루었다."
+        "en": "She responded overwhelmingly during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 압도적으로 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -103183,8 +103183,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "접을 수 있는, 집어넣을 수 있는",
-        "en": "The passage presents a retractable viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 접을 수 있는 모습으로 관점을 제시한다."
+        "en": "We noticed a retractable contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 접을 수 있는 대조를 확인했다."
       }
     ]
   },
@@ -103202,8 +103202,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복사, 복사본",
-        "en": "I added photocopy to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 photocopy(복사)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a photocopy carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 복사를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -103221,8 +103221,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "과식하다",
-        "en": "Strong readers learn to overeat implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 과식하다 법을 익힌다."
+        "en": "Strong readers learn to overeat key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 과식한다."
       }
     ]
   },
@@ -103240,8 +103240,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "철저하게, 엄격하게",
-        "en": "We reviewed the key terms rigorously before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 철저하게 복습했다."
+        "en": "She responded rigorously during the seminar and backed up her claim.",
+        "en_ko": "그녀는 세미나 도중 철저하게 반응하며 자신의 주장을 뒷받침했다."
       }
     ]
   },
@@ -103259,8 +103259,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "민영화하다",
-        "en": "Strong readers learn to privatize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 민영화하다 법을 익힌다."
+        "en": "Careful analysis helps test-takers privatize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 민영화한다 돕는다."
       }
     ]
   },
@@ -103278,8 +103278,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "신진대사의",
-        "en": "The author cited a metabolic example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 신진대사 방식으로 사례를 들었다."
+        "en": "Taking a metabolic stance helps clarify the author's main point.",
+        "en_ko": "신진대사의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -103297,8 +103297,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신뢰할 수 있는 출처",
-        "en": "In 수능 reading passages, reputable source often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 reputable source(신뢰할 수 있는 출처)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a reputable source helps trace how the writer builds a nuanced argument.",
+        "en_ko": "신뢰할 수 있는 출처를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -103316,8 +103316,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "완벽주의",
-        "en": "In 수능 reading passages, perfectionism often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 perfectionism(완벽주의)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a perfectionism shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 완벽주의가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -103335,8 +103335,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "추측하다, 추측",
-        "en": "Context clues help test-takers guess subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 추측하다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers guess subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 추측한다 돕는다."
       }
     ]
   },
@@ -103354,8 +103354,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "그럼에도 불구하고",
-        "en": "The writer responded to the objection nonetheless in the next paragraph.",
-        "en_ko": "글쓴이는 다음 문단에서 그 반론에 그럼에도 불구하고 대응했다."
+        "en": "We examined the evidence nonetheless before accepting the conclusion.",
+        "en_ko": "우리는 결론을 받아들이기 전에 근거를 그럼에도 불구하고 검토했다."
       }
     ]
   },
@@ -103373,8 +103373,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자신감",
-        "en": "Understanding self-confidence helps trace how the writer builds a nuanced argument.",
-        "en_ko": "self-confidence(자신감)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a self-confidence helps trace how the writer builds a nuanced argument.",
+        "en_ko": "자신감을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -103392,8 +103392,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "은유적인, 비유적인",
-        "en": "We examined a metaphorical dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 은유적으로 차원을 살펴보았다."
+        "en": "The passage presents a metaphorical perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 은유적인 관점을 제시한다."
       }
     ]
   },
@@ -103411,8 +103411,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "터무니없이, 우스꽝스럽게",
-        "en": "We reviewed the key terms ridiculously before testing our interpretation.",
-        "en_ko": "우리는 해석을 검증하기 전에 핵심 용어를 터무니없이 복습했다."
+        "en": "Public attitudes have shifted ridiculously in recent years.",
+        "en_ko": "최근 몇 년 동안 대중의 인식은 터무니없이 변화해 왔다."
       }
     ]
   },
@@ -103431,8 +103431,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "급증하다, 빠르게 늘어나다",
-        "en": "Context clues help test-takers proliferate subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 급증하다 데 도움이 된다."
+        "en": "We decided to proliferate the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 급증했다."
       }
     ]
   },
@@ -103450,8 +103450,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "오해하다, 잘못 해석하다",
-        "en": "We misinterpretted the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 오해하다."
+        "en": "Strong readers learn to misinterpret key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 오해한다."
       }
     ]
   },
@@ -103469,8 +103469,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연구 작업",
-        "en": "Understanding research work helps trace how the writer builds a nuanced argument.",
-        "en_ko": "research work(연구 작업)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a research work shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 연구 작업이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -103488,8 +103488,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "언론, 저널리즘",
-        "en": "Careful readers note how journalism shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 journalism(언론)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a journalism often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 언론이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -103507,8 +103507,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부드러운, 그윽한, 성숙해지다",
-        "en": "The author cited a mellow example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 부드러운 방식으로 사례를 들었다."
+        "en": "Taking a mellow stance helps clarify the author's main point.",
+        "en_ko": "부드러운 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -103526,8 +103526,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "불안을 진정시키다",
-        "en": "Knowing how to quell unrest core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 불안을 진정시키다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Strong readers learn to quell unrest key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 불안을 진정시키는다."
       }
     ]
   },
@@ -103545,8 +103545,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "점검, 검사",
-        "en": "Careful readers note how inspection shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 inspection(점검)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how an inspection shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 점검이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -103564,8 +103564,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "다국적의",
-        "en": "The author cited a multinational example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 다국적 방식으로 사례를 들었다."
+        "en": "We noticed a multinational contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 다국적의 대조를 확인했다."
       }
     ]
   },
@@ -103583,8 +103583,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "특권",
-        "en": "Careful readers note how prerogative shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 prerogative(특권)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a prerogative carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 특권을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -103602,8 +103602,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "면역의, 영향을 받지 않는",
-        "en": "We examined an immune dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 면역 방식으로 차원을 살펴보았다."
+        "en": "Researchers identified an immune pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 면역의 양상을 포착했다."
       }
     ]
   },
@@ -103621,8 +103621,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "과체중의",
-        "en": "We examined an overweight dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 과체중 방식으로 차원을 살펴보았다."
+        "en": "The passage presents an overweight perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 과체중의 관점을 제시한다."
       }
     ]
   },
@@ -103640,8 +103640,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "속도를 높이다",
-        "en": "Context clues help test-takers quicken pace subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 속도를 높이다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers quicken pace subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 속도를 높이는다 돕는다."
       }
     ]
   },
@@ -103659,8 +103659,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "빠지다, 충족시키다",
-        "en": "The passage explains why indulges in specific contexts.",
-        "en_ko": "그 지문은 특정 맥락에서 왜 빠지는 현상이 생기는지 설명한다."
+        "en": "We decided to indulge the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 빠지았다/었다."
       }
     ]
   },
@@ -103678,8 +103678,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "멀티미디어",
-        "en": "Understanding multimedia helps trace how the writer builds a nuanced argument.",
-        "en_ko": "multimedia(멀티미디어)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a multimedia helps trace how the writer builds a nuanced argument.",
+        "en_ko": "멀티미디어를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -103697,8 +103697,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "전진, 진척",
-        "en": "Careful readers note how headway shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 headway(전진)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a headway shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 전진이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -103716,8 +103716,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장려책, 동기, 유인",
-        "en": "Careful readers note how incentive shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 incentive(장려책)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, an incentive often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 장려책이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -103735,8 +103735,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "구불구불 흐르다, 거닐다",
-        "en": "Knowing how to meander core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 구불구불 흐르다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "We decided to meander the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 구불구불 흐르았다/었다."
       }
     ]
   },
@@ -103754,8 +103754,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "참나무로 만든",
-        "en": "We examined an oaken dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 참나무로 만든 방식으로 차원을 살펴보았다."
+        "en": "Researchers identified an oaken pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 참나무로 만든 양상을 포착했다."
       }
     ]
   },
@@ -103773,8 +103773,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "돌이킬 수 없는, 비가역적인",
-        "en": "We examined an irreversible dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 돌이킬 수 없는 모습으로 차원을 살펴보았다."
+        "en": "The passage presents an irreversible perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 돌이킬 수 없는 관점을 제시한다."
       }
     ]
   },
@@ -103792,8 +103792,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가설",
-        "en": "In 수능 reading passages, hypothesis often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 hypothesis(가설)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a hypothesis often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 가설이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -103811,8 +103811,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "외주를 주다",
-        "en": "Context clues help test-takers outsource subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 외주를 주다 데 도움이 된다."
+        "en": "We decided to outsource the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 외주를 주았다/었다."
       }
     ]
   },
@@ -103830,8 +103830,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "심화시키다, 강화하다",
-        "en": "Strong readers learn to intensify implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 심화시키다 법을 익힌다."
+        "en": "Strong readers learn to intensify key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 심화시키는다."
       }
     ]
   },
@@ -103849,8 +103849,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "칭찬할 만한",
-        "en": "The passage presents a praiseworthy viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 칭찬할 만하게 관점을 제시한다."
+        "en": "The passage presents a praiseworthy perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 칭찬할 만한 관점을 제시한다."
       }
     ]
   },
@@ -103868,8 +103868,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "과장되게 연기하다",
-        "en": "We overacted the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 과장되게 연기하다."
+        "en": "Careful analysis helps test-takers overact subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 과장되게 연기한다 돕는다."
       }
     ]
   },
@@ -103887,8 +103887,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "타고난, 선천적인",
-        "en": "We examined an innate dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 타고난 방식으로 차원을 살펴보았다."
+        "en": "Taking an innate stance helps clarify the author's main point.",
+        "en_ko": "타고난 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -103906,8 +103906,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "질소",
-        "en": "In 수능 reading passages, nitrogen often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 nitrogen(질소)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a nitrogen helps trace how the writer builds a nuanced argument.",
+        "en_ko": "질소를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -103925,8 +103925,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "약탈하다",
-        "en": "We pillaged the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 약탈하다."
+        "en": "Yesterday afternoon, the researcher pillaged the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 약탈했다."
       }
     ]
   },
@@ -103944,8 +103944,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무기한의, 막연한",
-        "en": "We examined an indefinite dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 무기하게 차원을 살펴보았다."
+        "en": "We noticed an indefinite contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 무기한의 대조를 확인했다."
       }
     ]
   },
@@ -103963,8 +103963,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상호성, 호혜",
-        "en": "Careful readers note how reciprocity shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 reciprocity(상호성)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a reciprocity carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 상호성을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -103982,8 +103982,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "가정하다, 주장하다",
-        "en": "We postulated the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 가정하다."
+        "en": "Strong readers learn to postulate key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 가정한다."
       }
     ]
   },
@@ -104001,8 +104001,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부정확한",
-        "en": "The author cited an inaccurate example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 부정확하게 사례를 들었다."
+        "en": "The passage presents an inaccurate perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 부정확한 관점을 제시한다."
       }
     ]
   },
@@ -104020,8 +104020,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "반전, 역전, 취소",
-        "en": "In 수능 reading passages, reversal often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 reversal(반전)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a reversal often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 반전이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -104039,8 +104039,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "하늘의, 더없이 좋은",
-        "en": "We examined a heavenly dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 하늘 방식으로 차원을 살펴보았다."
+        "en": "Taking a heavenly stance helps clarify the author's main point.",
+        "en_ko": "하늘의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -104058,8 +104058,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "항해하다, 길을 찾다, 다루다",
-        "en": "Strong readers learn to navigate implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 항해하다 법을 익힌다."
+        "en": "Strong readers learn to navigate key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 항해한다."
       }
     ]
   },
@@ -104077,8 +104077,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "독점하다",
-        "en": "Context clues help test-takers monopolize subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 독점하다 데 도움이 된다."
+        "en": "Yesterday afternoon, the researcher monopolized the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 독점했다."
       }
     ]
   },
@@ -104096,8 +104096,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해커",
-        "en": "In 수능 reading passages, hacker often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 hacker(해커)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a hacker often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 해커가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -104115,8 +104115,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "협상 가능한",
-        "en": "Analysts noted a negotiable pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 협상 가능하게 패턴을 주목했다."
+        "en": "Taking a negotiable stance helps clarify the author's main point.",
+        "en_ko": "협상 가능한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -104134,8 +104134,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "장식용의",
-        "en": "The passage presents an ornamental viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 장식용 방식으로 관점을 제시한다."
+        "en": "Researchers identified an ornamental pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 장식용의 양상을 포착했다."
       }
     ]
   },
@@ -104153,8 +104153,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "인류, 인간애",
-        "en": "In 수능 reading passages, humanity often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 humanity(인류)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a humanity shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 인류가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -104172,8 +104172,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "손상시키다, 악화시키다",
-        "en": "Knowing how to impair core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 손상시키다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers impair subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 손상시키는다 돕는다."
       }
     ]
   },
@@ -104191,8 +104191,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "편파성, 편애",
-        "en": "Careful readers note how partiality shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 partiality(편파성)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a partiality carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 편파성을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -104210,8 +104210,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "미화하다, 찬양하다",
-        "en": "Context clues help test-takers glorify subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 미화하다 데 도움이 된다."
+        "en": "Strong readers learn to glorify key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 미화한다."
       }
     ]
   },
@@ -104229,8 +104229,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "공정한, 치우치지 않는",
-        "en": "Analysts noted an impartial pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 공정하게 패턴을 주목했다."
+        "en": "The passage presents an impartial perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 공정한 관점을 제시한다."
       }
     ]
   },
@@ -104248,8 +104248,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "곱셈, 증식",
-        "en": "Careful readers note how multiplication shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 multiplication(곱셈)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a multiplication often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 곱셈이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -104267,8 +104267,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "~할 것 같은, 그럴듯한",
-        "en": "We examined a likely dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 ~할 것 같게 차원을 살펴보았다."
+        "en": "Taking a likely stance helps clarify the author's main point.",
+        "en_ko": "~할 것 같은 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -104286,8 +104286,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "안내서, 편람",
-        "en": "Understanding handbook helps trace how the writer builds a nuanced argument.",
-        "en_ko": "handbook(안내서)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a handbook helps trace how the writer builds a nuanced argument.",
+        "en_ko": "안내서를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -104305,8 +104305,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "어울리다, 섞이다",
-        "en": "We mingled the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 어울리다."
+        "en": "Yesterday afternoon, the researcher mingled the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 어울리았다/었다."
       }
     ]
   },
@@ -104324,8 +104324,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "제왕의, 당당한",
-        "en": "The passage presents a regal viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 제왕 방식으로 관점을 제시한다."
+        "en": "We noticed a regal contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 제왕의 대조를 확인했다."
       }
     ]
   },
@@ -104343,8 +104343,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "절반으로 줄이다",
-        "en": "Strong readers learn to halve implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 절반으로 줄이다 법을 익힌다."
+        "en": "We decided to halve the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 절반으로 줄이았다/었다."
       }
     ]
   },
@@ -104362,8 +104362,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "침략, 침해",
-        "en": "Understanding invasion helps trace how the writer builds a nuanced argument.",
-        "en_ko": "invasion(침략)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an invasion helps trace how the writer builds a nuanced argument.",
+        "en_ko": "침략을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -104381,8 +104381,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전원의, 완전한",
-        "en": "We examined a plenary dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 전원 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a plenary perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 전원의 관점을 제시한다."
       }
     ]
   },
@@ -104400,8 +104400,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "온실",
-        "en": "Understanding greenhouse helps trace how the writer builds a nuanced argument.",
-        "en_ko": "greenhouse(온실)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a greenhouse often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 온실이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -104419,8 +104419,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "즉흥적으로 하다",
-        "en": "Context clues help test-takers improvise subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 즉흥적으로 하다 데 도움이 된다."
+        "en": "We decided to improvise the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 즉흥적으로 했다."
       }
     ]
   },
@@ -104438,8 +104438,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "달래다, 진정시키다",
-        "en": "Knowing how to placate core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 달래다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Strong readers learn to placate key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 달래는다."
       }
     ]
   },
@@ -104457,8 +104457,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기초 작업, 토대",
-        "en": "Careful readers note how groundwork shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 groundwork(기초 작업)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a groundwork shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 기초 작업이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -104476,8 +104476,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "투옥하다, 감금하다",
-        "en": "Context clues help test-takers imprison subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 투옥하다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers imprison subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 투옥한다 돕는다."
       }
     ]
   },
@@ -104495,8 +104495,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "지각할 수 있는",
-        "en": "Analysts noted a perceivable pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 지각할 수 있는 모습으로 패턴을 주목했다."
+        "en": "Taking a perceivable stance helps clarify the author's main point.",
+        "en_ko": "지각할 수 있는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -104514,8 +104514,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "해로운, 악성인, 비방하다",
-        "en": "The author cited a malign example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 해로운 방식으로 사례를 들었다."
+        "en": "Researchers identified a malign pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 해로운 양상을 포착했다."
       }
     ]
   },
@@ -104533,8 +104533,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "개시하다, 시작하다",
-        "en": "Strong readers learn to initiate implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 개시하다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher initiated the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 개시했다."
       }
     ]
   },
@@ -104552,8 +104552,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "실용성, 현실성",
-        "en": "Careful readers note how practicality shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 practicality(실용성)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a practicality often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 실용성이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -104571,8 +104571,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위생",
-        "en": "Understanding hygiene helps trace how the writer builds a nuanced argument.",
-        "en_ko": "hygiene(위생)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a hygiene carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 위생을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -104590,8 +104590,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "일상적인, 세속적인",
-        "en": "The passage presents a mundane viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 일상적으로 관점을 제시한다."
+        "en": "Researchers identified a mundane pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 일상적인 양상을 포착했다."
       }
     ]
   },
@@ -104609,8 +104609,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "허용되는",
-        "en": "The author cited a permissible example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 허용되는 모습으로 사례를 들었다."
+        "en": "The passage presents a permissible perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 허용되는 관점을 제시한다."
       }
     ]
   },
@@ -104628,8 +104628,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "승인하다, 수여하다, 보조금",
-        "en": "Context clues help test-takers grant subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 승인하다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers grant subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 승인한다 돕는다."
       }
     ]
   },
@@ -104647,8 +104647,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대파괴, 대혼란",
-        "en": "Careful readers note how havoc shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 havoc(대파괴)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a havoc carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 대파괴를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -104666,8 +104666,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유목의, 방랑하는",
-        "en": "The author cited a nomadic example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 유목 방식으로 사례를 들었다."
+        "en": "Researchers identified a nomadic pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 유목의 양상을 포착했다."
       }
     ]
   },
@@ -104685,8 +104685,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "분류하다, 제쳐 두다",
-        "en": "Strong readers learn to pigeonhole implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 분류하다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher pigeonholed the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 분류했다."
       }
     ]
   },
@@ -104704,8 +104704,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "제거, 면함",
-        "en": "Understanding riddance helps trace how the writer builds a nuanced argument.",
-        "en_ko": "riddance(제거)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a riddance often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 제거가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -104723,8 +104723,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "질적인, 정성적인",
-        "en": "We examined a qualitative dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 질적으로 차원을 살펴보았다."
+        "en": "Taking a qualitative stance helps clarify the author's main point.",
+        "en_ko": "질적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -104742,8 +104742,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "터벅터벅 걷다, 꾸준히 일하다",
-        "en": "We plodded the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 터벅터벅 걷다."
+        "en": "Strong readers learn to plod key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 터벅터벅 걷한다."
       }
     ]
   },
@@ -104761,8 +104761,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "요령, 재주",
-        "en": "In 수능 reading passages, knack often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 knack(요령)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a knack shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 요령이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -104780,8 +104780,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "악의적인",
-        "en": "We examined a malicious dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 악의적으로 차원을 살펴보았다."
+        "en": "We noticed a malicious contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 악의적인 대조를 확인했다."
       }
     ]
   },
@@ -104799,8 +104799,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "갈다, 삐걱거리다",
-        "en": "Knowing how to grate core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 갈다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "We decided to grate the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 갈했다."
       }
     ]
   },
@@ -104818,8 +104818,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "알아볼 수 있는",
-        "en": "The passage presents a recognizable viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 알아볼 수 있는 모습으로 관점을 제시한다."
+        "en": "Researchers identified a recognizable pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 알아볼 수 있는 양상을 포착했다."
       }
     ]
   },
@@ -104837,8 +104837,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "잘못 이끌다",
-        "en": "Knowing how to misguide core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 잘못 이끌다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher misguided the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 잘못 이끌했다."
       }
     ]
   },
@@ -104856,8 +104856,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주지사, 통치자",
-        "en": "I added governor to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 governor(주지사)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a governor often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 주지사가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -104875,8 +104875,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "값을 너무 비싸게 매기다",
-        "en": "We overpriced the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 값을 너무 비싸게 매기다."
+        "en": "We decided to overprice the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 값을 너무 비싸게 매기았다/었다."
       }
     ]
   },
@@ -104894,8 +104894,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "단장, 탈바꿈",
-        "en": "Careful readers note how makeover shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 makeover(단장)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a makeover helps trace how the writer builds a nuanced argument.",
+        "en_ko": "단장을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -104913,8 +104913,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "충동, 자극",
-        "en": "I added impulse to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 impulse(충동)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how an impulse shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 충동이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -104932,8 +104932,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "치료의, 교정의",
-        "en": "The passage presents a remedial viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 치료 방식으로 관점을 제시한다."
+        "en": "We noticed a remedial contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 치료의 대조를 확인했다."
       }
     ]
   },
@@ -104951,8 +104951,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "병적인, 음산한",
-        "en": "Analysts noted a morbid pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 병적으로 패턴을 주목했다."
+        "en": "Taking a morbid stance helps clarify the author's main point.",
+        "en_ko": "병적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -104970,8 +104970,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유용한 조언",
-        "en": "Careful readers note how helpful tip shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 helpful tip(유용한 조언)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a helpful tip helps trace how the writer builds a nuanced argument.",
+        "en_ko": "유용한 조언을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -104989,8 +104989,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "세련된, 윤이 나는",
-        "en": "The author cited a polished example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 세련된 방식으로 사례를 들었다."
+        "en": "The passage presents a polished perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 세련된 관점을 제시한다."
       }
     ]
   },
@@ -105008,8 +105008,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "버릇없이 굴다",
-        "en": "Knowing how to misbehave core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 버릇없이 굴다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers misbehave subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 버릇없이 굴한다 돕는다."
       }
     ]
   },
@@ -105027,8 +105027,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "끌다, 운반하다",
-        "en": "Context clues help test-takers haul subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 끌다 데 도움이 된다."
+        "en": "We decided to haul the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 끌했다."
       }
     ]
   },
@@ -105046,8 +105046,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "풍부함, 충만",
-        "en": "Understanding plenitude helps trace how the writer builds a nuanced argument.",
-        "en_ko": "plenitude(풍부함)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a plenitude helps trace how the writer builds a nuanced argument.",
+        "en_ko": "풍부함을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -105065,8 +105065,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "주목할 만한",
-        "en": "Analysts noted a noteworthy pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 주목할 만하게 패턴을 주목했다."
+        "en": "The passage presents a noteworthy perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 주목할 만한 관점을 제시한다."
       }
     ]
   },
@@ -105084,8 +105084,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재분배하다",
-        "en": "Knowing how to redistribute core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 재분배하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers redistribute subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 재분배한다 돕는다."
       }
     ]
   },
@@ -105103,8 +105103,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "함축, 영향, 연루",
-        "en": "Careful readers note how implication shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 implication(함축)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined an implication carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 함축을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -105122,8 +105122,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부분적인, 구역의",
-        "en": "We examined a sectional dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 부분적으로 차원을 살펴보았다."
+        "en": "Researchers identified a sectional pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 부분적인 양상을 포착했다."
       }
     ]
   },
@@ -105141,8 +105141,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개신교도",
-        "en": "Understanding protestant helps trace how the writer builds a nuanced argument.",
-        "en_ko": "protestant(개신교도)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a protestant shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 개신교도가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -105160,8 +105160,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "가하다, 입히다",
-        "en": "We inflicted the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 가하다."
+        "en": "Careful analysis helps test-takers inflict subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 가한다 돕는다."
       }
     ]
   },
@@ -105179,8 +105179,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "남의 시선을 의식하는",
-        "en": "Analysts noted a self-conscious pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 남의 시선을 의식하는 모습으로 패턴을 주목했다."
+        "en": "Taking a self-conscious stance helps clarify the author's main point.",
+        "en_ko": "남의 시선을 의식하는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -105198,8 +105198,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "반박하다",
-        "en": "Knowing how to rebut core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 반박하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Strong readers learn to rebut key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 반박한다."
       }
     ]
   },
@@ -105217,8 +105217,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "다각형",
-        "en": "Understanding polygon helps trace how the writer builds a nuanced argument.",
-        "en_ko": "polygon(다각형)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a polygon shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 다각형이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -105236,8 +105236,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "조화로운, 화목한",
-        "en": "The author cited a harmonious example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 조화로운 방식으로 사례를 들었다."
+        "en": "We noticed a harmonious contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 조화로운 대조를 확인했다."
       }
     ]
   },
@@ -105255,8 +105255,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "한 수 앞서다",
-        "en": "We outsmarted the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 한 수 앞서다."
+        "en": "We decided to outsmart the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 한 수 앞서았다/었다."
       }
     ]
   },
@@ -105274,8 +105274,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "표절",
-        "en": "In 수능 reading passages, plagiarism often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 plagiarism(표절)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a plagiarism helps trace how the writer builds a nuanced argument.",
+        "en_ko": "표절을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -105293,8 +105293,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "매혹적인, 유혹적인",
-        "en": "The author cited a seductive example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 매혹적으로 사례를 들었다."
+        "en": "The passage presents a seductive perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 매혹적인 관점을 제시한다."
       }
     ]
   },
@@ -105312,8 +105312,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "들어 올리다, 한숨을 내쉬다",
-        "en": "Context clues help test-takers heave subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 들어 올리다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers heave subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 들어 올리는다 돕는다."
       }
     ]
   },
@@ -105331,8 +105331,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모듈, 단원",
-        "en": "I added module to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 module(모듈)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a module carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 모듈을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -105350,8 +105350,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "간접적인",
-        "en": "We examined an indirect dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 간접적으로 차원을 살펴보았다."
+        "en": "Researchers identified an indirect pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 간접적인 양상을 포착했다."
       }
     ]
   },
@@ -105369,8 +105369,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "포기하다, 버리다",
-        "en": "Strong readers learn to abandon implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 포기하다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher abandonned the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 포기했다."
       }
     ]
   },
@@ -105388,8 +105388,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주변부, 외곽",
-        "en": "Understanding periphery helps trace how the writer builds a nuanced argument.",
-        "en_ko": "periphery(주변부)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a periphery often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 주변부가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -105407,8 +105407,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "복잡한, 정교한",
-        "en": "Analysts noted an intricate pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 복잡하게 패턴을 주목했다."
+        "en": "Taking an intricate stance helps clarify the author's main point.",
+        "en_ko": "복잡한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -105426,8 +105426,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "방해자, 파괴 공작원",
-        "en": "In 수능 reading passages, saboteur often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 saboteur(방해자)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a saboteur helps trace how the writer builds a nuanced argument.",
+        "en_ko": "방해자를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -105445,8 +105445,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "오락의, 휴양의",
-        "en": "The passage presents a recreational viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 오락 방식으로 관점을 제시한다."
+        "en": "The passage presents a recreational perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 오락의 관점을 제시한다."
       }
     ]
   },
@@ -105464,8 +105464,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "침입하다, 방해하다",
-        "en": "Strong readers learn to intrude implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 침입하다 법을 익힌다."
+        "en": "Careful analysis helps test-takers intrude subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 침입한다 돕는다."
       }
     ]
   },
@@ -105483,8 +105483,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "왜곡하여 전하다",
-        "en": "Knowing how to misrepresent core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 왜곡하여 전하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "We decided to misrepresent the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 왜곡하여 전했다."
       }
     ]
   },
@@ -105502,8 +105502,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "도예가",
-        "en": "Careful readers note how potter shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 potter(도예가)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a potter helps trace how the writer builds a nuanced argument.",
+        "en_ko": "도예가를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -105521,8 +105521,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "단열, 절연",
-        "en": "I added insulation to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 insulation(단열)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how an insulation shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 단열이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -105540,8 +105540,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복제품",
-        "en": "Understanding replica helps trace how the writer builds a nuanced argument.",
-        "en_ko": "replica(복제품)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a replica often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 복제품이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -105559,8 +105559,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "주변의, 지엽적인",
-        "en": "The author cited a peripheral example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 주변 방식으로 사례를 들었다."
+        "en": "Taking a peripheral stance helps clarify the author's main point.",
+        "en_ko": "주변의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -105578,8 +105578,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "필수적인, 긴요한",
-        "en": "Analysts noted an imperative pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 필수적으로 패턴을 주목했다."
+        "en": "Researchers identified an imperative pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 필수적인 양상을 포착했다."
       }
     ]
   },
@@ -105597,8 +105597,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유산",
-        "en": "Careful readers note how legacy shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 legacy(유산)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a legacy shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 유산이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -105616,8 +105616,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "촉발하다, 성급한",
-        "en": "Strong readers learn to precipitate implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 촉발하다 법을 익힌다."
+        "en": "Careful analysis helps test-takers precipitate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 촉발한다 돕는다."
       }
     ]
   },
@@ -105635,8 +105635,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비영리의",
-        "en": "Analysts noted a nonprofit pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 비영리 방식으로 패턴을 주목했다."
+        "en": "Taking a nonprofit stance helps clarify the author's main point.",
+        "en_ko": "비영리의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -105654,8 +105654,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "능가하다, 뛰어나다",
-        "en": "We outdid the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 능가하다."
+        "en": "Strong readers learn to outdo key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 능가한다."
       }
     ]
   },
@@ -105673,8 +105673,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "즐거운, 유쾌한",
-        "en": "Analysts noted a pleasurable pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 즐거운 방식으로 패턴을 주목했다."
+        "en": "The passage presents a pleasurable perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 즐거운 관점을 제시한다."
       }
     ]
   },
@@ -105692,8 +105692,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "명예로운, 고결한",
-        "en": "Analysts noted an honorable pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 명예로운 방식으로 패턴을 주목했다."
+        "en": "We noticed an honorable contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 명예로운 대조를 확인했다."
       }
     ]
   },
@@ -105711,8 +105711,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "범죄자, 위반자",
-        "en": "In 수능 reading passages, offender often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 offender(범죄자)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined an offender carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 범죄자를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -105730,8 +105730,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "선제하다, 미연에 방지하다",
-        "en": "Knowing how to preempt core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 선제하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Strong readers learn to preempt key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 선제한다."
       }
     ]
   },
@@ -105749,8 +105749,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불평등",
-        "en": "Careful readers note how inequality shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 inequality(불평등)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how an inequality shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 불평등이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -105768,8 +105768,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "바가지를 씌우다, 과충전하다",
-        "en": "Context clues help test-takers overcharge subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 바가지를 씌우다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers overcharge subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 바가지를 씌우는다 돕는다."
       }
     ]
   },
@@ -105787,8 +105787,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "표절하다",
-        "en": "Context clues help test-takers plagiarize subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 표절하다 데 도움이 된다."
+        "en": "We decided to plagiarize the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 표절했다."
       }
     ]
   },
@@ -105806,8 +105806,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "되풀이되는, 재발하는",
-        "en": "Analysts noted a recurrent pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 되풀이되는 모습으로 패턴을 주목했다."
+        "en": "Researchers identified a recurrent pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 되풀이되는 양상을 포착했다."
       }
     ]
   },
@@ -105825,8 +105825,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "과잉 반응하다",
-        "en": "We overreacted the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 과잉 반응하다."
+        "en": "Yesterday afternoon, the researcher overreacted the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 과잉 반응했다."
       }
     ]
   },
@@ -105844,8 +105844,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원동력",
-        "en": "I added motive power to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 motive power(원동력)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a motive power often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 원동력이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -105863,8 +105863,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유익한, 정보를 주는",
-        "en": "The author cited an informative example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 유익하게 사례를 들었다."
+        "en": "Taking an informative stance helps clarify the author's main point.",
+        "en_ko": "유익한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -105882,8 +105882,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "영양분을 공급하다, 기르다",
-        "en": "We nourished the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 영양분을 공급하다."
+        "en": "Strong readers learn to nourish key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 영양분을 공급한다."
       }
     ]
   },
@@ -105901,8 +105901,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "괴롭힘",
-        "en": "Understanding harassment helps trace how the writer builds a nuanced argument.",
-        "en_ko": "harassment(괴롭힘)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a harassment shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 괴롭힘이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -105920,8 +105920,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무거운, 둔중한, 장황한",
-        "en": "We examined a ponderous dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 무거운 방식으로 차원을 살펴보았다."
+        "en": "We noticed a ponderous contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 무거운 대조를 확인했다."
       }
     ]
   },
@@ -105939,8 +105939,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "과로",
-        "en": "In 수능 reading passages, overwork often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 overwork(과로)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined an overwork carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 과로를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -105958,8 +105958,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "양적인, 정량적인",
-        "en": "We examined a quantitative dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 양적으로 차원을 살펴보았다."
+        "en": "Researchers identified a quantitative pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 양적인 양상을 포착했다."
       }
     ]
   },
@@ -105977,8 +105977,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "거드름 피우며 말하다",
-        "en": "Strong readers learn to pontificate implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 거드름 피우며 말하다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher pontificated the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 거드름 피우며 말했다."
       }
     ]
   },
@@ -105996,8 +105996,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "지워 버리다, 흔적을 없애다",
-        "en": "Context clues help test-takers obliterate subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 지워 버리다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers obliterate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 지워 버리는다 돕는다."
       }
     ]
   },
@@ -106015,8 +106015,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유아기, 초기",
-        "en": "Careful readers note how infancy shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 infancy(유아기)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined an infancy carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 유아기를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -106034,8 +106034,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "항해의, 선박의",
-        "en": "The author cited a nautical example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 항해 방식으로 사례를 들었다."
+        "en": "Researchers identified a nautical pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 항해의 양상을 포착했다."
       }
     ]
   },
@@ -106053,8 +106053,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "변제하다, 상환하다",
-        "en": "We reimbursed the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 변제하다."
+        "en": "Yesterday afternoon, the researcher reimbursed the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 변제했다."
       }
     ]
   },
@@ -106072,8 +106072,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "교육학, 교수법",
-        "en": "Careful readers note how pedagogy shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 pedagogy(교육학)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a pedagogy often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 교육학이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -106091,8 +106091,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "매우 기뻐하는",
-        "en": "We examined an overjoyed dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 매우 기뻐하는 모습으로 차원을 살펴보았다."
+        "en": "Taking an overjoyed stance helps clarify the author's main point.",
+        "en_ko": "매우 기뻐하는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -106110,8 +106110,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "중재하다, 조정하다",
-        "en": "Context clues help test-takers mediate subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 중재하다 데 도움이 된다."
+        "en": "Strong readers learn to mediate key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 중재한다."
       }
     ]
   },
@@ -106129,8 +106129,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불쌍한, 한심한",
-        "en": "The author cited a pitiful example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 불쌍하게 사례를 들었다."
+        "en": "The passage presents a pitiful perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 불쌍한 관점을 제시한다."
       }
     ]
   },
@@ -106148,8 +106148,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "방해하다, 저해하다",
-        "en": "Knowing how to hinder core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 방해하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers hinder subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 방해한다 돕는다."
       }
     ]
   },
@@ -106167,8 +106167,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "돌연변이",
-        "en": "In 수능 reading passages, mutant often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 mutant(돌연변이)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a mutant carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 돌연변이를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -106186,8 +106186,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "망각, 잊힘",
-        "en": "I added oblivion to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 oblivion(망각)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding an oblivion helps trace how the writer builds a nuanced argument.",
+        "en_ko": "망각을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -106205,8 +106205,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "인근의, 이웃의",
-        "en": "We examined a neighboring dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 인근 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a neighboring perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 인근의 관점을 제시한다."
       }
     ]
   },
@@ -106224,8 +106224,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "진정시키다, 달래다",
-        "en": "We pacified the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 진정시키다."
+        "en": "Careful analysis helps test-takers pacify subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 진정시키는다 돕는다."
       }
     ]
   },
@@ -106243,8 +106243,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "정밀 조사하다, 꼼꼼히 살펴보다",
-        "en": "Context clues help test-takers scrutinize subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 정밀 조사하다 데 도움이 된다."
+        "en": "We decided to scrutinize the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 정밀 조사했다."
       }
     ]
   },
@@ -106262,8 +106262,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "방해, 장애물",
-        "en": "Understanding obstruction helps trace how the writer builds a nuanced argument.",
-        "en_ko": "obstruction(방해)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an obstruction helps trace how the writer builds a nuanced argument.",
+        "en_ko": "방해를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -106281,8 +106281,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "효능, 힘, 세력",
-        "en": "Understanding potency helps trace how the writer builds a nuanced argument.",
-        "en_ko": "potency(효능)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a potency shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 효능이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -106300,8 +106300,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "고조시키다, 높이다",
-        "en": "Context clues help test-takers heighten subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 고조시키다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers heighten subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 고조시키는다 돕는다."
       }
     ]
   },
@@ -106319,8 +106319,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "직업의",
-        "en": "The passage presents an occupational viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 직업 방식으로 관점을 제시한다."
+        "en": "Taking an occupational stance helps clarify the author's main point.",
+        "en_ko": "직업의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -106338,8 +106338,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "주도적인, 선제적인",
-        "en": "We examined a proactive dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 주도적으로 차원을 살펴보았다."
+        "en": "Researchers identified a proactive pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 주도적인 양상을 포착했다."
       }
     ]
   },
@@ -106357,8 +106357,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개혁가",
-        "en": "I added reformer to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 reformer(개혁가)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a reformer shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 개혁가가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -106376,8 +106376,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전능한",
-        "en": "We examined an omnipotent dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 전능하게 차원을 살펴보았다."
+        "en": "We noticed an omnipotent contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 전능한 대조를 확인했다."
       }
     ]
   },
@@ -106395,8 +106395,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "극성, 양극화",
-        "en": "In 수능 reading passages, polarity often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 polarity(극성)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a polarity carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 극성을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -106414,8 +106414,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재정의하다",
-        "en": "Knowing how to redefine core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 재정의하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Strong readers learn to redefine key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 재정의한다."
       }
     ]
   },
@@ -106433,8 +106433,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주사, 주입",
-        "en": "In 수능 reading passages, injection often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 injection(주사)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how an injection shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 주사가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -106452,8 +106452,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "지방의, 편협한",
-        "en": "The passage presents a provincial viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 지방 방식으로 관점을 제시한다."
+        "en": "We noticed a provincial contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 지방의 대조를 확인했다."
       }
     ]
   },
@@ -106471,8 +106471,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "치명적인",
-        "en": "The author cited a lethal example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 치명적으로 사례를 들었다."
+        "en": "Taking a lethal stance helps clarify the author's main point.",
+        "en_ko": "치명적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -106490,8 +106490,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "회상하다, 추억에 잠기다",
-        "en": "Knowing how to reminisce core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 회상하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Strong readers learn to reminisce key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 회상한다."
       }
     ]
   },
@@ -106509,8 +106509,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "정독하다, 꼼꼼히 살피다",
-        "en": "We perused the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 정독하다."
+        "en": "Yesterday afternoon, the researcher perused the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 정독했다."
       }
     ]
   },
@@ -106528,8 +106528,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관할권",
-        "en": "In 수능 reading passages, jurisdiction often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 jurisdiction(관할권)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a jurisdiction often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 관할권이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -106547,8 +106547,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기발한, 독창적인",
-        "en": "The passage presents an ingenious viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 기발하게 관점을 제시한다."
+        "en": "Taking an ingenious stance helps clarify the author's main point.",
+        "en_ko": "기발한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -106566,8 +106566,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "과소비하다",
-        "en": "We overspended the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 과소비하다."
+        "en": "Strong readers learn to overspend key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 과소비한다."
       }
     ]
   },
@@ -106585,8 +106585,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시장, 상거래 장",
-        "en": "Understanding marketplace helps trace how the writer builds a nuanced argument.",
-        "en_ko": "marketplace(시장)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a marketplace shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 시장이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -106604,8 +106604,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "내재하는, 고유한",
-        "en": "The author cited an inherent example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 내재하는 모습으로 사례를 들었다."
+        "en": "We noticed an inherent contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 내재하는 대조를 확인했다."
       }
     ]
   },
@@ -106623,8 +106623,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "홱 움직이다, 얼간이",
-        "en": "Knowing how to jerk core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 홱 움직이다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "We decided to jerk the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 홱 움직이았다/었다."
       }
     ]
   },
@@ -106642,8 +106642,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "세계적인, 전반적인",
-        "en": "We examined a global dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 세계적으로 차원을 살펴보았다."
+        "en": "Researchers identified a global pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 세계적인 양상을 포착했다."
       }
     ]
   },
@@ -106661,8 +106661,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "양육하다, 육성하다, 양육",
-        "en": "Knowing how to nurture core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 양육하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher nurtured the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 양육했다."
       }
     ]
   },
@@ -106680,8 +106680,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위험",
-        "en": "In 수능 reading passages, jeopardy often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 jeopardy(위험)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a jeopardy often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 위험이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -106699,8 +106699,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "측면의, 가로의",
-        "en": "The passage presents a lateral viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 측면 방식으로 관점을 제시한다."
+        "en": "Taking a lateral stance helps clarify the author's main point.",
+        "en_ko": "측면의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -106718,8 +106718,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "후보자, 지명된 사람",
-        "en": "In 수능 reading passages, nominee often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 nominee(후보자)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a nominee helps trace how the writer builds a nuanced argument.",
+        "en_ko": "후보자를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -106737,8 +106737,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "산업화하다",
-        "en": "Strong readers learn to industrialize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 산업화하다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher industrialized the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 산업화했다."
       }
     ]
   },
@@ -106756,8 +106756,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연금 수령자",
-        "en": "I added pensioner to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 pensioner(연금 수령자)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a pensioner often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 연금 수령자가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -106775,8 +106775,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "숨겨진, 비밀의",
-        "en": "The passage presents a hidden viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 숨겨진 방식으로 관점을 제시한다."
+        "en": "Taking a hidden stance helps clarify the author's main point.",
+        "en_ko": "숨겨진 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -106794,8 +106794,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상환, 변제",
-        "en": "Careful readers note how reimbursement shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 reimbursement(상환)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a reimbursement helps trace how the writer builds a nuanced argument.",
+        "en_ko": "상환을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -106813,8 +106813,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "평범한, 그리 좋지 않은",
-        "en": "The passage presents a mediocre viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 평범하게 관점을 제시한다."
+        "en": "The passage presents a mediocre perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 평범한 관점을 제시한다."
       }
     ]
   },
@@ -106832,8 +106832,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "괴롭히다, 희롱하다",
-        "en": "We harassed the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 괴롭히다."
+        "en": "Careful analysis helps test-takers harass subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 괴롭히는다 돕는다."
       }
     ]
   },
@@ -106851,8 +106851,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "핵심 요점",
-        "en": "Careful readers note how salient point shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 salient point(핵심 요점)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a salient point carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 핵심 요점을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -106870,8 +106870,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "논쟁, 반박문",
-        "en": "Careful readers note how polemic shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 polemic(논쟁)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a polemic helps trace how the writer builds a nuanced argument.",
+        "en_ko": "논쟁을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -106889,8 +106889,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "비축하다, 사재기하다",
-        "en": "Knowing how to hoard core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 비축하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher hoarded the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 비축했다."
       }
     ]
   },
@@ -106908,8 +106908,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "반짝이는, 재기 넘치는",
-        "en": "Analysts noted a scintillating pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 반짝이는 모습으로 패턴을 주목했다."
+        "en": "We noticed a scintillating contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 반짝이는 대조를 확인했다."
       }
     ]
   },
@@ -106927,8 +106927,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "즐거운, 만족스러운",
-        "en": "The passage presents a pleasing viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 즐거운 방식으로 관점을 제시한다."
+        "en": "Taking a pleasing stance helps clarify the author's main point.",
+        "en_ko": "즐거운 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -106946,8 +106946,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "흥정하다",
-        "en": "Knowing how to haggle core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 흥정하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Strong readers learn to haggle key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 흥정한다."
       }
     ]
   },
@@ -106965,8 +106965,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "자리 잡다, 깃들다",
-        "en": "We nestled the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 자리 잡다."
+        "en": "Yesterday afternoon, the researcher nestled the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 자리 잡했다."
       }
     ]
   },
@@ -106984,8 +106984,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "완벽주의자",
-        "en": "In 수능 reading passages, perfectionist often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 perfectionist(완벽주의자)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a perfectionist often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 완벽주의자가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -107003,8 +107003,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "관대한, 너그러운",
-        "en": "We examined a lenient dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 관대하게 차원을 살펴보았다."
+        "en": "Taking a lenient stance helps clarify the author's main point.",
+        "en_ko": "관대한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -107022,8 +107022,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "수적으로 우세하다",
-        "en": "Context clues help test-takers outnumber subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 수적으로 우세하다 데 도움이 된다."
+        "en": "Strong readers learn to outnumber key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 수적으로 우세한다."
       }
     ]
   },
@@ -107041,8 +107041,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구실, 핑계",
-        "en": "I added pretext to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 pretext(구실)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a pretext shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 구실이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -107060,8 +107060,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "청소년의, 유치한",
-        "en": "The passage presents a juvenile viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 청소년 방식으로 관점을 제시한다."
+        "en": "We noticed a juvenile contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 청소년의 대조를 확인했다."
       }
     ]
   },
@@ -107079,8 +107079,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "조작하다, 다루다",
-        "en": "Context clues help test-takers manipulate subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 조작하다 데 도움이 된다."
+        "en": "We decided to manipulate the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 조작했다."
       }
     ]
   },
@@ -107098,8 +107098,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대답, 반박",
-        "en": "In 수능 reading passages, rejoinder often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 rejoinder(대답)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a rejoinder helps trace how the writer builds a nuanced argument.",
+        "en_ko": "대답을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -107117,8 +107117,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "소홀한, 태만한",
-        "en": "Analysts noted a neglectful pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 소홀하게 패턴을 주목했다."
+        "en": "The passage presents a neglectful perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 소홀한 관점을 제시한다."
       }
     ]
   },
@@ -107136,8 +107136,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "오판하다",
-        "en": "We misjudged the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 오판하다."
+        "en": "Careful analysis helps test-takers misjudge subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 오판한다 돕는다."
       }
     ]
   },
@@ -107155,8 +107155,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가운, 드레스",
-        "en": "Understanding gown helps trace how the writer builds a nuanced argument.",
-        "en_ko": "gown(가운)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a gown carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 가운을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -107174,8 +107174,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "남획하다",
-        "en": "Strong readers learn to overfish implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 남획하다 법을 익힌다."
+        "en": "Strong readers learn to overfish key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 남획한다."
       }
     ]
   },
@@ -107193,8 +107193,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "어두컴컴한, 흐린, 모호한",
-        "en": "The author cited a murky example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 어두컴컴하게 사례를 들었다."
+        "en": "The passage presents a murky perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 어두컴컴한 관점을 제시한다."
       }
     ]
   },
@@ -107212,8 +107212,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연대, 엄격히 통제하다",
-        "en": "Careful readers note how regiment shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 regiment(연대)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a regiment often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 연대가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -107231,8 +107231,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "일관성이 없는, 모순되는",
-        "en": "The author cited an inconsistent example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 일관성이 없는 모습으로 사례를 들었다."
+        "en": "Taking an inconsistent stance helps clarify the author's main point.",
+        "en_ko": "일관성이 없는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -107250,8 +107250,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "~에 경탄하다",
-        "en": "Strong readers learn to marvel at implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 ~에 경탄하다 법을 익힌다."
+        "en": "Strong readers learn to marvel at key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 ~에 경탄한다."
       }
     ]
   },
@@ -107269,8 +107269,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "육각형",
-        "en": "Careful readers note how hexagon shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 hexagon(육각형)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a hexagon shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 육각형이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -107288,8 +107288,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "잘 속아 넘어가는",
-        "en": "The author cited a gullible example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 잘 속아 넘어가는 모습으로 사례를 들었다."
+        "en": "We noticed a gullible contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 잘 속아 넘어가는 대조를 확인했다."
       }
     ]
   },
@@ -107307,8 +107307,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "~보다 더 커지다, 벗어나다",
-        "en": "The passage explains why outgrows in specific contexts.",
-        "en_ko": "그 지문은 특정 맥락에서 왜 ~보다 더 커지는 현상이 생기는지 설명한다."
+        "en": "We decided to outgrow the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 ~보다 더 커지았다/었다."
       }
     ]
   },
@@ -107326,8 +107326,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가능성",
-        "en": "I added likelihood to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 likelihood(가능성)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a likelihood helps trace how the writer builds a nuanced argument.",
+        "en_ko": "가능성을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -107345,8 +107345,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "프로그램 가능한",
-        "en": "The passage presents a programmable viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 프로그램 가능하게 관점을 제시한다."
+        "en": "The passage presents a programmable perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 프로그램 가능한 관점을 제시한다."
       }
     ]
   },
@@ -107364,8 +107364,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오해",
-        "en": "Careful readers note how misunderstanding shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 misunderstanding(오해)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a misunderstanding often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 오해가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -107383,8 +107383,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "제한된, 한정된",
-        "en": "We examined a restricted dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 제한된 방식으로 차원을 살펴보았다."
+        "en": "Taking a restricted stance helps clarify the author's main point.",
+        "en_ko": "제한된 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -107402,8 +107402,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "대중화하다",
-        "en": "Knowing how to popularize core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 대중화하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Strong readers learn to popularize key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 대중화한다."
       }
     ]
   },
@@ -107421,8 +107421,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "과중한 부담을 주다",
-        "en": "Knowing how to overburden core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 과중한 부담을 주다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher overburdenned the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 과중한 부담을 주았다/었다."
       }
     ]
   },
@@ -107440,8 +107440,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "마음에서 우러난, 푸짐한",
-        "en": "Analysts noted a hearty pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 마음에서 우러난 방식으로 패턴을 주목했다."
+        "en": "We noticed a hearty contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 마음에서 우러난 대조를 확인했다."
       }
     ]
   },
@@ -107459,8 +107459,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "교훈, 원칙",
-        "en": "Careful readers note how precept shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 precept(교훈)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a precept carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 교훈을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -107478,8 +107478,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성가신 사람, 골칫거리",
-        "en": "Careful readers note how nuisance shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 nuisance(성가신 사람)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a nuisance helps trace how the writer builds a nuanced argument.",
+        "en_ko": "성가신 사람을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -107497,8 +107497,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "굳어지다, 단단해지다",
-        "en": "We examined hardenning carefully while analyzing the passage.",
-        "en_ko": "우리는 지문을 분석하면서 굳어지다 흐름을 주의 깊게 살펴보았다."
+        "en": "Yesterday afternoon, the researcher hardenned the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 굳어지았다/었다."
       }
     ]
   },
@@ -107516,8 +107516,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비합리적인, 비이성적인",
-        "en": "The author cited an irrational example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 비합리적으로 사례를 들었다."
+        "en": "We noticed an irrational contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 비합리적인 대조를 확인했다."
       }
     ]
   },
@@ -107535,8 +107535,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "잔디를 깎다",
-        "en": "Strong readers learn to mow implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 잔디를 깎다 법을 익힌다."
+        "en": "We decided to mow the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 잔디를 깎했다."
       }
     ]
   },
@@ -107554,8 +107554,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불투명성, 난해함",
-        "en": "Understanding opacity helps trace how the writer builds a nuanced argument.",
-        "en_ko": "opacity(불투명성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an opacity helps trace how the writer builds a nuanced argument.",
+        "en_ko": "불투명성을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -107573,8 +107573,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부족한, 결여된",
-        "en": "We examined a lacking dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 부족하게 차원을 살펴보았다."
+        "en": "The passage presents a lacking perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 부족한 관점을 제시한다."
       }
     ]
   },
@@ -107592,8 +107592,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "방해물, 장애",
-        "en": "Careful readers note how hindrance shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 hindrance(방해물)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a hindrance often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 방해물이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -107611,8 +107611,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "지나치게 단순화하다",
-        "en": "We oversimplified the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 지나치게 단순화하다."
+        "en": "We decided to oversimplify the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 지나치게 단순화했다."
       }
     ]
   },
@@ -107630,8 +107630,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "꼼꼼한, 세심한",
-        "en": "We examined a meticulous dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 꼼꼼하게 차원을 살펴보았다."
+        "en": "Researchers identified a meticulous pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 꼼꼼한 양상을 포착했다."
       }
     ]
   },
@@ -107649,8 +107649,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "~하는 경향이 있다, 기울이다",
-        "en": "We inclined the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 ~하는 경향이 있다."
+        "en": "Yesterday afternoon, the researcher inclined the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 ~하는 경향이 있했다."
       }
     ]
   },
@@ -107668,8 +107668,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주인공, 주창자",
-        "en": "Careful readers note how protagonist shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 protagonist(주인공)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a protagonist often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 주인공이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -107687,8 +107687,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기념비적인, 엄청난",
-        "en": "We examined a monumental dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 기념비적으로 차원을 살펴보았다."
+        "en": "Taking a monumental stance helps clarify the author's main point.",
+        "en_ko": "기념비적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -107706,8 +107706,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "교차로, 교차점",
-        "en": "Understanding intersection helps trace how the writer builds a nuanced argument.",
-        "en_ko": "intersection(교차로)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an intersection helps trace how the writer builds a nuanced argument.",
+        "en_ko": "교차로를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -107725,8 +107725,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "엄두도 못 낼 정도의, 금지하는",
-        "en": "Analysts noted a prohibitive pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 엄두도 못 낼 정도 방식으로 패턴을 주목했다."
+        "en": "The passage presents a prohibitive perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 엄두도 못 낼 정도의 관점을 제시한다."
       }
     ]
   },
@@ -107744,8 +107744,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "극대화하다",
-        "en": "Knowing how to maximize core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 극대화하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers maximize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 극대화한다 돕는다."
       }
     ]
   },
@@ -107763,8 +107763,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "물려받다, 상속받다",
-        "en": "Strong readers learn to inherit implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 물려받다 법을 익힌다."
+        "en": "We decided to inherit the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 물려받했다."
       }
     ]
   },
@@ -107782,8 +107782,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "플랑크톤",
-        "en": "In 수능 reading passages, plankton often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 plankton(플랑크톤)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a plankton helps trace how the writer builds a nuanced argument.",
+        "en_ko": "플랑크톤을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -107801,8 +107801,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "잘못된 정보를 주다",
-        "en": "Knowing how to misinform core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 잘못된 정보를 주다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher misinformed the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 잘못된 정보를 주았다/었다."
       }
     ]
   },
@@ -107820,8 +107820,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "본능적인",
-        "en": "The author cited an instinctive example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 본능적으로 사례를 들었다."
+        "en": "We noticed an instinctive contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 본능적인 대조를 확인했다."
       }
     ]
   },
@@ -107839,8 +107839,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "규제의, 단속하는",
-        "en": "We examined a regulatory dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 규제 방식으로 차원을 살펴보았다."
+        "en": "Taking a regulatory stance helps clarify the author's main point.",
+        "en_ko": "규제의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -107858,8 +107858,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대혼란, 아수라장",
-        "en": "Understanding pandemonium helps trace how the writer builds a nuanced argument.",
-        "en_ko": "pandemonium(대혼란)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a pandemonium helps trace how the writer builds a nuanced argument.",
+        "en_ko": "대혼란을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -107877,8 +107877,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비문, 새긴 글",
-        "en": "Understanding inscription helps trace how the writer builds a nuanced argument.",
-        "en_ko": "inscription(비문)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how an inscription shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 비문이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -107896,8 +107896,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "울려 퍼지다, 반향하다",
-        "en": "The study notes how reverberates when underlying conditions shift.",
-        "en_ko": "그 연구는 기저 조건이 달라질 때 울려 퍼지는 현상이 어떻게 나타나는지 보여 준다."
+        "en": "Careful analysis helps test-takers reverberate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 울려 퍼지는다 돕는다."
       }
     ]
   },
@@ -107916,8 +107916,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "모호한, 두 가지로 해석될 수 있는",
-        "en": "The passage presents an ambiguous viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 모호하게 관점을 제시한다."
+        "en": "Taking an ambiguous stance helps clarify the author's main point.",
+        "en_ko": "모호한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -107935,8 +107935,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "비웃다, 조롱하다",
-        "en": "Strong readers learn to scoff implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 비웃다 법을 익힌다."
+        "en": "Strong readers learn to scoff key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 비웃한다."
       }
     ]
   },
@@ -107954,8 +107954,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "산화",
-        "en": "Careful readers note how oxidation shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 oxidation(산화)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how an oxidation shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 산화가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -107973,8 +107973,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "북쪽의",
-        "en": "We examined a northerly dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 북쪽 방식으로 차원을 살펴보았다."
+        "en": "We noticed a northerly contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 북쪽의 대조를 확인했다."
       }
     ]
   },
@@ -107992,8 +107992,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "몰두하게 하다, 담그다",
-        "en": "Strong readers learn to immerse implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 몰두하게 하다 법을 익힌다."
+        "en": "We decided to immerse the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 몰두하게 했다."
       }
     ]
   },
@@ -108011,8 +108011,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자기 인식",
-        "en": "Understanding self-awareness helps trace how the writer builds a nuanced argument.",
-        "en_ko": "self-awareness(자기 인식)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a self-awareness helps trace how the writer builds a nuanced argument.",
+        "en_ko": "자기 인식을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -108030,8 +108030,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "환대하는, 쾌적한",
-        "en": "The author cited a hospitable example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 환대하는 모습으로 사례를 들었다."
+        "en": "The passage presents a hospitable perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 환대하는 관점을 제시한다."
       }
     ]
   },
@@ -108049,8 +108049,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "투덜거리다, 불평하다",
-        "en": "Context clues help test-takers grumble subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 투덜거리다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers grumble subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 투덜거리는다 돕는다."
       }
     ]
   },
@@ -108068,8 +108068,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "그림 같은",
-        "en": "The author cited a picturesque example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 그림 같게 사례를 들었다."
+        "en": "Taking a picturesque stance helps clarify the author's main point.",
+        "en_ko": "그림 같은 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -108087,8 +108087,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불리한 조건, 장애",
-        "en": "I added handicap to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 handicap(불리한 조건)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a handicap helps trace how the writer builds a nuanced argument.",
+        "en_ko": "불리한 조건을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -108106,8 +108106,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재배열하다, 다시 정리하다",
-        "en": "Strong readers learn to rearrange implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 재배열하다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher rearranged the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 재배열했다."
       }
     ]
   },
@@ -108125,8 +108125,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "바꾸어 말하다, 의역하다",
-        "en": "Context clues help test-takers paraphrase subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 바꾸어 말하다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers paraphrase subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 바꾸어 말한다 돕는다."
       }
     ]
   },
@@ -108144,8 +108144,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "완화하다, 경감하다",
-        "en": "We mitigated the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 완화하다."
+        "en": "We decided to mitigate the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 완화했다."
       }
     ]
   },
@@ -108163,8 +108163,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "수량화하다, 정량화하다",
-        "en": "Strong readers learn to quantify implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 수량화하다 법을 익힌다."
+        "en": "Strong readers learn to quantify key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 수량화한다."
       }
     ]
   },
@@ -108182,8 +108182,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "생리학",
-        "en": "In 수능 reading passages, physiology often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 physiology(생리학)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a physiology shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 생리학이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -108201,8 +108201,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "현장, 장소",
-        "en": "Careful readers note how locale shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 locale(현장)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a locale often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 현장이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -108220,8 +108220,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "가단성의, 유연한, 영향을 받기 쉬운",
-        "en": "The passage presents a malleable viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 가단성 방식으로 관점을 제시한다."
+        "en": "Taking a malleable stance helps clarify the author's main point.",
+        "en_ko": "가단성의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -108239,8 +108239,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "절차상의",
-        "en": "Analysts noted a procedural pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 절차상 방식으로 패턴을 주목했다."
+        "en": "Researchers identified a procedural pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 절차상의 양상을 포착했다."
       }
     ]
   },
@@ -108258,8 +108258,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "활용하다, 동력화하다, 마구",
-        "en": "Context clues help test-takers harness subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 활용하다 데 도움이 된다."
+        "en": "Yesterday afternoon, the researcher harnessed the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 활용했다."
       }
     ]
   },
@@ -108277,8 +108277,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "혁명적인 발상",
-        "en": "In 수능 reading passages, revolutionary idea often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 revolutionary idea(혁명적인 발상)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a revolutionary idea often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 혁명적인 발상이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -108296,8 +108296,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "세계적 유행병, 팬데믹",
-        "en": "Understanding pandemic helps trace how the writer builds a nuanced argument.",
-        "en_ko": "pandemic(세계적 유행병)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a pandemic carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 세계적 유행병을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -108315,8 +108315,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "관찰력이 예리한, 준수하는",
-        "en": "We examined an observant dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 관찰력이 예리하게 차원을 살펴보았다."
+        "en": "Researchers identified an observant pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 관찰력이 예리한 양상을 포착했다."
       }
     ]
   },
@@ -108334,8 +108334,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "저장소, 보고",
-        "en": "Careful readers note how repository shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 repository(저장소)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a repository shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 저장소가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -108353,8 +108353,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "특허를 받은",
-        "en": "We examined a patented dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 특허를 받게 차원을 살펴보았다."
+        "en": "We noticed a patented contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 특허를 받은 대조를 확인했다."
       }
     ]
   },
@@ -108372,8 +108372,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "~할 능력이 없는",
-        "en": "The author cited an incapable example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 ~할 능력이 없는 모습으로 사례를 들었다."
+        "en": "Taking an incapable stance helps clarify the author's main point.",
+        "en_ko": "~할 능력이 없는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -108391,8 +108391,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "역학, 구조",
-        "en": "Careful readers note how mechanics shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 mechanics(역학)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Accurate mechanics help trace how an argument develops in academic texts.",
+        "en_ko": "정확한 역학이 학술 글에서 논증이 전개되는 과정을 따라가는 데 도움이 된다."
       }
     ]
   },
@@ -108410,8 +108410,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "약사",
-        "en": "Careful readers note how pharmacist shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 pharmacist(약사)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a pharmacist shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 약사가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -108429,8 +108429,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "동양의",
-        "en": "The passage presents an oriental viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 동양 방식으로 관점을 제시한다."
+        "en": "We noticed an oriental contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 동양의 대조를 확인했다."
       }
     ]
   },
@@ -108448,8 +108448,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "부화하다, 꾸미다",
-        "en": "Strong readers learn to hatch implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 부화하다 법을 익힌다."
+        "en": "We decided to hatch the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 부화했다."
       }
     ]
   },
@@ -108467,8 +108467,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "뚱뚱한, 당당한",
-        "en": "Analysts noted a portly pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 뚱뚱하게 패턴을 주목했다."
+        "en": "Researchers identified a portly pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 뚱뚱한 양상을 포착했다."
       }
     ]
   },
@@ -108486,8 +108486,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "제조업체",
-        "en": "I added manufacturer to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 manufacturer(제조업체)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a manufacturer shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 제조업체가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -108505,8 +108505,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "잠재적인, 숨어 있는",
-        "en": "We examined a latent dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 잠재적으로 차원을 살펴보았다."
+        "en": "We noticed a latent contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 잠재적인 대조를 확인했다."
       }
     ]
   },
@@ -108524,8 +108524,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "땀을 흘리다",
-        "en": "Context clues help test-takers perspire subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 땀을 흘리다 데 도움이 된다."
+        "en": "We decided to perspire the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 땀을 흘리았다/었다."
       }
     ]
   },
@@ -108543,8 +108543,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "움켜잡다, 급히 먹다",
-        "en": "We grabbed the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 움켜잡다."
+        "en": "Strong readers learn to grab key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 움켜잡한다."
       }
     ]
   },
@@ -108562,8 +108562,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이상주의자",
-        "en": "Careful readers note how idealist shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 idealist(이상주의자)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how an idealist shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 이상주의자가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -108581,8 +108581,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "양극화하다",
-        "en": "Strong readers learn to polarize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 양극화하다 법을 익힌다."
+        "en": "Careful analysis helps test-takers polarize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 양극화한다 돕는다."
       }
     ]
   },
@@ -108600,8 +108600,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복제, 반복",
-        "en": "Understanding replication helps trace how the writer builds a nuanced argument.",
-        "en_ko": "replication(복제)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a replication carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 복제를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -108619,8 +108619,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "분개한",
-        "en": "Analysts noted an indignant pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 분개하게 패턴을 주목했다."
+        "en": "Researchers identified an indignant pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 분개한 양상을 포착했다."
       }
     ]
   },
@@ -108638,8 +108638,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "처벌하다, 불이익을 주다",
-        "en": "Strong readers learn to penalize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 처벌하다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher penalized the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 처벌했다."
       }
     ]
   },
@@ -108657,8 +108657,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "보충하다, 다시 채우다",
-        "en": "We replenished the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 보충하다."
+        "en": "Careful analysis helps test-takers replenish subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 보충한다 돕는다."
       }
     ]
   },
@@ -108676,8 +108676,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "내면의, 안쪽의",
-        "en": "Analysts noted an inward pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 내면 방식으로 패턴을 주목했다."
+        "en": "Taking an inward stance helps clarify the author's main point.",
+        "en_ko": "내면의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -108695,8 +108695,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "마비",
-        "en": "Careful readers note how paralysis shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 paralysis(마비)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a paralysis helps trace how the writer builds a nuanced argument.",
+        "en_ko": "마비를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -108714,8 +108714,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재편성하다, 개편하다",
-        "en": "Strong readers learn to reorganize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 재편성하다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher reorganized the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 재편성했다."
       }
     ]
   },
@@ -108733,8 +108733,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "온전한, 손상되지 않은",
-        "en": "We examined an intact dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 온전하게 차원을 살펴보았다."
+        "en": "We noticed an intact contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 온전한 대조를 확인했다."
       }
     ]
   },
@@ -108752,8 +108752,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "과대광고",
-        "en": "Careful readers note how hype shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 hype(과대광고)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a hype carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 과대광고를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -108771,8 +108771,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "다작하는, 풍부한",
-        "en": "Analysts noted a prolific pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 다작하는 모습으로 패턴을 주목했다."
+        "en": "Researchers identified a prolific pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 다작하는 양상을 포착했다."
       }
     ]
   },
@@ -108790,8 +108790,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "신성하게 하다, 정당화하다",
-        "en": "We sanctified the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 신성하게 하다."
+        "en": "Yesterday afternoon, the researcher sanctified the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 신성하게 했다."
       }
     ]
   },
@@ -108809,8 +108809,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "진동, 동요",
-        "en": "I added oscillation to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 oscillation(진동)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, an oscillation often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 진동이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -108828,8 +108828,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "격앙된, 가열된",
-        "en": "The passage presents a heated viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 격앙된 방식으로 관점을 제시한다."
+        "en": "Taking a heated stance helps clarify the author's main point.",
+        "en_ko": "격앙된 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -108847,8 +108847,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "끌리다, 중력으로 움직이다",
-        "en": "Strong readers learn to gravitate implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 끌리다 법을 익힌다."
+        "en": "Strong readers learn to gravitate key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 끌리는다."
       }
     ]
   },
@@ -108866,8 +108866,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "당좌 대월",
-        "en": "Understanding overdraft helps trace how the writer builds a nuanced argument.",
-        "en_ko": "overdraft(당좌 대월)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how an overdraft shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 당좌 대월이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -108885,8 +108885,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "달의",
-        "en": "The passage presents a lunar viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 달 방식으로 관점을 제시한다."
+        "en": "We noticed a lunar contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 달의 대조를 확인했다."
       }
     ]
   },
@@ -108904,8 +108904,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "저글링하다, 동시에 처리하다",
-        "en": "Strong readers learn to juggle implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 저글링하다 법을 익힌다."
+        "en": "We decided to juggle the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 저글링했다."
       }
     ]
   },
@@ -108923,8 +108923,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "빈약한, 불충분한",
-        "en": "Analysts noted a meager pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 빈약하게 패턴을 주목했다."
+        "en": "Researchers identified a meager pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 빈약한 양상을 포착했다."
       }
     ]
   },
@@ -108942,8 +108942,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "책임, 부채, 골칫거리",
-        "en": "I added liability to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 liability(책임)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a liability shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 책임이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -108961,8 +108961,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "서서히 움직이다",
-        "en": "Knowing how to gradually move core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 서서히 움직이다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers gradually move subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 서서히 움직이는다 돕는다."
       }
     ]
   },
@@ -108980,8 +108980,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수학자",
-        "en": "Careful readers note how mathematician shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 mathematician(수학자)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a mathematician carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 수학자를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -108999,8 +108999,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "원기를 회복시키는",
-        "en": "We examined a restorative dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 원기를 회복시키는 모습으로 차원을 살펴보았다."
+        "en": "Researchers identified a restorative pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 원기를 회복시키는 양상을 포착했다."
       }
     ]
   },
@@ -109018,8 +109018,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "숨어 있다, 도사리다",
-        "en": "Strong readers learn to lurk implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 숨어 있다 법을 익힌다."
+        "en": "Yesterday afternoon, the researcher lurked the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 숨어 있했다."
       }
     ]
   },
@@ -109037,8 +109037,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "인턴, 수련의",
-        "en": "Understanding intern helps trace how the writer builds a nuanced argument.",
-        "en_ko": "intern(인턴)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, an intern often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 인턴이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -109056,8 +109056,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "어스름히 빛나다, 번뜩임",
-        "en": "The study notes how gleams when underlying conditions shift.",
-        "en_ko": "그 연구는 기저 조건이 달라질 때 어스름히 빛나는 현상이 어떻게 나타나는지 보여 준다."
+        "en": "We decided to gleam the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 어스름히 빛나았다/었다."
       }
     ]
   },
@@ -109075,8 +109075,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "절뚝거리는, 설득력 없는",
-        "en": "The author cited a lame example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 절뚝거리는 모습으로 사례를 들었다."
+        "en": "Researchers identified a lame pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 절뚝거리는 양상을 포착했다."
       }
     ]
   },
@@ -109094,8 +109094,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대인 관계의",
-        "en": "The author cited an interpersonal example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 대인 관계 방식으로 사례를 들었다."
+        "en": "The passage presents an interpersonal perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 대인 관계의 관점을 제시한다."
       }
     ]
   },
@@ -109113,8 +109113,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "졸업하다, 졸업생",
-        "en": "Context clues help test-takers graduate subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 졸업하다 데 도움이 된다."
+        "en": "Careful analysis helps test-takers graduate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 졸업한다 돕는다."
       }
     ]
   },
@@ -109132,8 +109132,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지렛대 효과, 영향력",
-        "en": "I added leverage to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 leverage(지렛대 효과)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a leverage carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 지렛대 효과를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -109151,8 +109151,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관성, 무기력",
-        "en": "Careful readers note how inertia shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 inertia(관성)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding an inertia helps trace how the writer builds a nuanced argument.",
+        "en_ko": "관성을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -109170,8 +109170,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "뚜렷한, 현저한",
-        "en": "We examined a pronounced dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 뚜렷하게 차원을 살펴보았다."
+        "en": "The passage presents a pronounced perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 뚜렷한 관점을 제시한다."
       }
     ]
   },
@@ -109189,8 +109189,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "충분히 만족시키다, 물릴 정도로 주다",
-        "en": "Knowing how to satiate core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 충분히 만족시키다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Careful analysis helps test-takers satiate subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 충분히 만족시키는다 돕는다."
       }
     ]
   },
@@ -109208,8 +109208,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "민첩한, 재빠른",
-        "en": "The passage presents a nimble viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 민첩하게 관점을 제시한다."
+        "en": "Taking a nimble stance helps clarify the author's main point.",
+        "en_ko": "민첩한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -109227,8 +109227,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "곤경, 궁지",
-        "en": "In 수능 reading passages, predicament often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 predicament(곤경)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a predicament helps trace how the writer builds a nuanced argument.",
+        "en_ko": "곤경을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -109246,8 +109246,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "복직시키다, 회복시키다",
-        "en": "Knowing how to reinstate core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 복직시키다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Yesterday afternoon, the researcher reinstated the central claim.",
+        "en_ko": "어제 오후 연구진은 중심 주장을 복직시키았다/었다."
       }
     ]
   },
@@ -109265,8 +109265,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "~와 상관없이",
-        "en": "The passage presents an irrespective viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 ~와 상관없이 방식으로 관점을 제시한다."
+        "en": "We noticed an irrespective contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 ~와 상관없이 대조를 확인했다."
       }
     ]
   },
@@ -109284,8 +109284,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "불법화하다, 무법자",
-        "en": "Context clues help test-takers outlaw subtle shifts in meaning.",
-        "en_ko": "문맥 단서는 수험생이 의미의 미묘한 변화를 더 정확히 불법화하다 데 도움이 된다."
+        "en": "We decided to outlaw the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 불법화했다."
       }
     ]
   },
@@ -109303,8 +109303,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "회수, 검색, 기억 인출",
-        "en": "I added retrieval to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 retrieval(회수)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a retrieval helps trace how the writer builds a nuanced argument.",
+        "en_ko": "회수를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -109322,8 +109322,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "섭취량, 유입",
-        "en": "Careful readers note how intake shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 intake(섭취량)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how an intake shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 섭취량이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -109341,8 +109341,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상냥한, 우아한",
-        "en": "The author cited a gracious example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 상냥하게 사례를 들었다."
+        "en": "We noticed a gracious contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 상냥한 대조를 확인했다."
       }
     ]
   },
@@ -109360,8 +109360,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "부활시키다, 되살리다",
-        "en": "We resurrected the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 부활시키다."
+        "en": "We decided to resurrect the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 부활시키았다/었다."
       }
     ]
   },
@@ -109379,8 +109379,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "뒤처지다, 지연",
-        "en": "The study notes how lags when underlying conditions shift.",
-        "en_ko": "그 연구는 기저 조건이 달라질 때 뒤처지는 현상이 어떻게 나타나는지 보여 준다."
+        "en": "Strong readers learn to lag key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 뒤처지는다."
       }
     ]
   },
@@ -109398,8 +109398,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "봉사 활동, 지원 범위",
-        "en": "Understanding outreach helps trace how the writer builds a nuanced argument.",
-        "en_ko": "outreach(봉사 활동)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how an outreach shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 봉사 활동이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -109417,8 +109417,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "반항하는, 다루기 힘든",
-        "en": "The author cited a recalcitrant example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 반항하는 모습으로 사례를 들었다."
+        "en": "We noticed a recalcitrant contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 반항하는 대조를 확인했다."
       }
     ]
   },
@@ -109436,8 +109436,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "미미한, 주변부의",
-        "en": "We examined a marginal dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 미미하게 차원을 살펴보았다."
+        "en": "Taking a marginal stance helps clarify the author's main point.",
+        "en_ko": "미미한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -109455,8 +109455,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "과대평가하다",
-        "en": "We overestimated the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 과대평가하다."
+        "en": "Strong readers learn to overestimate key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 과대평가한다."
       }
     ]
   },
@@ -109474,8 +109474,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지략, 임기응변",
-        "en": "Careful readers note how resourcefulness shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 resourcefulness(지략)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a resourcefulness shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 지략이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -109493,8 +109493,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "명명법, 전문 용어",
-        "en": "I added nomenclature to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 nomenclature(명명법)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a nomenclature often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 명명법이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -109512,8 +109512,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "향수병에 걸린",
-        "en": "The passage presents a homesick viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 향수병에 걸린 방식으로 관점을 제시한다."
+        "en": "Taking a homesick stance helps clarify the author's main point.",
+        "en_ko": "향수병에 걸린 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -109531,8 +109531,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재건하다, 복원하다",
-        "en": "Knowing how to reconstruct core concepts sharpens 수능 reading accuracy.",
-        "en_ko": "핵심 개념을 재건하다 방법을 알면 수능 독해의 정확도가 높아진다."
+        "en": "Strong readers learn to reconstruct key ideas in dense passages.",
+        "en_ko": "독해력이 뛰어난 학습자는 밀도 높은 지문에서 핵심 내용을 재건한다."
       }
     ]
   },
@@ -109550,8 +109550,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "양극화, 분극",
-        "en": "I added polarization to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 polarization(양극화)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a polarization shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 양극화가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -109569,8 +109569,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "시의, 지방 자치의",
-        "en": "The passage presents a municipal viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 시 방식으로 관점을 제시한다."
+        "en": "We noticed a municipal contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 시의 대조를 확인했다."
       }
     ]
   },
@@ -109588,8 +109588,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재발하다, 되돌아가다",
-        "en": "The passage explains why relapses in specific contexts.",
-        "en_ko": "그 지문은 특정 맥락에서 왜 재발함이 생기는지 설명한다."
+        "en": "We decided to relapse the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 재발했다."
       }
     ]
   },
@@ -109607,8 +109607,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "윤곽이 드러난",
-        "en": "Analysts noted a profiled pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 윤곽이 드러난 방식으로 패턴을 주목했다."
+        "en": "Researchers identified a profiled pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 윤곽이 드러난 양상을 포착했다."
       }
     ]
   },
@@ -109626,8 +109626,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "제조업",
-        "en": "I added manufacturing to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 manufacturing(제조업)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a manufacturing shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 제조업이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -109645,8 +109645,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "낭만화하다, 미화하다",
-        "en": "Strong readers learn to romanticize implicit claims in dense passages.",
-        "en_ko": "독해력이 탄탄한 학생은 밀도 높은 지문에서 암시된 주장을 낭만화하다 법을 익힌다."
+        "en": "Careful analysis helps test-takers romanticize subtle shifts in meaning.",
+        "en_ko": "꼼꼼한 분석은 수험생들이 의미의 미묘한 변화를 낭만화한다 돕는다."
       }
     ]
   },
@@ -109664,8 +109664,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "법률을 제정하다",
-        "en": "We legislated the key evidence before evaluating the conclusion.",
-        "en_ko": "우리는 결론을 평가하기 전에 핵심 근거를 꼼꼼히 법률을 제정하다."
+        "en": "We decided to legislate the key evidence before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 법률을 제정했다."
       }
     ]
   },
@@ -109683,8 +109683,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "광부",
-        "en": "I added miner to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 miner(광부)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a miner helps trace how the writer builds a nuanced argument.",
+        "en_ko": "광부를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -109702,8 +109702,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "복수심에 불타는",
-        "en": "We examined a revengeful dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 복수심에 불타는 모습으로 차원을 살펴보았다."
+        "en": "The passage presents a revengeful perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 복수심에 불타는 관점을 제시한다."
       }
     ]
   },
@@ -109721,8 +109721,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자손, 후손",
-        "en": "In 수능 reading passages, progeny often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 progeny(자손)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a progeny often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 자손이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -109740,8 +109740,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "내륙의",
-        "en": "The passage presents an inland viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 내륙 방식으로 관점을 제시한다."
+        "en": "Taking an inland stance helps clarify the author's main point.",
+        "en_ko": "내륙의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -109759,8 +109759,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경기 침체, 불황",
-        "en": "Careful readers note how recession shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 recession(경기 침체)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a recession helps trace how the writer builds a nuanced argument.",
+        "en_ko": "경기 침체를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -109778,8 +109778,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "수행적인",
-        "en": "The passage presents a performative viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 수행적으로 관점을 제시한다."
+        "en": "The passage presents a performative perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 수행적인 관점을 제시한다."
       }
     ]
   },
@@ -109797,8 +109797,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "수학적인",
-        "en": "The passage presents a mathematical viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 수학적으로 관점을 제시한다."
+        "en": "We noticed a mathematical contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 수학적인 대조를 확인했다."
       }
     ]
   },
@@ -109816,8 +109816,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "관계의",
-        "en": "The author cited a relational example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 관계 방식으로 사례를 들었다."
+        "en": "Taking a relational stance helps clarify the author's main point.",
+        "en_ko": "관계의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -109835,8 +109835,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "허세, 주장",
-        "en": "I added pretension to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 pretension(허세)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a pretension helps trace how the writer builds a nuanced argument.",
+        "en_ko": "허세를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -109854,8 +109854,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무지한, 모르는",
-        "en": "The author cited an ignorant example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 무지하게 사례를 들었다."
+        "en": "The passage presents an ignorant perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 무지한 관점을 제시한다."
       }
     ]
   },
@@ -109873,8 +109873,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "꺼림, 주저",
-        "en": "Careful readers note how reluctance shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 reluctance(꺼림)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a reluctance often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 꺼림이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -109892,8 +109892,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가석방",
-        "en": "Careful readers note how parole shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 parole(가석방)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a parole carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 가석방을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -109911,8 +109911,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "얻을 수 있는",
-        "en": "Analysts noted an obtainable pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 얻을 수 있는 모습으로 패턴을 주목했다."
+        "en": "Researchers identified an obtainable pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 얻을 수 있는 양상을 포착했다."
       }
     ]
   },
@@ -109930,8 +109930,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "벽화",
-        "en": "In 수능 reading passages, mural often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 mural(벽화)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a mural shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 벽화가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -109949,8 +109949,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신속함",
-        "en": "Careful readers note how promptness shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 promptness(신속함)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a promptness often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 신속함이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -109968,8 +109968,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자손 돌봄",
-        "en": "In 수능 reading passages, offspring care often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 offspring care(자손 돌봄)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined an offspring care carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 자손 돌봄을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -109987,8 +109987,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "생생한, 그래픽의",
-        "en": "We examined a graphic dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 생생하게 차원을 살펴보았다."
+        "en": "Researchers identified a graphic pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 생생한 양상을 포착했다."
       }
     ]
   },
@@ -110006,8 +110006,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기생하는",
-        "en": "We examined a parasitic dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 기생하는 모습으로 차원을 살펴보았다."
+        "en": "The passage presents a parasitic perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 기생하는 관점을 제시한다."
       }
     ]
   },
@@ -110025,8 +110025,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "겸손",
-        "en": "Careful readers note how humility shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 humility(겸손)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a humility often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 겸손이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -110044,8 +110044,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "혁신적인",
-        "en": "The passage presents an innovative viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 혁신적으로 관점을 제시한다."
+        "en": "Taking an innovative stance helps clarify the author's main point.",
+        "en_ko": "혁신적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -110063,8 +110063,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자제력",
-        "en": "Careful readers note how self-control shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 self-control(자제력)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a self-control helps trace how the writer builds a nuanced argument.",
+        "en_ko": "자제력을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -110082,8 +110082,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "간결한, 요점을 잘 담은",
-        "en": "The passage presents a concise viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 간결하게 관점을 제시한다."
+        "en": "The passage presents a concise perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 간결한 관점을 제시한다."
       }
     ]
   },
@@ -110101,8 +110101,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중단, 방해",
-        "en": "I added interruption to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 interruption(중단)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, an interruption often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 중단이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -110120,8 +110120,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "만연하는, 걷잡을 수 없는",
-        "en": "Analysts noted a rampant pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 만연하는 모습으로 패턴을 주목했다."
+        "en": "Taking a rampant stance helps clarify the author's main point.",
+        "en_ko": "만연하는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -110139,8 +110139,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "찬송가",
-        "en": "I added hymn to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 hymn(찬송가)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a hymn helps trace how the writer builds a nuanced argument.",
+        "en_ko": "찬송가를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -110158,8 +110158,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "석호",
-        "en": "I added lagoon to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 lagoon(석호)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a lagoon shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 석호가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -110177,8 +110177,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "의심스러운, 문제가 있는",
-        "en": "The passage presents a questionable viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 의심스러운 방식으로 관점을 제시한다."
+        "en": "We noticed a questionable contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 의심스러운 대조를 확인했다."
       }
     ]
   },
@@ -110196,8 +110196,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "인도주의적인",
-        "en": "The passage presents a humanitarian viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 인도주의적으로 관점을 제시한다."
+        "en": "Taking a humanitarian stance helps clarify the author's main point.",
+        "en_ko": "인도주의적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -110215,8 +110215,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연구소, 기관, 도입하다",
-        "en": "Careful readers note how institute shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 institute(연구소)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding an institute helps trace how the writer builds a nuanced argument.",
+        "en_ko": "연구소를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -110234,8 +110234,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "행성",
-        "en": "In 수능 reading passages, planet often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 planet(행성)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a planet shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 행성이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -110253,8 +110253,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "슬픔에 잠긴, 애처로운",
-        "en": "We examined a mournful dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 슬픔에 잠긴 방식으로 차원을 살펴보았다."
+        "en": "We noticed a mournful contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 슬픔에 잠긴 대조를 확인했다."
       }
     ]
   },
@@ -110272,8 +110272,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불충분한",
-        "en": "Analysts noted an insufficient pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 불충분하게 패턴을 주목했다."
+        "en": "Taking an insufficient stance helps clarify the author's main point.",
+        "en_ko": "불충분한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -110291,8 +110291,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "원초적인, 근본적인",
-        "en": "The passage presents a primal viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 원초적으로 관점을 제시한다."
+        "en": "Researchers identified a primal pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 원초적인 양상을 포착했다."
       }
     ]
   },
@@ -110310,8 +110310,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "평판이 난, ~라고 알려진",
-        "en": "Analysts noted a reputed pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 평판이 난 방식으로 패턴을 주목했다."
+        "en": "The passage presents a reputed perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 평판이 난 관점을 제시한다."
       }
     ]
   },
@@ -110329,8 +110329,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무지",
-        "en": "Understanding ignorance helps trace how the writer builds a nuanced argument.",
-        "en_ko": "ignorance(무지)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, an ignorance often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 무지가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -110348,8 +110348,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "패러디, 풍자",
-        "en": "In 수능 reading passages, parody often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 parody(패러디)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a parody carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 패러디를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -110367,8 +110367,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "계절의, 계절적인",
-        "en": "Analysts noted a seasonal pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 계절 방식으로 패턴을 주목했다."
+        "en": "Researchers identified a seasonal pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 계절의 양상을 포착했다."
       }
     ]
   },
@@ -110386,8 +110386,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "직관적인",
-        "en": "We examined an intuitive dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 직관적으로 차원을 살펴보았다."
+        "en": "The passage presents an intuitive perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 직관적인 관점을 제시한다."
       }
     ]
   },
@@ -110405,8 +110405,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "강수량, 침전",
-        "en": "I added precipitation to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 precipitation(강수량)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a precipitation often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 강수량이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -110424,8 +110424,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "영양소",
-        "en": "Understanding nutrient helps trace how the writer builds a nuanced argument.",
-        "en_ko": "nutrient(영양소)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a nutrient carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 영양소를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -110443,8 +110443,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "안심, 확신",
-        "en": "Understanding reassurance helps trace how the writer builds a nuanced argument.",
-        "en_ko": "reassurance(안심)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a reassurance helps trace how the writer builds a nuanced argument.",
+        "en_ko": "안심을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -110462,8 +110462,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "타당성, 그럴듯함",
-        "en": "Understanding plausibility helps trace how the writer builds a nuanced argument.",
-        "en_ko": "plausibility(타당성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a plausibility shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 타당성이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -110481,8 +110481,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "신경의",
-        "en": "We examined a neural dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 신경 방식으로 차원을 살펴보았다."
+        "en": "We noticed a neural contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 신경의 대조를 확인했다."
       }
     ]
   },
@@ -110500,8 +110500,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "만족스러운",
-        "en": "The author cited a satisfying example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 만족스러운 방식으로 사례를 들었다."
+        "en": "Taking a satisfying stance helps clarify the author's main point.",
+        "en_ko": "만족스러운 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -110519,8 +110519,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "친족 관계, 유대감",
-        "en": "I added kinship to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 kinship(친족 관계)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a kinship helps trace how the writer builds a nuanced argument.",
+        "en_ko": "친족 관계를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -110538,8 +110538,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "가설의, 가상적인",
-        "en": "We examined a hypothetical dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 가설 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a hypothetical perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 가설의 관점을 제시한다."
       }
     ]
   },
@@ -110557,8 +110557,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "항해, 요트 타기",
-        "en": "In 수능 reading passages, sailing often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 sailing(항해)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a sailing often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 항해가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -110576,8 +110576,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "어머니의, 모계의",
-        "en": "Analysts noted a maternal pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 어머니 방식으로 패턴을 주목했다."
+        "en": "Taking a maternal stance helps clarify the author's main point.",
+        "en_ko": "어머니의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -110595,8 +110595,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "현실주의자",
-        "en": "In 수능 reading passages, realist often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 realist(현실주의자)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a realist helps trace how the writer builds a nuanced argument.",
+        "en_ko": "현실주의자를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -110614,8 +110614,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "분할된",
-        "en": "The author cited a segmented example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 분할된 방식으로 사례를 들었다."
+        "en": "The passage presents a segmented perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 분할된 관점을 제시한다."
       }
     ]
   },
@@ -110633,8 +110633,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "군주제",
-        "en": "In 수능 reading passages, monarchy often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 monarchy(군주제)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a monarchy often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 군주제가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -110652,8 +110652,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "거대한, 엄청난",
-        "en": "Analysts noted a gigantic pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 거대하게 패턴을 주목했다."
+        "en": "Taking a gigantic stance helps clarify the author's main point.",
+        "en_ko": "거대한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -110671,8 +110671,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "구식의, 쓸모없게 된",
-        "en": "The author cited an obsolete example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 구식 방식으로 사례를 들었다."
+        "en": "Researchers identified an obsolete pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 구식의 양상을 포착했다."
       }
     ]
   },
@@ -110690,8 +110690,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중재자",
-        "en": "I added mediator to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 mediator(중재자)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a mediator shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 중재자가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -110709,8 +110709,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "녹초로 만드는, 혹독한",
-        "en": "Analysts noted a grueling pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 녹초로 만드는 모습으로 패턴을 주목했다."
+        "en": "We noticed a grueling contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 녹초로 만드는 대조를 확인했다."
       }
     ]
   },
@@ -110728,8 +110728,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "치유자",
-        "en": "Understanding healer helps trace how the writer builds a nuanced argument.",
-        "en_ko": "healer(치유자)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a healer carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 치유자를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -110747,8 +110747,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "다문화의",
-        "en": "We examined a multicultural dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 다문화 방식으로 차원을 살펴보았다."
+        "en": "Researchers identified a multicultural pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 다문화의 양상을 포착했다."
       }
     ]
   },
@@ -110766,8 +110766,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "보호자, 수호자",
-        "en": "In 수능 reading passages, guardian often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 guardian(보호자)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a guardian shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 보호자가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -110785,8 +110785,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유용한, 편리한, 손재주가 있는",
-        "en": "Analysts noted a handy pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 유용하게 패턴을 주목했다."
+        "en": "We noticed a handy contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 유용한 대조를 확인했다."
       }
     ]
   },
@@ -110804,8 +110804,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이주자, 철새",
-        "en": "I added migrant to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 migrant(이주자)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a migrant carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 이주자를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -110823,8 +110823,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "행성의, 전 지구적인",
-        "en": "Analysts noted a planetary pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 행성 방식으로 패턴을 주목했다."
+        "en": "Researchers identified a planetary pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 행성의 양상을 포착했다."
       }
     ]
   },
@@ -110842,8 +110842,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "제거할 수 있는, 탈부착 가능한",
-        "en": "Analysts noted a removable pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 제거할 수 있는 모습으로 패턴을 주목했다."
+        "en": "The passage presents a removable perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 제거할 수 있는 관점을 제시한다."
       }
     ]
   },
@@ -110861,8 +110861,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "명상, 심사숙고",
-        "en": "Understanding meditation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "meditation(명상)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a meditation often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 명상이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -110880,8 +110880,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "우화, 비유",
-        "en": "In 수능 reading passages, parable often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 parable(우화)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a parable carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 우화를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -110899,8 +110899,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "극악무도한",
-        "en": "We examined a heinous dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 극악무도하게 차원을 살펴보았다."
+        "en": "Researchers identified a heinous pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 극악무도한 양상을 포착했다."
       }
     ]
   },
@@ -110918,8 +110918,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수정, 변경",
-        "en": "Understanding modification helps trace how the writer builds a nuanced argument.",
-        "en_ko": "modification(수정)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a modification shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 수정이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -110937,8 +110937,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "들쭉날쭉한, 뾰족뾰족한",
-        "en": "Analysts noted a jagged pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 들쭉날쭉하게 패턴을 주목했다."
+        "en": "We noticed a jagged contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 들쭉날쭉한 대조를 확인했다."
       }
     ]
   },
@@ -110956,8 +110956,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고향",
-        "en": "In 수능 reading passages, hometown often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 hometown(고향)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a hometown carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 고향을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -110975,8 +110975,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "처리기, 프로세서",
-        "en": "Careful readers note how processor shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 processor(처리기)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a processor helps trace how the writer builds a nuanced argument.",
+        "en_ko": "처리기를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -110994,8 +110994,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "꺼리는",
-        "en": "The passage presents a loath viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 꺼리는 모습으로 관점을 제시한다."
+        "en": "The passage presents a loath perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 꺼리는 관점을 제시한다."
       }
     ]
   },
@@ -111013,8 +111013,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신화",
-        "en": "In 수능 reading passages, mythology often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 mythology(신화)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a mythology often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 신화가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -111032,8 +111032,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "포장, 포장재",
-        "en": "Understanding packaging helps trace how the writer builds a nuanced argument.",
-        "en_ko": "packaging(포장)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a packaging carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 포장을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -111051,8 +111051,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "통찰력 있는",
-        "en": "The passage presents an insightful viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 통찰력 있는 모습으로 관점을 제시한다."
+        "en": "Researchers identified an insightful pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 통찰력 있는 양상을 포착했다."
       }
     ]
   },
@@ -111070,8 +111070,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "현저한, 뚜렷한",
-        "en": "The author cited a marked example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 현저하게 사례를 들었다."
+        "en": "The passage presents a marked perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 현저한 관점을 제시한다."
       }
     ]
   },
@@ -111089,8 +111089,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "메뚜기",
-        "en": "I added grasshopper to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 grasshopper(메뚜기)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a grasshopper often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 메뚜기가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -111108,8 +111108,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무관심",
-        "en": "I added indifference to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 indifference(무관심)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined an indifference carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 무관심을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -111127,8 +111127,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "생리학적인",
-        "en": "We examined a physiological dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 생리학적으로 차원을 살펴보았다."
+        "en": "Researchers identified a physiological pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 생리학적인 양상을 포착했다."
       }
     ]
   },
@@ -111146,8 +111146,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "양념, 조미료",
-        "en": "I added seasoning to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 seasoning(양념)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a seasoning shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 양념이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -111165,8 +111165,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "역의, 반대의",
-        "en": "The author cited an inverse example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 역 방식으로 사례를 들었다."
+        "en": "We noticed an inverse contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 역의 대조를 확인했다."
       }
     ]
   },
@@ -111184,8 +111184,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "선형의, 직선의",
-        "en": "The passage presents a linear viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 선형 방식으로 관점을 제시한다."
+        "en": "Taking a linear stance helps clarify the author's main point.",
+        "en_ko": "선형의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -111203,8 +111203,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "합리성, 이성",
-        "en": "Careful readers note how rationality shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 rationality(합리성)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a rationality helps trace how the writer builds a nuanced argument.",
+        "en_ko": "합리성을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -111222,8 +111222,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이상주의",
-        "en": "Careful readers note how idealism shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 idealism(이상주의)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how an idealism shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 이상주의가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -111241,8 +111241,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "내레이션, 서술",
-        "en": "Understanding narration helps trace how the writer builds a nuanced argument.",
-        "en_ko": "narration(내레이션)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a narration often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 내레이션이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -111260,8 +111260,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "뿌리박힌",
-        "en": "The passage presents a rooted viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 뿌리박힌 방식으로 관점을 제시한다."
+        "en": "Taking a rooted stance helps clarify the author's main point.",
+        "en_ko": "뿌리박힌 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -111279,8 +111279,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부적절한",
-        "en": "The passage presents an improper viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 부적절하게 관점을 제시한다."
+        "en": "Researchers identified an improper pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 부적절한 양상을 포착했다."
       }
     ]
   },
@@ -111298,8 +111298,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "긴장감, 불안",
-        "en": "In 수능 reading passages, nervousness often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 nervousness(긴장감)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a nervousness shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 긴장감이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -111317,8 +111317,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "교체, 대체물",
-        "en": "In 수능 reading passages, replacement often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 replacement(교체)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a replacement often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 교체가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -111336,8 +111336,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불완전한, 미완성의",
-        "en": "The passage presents an incomplete viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 불완전하게 관점을 제시한다."
+        "en": "Taking an incomplete stance helps clarify the author's main point.",
+        "en_ko": "불완전한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -111355,8 +111355,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대도시의",
-        "en": "The passage presents a metropolitan viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 대도시 방식으로 관점을 제시한다."
+        "en": "Researchers identified a metropolitan pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 대도시의 양상을 포착했다."
       }
     ]
   },
@@ -111374,8 +111374,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "추천할 만한",
-        "en": "The passage presents a recommendable viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 추천할 만하게 관점을 제시한다."
+        "en": "The passage presents a recommendable perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 추천할 만한 관점을 제시한다."
       }
     ]
   },
@@ -111393,8 +111393,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "후각의",
-        "en": "Analysts noted an olfactory pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 후각 방식으로 패턴을 주목했다."
+        "en": "We noticed an olfactory contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 후각의 대조를 확인했다."
       }
     ]
   },
@@ -111412,8 +111412,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "합병",
-        "en": "I added merger to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 merger(합병)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a merger carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 합병을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -111431,8 +111431,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "초원 지대",
-        "en": "I added grassland to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 grassland(초원 지대)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a grassland helps trace how the writer builds a nuanced argument.",
+        "en_ko": "초원 지대를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -111450,8 +111450,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "영감을 주는, 고무적인",
-        "en": "The author cited an inspiring example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 영감을 주는 모습으로 사례를 들었다."
+        "en": "The passage presents an inspiring perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 영감을 주는 관점을 제시한다."
       }
     ]
   },
@@ -111469,8 +111469,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "인구 과잉",
-        "en": "In 수능 reading passages, overpopulation often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 overpopulation(인구 과잉)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, an overpopulation often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 인구 과잉이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -111488,8 +111488,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대단히 후한",
-        "en": "We examined a munificent dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 대단히 후하게 차원을 살펴보았다."
+        "en": "Taking a munificent stance helps clarify the author's main point.",
+        "en_ko": "대단히 후한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -111507,8 +111507,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자기애, 자기도취",
-        "en": "Careful readers note how narcissism shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 narcissism(자기애)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a narcissism helps trace how the writer builds a nuanced argument.",
+        "en_ko": "자기애를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -111526,8 +111526,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "제정신이 아닌, 터무니없는",
-        "en": "We examined an insane dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 제정신이 아닌 방식으로 차원을 살펴보았다."
+        "en": "The passage presents an insane perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 제정신이 아닌 관점을 제시한다."
       }
     ]
   },
@@ -111545,8 +111545,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사고방식, 정신 상태",
-        "en": "Understanding mentality helps trace how the writer builds a nuanced argument.",
-        "en_ko": "mentality(사고방식)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a mentality often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 사고방식이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -111564,8 +111564,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상하기 쉬운",
-        "en": "Analysts noted a perishable pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 상하기 쉬운 방식으로 패턴을 주목했다."
+        "en": "Taking a perishable stance helps clarify the author's main point.",
+        "en_ko": "상하기 쉬운 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -111583,8 +111583,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "혼합물, 하이브리드",
-        "en": "I added hybrid to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 hybrid(혼합물)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a hybrid helps trace how the writer builds a nuanced argument.",
+        "en_ko": "혼합물을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -111602,8 +111602,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비난받을 만한",
-        "en": "The author cited a reprehensible example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 비난받을 만하게 사례를 들었다."
+        "en": "The passage presents a reprehensible perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 비난받을 만한 관점을 제시한다."
       }
     ]
   },
@@ -111621,8 +111621,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이념, 이데올로기",
-        "en": "In 수능 reading passages, ideology often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 ideology(이념)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, an ideology often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 이념이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -111640,8 +111640,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이동성, 기동성",
-        "en": "Understanding mobility helps trace how the writer builds a nuanced argument.",
-        "en_ko": "mobility(이동성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a mobility carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 이동성을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -111659,8 +111659,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "어디에나 존재하는",
-        "en": "Analysts noted an omnipresent pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 어디에나 존재하는 모습으로 패턴을 주목했다."
+        "en": "Researchers identified an omnipresent pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 어디에나 존재하는 양상을 포착했다."
       }
     ]
   },
@@ -111678,8 +111678,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "이념적인, 이데올로기의",
-        "en": "The author cited an ideological example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 이념적으로 사례를 들었다."
+        "en": "The passage presents an ideological perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 이념적인 관점을 제시한다."
       }
     ]
   },
@@ -111697,8 +111697,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "표명, 징후",
-        "en": "Understanding manifestation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "manifestation(표명)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a manifestation often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 표명이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -111716,8 +111716,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "명백한, 공공연한",
-        "en": "The author cited an overt example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 명백하게 사례를 들었다."
+        "en": "Taking an overt stance helps clarify the author's main point.",
+        "en_ko": "명백한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -111735,8 +111735,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "우울한, 어두운",
-        "en": "We examined a gloomy dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 우울하게 차원을 살펴보았다."
+        "en": "Researchers identified a gloomy pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 우울한 양상을 포착했다."
       }
     ]
   },
@@ -111754,8 +111754,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "명백한, 만질 수 있는",
-        "en": "We examined a palpable dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 명백하게 차원을 살펴보았다."
+        "en": "The passage presents a palpable perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 명백한 관점을 제시한다."
       }
     ]
   },
@@ -111773,8 +111773,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기이함, 기이한 것",
-        "en": "Careful readers note how oddity shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 oddity(기이함)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, an oddity often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 기이함이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -111792,8 +111792,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "웅장함, 위엄",
-        "en": "In 수능 reading passages, grandeur often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 grandeur(웅장함)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a grandeur carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 웅장함을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -111811,8 +111811,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자성, 매력",
-        "en": "I added magnetism to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 magnetism(자성)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a magnetism helps trace how the writer builds a nuanced argument.",
+        "en_ko": "자성을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -111830,8 +111830,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자만하는, 과신하는",
-        "en": "The passage presents an overconfident viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 자만하는 모습으로 관점을 제시한다."
+        "en": "The passage presents an overconfident perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 자만하는 관점을 제시한다."
       }
     ]
   },
@@ -111849,8 +111849,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상대성",
-        "en": "Understanding relativity helps trace how the writer builds a nuanced argument.",
-        "en_ko": "relativity(상대성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a relativity often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 상대성이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -111868,8 +111868,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "특권을 가진",
-        "en": "The author cited a privileged example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 특권을 가진 방식으로 사례를 들었다."
+        "en": "Taking a privileged stance helps clarify the author's main point.",
+        "en_ko": "특권을 가진 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -111887,8 +111887,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "과잉 공급",
-        "en": "Understanding glut helps trace how the writer builds a nuanced argument.",
-        "en_ko": "glut(과잉 공급)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a glut helps trace how the writer builds a nuanced argument.",
+        "en_ko": "과잉 공급을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -111906,8 +111906,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "선도적인, 주요한",
-        "en": "We examined a leading dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 선도적으로 차원을 살펴보았다."
+        "en": "The passage presents a leading perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 선도적인 관점을 제시한다."
       }
     ]
   },
@@ -111925,8 +111925,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "경이로운, 대단한",
-        "en": "The passage presents a phenomenal viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 경이로운 방식으로 관점을 제시한다."
+        "en": "We noticed a phenomenal contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 경이로운 대조를 확인했다."
       }
     ]
   },
@@ -111944,8 +111944,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "홈, 리듬",
-        "en": "I added groove to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 groove(홈)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a groove carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 홈을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -111963,8 +111963,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "음악의, 뮤지컬",
-        "en": "We examined a musical dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 음악 방식으로 차원을 살펴보았다."
+        "en": "Researchers identified a musical pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 음악의 양상을 포착했다."
       }
     ]
   },
@@ -111982,8 +111982,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "또래 집단",
-        "en": "I added peer group to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 peer group(또래 집단)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a peer group shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 또래 집단이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -112001,8 +112001,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "식료품점",
-        "en": "In 수능 reading passages, grocery often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 grocery(식료품점)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a grocery often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 식료품점이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -112020,8 +112020,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해방",
-        "en": "Understanding liberation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "liberation(해방)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a liberation carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 해방을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -112039,8 +112039,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "끈질긴, 지속적인",
-        "en": "Analysts noted a persistent pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 끈질긴 방식으로 패턴을 주목했다."
+        "en": "Researchers identified a persistent pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 끈질긴 양상을 포착했다."
       }
     ]
   },
@@ -112058,8 +112058,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "작동하는, 효력이 있는",
-        "en": "We examined an operative dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 작동하는 모습으로 차원을 살펴보았다."
+        "en": "The passage presents an operative perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 작동하는 관점을 제시한다."
       }
     ]
   },
@@ -112077,8 +112077,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "메스꺼움, 구역질",
-        "en": "I added nausea to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 nausea(메스꺼움)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a nausea often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 메스꺼움이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -112096,8 +112096,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "인구가 많은",
-        "en": "The author cited a populous example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 인구가 많게 사례를 들었다."
+        "en": "Taking a populous stance helps clarify the author's main point.",
+        "en_ko": "인구가 많은 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -112115,8 +112115,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "단호한, 해결된",
-        "en": "The passage presents a resolved viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 단호하게 관점을 제시한다."
+        "en": "Researchers identified a resolved pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 단호한 양상을 포착했다."
       }
     ]
   },
@@ -112134,8 +112134,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "집착하는, 강박적인",
-        "en": "Analysts noted an obsessive pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 집착하는 모습으로 패턴을 주목했다."
+        "en": "The passage presents an obsessive perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 집착하는 관점을 제시한다."
       }
     ]
   },
@@ -112153,8 +112153,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "다년생 식물",
-        "en": "I added perennial plant to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 perennial plant(다년생 식물)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a perennial plant often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 다년생 식물이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -112172,8 +112172,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모방, 의태",
-        "en": "In 수능 reading passages, mimicry often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 mimicry(모방)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a mimicry carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 모방을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -112191,8 +112191,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기억력이 좋은, 보유하는",
-        "en": "Analysts noted a retentive pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 기억력이 좋게 패턴을 주목했다."
+        "en": "Researchers identified a retentive pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 기억력이 좋은 양상을 포착했다."
       }
     ]
   },
@@ -112210,8 +112210,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "병원균",
-        "en": "I added pathogen to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 pathogen(병원균)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a pathogen shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 병원균이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -112229,8 +112229,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거물, 유력자",
-        "en": "In 수능 reading passages, magnate often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 magnate(거물)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a magnate often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 거물이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -112248,8 +112248,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유출",
-        "en": "I added outflow to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 outflow(유출)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined an outflow carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 유출을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -112267,8 +112267,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "징벌적인",
-        "en": "Analysts noted a punitive pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 징벌적으로 패턴을 주목했다."
+        "en": "Researchers identified a punitive pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 징벌적인 양상을 포착했다."
       }
     ]
   },
@@ -112286,8 +112286,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "임시변통의",
-        "en": "The passage presents a makeshift viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 임시변통 방식으로 관점을 제시한다."
+        "en": "The passage presents a makeshift perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 임시변통의 관점을 제시한다."
       }
     ]
   },
@@ -112305,8 +112305,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수공예",
-        "en": "Careful readers note how handicraft shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 handicraft(수공예)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a handicraft often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 수공예가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -112324,8 +112324,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "제약의, 의약품",
-        "en": "The passage presents a pharmaceutical viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 제약 방식으로 관점을 제시한다."
+        "en": "Taking a pharmaceutical stance helps clarify the author's main point.",
+        "en_ko": "제약의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -112343,8 +112343,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "천년, 새천년",
-        "en": "I added millennium to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 millennium(천년)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a millennium helps trace how the writer builds a nuanced argument.",
+        "en_ko": "천년을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -112362,8 +112362,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소송",
-        "en": "In 수능 reading passages, lawsuit often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 lawsuit(소송)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a lawsuit shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 소송이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -112381,8 +112381,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대통령의",
-        "en": "Analysts noted a presidential pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 대통령 방식으로 패턴을 주목했다."
+        "en": "We noticed a presidential contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 대통령의 대조를 확인했다."
       }
     ]
   },
@@ -112400,8 +112400,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오용, 남용",
-        "en": "In 수능 reading passages, misuse often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 misuse(오용)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a misuse carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 오용을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -112419,8 +112419,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "억압적인, 숨 막히는",
-        "en": "The author cited an oppressive example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 억압적으로 사례를 들었다."
+        "en": "Researchers identified an oppressive pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 억압적인 양상을 포착했다."
       }
     ]
   },
@@ -112438,8 +112438,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "선사 시대의",
-        "en": "We examined a prehistoric dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 선사 시대 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a prehistoric perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 선사 시대의 관점을 제시한다."
       }
     ]
   },
@@ -112457,8 +112457,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경직성, 엄격함",
-        "en": "I added rigidity to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 rigidity(경직성)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a rigidity often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 경직성이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -112476,8 +112476,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "움직일 수 있는",
-        "en": "We examined a movable dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 움직일 수 있는 모습으로 차원을 살펴보았다."
+        "en": "Taking a movable stance helps clarify the author's main point.",
+        "en_ko": "움직일 수 있는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -112495,8 +112495,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "생계, 살길",
-        "en": "In 수능 reading passages, livelihood often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 livelihood(생계)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a livelihood helps trace how the writer builds a nuanced argument.",
+        "en_ko": "생계를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -112514,8 +112514,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "제국의, 황제의",
-        "en": "Analysts noted an imperial pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 제국 방식으로 패턴을 주목했다."
+        "en": "The passage presents an imperial perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 제국의 관점을 제시한다."
       }
     ]
   },
@@ -112533,8 +112533,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "행인, 지나가는 사람",
-        "en": "In 수능 reading passages, passerby often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 passerby(행인)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a passerby often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 행인이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -112552,8 +112552,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "의식적인, 관례적인",
-        "en": "The passage presents a ritualistic viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 의식적으로 관점을 제시한다."
+        "en": "Taking a ritualistic stance helps clarify the author's main point.",
+        "en_ko": "의식적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -112571,8 +112571,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "틀, 곰팡이, 빚다",
-        "en": "I added mould to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 mould(틀)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a mould helps trace how the writer builds a nuanced argument.",
+        "en_ko": "틀을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -112590,8 +112590,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "동질적인",
-        "en": "Analysts noted a homogeneous pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 동질적으로 패턴을 주목했다."
+        "en": "The passage presents a homogeneous perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 동질적인 관점을 제시한다."
       }
     ]
   },
@@ -112609,8 +112609,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "손잡이, 조절기",
-        "en": "Understanding knob helps trace how the writer builds a nuanced argument.",
-        "en_ko": "knob(손잡이)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a knob often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 손잡이가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -112628,8 +112628,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "중대한",
-        "en": "We examined a momentous dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 중대하게 차원을 살펴보았다."
+        "en": "Taking a momentous stance helps clarify the author's main point.",
+        "en_ko": "중대한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -112647,8 +112647,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "탐욕, 욕심",
-        "en": "Careful readers note how greed shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 greed(탐욕)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a greed helps trace how the writer builds a nuanced argument.",
+        "en_ko": "탐욕을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -112666,8 +112666,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비례하는, 균형 잡힌",
-        "en": "The author cited a proportionate example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 비례하는 모습으로 사례를 들었다."
+        "en": "The passage presents a proportionate perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 비례하는 관점을 제시한다."
       }
     ]
   },
@@ -112685,8 +112685,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배치, 설계",
-        "en": "In 수능 reading passages, layout often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 layout(배치)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a layout often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 배치가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -112704,8 +112704,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자기중심적인",
-        "en": "We examined a self-centered dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 자기중심적으로 차원을 살펴보았다."
+        "en": "Taking a self-centered stance helps clarify the author's main point.",
+        "en_ko": "자기중심적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -112723,8 +112723,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "포트폴리오, 작품집",
-        "en": "In 수능 reading passages, portfolio often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 portfolio(포트폴리오)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a portfolio helps trace how the writer builds a nuanced argument.",
+        "en_ko": "포트폴리오를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -112742,8 +112742,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유전적인, 세습의",
-        "en": "The author cited a hereditary example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 유전적으로 사례를 들었다."
+        "en": "The passage presents a hereditary perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 유전적인 관점을 제시한다."
       }
     ]
   },
@@ -112761,8 +112761,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "넘쳐흐르는",
-        "en": "Analysts noted an overflowing pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 넘쳐흐르는 모습으로 패턴을 주목했다."
+        "en": "We noticed an overflowing contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 넘쳐흐르는 대조를 확인했다."
       }
     ]
   },
@@ -112780,8 +112780,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "피아니스트",
-        "en": "In 수능 reading passages, pianist often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 pianist(피아니스트)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a pianist carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 피아니스트를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -112799,8 +112799,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불균형",
-        "en": "I added imbalance to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 imbalance(불균형)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding an imbalance helps trace how the writer builds a nuanced argument.",
+        "en_ko": "불균형을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -112818,8 +112818,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전투적인, 과격한",
-        "en": "The author cited a militant example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 전투적으로 사례를 들었다."
+        "en": "The passage presents a militant perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 전투적인 관점을 제시한다."
       }
     ]
   },
@@ -112837,8 +112837,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경로, 오솔길",
-        "en": "I added pathway to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 pathway(경로)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a pathway often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 경로가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -112856,8 +112856,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "고립된, 외딴",
-        "en": "We examined an isolated dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 고립된 방식으로 차원을 살펴보았다."
+        "en": "Taking an isolated stance helps clarify the author's main point.",
+        "en_ko": "고립된 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -112875,8 +112875,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경사도, 기울기",
-        "en": "I added gradient to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 gradient(경사도)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a gradient helps trace how the writer builds a nuanced argument.",
+        "en_ko": "경사도를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -112894,8 +112894,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "문제가 있는",
-        "en": "The author cited a problematic example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 문제가 있는 모습으로 사례를 들었다."
+        "en": "The passage presents a problematic perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 문제가 있는 관점을 제시한다."
       }
     ]
   },
@@ -112913,8 +112913,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "다가오는, 마주 오는",
-        "en": "The author cited an oncoming example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 다가오는 모습으로 사례를 들었다."
+        "en": "We noticed an oncoming contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 다가오는 대조를 확인했다."
       }
     ]
   },
@@ -112932,8 +112932,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "예감, 직감",
-        "en": "Understanding hunch helps trace how the writer builds a nuanced argument.",
-        "en_ko": "hunch(예감)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a hunch carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 예감을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -112951,8 +112951,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "공작새",
-        "en": "I added peacock to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 peacock(공작새)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a peacock helps trace how the writer builds a nuanced argument.",
+        "en_ko": "공작새를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -112970,8 +112970,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "입법의",
-        "en": "The author cited a legislative example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 입법 방식으로 사례를 들었다."
+        "en": "The passage presents a legislative perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 입법의 관점을 제시한다."
       }
     ]
   },
@@ -112989,8 +112989,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "과시하는, 허세 부리는",
-        "en": "Analysts noted an ostentatious pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 과시하는 모습으로 패턴을 주목했다."
+        "en": "We noticed an ostentatious contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 과시하는 대조를 확인했다."
       }
     ]
   },
@@ -113008,8 +113008,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "공을 들인, 철저한",
-        "en": "We examined a painstaking dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 공을 들으로 차원을 살펴보았다."
+        "en": "Taking a painstaking stance helps clarify the author's main point.",
+        "en_ko": "공을 들인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -113027,8 +113027,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자신감 넘치는",
-        "en": "Analysts noted a self-assured pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 자신감 넘치는 모습으로 패턴을 주목했다."
+        "en": "Researchers identified a self-assured pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 자신감 넘치는 양상을 포착했다."
       }
     ]
   },
@@ -113046,8 +113046,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "검안사",
-        "en": "In 수능 reading passages, optometrist often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 optometrist(검안사)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how an optometrist shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 검안사가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -113065,8 +113065,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "미각, 입천장",
-        "en": "Careful readers note how palate shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 palate(미각)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a palate often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 미각이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -113084,8 +113084,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "포기, 단념",
-        "en": "I added renunciation to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 renunciation(포기)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a renunciation carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 포기를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -113103,8 +113103,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "행복",
-        "en": "I added happiness to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 happiness(행복)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a happiness helps trace how the writer builds a nuanced argument.",
+        "en_ko": "행복을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -113122,8 +113122,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부모임, 어버이",
-        "en": "Careful readers note how parenthood shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 parenthood(부모임)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a parenthood shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 부모임이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -113141,8 +113141,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "거시적인, 대규모의",
-        "en": "Analysts noted a macro pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 거시적으로 패턴을 주목했다."
+        "en": "We noticed a macro contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 거시적인 대조를 확인했다."
       }
     ]
   },
@@ -113160,8 +113160,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "소급 적용되는",
-        "en": "The passage presents a retroactive viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 소급 적용되는 모습으로 관점을 제시한다."
+        "en": "Taking a retroactive stance helps clarify the author's main point.",
+        "en_ko": "소급 적용되는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -113179,8 +113179,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "거드름 피우는, 과장된",
-        "en": "The passage presents a pompous viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 거드름 피우는 모습으로 관점을 제시한다."
+        "en": "Researchers identified a pompous pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 거드름 피우는 양상을 포착했다."
       }
     ]
   },
@@ -113198,8 +113198,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "외딴 장소",
-        "en": "In 수능 reading passages, secluded spot often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 secluded spot(외딴 장소)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a secluded spot shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 외딴 장소가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -113217,8 +113217,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "반항적인",
-        "en": "Analysts noted a rebellious pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 반항적으로 패턴을 주목했다."
+        "en": "We noticed a rebellious contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 반항적인 대조를 확인했다."
       }
     ]
   },
@@ -113236,8 +113236,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "음성학",
-        "en": "I added phonetics to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 phonetics(음성학)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Examining phonetics makes complex reasoning easier to follow.",
+        "en_ko": "음성학을 살펴보면 복잡한 추론을 더 쉽게 따라갈 수 있다."
       }
     ]
   },
@@ -113255,8 +113255,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "강사, 교관",
-        "en": "I added instructor to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 instructor(강사)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding an instructor helps trace how the writer builds a nuanced argument.",
+        "en_ko": "강사를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -113274,8 +113274,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "수익성이 좋은",
-        "en": "We examined a lucrative dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 수익성이 좋게 차원을 살펴보았다."
+        "en": "The passage presents a lucrative perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 수익성이 좋은 관점을 제시한다."
       }
     ]
   },
@@ -113293,8 +113293,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "혼란, 뒤죽박죽",
-        "en": "Careful readers note how muddle shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 muddle(혼란)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a muddle often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 혼란이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -113312,8 +113312,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "퇴적의",
-        "en": "The passage presents a sedimentary viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 퇴적 방식으로 관점을 제시한다."
+        "en": "Taking a sedimentary stance helps clarify the author's main point.",
+        "en_ko": "퇴적의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -113331,8 +113331,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개입, 중재",
-        "en": "In 수능 reading passages, intervention often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 intervention(개입)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding an intervention helps trace how the writer builds a nuanced argument.",
+        "en_ko": "개입을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -113350,8 +113350,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "목적이 뚜렷한, 단호한",
-        "en": "We examined a purposeful dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 목적이 뚜렷하게 차원을 살펴보았다."
+        "en": "The passage presents a purposeful perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 목적이 뚜렷한 관점을 제시한다."
       }
     ]
   },
@@ -113369,8 +113369,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재활용",
-        "en": "In 수능 reading passages, recycling often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 recycling(재활용)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a recycling often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 재활용이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -113388,8 +113388,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "규모, 중요성, 진도",
-        "en": "Careful readers note how magnitude shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 magnitude(규모)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a magnitude carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 규모를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -113407,8 +113407,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불안정한, 위태로운",
-        "en": "We examined a precarious dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 불안정하게 차원을 살펴보았다."
+        "en": "Researchers identified a precarious pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 불안정한 양상을 포착했다."
       }
     ]
   },
@@ -113426,8 +113426,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무능한",
-        "en": "We examined an incompetent dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 무능하게 차원을 살펴보았다."
+        "en": "The passage presents an incompetent perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 무능한 관점을 제시한다."
       }
     ]
   },
@@ -113445,8 +113445,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무작위성",
-        "en": "Understanding randomness helps trace how the writer builds a nuanced argument.",
-        "en_ko": "randomness(무작위성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a randomness often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 무작위성이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -113464,8 +113464,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "남성적인",
-        "en": "The author cited a masculine example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 남성적으로 사례를 들었다."
+        "en": "Taking a masculine stance helps clarify the author's main point.",
+        "en_ko": "남성적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -113483,8 +113483,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연설가, 웅변가",
-        "en": "Understanding orator helps trace how the writer builds a nuanced argument.",
-        "en_ko": "orator(연설가)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an orator helps trace how the writer builds a nuanced argument.",
+        "en_ko": "연설가를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -113502,8 +113502,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "세계화",
-        "en": "Understanding globalization helps trace how the writer builds a nuanced argument.",
-        "en_ko": "globalization(세계화)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a globalization shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 세계화가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -113521,8 +113521,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "오해의 소지가 있는",
-        "en": "Analysts noted a misleading pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 오해의 소지가 있는 모습으로 패턴을 주목했다."
+        "en": "We noticed a misleading contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 오해의 소지가 있는 대조를 확인했다."
       }
     ]
   },
@@ -113540,8 +113540,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비서의",
-        "en": "Analysts noted a secretarial pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 비서 방식으로 패턴을 주목했다."
+        "en": "Taking a secretarial stance helps clarify the author's main point.",
+        "en_ko": "비서의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -113559,8 +113559,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사법부",
-        "en": "Understanding judiciary helps trace how the writer builds a nuanced argument.",
-        "en_ko": "judiciary(사법부)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a judiciary helps trace how the writer builds a nuanced argument.",
+        "en_ko": "사법부를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -113578,8 +113578,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "주저하는, 망설이는",
-        "en": "Analysts noted a hesitant pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 주저하는 모습으로 패턴을 주목했다."
+        "en": "The passage presents a hesitant perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 주저하는 관점을 제시한다."
       }
     ]
   },
@@ -113597,8 +113597,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "의무적인, 필수의",
-        "en": "The passage presents an obligatory viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 의무적으로 관점을 제시한다."
+        "en": "We noticed an obligatory contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 의무적인 대조를 확인했다."
       }
     ]
   },
@@ -113616,8 +113616,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "참신함, 신기함",
-        "en": "Understanding novelty helps trace how the writer builds a nuanced argument.",
-        "en_ko": "novelty(참신함)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a novelty carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 참신함을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -113635,8 +113635,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위선자",
-        "en": "Understanding hypocrite helps trace how the writer builds a nuanced argument.",
-        "en_ko": "hypocrite(위선자)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a hypocrite helps trace how the writer builds a nuanced argument.",
+        "en_ko": "위선자를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -113654,8 +113654,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불충분한, 부적절한",
-        "en": "Analysts noted an inadequate pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 불충분하게 패턴을 주목했다."
+        "en": "The passage presents an inadequate perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 불충분한 관점을 제시한다."
       }
     ]
   },
@@ -113673,8 +113673,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유성, 운석",
-        "en": "Understanding meteor helps trace how the writer builds a nuanced argument.",
-        "en_ko": "meteor(유성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a meteor often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 유성이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -113692,8 +113692,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "집에서 만든",
-        "en": "The author cited a homemade example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 집에서 만든 방식으로 사례를 들었다."
+        "en": "Taking a homemade stance helps clarify the author's main point.",
+        "en_ko": "집에서 만든 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -113711,8 +113711,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "송유관, 전달 경로",
-        "en": "Understanding pipeline helps trace how the writer builds a nuanced argument.",
-        "en_ko": "pipeline(송유관)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a pipeline helps trace how the writer builds a nuanced argument.",
+        "en_ko": "송유관을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -113730,8 +113730,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "명쾌한, 명료한",
-        "en": "We examined a lucid dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 명쾌하게 차원을 살펴보았다."
+        "en": "The passage presents a lucid perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 명쾌한 관점을 제시한다."
       }
     ]
   },
@@ -113749,8 +113749,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주장, 고집",
-        "en": "In 수능 reading passages, insistence often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 insistence(주장)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, an insistence often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 주장이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -113768,8 +113768,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "호화로운, 풍부한",
-        "en": "The passage presents an opulent viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 호화로운 방식으로 관점을 제시한다."
+        "en": "Taking an opulent stance helps clarify the author's main point.",
+        "en_ko": "호화로운 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -113787,8 +113787,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무수함, 무수한",
-        "en": "I added myriad to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 myriad(무수함)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a myriad helps trace how the writer builds a nuanced argument.",
+        "en_ko": "무수함을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -113806,8 +113806,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "눈부신, 노골적인",
-        "en": "Analysts noted a glaring pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 눈부신 방식으로 패턴을 주목했다."
+        "en": "The passage presents a glaring perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 눈부신 관점을 제시한다."
       }
     ]
   },
@@ -113825,8 +113825,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "참여, 개입",
-        "en": "In 수능 reading passages, involvement often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 involvement(참여)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, an involvement often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 참여가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -113844,8 +113844,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대학살",
-        "en": "In 수능 reading passages, massacre often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 massacre(대학살)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a massacre carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 대학살을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -113863,8 +113863,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계산, 심판",
-        "en": "Understanding reckoning helps trace how the writer builds a nuanced argument.",
-        "en_ko": "reckoning(계산)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a reckoning helps trace how the writer builds a nuanced argument.",
+        "en_ko": "계산을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -113882,8 +113882,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부수적인, 우연한",
-        "en": "Analysts noted an incidental pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 부수적으로 패턴을 주목했다."
+        "en": "The passage presents an incidental perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 부수적인 관점을 제시한다."
       }
     ]
   },
@@ -113901,8 +113901,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자비로운",
-        "en": "The passage presents a merciful viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 자비로운 방식으로 관점을 제시한다."
+        "en": "We noticed a merciful contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 자비로운 대조를 확인했다."
       }
     ]
   },
@@ -113920,8 +113920,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "방사성의",
-        "en": "The passage presents a radioactive viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 방사성 방식으로 관점을 제시한다."
+        "en": "Taking a radioactive stance helps clarify the author's main point.",
+        "en_ko": "방사성의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -113939,8 +113939,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "의도적인",
-        "en": "The passage presents an intentional viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 의도적으로 관점을 제시한다."
+        "en": "Researchers identified an intentional pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 의도적인 양상을 포착했다."
       }
     ]
   },
@@ -113958,8 +113958,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주류, 대세",
-        "en": "In 수능 reading passages, mainstream often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 mainstream(주류)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a mainstream shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 주류가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -113977,8 +113977,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "과다 복용",
-        "en": "I added overdose to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 overdose(과다 복용)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, an overdose often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 과다 복용이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -113996,8 +113996,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "영양분, 자양분",
-        "en": "I added nourishment to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 nourishment(영양분)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a nourishment carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 영양분을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -114015,8 +114015,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "규범적인, 지시하는",
-        "en": "We examined a prescriptive dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 규범적으로 차원을 살펴보았다."
+        "en": "Researchers identified a prescriptive pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 규범적인 양상을 포착했다."
       }
     ]
   },
@@ -114034,8 +114034,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무성하게 자란",
-        "en": "The author cited an overgrown example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 무성하게 자란 방식으로 사례를 들었다."
+        "en": "The passage presents an overgrown perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 무성하게 자란 관점을 제시한다."
       }
     ]
   },
@@ -114053,8 +114053,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "은퇴한",
-        "en": "We examined a retired dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 은퇴하게 차원을 살펴보았다."
+        "en": "We noticed a retired contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 은퇴한 대조를 확인했다."
       }
     ]
   },
@@ -114072,8 +114072,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "우위, 최고임",
-        "en": "I added primacy to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 primacy(우위)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a primacy carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 우위를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -114091,8 +114091,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "약물, 약물 치료",
-        "en": "Careful readers note how medication shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 medication(약물)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a medication helps trace how the writer builds a nuanced argument.",
+        "en_ko": "약물을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -114110,8 +114110,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불안정한, 자신 없는",
-        "en": "The passage presents an insecure viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 불안정하게 관점을 제시한다."
+        "en": "The passage presents an insecure perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 불안정한 관점을 제시한다."
       }
     ]
   },
@@ -114129,8 +114129,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재배자",
-        "en": "In 수능 reading passages, grower often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 grower(재배자)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a grower often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 재배자가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -114148,8 +114148,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오존",
-        "en": "In 수능 reading passages, ozone often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 ozone(오존)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined an ozone carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 오존을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -114167,8 +114167,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "필수 불가결한",
-        "en": "Analysts noted an indispensable pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 필수 불가결하게 패턴을 주목했다."
+        "en": "Researchers identified an indispensable pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 필수 불가결한 양상을 포착했다."
       }
     ]
   },
@@ -114186,8 +114186,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "사후의, 유고의",
-        "en": "The author cited a posthumous example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 사후 방식으로 사례를 들었다."
+        "en": "The passage presents a posthumous perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 사후의 관점을 제시한다."
       }
     ]
   },
@@ -114205,8 +114205,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "세심한, 양심적인",
-        "en": "The passage presents a scrupulous viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 세심하게 관점을 제시한다."
+        "en": "We noticed a scrupulous contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 세심한 대조를 확인했다."
       }
     ]
   },
@@ -114224,8 +114224,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "추진력, 자극",
-        "en": "Understanding impetus helps trace how the writer builds a nuanced argument.",
-        "en_ko": "impetus(추진력)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined an impetus carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 추진력을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -114243,8 +114243,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주최자, 정리함",
-        "en": "Careful readers note how organizer shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 organizer(주최자)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding an organizer helps trace how the writer builds a nuanced argument.",
+        "en_ko": "주최자를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -114262,8 +114262,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "호감이 가는",
-        "en": "The author cited a personable example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 호감이 가는 모습으로 사례를 들었다."
+        "en": "The passage presents a personable perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 호감이 가는 관점을 제시한다."
       }
     ]
   },
@@ -114281,8 +114281,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "책망하는, 비난하는",
-        "en": "We examined a reproachful dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 책망하는 모습으로 차원을 살펴보았다."
+        "en": "We noticed a reproachful contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 책망하는 대조를 확인했다."
       }
     ]
   },
@@ -114300,8 +114300,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무심한, 태연한",
-        "en": "We examined a nonchalant dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 무심하게 차원을 살펴보았다."
+        "en": "Taking a nonchalant stance helps clarify the author's main point.",
+        "en_ko": "무심한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -114319,8 +114319,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "서류 작업",
-        "en": "Careful readers note how paperwork shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 paperwork(서류 작업)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a paperwork helps trace how the writer builds a nuanced argument.",
+        "en_ko": "서류 작업을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -114338,8 +114338,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "백만장자",
-        "en": "Careful readers note how millionaire shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 millionaire(백만장자)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a millionaire shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 백만장자가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -114357,8 +114357,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "앞바다의, 해외의",
-        "en": "We examined an offshore dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 앞바다 방식으로 차원을 살펴보았다."
+        "en": "We noticed an offshore contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 앞바다의 대조를 확인했다."
       }
     ]
   },
@@ -114376,8 +114376,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "명성, 두드러짐",
-        "en": "In 수능 reading passages, prominence often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 prominence(명성)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a prominence carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 명성을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -114395,8 +114395,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "돌풍, 질풍",
-        "en": "I added gust to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 gust(돌풍)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a gust helps trace how the writer builds a nuanced argument.",
+        "en_ko": "돌풍을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -114414,8 +114414,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "소형의, 축소 모형",
-        "en": "We examined a miniature dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 소형 방식으로 차원을 살펴보았다."
+        "en": "The passage presents a miniature perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 소형의 관점을 제시한다."
       }
     ]
   },
@@ -114433,8 +114433,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "책략을 꾸미는",
-        "en": "Analysts noted a scheming pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 책략을 꾸미는 모습으로 패턴을 주목했다."
+        "en": "We noticed a scheming contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 책략을 꾸미는 대조를 확인했다."
       }
     ]
   },
@@ -114452,8 +114452,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부족, 소량",
-        "en": "Careful readers note how paucity shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 paucity(부족)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a paucity carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 부족을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -114471,8 +114471,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "책략, 음모",
-        "en": "In 수능 reading passages, machination often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 machination(책략)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a machination helps trace how the writer builds a nuanced argument.",
+        "en_ko": "책략을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -114490,8 +114490,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대양의, 해양의",
-        "en": "We examined an oceanic dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 대양 방식으로 차원을 살펴보았다."
+        "en": "The passage presents an oceanic perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 대양의 관점을 제시한다."
       }
     ]
   },
@@ -114509,8 +114509,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "논픽션, 실화 문학",
-        "en": "In 수능 reading passages, nonfiction often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 nonfiction(논픽션)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a nonfiction often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 논픽션이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -114528,8 +114528,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "투지, 모래알",
-        "en": "In 수능 reading passages, grit often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 grit(투지)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a grit carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 투지를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -114547,8 +114547,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불길한, 험악한",
-        "en": "The passage presents an ominous viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 불길하게 관점을 제시한다."
+        "en": "Researchers identified an ominous pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 불길한 양상을 포착했다."
       }
     ]
   },
@@ -114566,8 +114566,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "책임이 있는, ~하기 쉬운",
-        "en": "The passage presents a liable viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 책임이 있는 모습으로 관점을 제시한다."
+        "en": "The passage presents a liable perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 책임이 있는 관점을 제시한다."
       }
     ]
   },
@@ -114585,8 +114585,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조사, 수사",
-        "en": "Understanding investigation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "investigation(조사)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, an investigation often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 조사가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -114604,8 +114604,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전쟁의, 무술의",
-        "en": "The passage presents a martial viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 전쟁 방식으로 관점을 제시한다."
+        "en": "Taking a martial stance helps clarify the author's main point.",
+        "en_ko": "전쟁의 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -114623,8 +114623,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "명백함",
-        "en": "Careful readers note how obviousness shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 obviousness(명백함)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding an obviousness helps trace how the writer builds a nuanced argument.",
+        "en_ko": "명백함을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -114642,8 +114642,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "통찰력 있는, 지각이 예민한",
-        "en": "We examined a perceptive dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 통찰력 있는 모습으로 차원을 살펴보았다."
+        "en": "The passage presents a perceptive perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 통찰력 있는 관점을 제시한다."
       }
     ]
   },
@@ -114661,8 +114661,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지표, 계기",
-        "en": "In 수능 reading passages, indicator often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 indicator(지표)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, an indicator often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 지표가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -114680,8 +114680,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "반란, 폭동",
-        "en": "Understanding mutiny helps trace how the writer builds a nuanced argument.",
-        "en_ko": "mutiny(반란)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a mutiny carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 반란을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -114699,8 +114699,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "단호한, 독단적인",
-        "en": "The passage presents a peremptory viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 단호하게 관점을 제시한다."
+        "en": "Researchers identified a peremptory pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 단호한 양상을 포착했다."
       }
     ]
   },
@@ -114718,8 +114718,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비공식적인, 격식 없는",
-        "en": "The author cited an informal example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 비공식적으로 사례를 들었다."
+        "en": "The passage presents an informal perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 비공식적인 관점을 제시한다."
       }
     ]
   },
@@ -114737,8 +114737,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "호흡의, 호흡기의",
-        "en": "Analysts noted a respiratory pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 호흡 방식으로 패턴을 주목했다."
+        "en": "We noticed a respiratory contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 호흡의 대조를 확인했다."
       }
     ]
   },
@@ -114756,8 +114756,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유행, 보급, 널리 퍼짐",
-        "en": "In 수능 reading passages, prevalence often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 prevalence(유행)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a prevalence carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 유행을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -114775,8 +114775,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "진실성, 온전함, 청렴",
-        "en": "In 수능 reading passages, integrity often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 integrity(진실성)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding an integrity helps trace how the writer builds a nuanced argument.",
+        "en_ko": "진실성을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -114794,8 +114794,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "향수, 그리움",
-        "en": "In 수능 reading passages, nostalgia often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 nostalgia(향수)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a nostalgia shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 향수가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -114813,8 +114813,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오작동, 고장",
-        "en": "I added malfunction to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 malfunction(오작동)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a malfunction often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 오작동이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -114832,8 +114832,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "사소한, 하찮은",
-        "en": "Analysts noted an insignificant pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 사소하게 패턴을 주목했다."
+        "en": "Taking an insignificant stance helps clarify the author's main point.",
+        "en_ko": "사소한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -114851,8 +114851,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "개정된, 수정된",
-        "en": "The passage presents a revised viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 개정된 방식으로 관점을 제시한다."
+        "en": "Researchers identified a revised pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 개정된 양상을 포착했다."
       }
     ]
   },
@@ -114870,8 +114870,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "낙하산",
-        "en": "In 수능 reading passages, parachute often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 parachute(낙하산)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a parachute shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 낙하산이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -114889,8 +114889,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상상력이 풍부한",
-        "en": "We examined an imaginative dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 상상력이 풍부하게 차원을 살펴보았다."
+        "en": "We noticed an imaginative contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 상상력이 풍부한 대조를 확인했다."
       }
     ]
   },
@@ -114908,8 +114908,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "흩어진, 산발적인",
-        "en": "The passage presents a scattered viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 흩어진 방식으로 관점을 제시한다."
+        "en": "Taking a scattered stance helps clarify the author's main point.",
+        "en_ko": "흩어진 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -114927,8 +114927,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "영양실조",
-        "en": "In 수능 reading passages, malnutrition often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 malnutrition(영양실조)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a malnutrition helps trace how the writer builds a nuanced argument.",
+        "en_ko": "영양실조를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -114946,8 +114946,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "인플레이션, 물가 상승",
-        "en": "Understanding inflation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "inflation(인플레이션)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how an inflation shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 인플레이션이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -114965,8 +114965,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "엄숙한, 암울한, 단호한",
-        "en": "The passage presents a grim viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 엄숙하게 관점을 제시한다."
+        "en": "We noticed a grim contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 엄숙한 대조를 확인했다."
       }
     ]
   },
@@ -114984,8 +114984,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지출, 경비",
-        "en": "Careful readers note how outlay shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 outlay(지출)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined an outlay carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 지출을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -115003,8 +115003,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "접근하기 어려운",
-        "en": "We examined an inaccessible dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 접근하기 어려운 방식으로 차원을 살펴보았다."
+        "en": "Researchers identified an inaccessible pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 접근하기 어려운 양상을 포착했다."
       }
     ]
   },
@@ -115022,8 +115022,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "경건한, 독실한",
-        "en": "We examined a pious dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 경건하게 차원을 살펴보았다."
+        "en": "The passage presents a pious perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 경건한 관점을 제시한다."
       }
     ]
   },
@@ -115041,8 +115041,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재기, 부활",
-        "en": "Careful readers note how resurgence shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 resurgence(재기)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a resurgence often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 재기가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -115060,8 +115060,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "위험한, 유해한",
-        "en": "Analysts noted a hazardous pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 위험하게 패턴을 주목했다."
+        "en": "Taking a hazardous stance helps clarify the author's main point.",
+        "en_ko": "위험한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -115079,8 +115079,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "남용, 과다 사용",
-        "en": "I added overuse to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 overuse(남용)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding an overuse helps trace how the writer builds a nuanced argument.",
+        "en_ko": "남용을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -115098,8 +115098,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "터무니없는, 우스꽝스러운",
-        "en": "Analysts noted a ludicrous pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 터무니없는 모습으로 패턴을 주목했다."
+        "en": "The passage presents a ludicrous perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 터무니없는 관점을 제시한다."
       }
     ]
   },
@@ -115117,8 +115117,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "묘지",
-        "en": "Understanding graveyard helps trace how the writer builds a nuanced argument.",
-        "en_ko": "graveyard(묘지)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a graveyard often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 묘지가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -115136,8 +115136,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "재생 가능한, 갱신할 수 있는",
-        "en": "The author cited a renewable example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 재생 가능하게 사례를 들었다."
+        "en": "Taking a renewable stance helps clarify the author's main point.",
+        "en_ko": "재생 가능한 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -115155,8 +115155,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비활성의, 움직이지 않는",
-        "en": "Analysts noted an inert pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 비활성 방식으로 패턴을 주목했다."
+        "en": "Researchers identified an inert pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 비활성의 양상을 포착했다."
       }
     ]
   },
@@ -115174,8 +115174,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기쁨, 환희",
-        "en": "I added glee to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 glee(기쁨)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a glee shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 기쁨이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -115193,8 +115193,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사고방식, 마음가짐",
-        "en": "I added mindset to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 mindset(사고방식)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a mindset often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 사고방식이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -115212,8 +115212,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시행, 이행",
-        "en": "Careful readers note how implementation shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 implementation(시행)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined an implementation carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 시행을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -115231,8 +115231,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "찡그린 얼굴",
-        "en": "Careful readers note how grimace shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 grimace(찡그린 얼굴)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a grimace helps trace how the writer builds a nuanced argument.",
+        "en_ko": "찡그린 얼굴을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -115250,8 +115250,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "참조의",
-        "en": "Analysts noted a referential pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 참조 방식으로 패턴을 주목했다."
+        "en": "The passage presents a referential perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 참조의 관점을 제시한다."
       }
     ]
   },
@@ -115269,8 +115269,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "중요한 역할을 하는, 기악의",
-        "en": "The author cited an instrumental example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 중요한 역할을 하는 모습으로 사례를 들었다."
+        "en": "We noticed an instrumental contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 중요한 역할을 하는 대조를 확인했다."
       }
     ]
   },
@@ -115288,8 +115288,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신중함, 분별력",
-        "en": "Understanding prudence helps trace how the writer builds a nuanced argument.",
-        "en_ko": "prudence(신중함)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a prudence carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 신중함을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -115307,8 +115307,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정당화, 타당한 이유",
-        "en": "I added justification to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 justification(정당화)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a justification helps trace how the writer builds a nuanced argument.",
+        "en_ko": "정당화를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -115326,8 +115326,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "임박한, 절박한",
-        "en": "The passage presents an imminent viewpoint on a challenging question.",
-        "en_ko": "그 지문은 까다로운 질문에 대해 임박하게 관점을 제시한다."
+        "en": "The passage presents an imminent perspective on a complex issue.",
+        "en_ko": "그 지문은 복잡한 쟁점에 관해 임박한 관점을 제시한다."
       }
     ]
   },
@@ -115345,8 +115345,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "궁전 같은, 웅장한",
-        "en": "Analysts noted a palatial pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 궁전 같게 패턴을 주목했다."
+        "en": "We noticed a palatial contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 궁전 같은 대조를 확인했다."
       }
     ]
   },
@@ -115364,8 +115364,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "회전하는",
-        "en": "We examined a revolving dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 회전하는 모습으로 차원을 살펴보았다."
+        "en": "Taking a revolving stance helps clarify the author's main point.",
+        "en_ko": "회전하는 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -115383,8 +115383,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "임시의, 중간의",
-        "en": "Analysts noted an interim pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 임시 방식으로 패턴을 주목했다."
+        "en": "Researchers identified an interim pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 임시의 양상을 포착했다."
       }
     ]
   },
@@ -115402,8 +115402,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자기, 도자기",
-        "en": "I added porcelain to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 porcelain(자기)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a porcelain shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 자기가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -115421,8 +115421,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거짓말, 장난",
-        "en": "Understanding hoax helps trace how the writer builds a nuanced argument.",
-        "en_ko": "hoax(거짓말)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a hoax often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 거짓말이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -115440,8 +115440,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "직관, 직감",
-        "en": "In 수능 reading passages, intuition often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 intuition(직관)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined an intuition carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 직관을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -115459,8 +115459,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "살충제, 농약",
-        "en": "Careful readers note how pesticide shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 pesticide(살충제)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a pesticide helps trace how the writer builds a nuanced argument.",
+        "en_ko": "살충제를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -115478,8 +115478,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재평가",
-        "en": "In 수능 reading passages, revaluation often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 revaluation(재평가)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a revaluation shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 재평가가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -115497,8 +115497,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "포괄적인, 포함하는",
-        "en": "The author cited an inclusive example to support the claim.",
-        "en_ko": "글쓴이는 주장을 뒷받침하기 위해 포괄적으로 사례를 들었다."
+        "en": "We noticed an inclusive contrast between the two arguments.",
+        "en_ko": "우리는 두 논증 사이의 포괄적인 대조를 확인했다."
       }
     ]
   },
@@ -115516,8 +115516,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "샘, 분비선",
-        "en": "Understanding gland helps trace how the writer builds a nuanced argument.",
-        "en_ko": "gland(샘)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a gland carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 샘을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -115535,8 +115535,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위협, 골칫거리",
-        "en": "I added menace to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 menace(위협)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a menace helps trace how the writer builds a nuanced argument.",
+        "en_ko": "위협을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -115554,8 +115554,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "환상, 착각",
-        "en": "In 수능 reading passages, illusion often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 illusion(환상)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how an illusion shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 환상이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -115573,8 +115573,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위선",
-        "en": "I added hypocrisy to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 hypocrisy(위선)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a hypocrisy often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 위선이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -115592,8 +115592,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "회고록, 전기",
-        "en": "I added memoir to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 memoir(회고록)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a memoir carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 회고록을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -115611,8 +115611,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불편한",
-        "en": "Analysts noted an inconvenient pattern across recent findings.",
-        "en_ko": "분석가들은 최근 연구 결과에서 불편하게 패턴을 주목했다."
+        "en": "Researchers identified an inconvenient pattern in the recent findings.",
+        "en_ko": "연구진은 최근 연구 결과에서 불편한 양상을 포착했다."
       }
     ]
   },
@@ -115630,8 +115630,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복음, 신조",
-        "en": "In 수능 reading passages, gospel often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 gospel(복음)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a gospel shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 복음이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -115649,8 +115649,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "외래 환자",
-        "en": "Careful readers note how outpatient shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 outpatient(외래 환자)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, an outpatient often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 외래 환자가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -115668,8 +115668,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비인간적인, 객관적인",
-        "en": "We examined an impersonal dimension while reading the argument.",
-        "en_ko": "우리는 논증을 읽으면서 비인간적으로 차원을 살펴보았다."
+        "en": "Taking an impersonal stance helps clarify the author's main point.",
+        "en_ko": "비인간적인 입장을 취하면 글쓴이의 핵심 요점을 분명히 파악하는 데 도움이 된다."
       }
     ]
   },
@@ -115687,8 +115687,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "초식 동물",
-        "en": "Understanding herbivore helps trace how the writer builds a nuanced argument.",
-        "en_ko": "herbivore(초식 동물)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an herbivore helps trace how the writer builds a nuanced argument.",
+        "en_ko": "초식 동물을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -115706,8 +115706,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비참한 기분",
-        "en": "In 수능 reading passages, misery feel often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 misery feel(비참한 기분)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a misery feel shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 비참한 기분이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -115725,8 +115725,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뉴런, 신경 세포",
-        "en": "Careful readers note how neuron shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 neuron(뉴런)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a neuron often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 뉴런이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -115744,8 +115744,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "안전한 보관",
-        "en": "I added safekeeping to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 safekeeping(안전한 보관)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a safekeeping carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 안전한 보관을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -115763,8 +115763,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재생",
-        "en": "Understanding regeneration helps trace how the writer builds a nuanced argument.",
-        "en_ko": "regeneration(재생)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a regeneration helps trace how the writer builds a nuanced argument.",
+        "en_ko": "재생을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -115782,8 +115782,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "타악기, 충격",
-        "en": "I added percussion to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 percussion(타악기)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a percussion shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 타악기가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -115801,8 +115801,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기관, 제도",
-        "en": "Understanding institution helps trace how the writer builds a nuanced argument.",
-        "en_ko": "institution(기관)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, an institution often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 기관이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -115820,8 +115820,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성숙, 잘 익음",
-        "en": "I added ripeness to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 ripeness(성숙)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a ripeness carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 성숙을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -115839,8 +115839,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "물질주의, 유물론",
-        "en": "Careful readers note how materialism shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 materialism(물질주의)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a materialism helps trace how the writer builds a nuanced argument.",
+        "en_ko": "물질주의를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -115858,8 +115858,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "게릴라",
-        "en": "Understanding guerrilla helps trace how the writer builds a nuanced argument.",
-        "en_ko": "guerrilla(게릴라)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a guerrilla shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 게릴라가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -115877,8 +115877,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비준, 승인",
-        "en": "Careful readers note how ratification shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 ratification(비준)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a ratification often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 비준이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -115896,8 +115896,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "박애, 자선 활동",
-        "en": "Understanding philanthropy helps trace how the writer builds a nuanced argument.",
-        "en_ko": "philanthropy(박애)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a philanthropy carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 박애를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -115915,8 +115915,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불편",
-        "en": "Understanding inconvenience helps trace how the writer builds a nuanced argument.",
-        "en_ko": "inconvenience(불편)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an inconvenience helps trace how the writer builds a nuanced argument.",
+        "en_ko": "불편을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -115934,8 +115934,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "질투, 시기",
-        "en": "I added jealousy to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 jealousy(질투)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a jealousy shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 질투가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -115953,8 +115953,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중재자, 평화주의자",
-        "en": "Understanding peacemaker helps trace how the writer builds a nuanced argument.",
-        "en_ko": "peacemaker(중재자)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a peacemaker often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 중재자가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -115972,8 +115972,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발명가",
-        "en": "Careful readers note how inventor shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 inventor(발명가)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined an inventor carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 발명가를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -115991,8 +115991,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유목민, 방랑자",
-        "en": "I added nomad to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 nomad(유목민)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a nomad helps trace how the writer builds a nuanced argument.",
+        "en_ko": "유목민을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116010,8 +116010,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "혈통, 가계",
-        "en": "In 수능 reading passages, pedigree often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 pedigree(혈통)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a pedigree shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 혈통이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116029,8 +116029,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "영감",
-        "en": "Careful readers note how inspiration shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 inspiration(영감)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, an inspiration often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 영감이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116048,8 +116048,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "초보자, 풋내기",
-        "en": "In 수능 reading passages, novice often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 novice(초보자)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a novice carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 초보자를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116067,8 +116067,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "호의, 선의",
-        "en": "I added goodwill to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 goodwill(호의)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a goodwill helps trace how the writer builds a nuanced argument.",
+        "en_ko": "호의를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116086,8 +116086,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "패치워크, 뒤섞인 것",
-        "en": "I added patchwork to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 patchwork(패치워크)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a patchwork shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 패치워크가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116105,8 +116105,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해질녘, 황혼",
-        "en": "Careful readers note how nightfall shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 nightfall(해질녘)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a nightfall often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 해질녘이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116124,8 +116124,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "졸업, 졸업식",
-        "en": "Understanding graduation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "graduation(졸업)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a graduation carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 졸업을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116143,8 +116143,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "삽화, 실례",
-        "en": "Understanding illustration helps trace how the writer builds a nuanced argument.",
-        "en_ko": "illustration(삽화)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an illustration helps trace how the writer builds a nuanced argument.",
+        "en_ko": "삽화를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116162,8 +116162,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "교차점, 연결점",
-        "en": "I added junction to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 junction(교차점)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a junction shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 교차점이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116181,8 +116181,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정점, 절정",
-        "en": "Understanding pinnacle helps trace how the writer builds a nuanced argument.",
-        "en_ko": "pinnacle(정점)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a pinnacle often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 정점이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116200,8 +116200,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "겸손, 소박함",
-        "en": "Understanding modesty helps trace how the writer builds a nuanced argument.",
-        "en_ko": "modesty(겸손)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a modesty carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 겸손을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116219,8 +116219,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발생률, 빈도",
-        "en": "Understanding incidence helps trace how the writer builds a nuanced argument.",
-        "en_ko": "incidence(발생률)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding an incidence helps trace how the writer builds a nuanced argument.",
+        "en_ko": "발생률을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116238,8 +116238,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "인맥 형성, 네트워킹",
-        "en": "I added networking to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 networking(인맥 형성)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a networking shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 인맥 형성이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116257,8 +116257,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "독주회, 낭송",
-        "en": "I added recital to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 recital(독주회)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a recital often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 독주회가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116276,8 +116276,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "명소, 획기적 사건",
-        "en": "Understanding landmark helps trace how the writer builds a nuanced argument.",
-        "en_ko": "landmark(명소)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a landmark carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 명소를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116295,8 +116295,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "적대감, 적의",
-        "en": "Understanding hostility helps trace how the writer builds a nuanced argument.",
-        "en_ko": "hostility(적대감)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a hostility helps trace how the writer builds a nuanced argument.",
+        "en_ko": "적대감을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116314,8 +116314,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모집, 채용",
-        "en": "In 수능 reading passages, recruitment often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 recruitment(모집)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a recruitment shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 모집이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116333,8 +116333,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "술책, 눈속임 장치",
-        "en": "In 수능 reading passages, gimmick often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 gimmick(술책)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a gimmick often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 술책이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116352,8 +116352,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "산사태, 압도적 승리",
-        "en": "Understanding landslide helps trace how the writer builds a nuanced argument.",
-        "en_ko": "landslide(산사태)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a landslide carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 산사태를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116371,8 +116371,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기초, 기본 원리",
-        "en": "Careful readers note how rudiment shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 rudiment(기초)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a rudiment helps trace how the writer builds a nuanced argument.",
+        "en_ko": "기초를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116390,8 +116390,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "징후, 표시",
-        "en": "Careful readers note how indication shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 indication(징후)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how an indication shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 징후가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116409,8 +116409,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정화",
-        "en": "In 수능 reading passages, purification often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 purification(정화)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a purification often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 정화가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116428,8 +116428,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "서식지, 거주지",
-        "en": "Understanding habitat helps trace how the writer builds a nuanced argument.",
-        "en_ko": "habitat(서식지)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a habitat carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 서식지를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116447,8 +116447,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "몰입, 침수",
-        "en": "I added immersion to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 immersion(몰입)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding an immersion helps trace how the writer builds a nuanced argument.",
+        "en_ko": "몰입을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116466,8 +116466,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유리 제품",
-        "en": "Understanding glassware helps trace how the writer builds a nuanced argument.",
-        "en_ko": "glassware(유리 제품)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a glassware shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 유리 제품이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116485,8 +116485,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "잔여 부분",
-        "en": "Careful readers note how remnant part shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 remnant part(잔여 부분)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a remnant part often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 잔여 부분이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116504,8 +116504,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기상학",
-        "en": "In 수능 reading passages, meteorology often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 meteorology(기상학)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a meteorology carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 기상학을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116523,8 +116523,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "투자자",
-        "en": "In 수능 reading passages, investor often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 investor(투자자)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding an investor helps trace how the writer builds a nuanced argument.",
+        "en_ko": "투자자를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116542,8 +116542,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "영향, 반향, 여파",
-        "en": "Careful readers note how repercussion shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 repercussion(영향)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a repercussion shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 영향이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116561,8 +116561,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "문자 그대로의 의미",
-        "en": "I added literal sense to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 literal sense(문자 그대로의 의미)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a literal sense often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 문자 그대로의 의미가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116580,8 +116580,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원한, 유감",
-        "en": "Understanding grudge helps trace how the writer builds a nuanced argument.",
-        "en_ko": "grudge(원한)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a grudge carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 원한을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116599,8 +116599,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오염원, 오염 유발자",
-        "en": "I added polluter to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 polluter(오염원)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a polluter helps trace how the writer builds a nuanced argument.",
+        "en_ko": "오염원을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116618,8 +116618,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비전문가, 일반인",
-        "en": "Careful readers note how layman shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 layman(비전문가)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a layman shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 비전문가가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116637,8 +116637,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "길드, 조합",
-        "en": "Understanding guild helps trace how the writer builds a nuanced argument.",
-        "en_ko": "guild(길드)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a guild often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 길드가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116656,8 +116656,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재활, 복권",
-        "en": "In 수능 reading passages, rehabilitation often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 rehabilitation(재활)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a rehabilitation carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 재활을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116675,8 +116675,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "본토",
-        "en": "Careful readers note how mainland shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 mainland(본토)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a mainland helps trace how the writer builds a nuanced argument.",
+        "en_ko": "본토를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116694,8 +116694,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부정, 반대",
-        "en": "In 수능 reading passages, negation often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 negation(부정)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a negation shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 부정이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116713,8 +116713,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위생, 위생 시설",
-        "en": "Careful readers note how sanitation shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 sanitation(위생)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a sanitation often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 위생이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116732,8 +116732,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거름, 비료",
-        "en": "In 수능 reading passages, manure often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 manure(거름)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a manure carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 거름을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116751,8 +116751,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "헬리콥터",
-        "en": "In 수능 reading passages, helicopter often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 helicopter(헬리콥터)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a helicopter helps trace how the writer builds a nuanced argument.",
+        "en_ko": "헬리콥터를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116770,8 +116770,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "면역력, 면제",
-        "en": "Careful readers note how immunity shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 immunity(면역력)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how an immunity shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 면역력이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116789,8 +116789,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뉘앙스, 미묘한 차이",
-        "en": "I added nuance to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 nuance(뉘앙스)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a nuance often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 뉘앙스가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116808,8 +116808,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유인물, 구호품",
-        "en": "In 수능 reading passages, handout often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 handout(유인물)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a handout carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 유인물을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116827,8 +116827,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "현대화",
-        "en": "I added modernization to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 modernization(현대화)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a modernization helps trace how the writer builds a nuanced argument.",
+        "en_ko": "현대화를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116846,8 +116846,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "규범, 표준, 기준",
-        "en": "I added norm to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 norm(규범)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a norm shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 규범이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116865,8 +116865,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거주자, 점유자",
-        "en": "I added occupant to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 occupant(거주자)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, an occupant often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 거주자가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116884,8 +116884,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신성함",
-        "en": "Understanding sacredness helps trace how the writer builds a nuanced argument.",
-        "en_ko": "sacredness(신성함)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a sacredness carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 신성함을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116903,8 +116903,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의료, 건강 관리",
-        "en": "In 수능 reading passages, healthcare often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 healthcare(의료)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a healthcare helps trace how the writer builds a nuanced argument.",
+        "en_ko": "의료를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116922,8 +116922,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정상 상태",
-        "en": "Careful readers note how normality shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 normality(정상 상태)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a normality shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 정상 상태가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -116941,8 +116941,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선교사",
-        "en": "Understanding missionary helps trace how the writer builds a nuanced argument.",
-        "en_ko": "missionary(선교사)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a missionary often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 선교사가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -116960,8 +116960,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아름다운 경관",
-        "en": "Understanding scenic view helps trace how the writer builds a nuanced argument.",
-        "en_ko": "scenic view(아름다운 경관)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a scenic view carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 아름다운 경관을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -116979,8 +116979,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지옥",
-        "en": "Careful readers note how hell shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 hell(지옥)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a hell helps trace how the writer builds a nuanced argument.",
+        "en_ko": "지옥을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -116998,8 +116998,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "박해",
-        "en": "Understanding persecution helps trace how the writer builds a nuanced argument.",
-        "en_ko": "persecution(박해)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a persecution shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 박해가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117017,8 +117017,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "증가, 증분",
-        "en": "Careful readers note how increment shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 increment(증가)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, an increment often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 증가가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117036,8 +117036,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "메모, 회람",
-        "en": "I added memo to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 memo(메모)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a memo carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 메모를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117055,8 +117055,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "항해사",
-        "en": "Careful readers note how navigator shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 navigator(항해사)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a navigator helps trace how the writer builds a nuanced argument.",
+        "en_ko": "항해사를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117074,8 +117074,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "특징, 품질 보증 마크",
-        "en": "I added hallmark to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 hallmark(특징)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a hallmark shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 특징이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117093,8 +117093,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대도시, 수도",
-        "en": "I added metropolis to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 metropolis(대도시)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a metropolis often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 대도시가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117112,8 +117112,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "노동자, 인부",
-        "en": "Understanding laborer helps trace how the writer builds a nuanced argument.",
-        "en_ko": "laborer(노동자)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a laborer carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 노동자를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117131,8 +117131,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신참자, 새로 온 사람",
-        "en": "In 수능 reading passages, newcomer often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 newcomer(신참자)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a newcomer helps trace how the writer builds a nuanced argument.",
+        "en_ko": "신참자를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117150,8 +117150,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "멘토, 조언자",
-        "en": "I added mentor to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 mentor(멘토)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a mentor shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 멘토가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117169,8 +117169,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "그래프, 도표",
-        "en": "Understanding graph helps trace how the writer builds a nuanced argument.",
-        "en_ko": "graph(그래프)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a graph often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 그래프가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117188,8 +117188,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "박물학자, 자연주의자",
-        "en": "I added naturalist to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 naturalist(박물학자)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a naturalist carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 박물학자를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117207,8 +117207,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조롱, 엉터리",
-        "en": "I added mockery to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 mockery(조롱)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a mockery helps trace how the writer builds a nuanced argument.",
+        "en_ko": "조롱을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117226,8 +117226,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주저, 망설임",
-        "en": "Understanding hesitation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "hesitation(주저)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a hesitation shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 주저가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117245,8 +117245,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비애, 연민의 정",
-        "en": "In 수능 reading passages, pathos often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 pathos(비애)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how pathos shape the tone of a passage.",
+        "en_ko": "꼼꼼한 독자는 비애가 지문의 어조를 어떻게 형성하는지 주목한다."
       }
     ]
   },
@@ -117264,8 +117264,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경향, 성향, 경사",
-        "en": "I added inclination to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 inclination(경향)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined an inclination carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 경향을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117283,8 +117283,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "청력, 청문회",
-        "en": "Careful readers note how hearing shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 hearing(청력)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a hearing helps trace how the writer builds a nuanced argument.",
+        "en_ko": "청력을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117302,8 +117302,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장난기, 유쾌함",
-        "en": "In 수능 reading passages, playfulness often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 playfulness(장난기)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a playfulness shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 장난기가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117321,8 +117321,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "탄력, 추진력, 운동량",
-        "en": "In 수능 reading passages, momentum often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 momentum(탄력)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a momentum often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 탄력이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117340,8 +117340,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "헤드폰",
-        "en": "Understanding headphone helps trace how the writer builds a nuanced argument.",
-        "en_ko": "headphone(헤드폰)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a headphone carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 헤드폰을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117359,8 +117359,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뛰어난 솜씨, 무용",
-        "en": "In 수능 reading passages, prowess often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 prowess(뛰어난 솜씨)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a prowess helps trace how the writer builds a nuanced argument.",
+        "en_ko": "뛰어난 솜씨를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117378,8 +117378,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "언어학",
-        "en": "Understanding linguistics helps trace how the writer builds a nuanced argument.",
-        "en_ko": "linguistics(언어학)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We reviewed the linguistics carefully before testing our interpretation.",
+        "en_ko": "우리는 해석을 검증하기 전에 언어학을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117397,8 +117397,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조사관, 연구원",
-        "en": "I added investigator to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 investigator(조사관)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, an investigator often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 조사관이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117416,8 +117416,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "잠재 구매자",
-        "en": "I added prospective buyer to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 prospective buyer(잠재 구매자)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a prospective buyer carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 잠재 구매자를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117435,8 +117435,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "골키퍼",
-        "en": "In 수능 reading passages, goalkeeper often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 goalkeeper(골키퍼)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a goalkeeper helps trace how the writer builds a nuanced argument.",
+        "en_ko": "골키퍼를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117454,8 +117454,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "녹음, 기록",
-        "en": "Understanding recording helps trace how the writer builds a nuanced argument.",
-        "en_ko": "recording(녹음)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a recording shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 녹음이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117473,8 +117473,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구식 스타일",
-        "en": "I added outdated style to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 outdated style(구식 스타일)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, an outdated style often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 구식 스타일이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117492,8 +117492,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선입견",
-        "en": "Careful readers note how preconception shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 preconception(선입견)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a preconception carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 선입견을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117511,8 +117511,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거주, 수련의 기간",
-        "en": "I added residency to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 residency(거주)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a residency helps trace how the writer builds a nuanced argument.",
+        "en_ko": "거주를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117530,8 +117530,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "별명, 애칭",
-        "en": "In 수능 reading passages, nickname often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 nickname(별명)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a nickname shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 별명이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117549,8 +117549,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조약 합의",
-        "en": "Understanding pact agreement helps trace how the writer builds a nuanced argument.",
-        "en_ko": "pact agreement(조약 합의)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a pact agreement often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 조약 합의가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117568,8 +117568,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매",
-        "en": "I added hawk to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 hawk(매)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a hawk carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 매를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117587,8 +117587,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재발, 반복",
-        "en": "I added recurrence to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 recurrence(재발)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a recurrence helps trace how the writer builds a nuanced argument.",
+        "en_ko": "재발을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117606,8 +117606,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "예측 가능성",
-        "en": "Careful readers note how predictability shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 predictability(예측 가능성)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a predictability shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 예측 가능성이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117625,8 +117625,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불만, 고충",
-        "en": "I added grievance to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 grievance(불만)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a grievance often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 불만이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117644,8 +117644,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "순교자",
-        "en": "Understanding martyr helps trace how the writer builds a nuanced argument.",
-        "en_ko": "martyr(순교자)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a martyr carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 순교자를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117663,8 +117663,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "우선, 선행",
-        "en": "I added precedence to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 precedence(우선)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a precedence helps trace how the writer builds a nuanced argument.",
+        "en_ko": "우선을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117682,8 +117682,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부당함, 불의",
-        "en": "In 수능 reading passages, injustice often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 injustice(부당함)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how an injustice shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 부당함이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117701,8 +117701,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "객관성",
-        "en": "In 수능 reading passages, objectivity often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 objectivity(객관성)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, an objectivity often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 객관성이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117720,8 +117720,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "받침대, 토대",
-        "en": "Understanding pedestal helps trace how the writer builds a nuanced argument.",
-        "en_ko": "pedestal(받침대)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a pedestal carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 받침대를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117739,8 +117739,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "희생적인 행동",
-        "en": "Understanding sacrificial act helps trace how the writer builds a nuanced argument.",
-        "en_ko": "sacrificial act(희생적인 행동)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a sacrificial act helps trace how the writer builds a nuanced argument.",
+        "en_ko": "희생적인 행동을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117758,8 +117758,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "밤시간",
-        "en": "In 수능 reading passages, nighttime often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 nighttime(밤시간)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a nighttime shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 밤시간이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117777,8 +117777,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "만병통치약",
-        "en": "I added panacea to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 panacea(만병통치약)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a panacea often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 만병통치약이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117796,8 +117796,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "히스테리, 광란",
-        "en": "In 수능 reading passages, hysteria often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 hysteria(히스테리)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a hysteria carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 히스테리를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117815,8 +117815,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해석, 통역",
-        "en": "Careful readers note how interpretation shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 interpretation(해석)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding an interpretation helps trace how the writer builds a nuanced argument.",
+        "en_ko": "해석을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117834,8 +117834,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수동성",
-        "en": "Understanding passivity helps trace how the writer builds a nuanced argument.",
-        "en_ko": "passivity(수동성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a passivity shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 수동성이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117853,8 +117853,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "돌연변이, 변화",
-        "en": "Understanding mutation helps trace how the writer builds a nuanced argument.",
-        "en_ko": "mutation(돌연변이)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a mutation often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 돌연변이가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117872,8 +117872,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부활",
-        "en": "I added resurrection to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 resurrection(부활)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a resurrection carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 부활을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117891,8 +117891,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발사체, 투사물",
-        "en": "Careful readers note how projectile shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 projectile(발사체)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a projectile helps trace how the writer builds a nuanced argument.",
+        "en_ko": "발사체를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117910,8 +117910,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개요, 개관",
-        "en": "I added overview to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 overview(개요)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how an overview shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 개요가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -117929,8 +117929,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "입법부, 의회",
-        "en": "Careful readers note how legislature shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 legislature(입법부)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a legislature often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 입법부가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -117948,8 +117948,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "병리학",
-        "en": "Careful readers note how pathology shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 pathology(병리학)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a pathology carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 병리학을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -117967,8 +117967,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배수로, 도랑",
-        "en": "In 수능 reading passages, gutter often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 gutter(배수로)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Understanding a gutter helps trace how the writer builds a nuanced argument.",
+        "en_ko": "배수로를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -117986,8 +117986,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신진대사",
-        "en": "In 수능 reading passages, metabolism often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 metabolism(신진대사)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a metabolism shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 신진대사가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118005,8 +118005,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "문고판 책",
-        "en": "In 수능 reading passages, paperback often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 paperback(문고판 책)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a paperback often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 문고판 책이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118024,8 +118024,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "친밀감",
-        "en": "I added intimacy to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 intimacy(친밀감)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined an intimacy carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 친밀감을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118043,8 +118043,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중재, 조정",
-        "en": "Careful readers note how mediation shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 mediation(중재)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a mediation helps trace how the writer builds a nuanced argument.",
+        "en_ko": "중재를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118062,8 +118062,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "둘레, 주변",
-        "en": "I added perimeter to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 perimeter(둘레)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a perimeter shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 둘레가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118081,8 +118081,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "옷걸이",
-        "en": "Understanding hanger helps trace how the writer builds a nuanced argument.",
-        "en_ko": "hanger(옷걸이)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a hanger often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 옷걸이가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118100,8 +118100,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "숙달, 통달, 지배",
-        "en": "Understanding mastery helps trace how the writer builds a nuanced argument.",
-        "en_ko": "mastery(숙달)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a mastery carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 숙달을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118119,8 +118119,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "감독관, 조사관",
-        "en": "Careful readers note how inspector shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 inspector(감독관)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding an inspector helps trace how the writer builds a nuanced argument.",
+        "en_ko": "감독관을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118138,8 +118138,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "변두리, 외곽",
-        "en": "Careful readers note how outskirt shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 outskirt(변두리)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how an outskirt shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 변두리가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118157,8 +118157,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위대함",
-        "en": "I added greatness to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 greatness(위대함)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "In CSAT reading passages, a greatness often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 위대함이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118176,8 +118176,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "미생물, 세균",
-        "en": "Careful readers note how microbe shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 microbe(미생물)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We examined a microbe carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 미생물을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118195,8 +118195,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "천문대, 관측소",
-        "en": "Careful readers note how observatory shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 observatory(천문대)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding an observatory helps trace how the writer builds a nuanced argument.",
+        "en_ko": "천문대를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118214,8 +118214,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정독, 숙독",
-        "en": "I added perusal to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 perusal(정독)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Careful readers note how a perusal shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 정독이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118233,8 +118233,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "약초, 허브",
-        "en": "Understanding herb helps trace how the writer builds a nuanced argument.",
-        "en_ko": "herb(약초)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, an herb often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 약초가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118252,8 +118252,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연결, 연쇄",
-        "en": "Understanding linkage helps trace how the writer builds a nuanced argument.",
-        "en_ko": "linkage(연결)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a linkage carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 연결을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118271,8 +118271,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "한 입, 소량",
-        "en": "Understanding morsel helps trace how the writer builds a nuanced argument.",
-        "en_ko": "morsel(한 입)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a morsel helps trace how the writer builds a nuanced argument.",
+        "en_ko": "한 입을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118290,8 +118290,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "태만, 부주의, 과실",
-        "en": "Understanding negligence helps trace how the writer builds a nuanced argument.",
-        "en_ko": "negligence(태만)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a negligence shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 태만이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118309,8 +118309,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "용어 사전",
-        "en": "Careful readers note how glossary shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 glossary(용어 사전)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a glossary often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 용어 사전이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118328,8 +118328,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "반응성, 민감성",
-        "en": "I added responsiveness to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 responsiveness(반응성)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a responsiveness carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 반응성을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118347,8 +118347,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "실안개, 아지랑이",
-        "en": "Careful readers note how haze shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 haze(실안개)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a haze helps trace how the writer builds a nuanced argument.",
+        "en_ko": "실안개를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118366,8 +118366,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모성, 출산",
-        "en": "Careful readers note how maternity shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 maternity(모성)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Careful readers note how a maternity shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 모성이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118385,8 +118385,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "법령, 조례",
-        "en": "In 수능 reading passages, ordinance often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 ordinance(법령)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, an ordinance often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 법령이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118404,8 +118404,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통치, 지배 구조",
-        "en": "Understanding governance helps trace how the writer builds a nuanced argument.",
-        "en_ko": "governance(통치)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a governance carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 통치를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118423,8 +118423,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상품, 물품",
-        "en": "I added merchandise to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 merchandise(상품)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a merchandise helps trace how the writer builds a nuanced argument.",
+        "en_ko": "상품을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118442,8 +118442,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "끈기, 지속",
-        "en": "Understanding persistence helps trace how the writer builds a nuanced argument.",
-        "en_ko": "persistence(끈기)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a persistence shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 끈기가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118461,8 +118461,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "감염, 전염병",
-        "en": "Understanding infection helps trace how the writer builds a nuanced argument.",
-        "en_ko": "infection(감염)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, an infection often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 감염이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118480,8 +118480,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대부업자, 빌려주는 사람",
-        "en": "Understanding lender helps trace how the writer builds a nuanced argument.",
-        "en_ko": "lender(대부업자)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a lender carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 대부업자를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118499,8 +118499,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "분열, 불화",
-        "en": "Understanding schism helps trace how the writer builds a nuanced argument.",
-        "en_ko": "schism(분열)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a schism helps trace how the writer builds a nuanced argument.",
+        "en_ko": "분열을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118518,8 +118518,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관리인, 사육사",
-        "en": "Understanding keeper helps trace how the writer builds a nuanced argument.",
-        "en_ko": "keeper(관리인)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a keeper shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 관리인이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118537,8 +118537,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위약, 플라시보",
-        "en": "In 수능 reading passages, placebo often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 placebo(위약)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a placebo often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 위약이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118556,8 +118556,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배심원",
-        "en": "I added juror to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 juror(배심원)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a juror carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 배심원을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118575,8 +118575,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동면, 겨울잠",
-        "en": "Careful readers note how hibernation shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 hibernation(동면)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a hibernation helps trace how the writer builds a nuanced argument.",
+        "en_ko": "동면을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118594,8 +118594,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "영구성",
-        "en": "Understanding permanence helps trace how the writer builds a nuanced argument.",
-        "en_ko": "permanence(영구성)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a permanence shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 영구성이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118613,8 +118613,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재건, 복원",
-        "en": "Understanding reconstruction helps trace how the writer builds a nuanced argument.",
-        "en_ko": "reconstruction(재건)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "In CSAT reading passages, a reconstruction often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 재건이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118632,8 +118632,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비행, 위법 행위",
-        "en": "I added misconduct to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 misconduct(비행)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a misconduct carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 비행을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118651,8 +118651,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "난방기, 히터",
-        "en": "Understanding heater helps trace how the writer builds a nuanced argument.",
-        "en_ko": "heater(난방기)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Understanding a heater helps trace how the writer builds a nuanced argument.",
+        "en_ko": "난방기를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118670,8 +118670,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장막, 싫증 나게 하다",
-        "en": "In 수능 reading passages, pall often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 pall(장막)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a pall shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 장막이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118689,8 +118689,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "친족, 혈족",
-        "en": "Careful readers note how kin shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 kin(친족)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a kin often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 친족이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118708,8 +118708,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "악명",
-        "en": "I added notoriety to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 notoriety(악명)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "We examined a notoriety carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 악명을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118727,8 +118727,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오염 물질",
-        "en": "I added pollutant to my high-three review list after seeing it in a mock exam.",
-        "en_ko": "모의고사에서 pollutant(오염 물질)를 본 뒤 고3 복습 목록에 추가했다."
+        "en": "Understanding a pollutant helps trace how the writer builds a nuanced argument.",
+        "en_ko": "오염 물질을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118746,8 +118746,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "빙하",
-        "en": "In 수능 reading passages, glacier often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 glacier(빙하)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "Careful readers note how a glacier shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 빙하가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118765,8 +118765,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사건, 일",
-        "en": "Careful readers note how happening shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 happening(사건)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "In CSAT reading passages, a happening often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 사건이 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118784,8 +118784,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오해, 잘못된 생각",
-        "en": "In 수능 reading passages, misconception often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 misconception(오해)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "We examined a misconception carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 오해를 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -118803,8 +118803,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "규칙성",
-        "en": "Careful readers note how regularity shapes the tone of an academic paragraph.",
-        "en_ko": "꼼꼼한 독자는 regularity(규칙성)가 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Understanding a regularity helps trace how the writer builds a nuanced argument.",
+        "en_ko": "규칙성을 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
       }
     ]
   },
@@ -118822,8 +118822,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "직감, 내장",
-        "en": "Understanding gut helps trace how the writer builds a nuanced argument.",
-        "en_ko": "gut(직감)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "Careful readers note how a gut shapes the tone of an academic paragraph.",
+        "en_ko": "꼼꼼한 독자는 직감이 학술적 문단의 어조를 어떻게 형성하는지 살핀다."
       }
     ]
   },
@@ -118841,8 +118841,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "틈새, 적합한 자리",
-        "en": "In 수능 reading passages, niche often frames key shifts in reasoning.",
-        "en_ko": "수능 독해 지문에서 niche(틈새)는 추론의 핵심 전환을 잡아 주는 역할을 한다."
+        "en": "In CSAT reading passages, a niche often frames key shifts in reasoning.",
+        "en_ko": "수능 독해 지문에서 틈새가 추론의 핵심 전환을 잡아 주는 역할을 한다."
       }
     ]
   },
@@ -118860,8 +118860,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관리인, 청소부",
-        "en": "Understanding janitor helps trace how the writer builds a nuanced argument.",
-        "en_ko": "janitor(관리인)를 이해하면 글쓴이가 미묘한 차이를 살려 논증을 쌓아 올리는 과정을 따라갈 수 있다."
+        "en": "We examined a janitor carefully while analyzing the passage.",
+        "en_ko": "우리는 지문을 분석하면서 관리인을 꼼꼼히 살펴보았다."
       }
     ]
   },
