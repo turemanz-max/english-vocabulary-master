@@ -38,6 +38,10 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
     private val stateReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context?, intent: Intent?) {
             if (intent?.action != VocabTtsService.BROADCAST_STATE) return
+            val cachePrefs = context?.getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
+            val savedLevel = intent.getStringExtra("level") ?: (cachePrefs?.getString("last_level", "1") ?: "1")
+            val savedSeqDay = intent.getIntExtra("seqDay", cachePrefs?.getInt("last_seq_day", 1) ?: 1)
+            val savedSeqRangeMode = intent.getStringExtra("seqRangeMode") ?: (cachePrefs?.getString("last_seq_range_mode", "day") ?: "day")
             val json = JSONObject().apply {
                 put("wordId", intent.getStringExtra("wordId") ?: "")
                 put("word", intent.getStringExtra("word") ?: "")
@@ -49,6 +53,9 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 put("isPlaying", intent.getBooleanExtra("isPlaying", false))
                 put("isPaused", intent.getBooleanExtra("isPaused", false))
                 put("stopped", intent.getBooleanExtra("stopped", false))
+                put("level", savedLevel)
+                put("seqDay", savedSeqDay)
+                put("seqRangeMode", savedSeqRangeMode)
             }
             val payload = json.toString()
             latestStatePayload = payload
@@ -300,7 +307,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         }
 
         @JavascriptInterface
-        fun cachePlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean, voiceStyle: String) {
+        fun cachePlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean, voiceStyle: String, level: String = "1", seqDay: Int = 1, seqRangeMode: String = "day") {
             val cachePrefs = context.getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
             cachePrefs.edit()
                 .putString("last_words", wordsJson)
@@ -314,11 +321,14 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 .putBoolean("last_speak_ex_en", speakExEn)
                 .putBoolean("last_speak_ex_ko", speakExKo)
                 .putString("last_voice_style", voiceStyle)
+                .putString("last_level", level)
+                .putInt("last_seq_day", seqDay)
+                .putString("last_seq_range_mode", seqRangeMode)
                 .apply()
         }
 
         @JavascriptInterface
-        fun startUnifiedPlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean, voiceStyle: String) {
+        fun startUnifiedPlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean, voiceStyle: String, level: String = "1", seqDay: Int = 1, seqRangeMode: String = "day") {
             try {
                 context.getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
                     .edit()
@@ -333,6 +343,9 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                     .putBoolean("last_speak_ex_en", speakExEn)
                     .putBoolean("last_speak_ex_ko", speakExKo)
                     .putString("last_voice_style", voiceStyle)
+                    .putString("last_level", level)
+                    .putInt("last_seq_day", seqDay)
+                    .putString("last_seq_range_mode", seqRangeMode)
                     .apply()
             } catch (_: Exception) {}
             val intent = Intent(context, VocabTtsService::class.java).apply {
@@ -347,6 +360,9 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 putExtra(VocabTtsService.EXTRA_SPEAK_EX_EN, speakExEn)
                 putExtra(VocabTtsService.EXTRA_SPEAK_EX_KO, speakExKo)
                 putExtra(VocabTtsService.EXTRA_VOICE_STYLE, voiceStyle)
+                putExtra("level", level)
+                putExtra("seqDay", seqDay)
+                putExtra("seqRangeMode", seqRangeMode)
             }
             startSvc(intent)
         }

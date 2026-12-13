@@ -1148,6 +1148,7 @@ function loadStorage(key, fallback) {
 let state = {
   topBarsFolded: Boolean(loadStorage("vm_top_bars_folded", false)),
   learningMode: loadStorage("vm_learning_mode", "seq"), // "seq" | "forced"
+  levelFilter: String(loadStorage("vm_level_filter", "1") || "1"),
   seqRangeMode: loadStorage("vm_seq_range_mode", "day"), // "day" (오늘 20단어 구간) | "all" (전체 보기)
   seqDay: Number(loadStorage("vm_seq_day", 1)) || 1,
   masteredIds: loadStorage("vm_mastered", []),
@@ -1216,6 +1217,7 @@ function saveStorage() {
   try {
     localStorage.setItem("vm_top_bars_folded", JSON.stringify(state.topBarsFolded));
     localStorage.setItem("vm_learning_mode", JSON.stringify(state.learningMode));
+    localStorage.setItem("vm_level_filter", JSON.stringify(state.levelFilter));
     localStorage.setItem("vm_seq_range_mode", JSON.stringify(state.seqRangeMode));
     localStorage.setItem("vm_seq_day", JSON.stringify(state.seqDay));
     localStorage.setItem("vm_mastered", JSON.stringify(state.masteredIds));
@@ -4198,6 +4200,11 @@ function renderSeqRangePanel() {
 }
 
 function onFilterChanged() {
+  const lvEl = document.getElementById("levelFilter");
+  if (lvEl) {
+    state.levelFilter = String(lvEl.value || "1");
+    saveStorage();
+  }
   if (state.learningMode === "forced") {
     renderForcedWorkspace();
   } else {
@@ -4299,9 +4306,11 @@ function cacheCurrentListToNative() {
     try {
       const list = getTargetWords(false);
       if (list.length > 0) {
+        const lvEl = document.getElementById("levelFilter");
+        const curLv = lvEl ? String(lvEl.value || "1") : String(state.levelFilter || "1");
         window.AndroidBridge.cachePlaylist(
           JSON.stringify(buildServicePayload(list)),
-          state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, getEffectiveSpeakExEn(), getEffectiveSpeakExKo(), state.voiceStyle
+          state.playOrder, state.enCount, state.spellCount, state.koCount, state.speechSpeed, state.repeatCount, state.loopMode, getEffectiveSpeakExEn(), getEffectiveSpeakExKo(), state.voiceStyle, curLv, Number(state.seqDay) || 1, String(state.seqRangeMode || "day")
         );
       }
     } catch (e) {}
@@ -4495,6 +4504,28 @@ function applySpeakingHighlight(forceScroll) {
 
 window.onServiceStateUpdate = function(info) {
   if (!info) return;
+  if (info.level && String(info.level) !== String(state.levelFilter)) {
+    state.levelFilter = String(info.level);
+    const lvEl = document.getElementById("levelFilter");
+    if (lvEl) lvEl.value = state.levelFilter;
+    saveStorage();
+    if (state.learningMode === "seq") {
+      renderSeqRangePanel();
+      renderVocabList();
+    }
+  }
+  if (info.seqRangeMode && String(info.seqRangeMode) !== String(state.seqRangeMode)) {
+    state.seqRangeMode = String(info.seqRangeMode);
+    saveStorage();
+  }
+  if (Number(info.seqDay) > 0 && Number(info.seqDay) !== Number(state.seqDay)) {
+    state.seqDay = Number(info.seqDay);
+    saveStorage();
+    if (state.learningMode === "seq") {
+      renderSeqRangePanel();
+      renderVocabList();
+    }
+  }
   var wordEl = document.getElementById("playerWordBig");
   var subEl = document.getElementById("playerMeaningSub");
   var badgeEl = document.getElementById("playerProgressBadge");
@@ -4568,6 +4599,8 @@ function startWithList(list) {
   const payload = buildServicePayload(list);
   if (window.AndroidBridge && typeof window.AndroidBridge.startUnifiedPlaylist === "function") {
     try {
+      const lvEl = document.getElementById("levelFilter");
+      const curLv = lvEl ? String(lvEl.value || "1") : String(state.levelFilter || "1");
       window.AndroidBridge.startUnifiedPlaylist(
         JSON.stringify(payload),
         state.playOrder,
@@ -4579,7 +4612,10 @@ function startWithList(list) {
         state.loopMode,
         getEffectiveSpeakExEn(),
         getEffectiveSpeakExKo(),
-        state.voiceStyle
+        state.voiceStyle,
+        curLv,
+        Number(state.seqDay) || 1,
+        String(state.seqRangeMode || "day")
       );
       return;
     } catch (e) {}
@@ -4663,6 +4699,10 @@ function renderReviewList() {
     : `<div class="panel" style="color:var(--muted); font-size:13px;">완료 체크한 단어가 없습니다.</div>`;
 }
 
+const lvInitEl = document.getElementById("levelFilter");
+if (lvInitEl && state.levelFilter) {
+  lvInitEl.value = String(state.levelFilter);
+}
 applyVisualSettings();
 switchLearningMode(state.learningMode || "seq");
 cacheCurrentListToNative();

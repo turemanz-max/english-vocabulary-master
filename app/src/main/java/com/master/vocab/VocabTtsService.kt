@@ -540,6 +540,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             return
         }
         val item = words[wordIndex]
+        val cachePrefs = getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
         val bIntent = Intent(BROADCAST_STATE).apply {
             setPackage(packageName)
             putExtra("wordId", item.id)
@@ -552,6 +553,9 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
             putExtra("isPlaying", isPlaying)
             putExtra("isPaused", isPaused)
             putExtra("stopped", false)
+            putExtra("level", cachePrefs.getString("last_level", "1") ?: "1")
+            putExtra("seqDay", cachePrefs.getInt("last_seq_day", 1))
+            putExtra("seqRangeMode", cachePrefs.getString("last_seq_range_mode", "day") ?: "day")
         }
         sendBroadcast(bIntent)
     }
