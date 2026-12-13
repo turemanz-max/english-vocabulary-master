@@ -4549,8 +4549,12 @@ window.onServiceStateUpdate = function(info) {
   state.isPlaying = Boolean(info.isPlaying);
   state.isPaused = Boolean(info.isPaused);
   state.activeWordId = info.wordId || "";
-  var wordChanged = Boolean(state.activeWordId && state.activeWordId !== prevWordId && state.isPlaying && !state.isPaused);
-  applySpeakingHighlight(wordChanged);
+  var shouldScroll = Boolean(
+    state.activeWordId &&
+    state.activeWordId !== __lastScrolledCardId &&
+    (state.activeWordId !== prevWordId || !__lastScrolledCardId)
+  );
+  applySpeakingHighlight(shouldScroll);
 
   var activePlaying = state.isPlaying && !state.isPaused;
   var idxNum = (Number(info.wordIndex) || 0) + 1;
