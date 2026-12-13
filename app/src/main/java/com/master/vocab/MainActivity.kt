@@ -319,9 +319,24 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
         @JavascriptInterface
         fun startUnifiedPlaylist(wordsJson: String, order: String, enCount: Int, spellCount: Int, koCount: Int, speechSpeed: Float, repeats: Int, loopMode: String, speakExEn: Boolean, speakExKo: Boolean, voiceStyle: String) {
+            try {
+                context.getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
+                    .edit()
+                    .putString("last_words", wordsJson)
+                    .putString("last_order", order)
+                    .putInt("last_en_count", enCount)
+                    .putInt("last_spell_count", spellCount)
+                    .putInt("last_ko_count", koCount)
+                    .putFloat("last_speech_speed", speechSpeed)
+                    .putInt("last_repeats", repeats)
+                    .putString("last_loop", loopMode)
+                    .putBoolean("last_speak_ex_en", speakExEn)
+                    .putBoolean("last_speak_ex_ko", speakExKo)
+                    .putString("last_voice_style", voiceStyle)
+                    .apply()
+            } catch (_: Exception) {}
             val intent = Intent(context, VocabTtsService::class.java).apply {
                 action = VocabTtsService.ACTION_START_PLAYLIST
-                putExtra(VocabTtsService.EXTRA_WORDS_JSON, wordsJson)
                 putExtra(VocabTtsService.EXTRA_ORDER, order)
                 putExtra(VocabTtsService.EXTRA_EN_COUNT, enCount)
                 putExtra(VocabTtsService.EXTRA_SPELL_COUNT, spellCount)

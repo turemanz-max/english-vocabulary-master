@@ -171,7 +171,10 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         when (intent?.action) {
             ACTION_START_PLAYLIST -> {
-                val jsonStr = intent.getStringExtra(EXTRA_WORDS_JSON) ?: "[]"
+                val extraJson = intent.getStringExtra(EXTRA_WORDS_JSON)
+                val cachedJson = getSharedPreferences("VocabServiceCache", Context.MODE_PRIVATE)
+                    .getString("last_words", "[]") ?: "[]"
+                val jsonStr = if (!extraJson.isNullOrEmpty()) extraJson else cachedJson
                 playOrder = intent.getStringExtra(EXTRA_ORDER) ?: "en_ko"
                 enCount = intent.getIntExtra(EXTRA_EN_COUNT, 1)
                 spellCount = intent.getIntExtra(EXTRA_SPELL_COUNT, 0)
@@ -182,7 +185,9 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                 speakExEn = intent.getBooleanExtra(EXTRA_SPEAK_EX_EN, false)
                 speakExKo = intent.getBooleanExtra(EXTRA_SPEAK_EX_KO, false)
                 voiceStyle = intent.getStringExtra(EXTRA_VOICE_STYLE) ?: "default"
-                saveLastPlaylist(jsonStr)
+                if (!extraJson.isNullOrEmpty()) {
+                    saveLastPlaylist(jsonStr)
+                }
                 parseWords(jsonStr)
 
                 if (words.isEmpty()) {
