@@ -52834,7 +52834,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "양배추",
         "en": "We bought fresh cabbage at the local market for dinner.",
-        "en_ko": "우리는 저녁 식사를 위해 지역 시장에서 신선한 양배추를 샀다."
+        "en_ko": "우리는 저녁 식사를 위해 동네 시장에서 신선한 양배추를 샀다."
       }
     ]
   },
@@ -52851,8 +52851,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "전진하다, 발전시키다, 사전의, 앞당기다, 진보",
-        "en": "Yesterday afternoon, our study group advanced the main claim.",
-        "en_ko": "어제 오후 우리 스터디 그룹은 중심 주장을 전진했다."
+        "en": "The research team advanced the project ahead of schedule.",
+        "en_ko": "연구진은 일정을 앞당겨 프로젝트를 진전시켰다."
       }
     ]
   },
@@ -52869,8 +52869,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대머리의, 노골적인",
-        "en": "We saw a bald difference between the two cases.",
-        "en_ko": "우리는 두 사례 사이의 노골적인 차이를 확인했다."
+        "en": "The remark was a bald attempt to shift blame.",
+        "en_ko": "그 말은 책임을 떠넘기려는 노골적인 시도였다."
       }
     ]
   },
@@ -52887,8 +52887,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "요리사, 셰프",
-        "en": "We examined a chef carefully while reading the passage.",
-        "en_ko": "우리는 지문을 읽으면서 요리사를 꼼꼼히 살펴보았다."
+        "en": "The chef tasted the broth before serving it.",
+        "en_ko": "요리사는 음식을 내놓기 전에 육수 맛을 보았다."
       }
     ]
   },
@@ -52905,8 +52905,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "비난하다, 고발하다",
-        "en": "Steady practice helps students accuse key points in reading passages.",
-        "en_ko": "꾸준한 연습은 독해 지문의 핵심 요점을 비난한다 데 도움이 된다."
+        "en": "Nobody should accuse a classmate without clear proof.",
+        "en_ko": "분명한 증거 없이 반 친구를 비난해서는 안 된다."
       }
     ]
   },
@@ -52923,8 +52923,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "맨발로",
-        "en": "We reviewed the notes barefoot before taking the practice test.",
-        "en_ko": "우리는 모의 문제를 풀기 전에 노트를 맨발로 검토했다."
+        "en": "Kids love walking barefoot on the warm sand.",
+        "en_ko": "아이들은 따뜻한 모래사장을 맨발로 걷는 것을 좋아한다."
       }
     ]
   },
@@ -52941,8 +52941,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상업적인, 광고",
-        "en": "We saw a commercial difference between the two cases.",
-        "en_ko": "우리는 두 사례 사이의 상업적인 차이를 확인했다."
+        "en": "The show ran a short commercial break between scenes.",
+        "en_ko": "그 프로그램은 장면 사이에 짧은 광고 시간을 내보냈다."
       }
     ]
   },
@@ -52959,8 +52959,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "결석한, 없는",
-        "en": "Taking an absent approach helps clarify the main idea.",
-        "en_ko": "결석한 접근을 취하면 중심 생각을 분명히 하는 데 도움이 된다."
+        "en": "Three students were absent from class due to illness.",
+        "en_ko": "세 명의 학생이 아파서 수업에 결석했다."
       }
     ]
   },
@@ -52977,8 +52977,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소책자",
-        "en": "Understanding a booklet helps trace how a writer develops an argument.",
-        "en_ko": "소책자를 이해하면 글쓴이가 논증을 전개하는 과정을 따라갈 수 있다."
+        "en": "The museum handed out a helpful booklet at the entrance.",
+        "en_ko": "박물관은 입구에서 유용한 소책자를 나누어 주었다."
       }
     ]
   },
@@ -52995,8 +52995,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무심코, 격식 없이",
-        "en": "We reviewed the notes casually before taking the practice test.",
-        "en_ko": "우리는 모의 문제를 풀기 전에 노트를 무심코 검토했다."
+        "en": "He casually mentioned the trip during lunch.",
+        "en_ko": "그는 점심시간에 여행 이야기를 무심코 꺼냈다."
       }
     ]
   },
@@ -53013,8 +53013,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "어색하게",
-        "en": "Study habits have shifted awkwardly in recent years.",
-        "en_ko": "학습 습관은 최근 몇 년 사이 어색하게 달라져 왔다."
+        "en": "She paused awkwardly when asked a sudden question.",
+        "en_ko": "그녀는 갑작스러운 질문을 받자 어색하게 멈칫했다."
       }
     ]
   },
@@ -53031,8 +53031,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "몹시, 쓰라리게",
-        "en": "The speaker explained the idea bitterly during the seminar.",
-        "en_ko": "발표자는 세미나 동안 그 생각을 몹시 설명했다."
+        "en": "The cold wind blew bitterly across the empty field.",
+        "en_ko": "찬바람이 텅 빈 들판 위로 매섭게 불었다."
       }
     ]
   },
@@ -53049,8 +53049,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "묘지",
-        "en": "Understanding a cemetery helps trace how a writer develops an argument.",
-        "en_ko": "묘지를 이해하면 글쓴이가 논증을 전개하는 과정을 따라갈 수 있다."
+        "en": "Old stone markers lined the quiet cemetery path.",
+        "en_ko": "오래된 석비들이 조용한 묘지 산책로를 따라 늘어서 있었다."
       }
     ]
   },
@@ -53067,8 +53067,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상승, 오르막",
-        "en": "Careful readers notice how an ascent shapes the tone of a paragraph.",
-        "en_ko": "꼼꼼한 독자는 상승이 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "The hikers took a steady ascent up the rocky ridge.",
+        "en_ko": "등산객들은 바위 능선을 따라 꾸준히 오르막길을 올랐다."
       }
     ]
   },
@@ -53085,8 +53085,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "피를 흘리다",
-        "en": "Careful reading makes it easier to bleed subtle shifts in meaning.",
-        "en_ko": "꼼꼼히 읽으면 의미의 미묘한 변화를 피를 흘리는다 더 쉬워진다."
+        "en": "Clean the scrape right away if it starts to bleed.",
+        "en_ko": "상처에서 피가 나기 시작하면 바로 닦아 내세요."
       }
     ]
   },
@@ -53103,8 +53103,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "큰 동굴",
-        "en": "We examined a cavern carefully while reading the passage.",
-        "en_ko": "우리는 지문을 읽으면서 큰 동굴을 꼼꼼히 살펴보았다."
+        "en": "We explored a cool, damp cavern inside the limestone hill.",
+        "en_ko": "우리는 석회암 언덕 안의 서늘하고 습한 동굴을 탐험했다."
       }
     ]
   },
@@ -53121,8 +53121,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "관리하다, 집행하다, 투여하다",
-        "en": "Steady practice helps students administer key points in reading passages.",
-        "en_ko": "꾸준한 연습은 독해 지문의 핵심 요점을 관리한다 데 도움이 된다."
+        "en": "The nurse will administer the eye drops after lunch.",
+        "en_ko": "간호사는 점심 식사 후에 안약을 투여할 것이다."
       }
     ]
   },
@@ -53139,8 +53139,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유익한, 이로운",
-        "en": "The passage offers a beneficial view on a complex topic.",
-        "en_ko": "그 지문은 복잡한 주제에 대해 유익한 관점을 보여 준다."
+        "en": "Taking short study breaks is beneficial for long-term memory.",
+        "en_ko": "짧은 휴식을 취하는 것은 장기 기억에 유익하다."
       }
     ]
   },
@@ -53157,8 +53157,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유치한",
-        "en": "We saw a childish difference between the two cases.",
-        "en_ko": "우리는 두 사례 사이의 유치한 차이를 확인했다."
+        "en": "Throwing a tantrum over a small loss seemed childish.",
+        "en_ko": "작은 패배에 떼를 쓰는 것은 유치해 보였다."
       }
     ]
   },
@@ -53175,8 +53175,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "찬사하다, 환호하다",
-        "en": "We decided to acclaim the key evidence before concluding.",
-        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 찬사했다."
+        "en": "The novel earned wide acclaim from literary critics.",
+        "en_ko": "그 소설은 문학평론가들로부터 폭넓은 찬사를 받았다."
       }
     ]
   },
@@ -53193,8 +53193,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뇌물, 뇌물을 주다",
-        "en": "Understanding a bribe helps trace how a writer develops an argument.",
-        "en_ko": "뇌물을 이해하면 글쓴이가 논증을 전개하는 과정을 따라갈 수 있다."
+        "en": "The story showed how an honest official refused a bribe.",
+        "en_ko": "그 이야기는 청렴한 관리가 뇌물을 거절한 과정을 보여 주었다."
       }
     ]
   },
@@ -53211,8 +53211,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "완전히, 전적으로",
-        "en": "We reviewed the notes completely before taking the practice test.",
-        "en_ko": "우리는 모의 문제를 풀기 전에 노트를 완전히 검토했다."
+        "en": "She completely forgot to save her draft before closing the file.",
+        "en_ko": "그녀는 파일을 닫기 전에 초안을 저장하는 것을 완전히 깜빡했다."
       }
     ]
   },
@@ -53229,8 +53229,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "단호한, 자기주장이 강한",
-        "en": "We saw an assertive difference between the two cases.",
-        "en_ko": "우리는 두 사례 사이의 단호한 차이를 확인했다."
+        "en": "An assertive speaker states ideas clearly without being rude.",
+        "en_ko": "주관이 뚜렷한 화자는 무례하지 않으면서도 생각을 분명히 밝힌다."
       }
     ]
   },
@@ -53247,8 +53247,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "용감하게",
-        "en": "The climber moved bravely along the rocky ridge.",
-        "en_ko": "그 등산객은 바위 능선을 따라 용감하게 나아갔다."
+        "en": "The firefighter walked bravely into the smoky hallway.",
+        "en_ko": "소방관은 연기 자욱한 복도로 용감하게 걸어 들어갔다."
       }
     ]
   },
@@ -53265,8 +53265,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "캡슐",
-        "en": "The researcher placed a small capsule inside the test chamber.",
-        "en_ko": "연구진은 시험 장치 안에 작은 캡슐을 넣었다."
+        "en": "The doctor prescribed a small capsule to take with water.",
+        "en_ko": "의사는 물과 함께 복용할 작은 캡슐약을 처방했다."
       }
     ]
   },
@@ -53283,8 +53283,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~ 옆에, 나란히",
-        "en": "The new chart appeared alongside the main text in the report.",
-        "en_ko": "그 새 도표는 보고서에서 본문 옆에 나란히 실렸다."
+        "en": "The chart appeared alongside the main article.",
+        "en_ko": "그 도표는 본문 기사 옆에 나란히 실렸다."
       }
     ]
   },
@@ -53301,8 +53301,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "진부한, 평범한",
-        "en": "We saw a banal difference between the two cases.",
-        "en_ko": "우리는 두 사례 사이의 진부한 차이를 확인했다."
+        "en": "The joke felt banal because we had heard it many times.",
+        "en_ko": "그 농담은 여러 번 들었던 탓에 진부하게 느껴졌다."
       }
     ]
   },
@@ -53319,8 +53319,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "복잡한, 복합단지",
-        "en": "Taking a complex approach helps clarify the main idea.",
-        "en_ko": "복잡한 접근을 취하면 중심 생각을 분명히 하는 데 도움이 된다."
+        "en": "The puzzle looked simple at first, but the rules were complex.",
+        "en_ko": "그 퍼즐은 처음엔 쉬워 보였지만 규칙이 복잡했다."
       }
     ]
   },
@@ -53337,8 +53337,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "아주 좋아하다, 흠모하다",
-        "en": "Steady practice helps students adore key points in reading passages.",
-        "en_ko": "꾸준한 연습은 독해 지문의 핵심 요점을 아주 좋아한다 데 도움이 된다."
+        "en": "Many people adore spending quiet mornings in the garden.",
+        "en_ko": "많은 사람이 정원에서 조용한 아침을 보내는 것을 몹시 좋아한다."
       }
     ]
   },
@@ -53355,8 +53355,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "불매 운동을 하다, 거부하다",
-        "en": "Yesterday afternoon, our study group boycotted the main claim.",
-        "en_ko": "어제 오후 우리 스터디 그룹은 중심 주장을 불매 운동했다."
+        "en": "Some shoppers decided to boycott the store over rising prices.",
+        "en_ko": "일부 소비자들은 가격 인상에 항의해 그 매장을 불매하기로 했다."
       }
     ]
   },
@@ -53373,8 +53373,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "운전기사",
-        "en": "In reading passages, a chauffeur often signals a shift in reasoning.",
-        "en_ko": "독해 지문에서 운전기사가 추론의 흐름이 바뀌는 신호가 되기도 한다."
+        "en": "A chauffeur drove the guests from the hotel to the hall.",
+        "en_ko": "운전기사가 손님들을 호텔에서 회관까지 모셔다드렸다."
       }
     ]
   },
@@ -53391,8 +53391,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "진정한, 진짜의",
-        "en": "Taking an authentic approach helps clarify the main idea.",
-        "en_ko": "진정한 접근을 취하면 중심 생각을 분명히 하는 데 도움이 된다."
+        "en": "The museum displays authentic tools from everyday life.",
+        "en_ko": "그 박물관은 일상생활에서 쓰던 진품 도구들을 전시한다."
       }
     ]
   },
@@ -53409,8 +53409,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "신체의",
-        "en": "Researchers found a bodily pattern in the recent data.",
-        "en_ko": "연구진은 최근 자료에서 신체의 양상을 발견했다."
+        "en": "Physical exercise improves both mental clarity and bodily stamina.",
+        "en_ko": "신체 운동은 정신의 명료함과 육체적 지구력을 모두 높여 준다."
       }
     ]
   },
@@ -53427,8 +53427,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "식민지의",
-        "en": "The passage offers a colonial view on a complex topic.",
-        "en_ko": "그 지문은 복잡한 주제에 대해 식민지의 관점을 보여 준다."
+        "en": "Old maps showed how colonial trade routes had shifted.",
+        "en_ko": "오래된 지도는 식민지 무역로가 어떻게 변했는지 보여 주었다."
       }
     ]
   },
@@ -53445,8 +53445,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "삼가다, 기권하다",
-        "en": "Careful reading makes it easier to abstain subtle shifts in meaning.",
-        "en_ko": "꼼꼼히 읽으면 의미의 미묘한 변화를 삼가는다 더 쉬워진다."
+        "en": "He chose to abstain from sweets during the training month.",
+        "en_ko": "그는 훈련 기간 한 달 동안 단것을 삼가기로 했다."
       }
     ]
   },
@@ -53463,8 +53463,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "밝게, 환하게",
-        "en": "The speaker explained the idea brightly during the seminar.",
-        "en_ko": "발표자는 세미나 동안 그 생각을 밝게 설명했다."
+        "en": "Morning sunlight shone brightly across the classroom floor.",
+        "en_ko": "아침 햇살이 교실 바닥 위로 환하게 비쳤다."
       }
     ]
   },
@@ -53481,8 +53481,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "주로",
-        "en": "The writer revised the argument chiefly to sharpen the point.",
-        "en_ko": "글쓴이는 요점을 날카롭게 살리기 위해 논증을 주로 다듬었다."
+        "en": "The report focused chiefly on how study habits changed.",
+        "en_ko": "그 보고서는 주로 공부 습관이 어떻게 달라졌는지에 초점을 맞췄다."
       }
     ]
   },
@@ -53499,8 +53499,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "떨어져, 따로",
-        "en": "We observed apart activity during the field study.",
-        "en_ko": "우리는 현장 조사 중에 떨어져 움직임을 확인했다."
+        "en": "We set the reference books apart from the practice workbooks.",
+        "en_ko": "우리는 참고서를 연습용 문제집과 따로 떼어 두었다."
       }
     ]
   },
@@ -53517,8 +53517,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기초, 근거, 기준",
-        "en": "In reading passages, a basis often signals a shift in reasoning.",
-        "en_ko": "독해 지문에서 기초가 추론의 흐름이 바뀌는 신호가 되기도 한다."
+        "en": "Good evidence is the basis of a strong argument.",
+        "en_ko": "탄탄한 근거는 설득력 있는 논증의 바탕이다."
       }
     ]
   },
@@ -53535,8 +53535,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "화학",
-        "en": "We examined a chemistry carefully while reading the passage.",
-        "en_ko": "우리는 지문을 읽으면서 화학을 꼼꼼히 살펴보았다."
+        "en": "Our class ran a simple chemistry test in the lab.",
+        "en_ko": "우리 반은 실험실에서 간단한 화학 실험을 진행했다."
       }
     ]
   },
@@ -53553,8 +53553,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무관심, 냉담",
-        "en": "Understanding an apathy helps trace how a writer develops an argument.",
-        "en_ko": "무관심을 이해하면 글쓴이가 논증을 전개하는 과정을 따라갈 수 있다."
+        "en": "Too much apathy can slow down a group project.",
+        "en_ko": "무관심이 지나치면 조별 과제의 진도가 느려질 수 있다."
       }
     ]
   },
@@ -53571,8 +53571,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "포위하다, 에워싸다",
-        "en": "Yesterday afternoon, our study group besieged the main claim.",
-        "en_ko": "어제 오후 우리 스터디 그룹은 중심 주장을 포위했다."
+        "en": "Historians studied how ancient towns were besieged in winter.",
+        "en_ko": "역사가들은 고대 도시들이 겨울에 어떻게 포위되었는지 연구했다."
       }
     ]
   },
@@ -53589,8 +53589,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "편안한",
-        "en": "We saw a comfortable difference between the two cases.",
-        "en_ko": "우리는 두 사례 사이의 편안한 차이를 확인했다."
+        "en": "This reading chair is comfortable enough for long study sessions.",
+        "en_ko": "이 독서용 의자는 오래 공부하기에 충분히 편안하다."
       }
     ]
   },
@@ -53607,8 +53607,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "권한을 부여하다, 승인하다",
-        "en": "We decided to authorize the key evidence before concluding.",
-        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 권한을 부여했다."
+        "en": "The principal must authorize any overnight trip in advance.",
+        "en_ko": "교장 선생님은 1박 이상 여행을 사전에 승인해야 한다."
       }
     ]
   },
@@ -53625,8 +53625,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~ 너머에, 그 이상으로",
-        "en": "The writer revised the argument beyond to sharpen the point.",
-        "en_ko": "글쓴이는 요점을 날카롭게 살리기 위해 논증을 너머에 다듬었다."
+        "en": "The mountain trail leads beyond the ridge into a valley.",
+        "en_ko": "그 산길은 능선을 지나 계곡으로 이어진다."
       }
     ]
   },
@@ -53643,8 +53643,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "싸게",
-        "en": "We reviewed the notes cheaply before taking the practice test.",
-        "en_ko": "우리는 모의 문제를 풀기 전에 노트를 싸게 검토했다."
+        "en": "Buying in bulk can help you get supplies cheaply.",
+        "en_ko": "대량으로 구매하면 학용품을 저렴하게 구하는 데 도움이 된다."
       }
     ]
   },
@@ -53661,8 +53661,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "어디든",
-        "en": "Study habits have shifted anywhere in recent years.",
-        "en_ko": "학습 습관은 최근 몇 년 사이 어디든 달라져 왔다."
+        "en": "You can look up word meanings almost anywhere on your phone.",
+        "en_ko": "휴대전화로 거의 어디서나 단어 뜻을 찾아볼 수 있다."
       }
     ]
   },
@@ -53679,8 +53679,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "눈가리개",
-        "en": "We examined a blindfold carefully while reading the passage.",
-        "en_ko": "우리는 지문을 읽으면서 눈가리개를 꼼꼼히 살펴보았다."
+        "en": "Players put on a blindfold before starting the guessing game.",
+        "en_ko": "참가자들은 추측 게임을 시작하기 전에 안대를 착용했다."
       }
     ]
   },
@@ -53697,8 +53697,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "순결한, 간소한",
-        "en": "Researchers found a chaste pattern in the recent data.",
-        "en_ko": "연구진은 최근 자료에서 순결한 양상을 발견했다."
+        "en": "The story praised a chaste life free of greed.",
+        "en_ko": "그 이야기는 탐욕에서 벗어난 순결한 삶을 칭송했다."
       }
     ]
   },
@@ -53715,8 +53715,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "중재하다",
-        "en": "Yesterday afternoon, our study group arbitrated the main claim.",
-        "en_ko": "어제 오후 우리 스터디 그룹은 중심 주장을 중재했다."
+        "en": "A neutral teacher helped arbitrate the disagreement between the two teams.",
+        "en_ko": "중립적인 선생님이 두 팀의 이견을 중재하도록 도왔다."
       }
     ]
   },
@@ -53733,8 +53733,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "대비하다, 버팀목",
-        "en": "Careful reading makes it easier to brace subtle shifts in meaning.",
-        "en_ko": "꼼꼼히 읽으면 의미의 미묘한 변화를 대비한다 더 쉬워진다."
+        "en": "Hikers had to brace themselves against the gusty wind.",
+        "en_ko": "등산객들은 돌풍에 대비해 몸을 단단히 버텨야 했다."
       }
     ]
   },
@@ -53751,8 +53751,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "비교적",
-        "en": "The speaker explained the idea comparatively during the seminar.",
-        "en_ko": "발표자는 세미나 동안 그 생각을 비교적 설명했다."
+        "en": "This passage is comparatively short, so we can read it fast.",
+        "en_ko": "이 지문은 비교적 짧아서 빨리 읽을 수 있다."
       }
     ]
   },
@@ -53769,8 +53769,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "활동적인, 적극적인, 능동의",
-        "en": "Researchers found an active pattern in the recent data.",
-        "en_ko": "연구진은 최근 자료에서 활동적인 양상을 발견했다."
+        "en": "Staying active in the afternoon helps you sleep better at night.",
+        "en_ko": "오후에 몸을 움직이면 밤에 잠을 더 잘 자게 된다."
       }
     ]
   },
@@ -53787,8 +53787,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "곰곰이 생각하다, 새끼",
-        "en": "Yesterday afternoon, our study group brooded the main claim.",
-        "en_ko": "어제 오후 우리 스터디 그룹은 중심 주장을 곰곰이 생각했다."
+        "en": "The bird sat quietly in its nest to brood over the eggs.",
+        "en_ko": "그 새는 둥지에 가만히 앉아 알을 품었다."
       }
     ]
   },
@@ -53805,8 +53805,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "불평하다, 항의하다",
-        "en": "Careful reading makes it easier to complain subtle shifts in meaning.",
-        "en_ko": "꼼꼼히 읽으면 의미의 미묘한 변화를 불평한다 더 쉬워진다."
+        "en": "Students sometimes complain when assignments are due on Monday.",
+        "en_ko": "과제 마감일이 월요일이면 학생들이 가끔 불만을 털어놓는다."
       }
     ]
   },
@@ -53823,8 +53823,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "연상하다, 어울리다, 동료",
-        "en": "We decided to associate the key evidence before concluding.",
-        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 연상했다."
+        "en": "People often associate autumn with crisp air and falling leaves.",
+        "en_ko": "사람들은 흔히 가을을 선선한 공기와 낙엽과 연관 짓는다."
       }
     ]
   },
@@ -53841,8 +53841,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "양자 간의, 쌍방의",
-        "en": "Researchers found a bilateral pattern in the recent data.",
-        "en_ko": "연구진은 최근 자료에서 양자 간의 양상을 발견했다."
+        "en": "The two countries signed a bilateral agreement on clean energy.",
+        "en_ko": "두 국가는 청정 에너지에 관한 양자 협정에 서명했다."
       }
     ]
   },
@@ -53859,8 +53859,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "후보자, 지원자",
-        "en": "Careful readers notice how a candidate shapes the tone of a paragraph.",
-        "en_ko": "꼼꼼한 독자는 후보자가 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "Each candidate shared a clear plan before the class vote.",
+        "en_ko": "학급 투표 전에 각 후보가 명확한 계획을 밝혔다."
       }
     ]
   },
@@ -53877,8 +53877,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "화살, 화살표",
-        "en": "In reading passages, an arrow often signals a shift in reasoning.",
-        "en_ko": "독해 지문에서 화살이 추론의 흐름이 바뀌는 신호가 되기도 한다."
+        "en": "A small arrow on the map showed the walking direction.",
+        "en_ko": "지도 위의 작은 화살표가 걷는 방향을 가리켰다."
       }
     ]
   },
@@ -53895,8 +53895,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "흠, 결점",
-        "en": "We examined a blemish carefully while reading the passage.",
-        "en_ko": "우리는 지문을 읽으면서 흠을 꼼꼼히 살펴보았다."
+        "en": "A tiny blemish on the cover did not affect the pages inside.",
+        "en_ko": "표지의 작은 흠집은 안쪽 페이지에 영향을 주지 않았다."
       }
     ]
   },
@@ -53913,8 +53913,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "재잘거리다, 수다",
-        "en": "Steady practice helps students chatter key points in reading passages.",
-        "en_ko": "꾸준한 연습은 독해 지문의 핵심 요점을 재잘거리는다 데 도움이 된다."
+        "en": "Quiet chatter filled the hallway right after the bell rang.",
+        "en_ko": "종이 울린 직후 복도에 조용한 말소리가 가득 찼다."
       }
     ]
   },
@@ -53931,8 +53931,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "천문학자",
-        "en": "Careful readers notice how an astronomer shapes the tone of a paragraph.",
-        "en_ko": "꼼꼼한 독자는 천문학자가 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "An astronomer uses a telescope to observe distant stars.",
+        "en_ko": "천문학자는 먼 별들을 관측하기 위해 망원경을 사용한다."
       }
     ]
   },
@@ -53949,8 +53949,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "편향된",
-        "en": "We saw a biased difference between the two cases.",
-        "en_ko": "우리는 두 사례 사이의 편향된 차이를 확인했다."
+        "en": "A biased report leaves out facts that challenge one side.",
+        "en_ko": "편향된 보도는 한쪽 입장에 반하는 사실을 빠뜨린다."
       }
     ]
   },
@@ -53967,8 +53967,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "세기, 100년",
-        "en": "We examined a century carefully while reading the passage.",
-        "en_ko": "우리는 지문을 읽으면서 세기를 꼼꼼히 살펴보았다."
+        "en": "The old stone bridge has stood for more than a century.",
+        "en_ko": "그 오래된 돌다리는 한 세기가 넘도록 서 있다."
       }
     ]
   },
@@ -53985,8 +53985,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "복수하다",
-        "en": "Steady practice helps students avenge key points in reading passages.",
-        "en_ko": "꾸준한 연습은 독해 지문의 핵심 요점을 복수한다 데 도움이 된다."
+        "en": "In the story, the hero set out to avenge a fallen friend.",
+        "en_ko": "이야기 속에서 주인공은 쓰러진 친구의 원수를 갚으러 나섰다."
       }
     ]
   },
@@ -54003,8 +54003,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "쾅 치다, 굉음",
-        "en": "Yesterday afternoon, our study group banged the main claim.",
-        "en_ko": "어제 오후 우리 스터디 그룹은 중심 주장을 쾅 치었다."
+        "en": "The heavy door closed with a loud bang in the wind.",
+        "en_ko": "바람에 무거운 문이 쾅 소리를 내며 닫혔다."
       }
     ]
   },
@@ -54021,8 +54021,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "칭찬하다, 추천하다",
-        "en": "Careful reading makes it easier to commend subtle shifts in meaning.",
-        "en_ko": "꼼꼼히 읽으면 의미의 미묘한 변화를 칭찬한다 더 쉬워진다."
+        "en": "The teacher went on to commend the class for steady effort.",
+        "en_ko": "선생님은 이어서 꾸준한 노력에 대해 반을 칭찬하셨다."
       }
     ]
   },
@@ -54039,8 +54039,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "게다가, 추가로",
-        "en": "The speaker explained the idea additionally during the seminar.",
-        "en_ko": "발표자는 세미나 동안 그 생각을 게다가 설명했다."
+        "en": "Additionally, we added short review notes to each chapter.",
+        "en_ko": "게다가 우리는 각 단원에 짧은 복습 노트를 더했다."
       }
     ]
   },
@@ -54057,8 +54057,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "간신히, 거의 ~ 않다",
-        "en": "The writer revised the argument barely to sharpen the point.",
-        "en_ko": "글쓴이는 요점을 날카롭게 살리기 위해 논증을 간신히 다듬었다."
+        "en": "It was raining so hard that we could barely see the road.",
+        "en_ko": "비가 너무 세차게 내려서 도로가 거의 보이지 않을 지경이었다."
       }
     ]
   },
@@ -54075,8 +54075,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "침팬지",
-        "en": "Careful readers notice how a chimpanzee shapes the tone of a paragraph.",
-        "en_ko": "꼼꼼한 독자는 침팬지가 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "We watched a short clip about how a chimpanzee uses tools.",
+        "en_ko": "우리는 침팬지가 도구를 사용하는 법에 관한 짧은 영상을 보았다."
       }
     ]
   },
@@ -54093,8 +54093,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "짜증 나게 하다, 괴롭히다",
-        "en": "Careful reading makes it easier to annoy subtle shifts in meaning.",
-        "en_ko": "꼼꼼히 읽으면 의미의 미묘한 변화를 짜증 나게한다 더 쉬워진다."
+        "en": "Loud alarms in the hallway can annoy people nearby.",
+        "en_ko": "복도의 큰 알람 소리는 주변 사람들을 거슬리게 할 수 있다."
       }
     ]
   },
@@ -54111,8 +54111,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "배신하다, 드러내다",
-        "en": "We decided to betray the key evidence before concluding.",
-        "en_ko": "우리는 결론을 내리기 전에 핵심 근거를 배신했다."
+        "en": "A true friend will never betray your trust.",
+        "en_ko": "진정한 친구는 결코 당신의 신뢰를 저버리지 않을 것이다."
       }
     ]
   },
@@ -54129,8 +54129,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "밤, 밤나무",
-        "en": "Understanding a chestnut helps trace how a writer develops an argument.",
-        "en_ko": "밤을 이해하면 글쓴이가 논증을 전개하는 과정을 따라갈 수 있다."
+        "en": "We roasted sweet chestnut snacks over the autumn fire.",
+        "en_ko": "우리는 가을 불씨에 달콤한 밤 간식을 구웠다."
       }
     ]
   },
@@ -54147,8 +54147,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "적극적으로, 활발히",
-        "en": "We reviewed the notes actively before taking the practice test.",
-        "en_ko": "우리는 모의 문제를 풀기 전에 노트를 적극적으로 검토했다."
+        "en": "Students who participate actively remember lessons much longer.",
+        "en_ko": "적극적으로 참여하는 학생들은 수업을 훨씬 더 오래 기억한다."
       }
     ]
   },
@@ -54165,8 +54165,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "꽃다발",
-        "en": "In reading passages, a bouquet often signals a shift in reasoning.",
-        "en_ko": "독해 지문에서 꽃다발이 추론의 흐름이 바뀌는 신호가 되기도 한다."
+        "en": "She brought a fresh bouquet of flowers to the graduation.",
+        "en_ko": "그녀는 졸업식에 싱그러운 꽃다발을 가져왔다."
       }
     ]
   },
@@ -54183,8 +54183,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~에 관하여",
-        "en": "The speaker explained the idea concerning during the seminar.",
-        "en_ko": "발표자는 세미나 동안 그 생각을 에 관하여 설명했다."
+        "en": "The notice gave key details concerning the schedule change.",
+        "en_ko": "그 공지는 일정 변경에 관한 핵심 세부 사항을 알려 주었다."
       }
     ]
   },
@@ -54201,8 +54201,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계좌, 설명, 고려, 차지하다",
-        "en": "Understanding an account helps trace how a writer develops an argument.",
-        "en_ko": "계좌를 이해하면 글쓴이가 논증을 전개하는 과정을 따라갈 수 있다."
+        "en": "Keep a daily account of the new words you review.",
+        "en_ko": "복습한 새 단어에 대한 일일 기록을 남겨 두세요."
       }
     ]
   },
@@ -54219,8 +54219,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가슴, 품",
-        "en": "Careful readers notice how a bosom shapes the tone of a paragraph.",
-        "en_ko": "꼼꼼한 독자는 가슴이 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "The poem spoke of comfort held close to one's bosom.",
+        "en_ko": "그 시는 품 안에 꼭 끌어안은 위로에 대해 노래했다."
       }
     ]
   },
@@ -54237,8 +54237,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "탄수화물",
-        "en": "In reading passages, a carbohydrate often signals a shift in reasoning.",
-        "en_ko": "독해 지문에서 탄수화물이 추론의 흐름이 바뀌는 신호가 되기도 한다."
+        "en": "Rice and bread provide the main carbohydrate energy in meals.",
+        "en_ko": "쌀과 빵은 식사에서 주된 탄수화물 에너지를 공급한다."
       }
     ]
   },
@@ -54255,8 +54255,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "정확한, 정밀한",
-        "en": "Taking an accurate approach helps clarify the main idea.",
-        "en_ko": "정확한 접근을 취하면 중심 생각을 분명히 하는 데 도움이 된다."
+        "en": "An accurate summary captures the main point without distortion.",
+        "en_ko": "정확한 요약은 왜곡 없이 중심 요점을 담아낸다."
       }
     ]
   },
@@ -54273,8 +54273,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칼날, 잎사귀",
-        "en": "Understanding a blade helps trace how a writer develops an argument.",
-        "en_ko": "칼날을 이해하면 글쓴이가 논증을 전개하는 과정을 따라갈 수 있다."
+        "en": "Carefully wipe the blade dry after cutting fruit.",
+        "en_ko": "과일을 자른 뒤에는 칼날을 조심스럽게 물기 없이 닦으세요."
       }
     ]
   },
@@ -54291,8 +54291,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "조각하다, 새기다",
-        "en": "Yesterday afternoon, our study group carved the main claim.",
-        "en_ko": "어제 오후 우리 스터디 그룹은 중심 주장을 조각했다."
+        "en": "Artists carve detailed patterns into smooth blocks of wood.",
+        "en_ko": "예술가들은 매끄러운 나무 토막에 정교한 무늬를 새긴다."
       }
     ]
   },
@@ -54309,8 +54309,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "불안하게, 간절히",
-        "en": "Study habits have shifted anxiously in recent years.",
-        "en_ko": "학습 습관은 최근 몇 년 사이 불안하게 달라져 왔다."
+        "en": "Students waited anxiously for the test scores to be posted.",
+        "en_ko": "학생들은 시험 성적이 게시되기를 초조하게 기다렸다."
       }
     ]
   },
@@ -54327,8 +54327,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대담한, 굵은",
-        "en": "Taking a bold approach helps clarify the main idea.",
-        "en_ko": "대담한 접근을 취하면 중심 생각을 분명히 하는 데 도움이 된다."
+        "en": "A bold headline helps readers spot the main topic fast.",
+        "en_ko": "과감한 제목은 독자가 중심 주제를 빠르게 파악하도록 돕는다."
       }
     ]
   },
@@ -54345,8 +54345,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "쾌활하게",
-        "en": "The writer revised the argument cheerfully to sharpen the point.",
-        "en_ko": "글쓴이는 요점을 날카롭게 살리기 위해 논증을 쾌활하게 다듬었다."
+        "en": "She greeted everyone cheerfully at the start of morning class.",
+        "en_ko": "그녀는 아침 수업 시작 때 모두에게 밝게 인사했다."
       }
     ]
   },
@@ -54363,8 +54363,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "청소년, 청소년기의",
-        "en": "Careful readers notice how an adolescent shapes the tone of a paragraph.",
-        "en_ko": "꼼꼼한 독자는 청소년이 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "An adolescent learner often benefits from clear study routines.",
+        "en_ko": "청소년기 학습자는 명확한 학습 루틴의 도움을 받는 경우가 많다."
       }
     ]
   },
@@ -54381,8 +54381,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "대체로, 폭넓게",
-        "en": "Study habits have shifted broadly in recent years.",
-        "en_ko": "학습 습관은 최근 몇 년 사이 대체로 달라져 왔다."
+        "en": "The article broadly outlines how habits shape daily life.",
+        "en_ko": "그 기사는 습관이 일상을 어떻게 만드는지 개괄적으로 설명한다."
       }
     ]
   },
@@ -54399,8 +54399,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대성당",
-        "en": "We examined a cathedral carefully while reading the passage.",
-        "en_ko": "우리는 지문을 읽으면서 대성당을 꼼꼼히 살펴보았다."
+        "en": "Visitors admired the tall stained glass inside the old cathedral.",
+        "en_ko": "방문객들은 오래된 대성당 안의 높은 스테인드글라스를 감탄하며 보았다."
       }
     ]
   },
@@ -54417,8 +54417,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불안해하는, 갈망하는",
-        "en": "Researchers found an anxious pattern in the recent data.",
-        "en_ko": "연구진은 최근 자료에서 불안해하는 양상을 발견했다."
+        "en": "It is natural to feel anxious before your first speech.",
+        "en_ko": "첫 발표 전에 불안감을 느끼는 것은 자연스러운 일이다."
       }
     ]
   },
@@ -54435,8 +54435,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기압계, 지표",
-        "en": "Careful readers notice how a barometer shapes the tone of a paragraph.",
-        "en_ko": "꼼꼼한 독자는 기압계가 문단의 어조를 어떻게 형성하는지 살핀다."
+        "en": "A barometer helps weather watchers track shifts in air pressure.",
+        "en_ko": "기압계는 기상 관측자가 기압 변화를 추적하도록 돕는다."
       }
     ]
   },
@@ -54453,8 +54453,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "숨기다, 감추다",
-        "en": "Careful reading makes it easier to conceal subtle shifts in meaning.",
-        "en_ko": "꼼꼼히 읽으면 의미의 미묘한 변화를 숨기는다 더 쉬워진다."
+        "en": "A calm expression can conceal nervousness during a talk.",
+        "en_ko": "차분한 표정은 발표 중 긴장감을 감출 수 있다."
       }
     ]
   },
@@ -54471,8 +54471,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "정확하게",
-        "en": "The speaker explained the idea accurately during the seminar.",
-        "en_ko": "발표자는 세미나 동안 그 생각을 정확하게 설명했다."
+        "en": "Always pronounce new words accurately before moving on.",
+        "en_ko": "다음으로 넘어가기 전에 항상 새 단어를 정확하게 발음하세요."
       }
     ]
   },
@@ -54489,8 +54489,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "학사, 독신남",
-        "en": "Understanding a bachelor helps trace how a writer develops an argument.",
-        "en_ko": "학사를 이해하면 글쓴이가 논증을 전개하는 과정을 따라갈 수 있다."
+        "en": "The bachelor lived in a small apartment near the park.",
+        "en_ko": "그 총각은 공원 근처의 작은 아파트에 살았다."
       }
     ]
   },
@@ -54507,8 +54507,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "시민의, 도시의",
-        "en": "The passage offers a civic view on a complex topic.",
-        "en_ko": "그 지문은 복잡한 주제에 대해 시민의 관점을 보여 준다."
+        "en": "Good civic habits start with respecting shared spaces.",
+        "en_ko": "바람직한 시민 의식은 공유 공간을 존중하는 데서 시작된다."
       }
     ]
   },
@@ -54525,8 +54525,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "애정, 호감",
-        "en": "In reading passages, an affection often signals a shift in reasoning.",
-        "en_ko": "독해 지문에서 애정이 추론의 흐름이 바뀌는 신호가 되기도 한다."
+        "en": "The puppy showed strong affection toward everyone in the family.",
+        "en_ko": "그 강아지는 가족 모두에게 깊은 애정을 보였다."
       }
     ]
   },
@@ -54543,8 +54543,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~의 바로 아래에",
-        "en": "The speaker explained the idea beneath during the seminar.",
-        "en_ko": "발표자는 세미나 동안 그 생각을 의 바로 아래에 설명했다."
+        "en": "Cool moss grew beneath the shade of the tall oaks.",
+        "en_ko": "키 큰 참나무 그늘 아래로 서늘한 이끼가 자랐다."
       }
     ]
   },
@@ -54561,8 +54561,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "정화하다, 깨끗이 하다",
-        "en": "Steady practice helps students cleanse key points in reading passages.",
-        "en_ko": "꾸준한 연습은 독해 지문의 핵심 요점을 정화한다 데 도움이 된다."
+        "en": "Wash your face gently to cleanse away sweat after running.",
+        "en_ko": "달린 뒤 땀을 씻어 내기 위해 얼굴을 부드럽게 닦으세요."
       }
     ]
   },
@@ -54579,8 +54579,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "성취하다, 완수하다",
-        "en": "Yesterday afternoon, our study group accomplished the main claim.",
-        "en_ko": "어제 오후 우리 스터디 그룹은 중심 주장을 성취했다."
+        "en": "Setting small daily goals helps you accomplish more over time.",
+        "en_ko": "작은 일일 목표를 세우면 시간이 흐르며 더 많은 것을 해낼 수 있다."
       }
     ]
   },
@@ -54597,8 +54597,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "브레이크, 제동장치",
-        "en": "In reading passages, a brake often signals a shift in reasoning.",
-        "en_ko": "독해 지문에서 브레이크가 추론의 흐름이 바뀌는 신호가 되기도 한다."
+        "en": "Press the brake smoothly when approaching a crosswalk.",
+        "en_ko": "횡단보도에 다가갈 때는 브레이크를 부드럽게 밟으세요."
       }
     ]
   },
@@ -54615,8 +54615,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "매력적인",
-        "en": "Taking a charming approach helps clarify the main idea.",
-        "en_ko": "매력적인 접근을 취하면 중심 생각을 분명히 하는 데 도움이 된다."
+        "en": "She has a charming smile that puts others at ease.",
+        "en_ko": "그녀는 다른 사람을 편안하게 해 주는 매력적인 미소를 지녔다."
       }
     ]
   },
