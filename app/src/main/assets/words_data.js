@@ -52833,8 +52833,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "양배추",
-        "en": "Having a cabbage in mind makes long-term planning much clearer.",
-        "en_ko": "양배추 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cabbage in mind makes long-term planning much clearer.",
+        "en_ko": "양배추를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -52851,8 +52851,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "전진하다, 발전시키다, 사전의",
-        "en": "Consistent practice helps learners advance key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 전진하다 돕는다."
+        "en": "Steady practice helps students advance key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 전진한다."
       }
     ]
   },
@@ -52869,8 +52869,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대머리의, 노골적인",
-        "en": "The report highlighted a bald factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 대머리의 요인을 강조했다."
+        "en": "The passage points to a bald change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 대머리의 변화를 보여 준다."
       }
     ]
   },
@@ -52887,8 +52887,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "요리사, 셰프",
-        "en": "A clear chef helps everyone stay on the same page.",
-        "en_ko": "명확한 요리사 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear chef helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 요리사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -52906,7 +52906,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "비난하다, 고발하다",
         "en": "Our study group decided to accuse the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 비난하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 비난했다."
       }
     ]
   },
@@ -52923,8 +52923,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "맨발로",
-        "en": "She responded barefoot during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 맨발로 반응하며 명확한 예시를 들었다."
+        "en": "She responded barefoot during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 맨발로 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -52941,8 +52941,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상업적인, 광고",
-        "en": "The report highlighted a commercial factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 상업적인 요인을 강조했다."
+        "en": "The passage points to a commercial change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 상업적인 변화를 보여 준다."
       }
     ]
   },
@@ -52959,8 +52959,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "결석한, 없는",
-        "en": "We noticed a absent difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 결석한 차이를 알아차렸다."
+        "en": "We saw a clear, absent contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 결석한 대조를 보았다."
       }
     ]
   },
@@ -52977,8 +52977,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소책자",
-        "en": "Having a booklet in mind makes long-term planning much clearer.",
-        "en_ko": "소책자 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a booklet in mind makes long-term planning much clearer.",
+        "en_ko": "소책자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -52995,8 +52995,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "무심코, 격식 없이",
-        "en": "She responded casually during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 무심코 반응하며 명확한 예시를 들었다."
+        "en": "She responded casually during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 무심코 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -53013,8 +53013,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "어색하게",
-        "en": "Public habits have shifted awkwardly over the past decade.",
-        "en_ko": "지난 10년 동안 대중의 습관은 어색하게 변화해 왔다."
+        "en": "Study habits have shifted awkwardly over the past few years.",
+        "en_ko": "지난 몇 년간 학습 습관은 어색하게 달라져 왔다."
       }
     ]
   },
@@ -53031,8 +53031,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "몹시, 쓰라리게",
-        "en": "He checked the safety gauge bitterly before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 몹시 점검했다."
+        "en": "We checked the schedule bitterly so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 몹시 확인했다."
       }
     ]
   },
@@ -53049,8 +53049,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "묘지",
-        "en": "Having a cemetery in mind makes long-term planning much clearer.",
-        "en_ko": "묘지 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cemetery in mind makes long-term planning much clearer.",
+        "en_ko": "묘지를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -53067,8 +53067,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상승, 오르막",
-        "en": "The speaker explained how an ascent shapes modern work habits.",
-        "en_ko": "발표자는 상승 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an ascent shapes modern decision-making.",
+        "en_ko": "글쓴이는 상승이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -53086,7 +53086,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "피를 흘리다",
         "en": "Yesterday afternoon, our team bleeded the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 피를 흘리다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 피를 흘리았다/었다."
       }
     ]
   },
@@ -53103,8 +53103,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "큰 동굴",
-        "en": "A clear cavern helps everyone stay on the same page.",
-        "en_ko": "명확한 큰 동굴 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear cavern helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 큰 동굴이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -53122,7 +53122,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "관리하다, 집행하다, 투여하다",
         "en": "Our study group decided to administer the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 관리하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 관리했다."
       }
     ]
   },
@@ -53139,8 +53139,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유익한, 이로운",
-        "en": "Keeping a beneficial attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 유익한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a beneficial attitude helps learners stay focused.",
+        "en_ko": "유익한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -53157,8 +53157,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유치한",
-        "en": "The report highlighted a childish factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 유치한 요인을 강조했다."
+        "en": "The passage points to a childish change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 유치한 변화를 보여 준다."
       }
     ]
   },
@@ -53175,8 +53175,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "찬사하다, 환호하다",
-        "en": "Careful planning makes it easier to acclaim unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 찬사하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to acclaim unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 찬사한다 더 쉽게 만든다."
       }
     ]
   },
@@ -53193,8 +53193,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뇌물, 뇌물을 주다",
-        "en": "Having a bribe in mind makes long-term planning much clearer.",
-        "en_ko": "뇌물 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bribe in mind makes long-term planning much clearer.",
+        "en_ko": "뇌물을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -53211,8 +53211,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "완전히, 전적으로",
-        "en": "She responded completely during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 완전히 반응하며 명확한 예시를 들었다."
+        "en": "She responded completely during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 완전히 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -53229,8 +53229,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "단호한, 자기주장이 강한",
-        "en": "The report highlighted an assertive factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 단호한 요인을 강조했다."
+        "en": "The passage points to an assertive change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 단호한 변화를 보여 준다."
       }
     ]
   },
@@ -53247,8 +53247,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "용감하게",
-        "en": "He checked the safety gauge bravely before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 용감하게 점검했다."
+        "en": "We checked the schedule bravely so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 용감하게 확인했다."
       }
     ]
   },
@@ -53265,8 +53265,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "캡슐",
-        "en": "Having a capsule in mind makes long-term planning much clearer.",
-        "en_ko": "캡슐 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a capsule in mind makes long-term planning much clearer.",
+        "en_ko": "캡슐을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -53283,8 +53283,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~ 옆에, 나란히",
-        "en": "She responded alongside during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 ~ 옆에 반응하며 명확한 예시를 들었다."
+        "en": "She responded alongside during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 ~ 옆에 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -53301,8 +53301,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "진부한, 평범한",
-        "en": "The report highlighted a banal factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 진부한 요인을 강조했다."
+        "en": "The passage points to a banal change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 진부한 변화를 보여 준다."
       }
     ]
   },
@@ -53319,8 +53319,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "복잡한, 복합단지",
-        "en": "We noticed a complex difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 복잡한 차이를 알아차렸다."
+        "en": "We saw a clear, complex contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 복잡한 대조를 보았다."
       }
     ]
   },
@@ -53338,7 +53338,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "아주 좋아하다, 흠모하다",
         "en": "Our study group decided to adore the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 아주 좋아하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 아주 좋아했다."
       }
     ]
   },
@@ -53355,8 +53355,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "불매 운동을 하다, 거부하다",
-        "en": "Consistent practice helps learners boycott key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 불매 운동을 하다 돕는다."
+        "en": "Steady practice helps students boycott key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 불매 운동을 한다."
       }
     ]
   },
@@ -53373,8 +53373,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "운전기사",
-        "en": "We discussed a chauffeur during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 운전기사 두고 이야기를 나누었다."
+        "en": "We discussed a chauffeur during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 운전기사를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -53391,8 +53391,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "진정한, 진짜의",
-        "en": "We noticed a authentic difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 진정한 차이를 알아차렸다."
+        "en": "We saw a clear, authentic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 진정한 대조를 보았다."
       }
     ]
   },
@@ -53409,8 +53409,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "신체의",
-        "en": "Researchers found a bodily pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 신체의 양상을 발견했다."
+        "en": "Researchers noticed a bodily pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 신체의 양상을 확인했다."
       }
     ]
   },
@@ -53427,8 +53427,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "식민지의",
-        "en": "Keeping a colonial attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 식민지의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a colonial attitude helps learners stay focused.",
+        "en_ko": "식민지의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -53446,7 +53446,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "삼가다, 기권하다",
         "en": "Yesterday afternoon, our team abstained the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 삼가다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 삼가았다."
       }
     ]
   },
@@ -53463,8 +53463,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "밝게, 환하게",
-        "en": "He checked the safety gauge brightly before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 밝게 점검했다."
+        "en": "We checked the schedule brightly so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 밝게 확인했다."
       }
     ]
   },
@@ -53481,8 +53481,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "주로",
-        "en": "The team adjusted its schedule chiefly when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 주로 조정했다."
+        "en": "The team adjusted its workflow chiefly as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 주로 조정했다."
       }
     ]
   },
@@ -53499,8 +53499,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "떨어져, 따로",
-        "en": "She responded apart during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 떨어져 반응하며 명확한 예시를 들었다."
+        "en": "She responded apart during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 떨어져 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -53517,8 +53517,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기초, 근거, 기준",
-        "en": "We discussed a basis during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 기초 두고 이야기를 나누었다."
+        "en": "We discussed a basis during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 기초를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -53535,8 +53535,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "화학",
-        "en": "A clear chemistry helps everyone stay on the same page.",
-        "en_ko": "명확한 화학 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear chemistry helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 화학이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -53553,8 +53553,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무관심, 냉담",
-        "en": "Having an apathy in mind makes long-term planning much clearer.",
-        "en_ko": "무관심 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an apathy in mind makes long-term planning much clearer.",
+        "en_ko": "무관심을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -53571,8 +53571,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "포위하다, 에워싸다",
-        "en": "Consistent practice helps learners besiege key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 포위하다 돕는다."
+        "en": "Steady practice helps students besiege key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 포위한다."
       }
     ]
   },
@@ -53589,8 +53589,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "편안한",
-        "en": "The report highlighted a comfortable factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 편안한 요인을 강조했다."
+        "en": "The passage points to a comfortable change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 편안한 변화를 보여 준다."
       }
     ]
   },
@@ -53607,8 +53607,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "권한을 부여하다, 승인하다",
-        "en": "Careful planning makes it easier to authorize unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 권한을 부여하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to authorize unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 권한을 부여한다 더 쉽게 만든다."
       }
     ]
   },
@@ -53625,8 +53625,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~ 너머에, 그 이상으로",
-        "en": "The team adjusted its schedule beyond when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 ~ 너머에 조정했다."
+        "en": "The team adjusted its workflow beyond as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 ~ 너머에 조정했다."
       }
     ]
   },
@@ -53643,8 +53643,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "싸게",
-        "en": "She responded cheaply during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 싸게 반응하며 명확한 예시를 들었다."
+        "en": "She responded cheaply during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 싸게 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -53661,8 +53661,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "어디든",
-        "en": "Public habits have shifted anywhere over the past decade.",
-        "en_ko": "지난 10년 동안 대중의 습관은 어디든 변화해 왔다."
+        "en": "Study habits have shifted anywhere over the past few years.",
+        "en_ko": "지난 몇 년간 학습 습관은 어디든 달라져 왔다."
       }
     ]
   },
@@ -53679,8 +53679,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "눈가리개",
-        "en": "A clear blindfold helps everyone stay on the same page.",
-        "en_ko": "명확한 눈가리개 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear blindfold helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 눈가리개가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -53697,8 +53697,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "순결한, 간소한",
-        "en": "Researchers found a chaste pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 순결한 양상을 발견했다."
+        "en": "Researchers noticed a chaste pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 순결한 양상을 확인했다."
       }
     ]
   },
@@ -53715,8 +53715,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "중재하다",
-        "en": "Consistent practice helps learners arbitrate key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 중재하다 돕는다."
+        "en": "Steady practice helps students arbitrate key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 중재한다."
       }
     ]
   },
@@ -53734,7 +53734,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "대비하다, 버팀목",
         "en": "Yesterday afternoon, our team braced the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 대비하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 대비했다."
       }
     ]
   },
@@ -53751,8 +53751,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "비교적",
-        "en": "He checked the safety gauge comparatively before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 비교적 점검했다."
+        "en": "We checked the schedule comparatively so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 비교적 확인했다."
       }
     ]
   },
@@ -53769,8 +53769,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "활동적인, 적극적인, 능동의",
-        "en": "Researchers found an active pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 활동적인 양상을 발견했다."
+        "en": "Researchers noticed an active pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 활동적인 양상을 확인했다."
       }
     ]
   },
@@ -53787,8 +53787,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "곰곰이 생각하다, 새끼",
-        "en": "Consistent practice helps learners brood key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 곰곰이 생각하다 돕는다."
+        "en": "Steady practice helps students brood key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 곰곰이 생각한다."
       }
     ]
   },
@@ -53806,7 +53806,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "불평하다, 항의하다",
         "en": "Yesterday afternoon, our team complained the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 불평하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 불평했다."
       }
     ]
   },
@@ -53823,8 +53823,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "연상하다, 어울리다, 동료",
-        "en": "Careful planning makes it easier to associate unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 연상하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to associate unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 연상한다 더 쉽게 만든다."
       }
     ]
   },
@@ -53841,8 +53841,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "양자 간의, 쌍방의",
-        "en": "Researchers found a bilateral pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 양자 간의 양상을 발견했다."
+        "en": "Researchers noticed a bilateral pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 양자 간의 양상을 확인했다."
       }
     ]
   },
@@ -53859,8 +53859,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "후보자, 지원자",
-        "en": "The speaker explained how a candidate shapes modern work habits.",
-        "en_ko": "발표자는 후보자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a candidate shapes modern decision-making.",
+        "en_ko": "글쓴이는 후보자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -53877,8 +53877,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "화살, 화살표",
-        "en": "We discussed an arrow during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 화살 두고 이야기를 나누었다."
+        "en": "We discussed an arrow during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 화살을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -53895,8 +53895,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "흠, 결점",
-        "en": "A clear blemish helps everyone stay on the same page.",
-        "en_ko": "명확한 흠 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear blemish helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 흠이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -53914,7 +53914,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "재잘거리다, 수다",
         "en": "Our study group decided to chatter the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 재잘거리다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 재잘거리았다/었다."
       }
     ]
   },
@@ -53931,8 +53931,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "천문학자",
-        "en": "The speaker explained how an astronomer shapes modern work habits.",
-        "en_ko": "발표자는 천문학자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an astronomer shapes modern decision-making.",
+        "en_ko": "글쓴이는 천문학자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -53949,8 +53949,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "편향된",
-        "en": "The report highlighted a biased factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 편향된 요인을 강조했다."
+        "en": "The passage points to a biased change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 편향된 변화를 보여 준다."
       }
     ]
   },
@@ -53967,8 +53967,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "세기, 100년",
-        "en": "A clear century helps everyone stay on the same page.",
-        "en_ko": "명확한 세기 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear century helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 세기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -53986,7 +53986,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "복수하다",
         "en": "Our study group decided to avenge the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 복수하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 복수했다."
       }
     ]
   },
@@ -54003,8 +54003,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "쾅 치다, 굉음",
-        "en": "Consistent practice helps learners bang key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 쾅 치다 돕는다."
+        "en": "Steady practice helps students bang key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 쾅 치는다."
       }
     ]
   },
@@ -54022,7 +54022,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "칭찬하다, 추천하다",
         "en": "Yesterday afternoon, our team commended the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 칭찬하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 칭찬했다."
       }
     ]
   },
@@ -54039,8 +54039,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "게다가, 추가로",
-        "en": "He checked the safety gauge additionally before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 게다가 점검했다."
+        "en": "We checked the schedule additionally so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 게다가 확인했다."
       }
     ]
   },
@@ -54057,8 +54057,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "간신히, 거의 ~ 않다",
-        "en": "The team adjusted its schedule barely when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 간신히 조정했다."
+        "en": "The team adjusted its workflow barely as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 간신히 조정했다."
       }
     ]
   },
@@ -54075,8 +54075,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "침팬지",
-        "en": "The speaker explained how a chimpanzee shapes modern work habits.",
-        "en_ko": "발표자는 침팬지 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a chimpanzee shapes modern decision-making.",
+        "en_ko": "글쓴이는 침팬지가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -54094,7 +54094,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "짜증 나게 하다, 괴롭히다",
         "en": "Yesterday afternoon, our team annoyed the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 짜증 나게 하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 짜증 나게 했다."
       }
     ]
   },
@@ -54111,8 +54111,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "배신하다, 드러내다",
-        "en": "Careful planning makes it easier to betray unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 배신하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to betray unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 배신한다 더 쉽게 만든다."
       }
     ]
   },
@@ -54129,8 +54129,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "밤, 밤나무",
-        "en": "Having a chestnut in mind makes long-term planning much clearer.",
-        "en_ko": "밤 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a chestnut in mind makes long-term planning much clearer.",
+        "en_ko": "밤을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -54147,8 +54147,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "적극적으로, 활발히",
-        "en": "She responded actively during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 적극적으로 반응하며 명확한 예시를 들었다."
+        "en": "She responded actively during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 적극적으로 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -54165,8 +54165,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "꽃다발",
-        "en": "We discussed a bouquet during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 꽃다발 두고 이야기를 나누었다."
+        "en": "We discussed a bouquet during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 꽃다발을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -54183,8 +54183,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~에 관하여",
-        "en": "He checked the safety gauge concerning before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 ~에 관하여 점검했다."
+        "en": "We checked the schedule concerning so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 ~에 관하여 확인했다."
       }
     ]
   },
@@ -54201,8 +54201,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계좌, 설명, 고려, 차지하다",
-        "en": "Having an account in mind makes long-term planning much clearer.",
-        "en_ko": "계좌 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an account in mind makes long-term planning much clearer.",
+        "en_ko": "계좌를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -54219,8 +54219,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가슴, 품",
-        "en": "The speaker explained how a bosom shapes modern work habits.",
-        "en_ko": "발표자는 가슴 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bosom shapes modern decision-making.",
+        "en_ko": "글쓴이는 가슴이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -54237,8 +54237,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "탄수화물",
-        "en": "We discussed a carbohydrate during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 탄수화물 두고 이야기를 나누었다."
+        "en": "We discussed a carbohydrate during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 탄수화물을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -54255,8 +54255,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "정확한, 정밀한",
-        "en": "We noticed a accurate difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 정확한 차이를 알아차렸다."
+        "en": "We saw a clear, accurate contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 정확한 대조를 보았다."
       }
     ]
   },
@@ -54273,8 +54273,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칼날, 잎사귀",
-        "en": "Having a blade in mind makes long-term planning much clearer.",
-        "en_ko": "칼날 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a blade in mind makes long-term planning much clearer.",
+        "en_ko": "칼날을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -54291,8 +54291,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "조각하다, 새기다",
-        "en": "Consistent practice helps learners carve key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 조각하다 돕는다."
+        "en": "Steady practice helps students carve key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 조각한다."
       }
     ]
   },
@@ -54309,8 +54309,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "불안하게, 간절히",
-        "en": "Public habits have shifted anxiously over the past decade.",
-        "en_ko": "지난 10년 동안 대중의 습관은 불안하게 변화해 왔다."
+        "en": "Study habits have shifted anxiously over the past few years.",
+        "en_ko": "지난 몇 년간 학습 습관은 불안하게 달라져 왔다."
       }
     ]
   },
@@ -54327,8 +54327,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대담한, 굵은",
-        "en": "We noticed a bold difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 대담한 차이를 알아차렸다."
+        "en": "We saw a clear, bold contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 대담한 대조를 보았다."
       }
     ]
   },
@@ -54345,8 +54345,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "쾌활하게",
-        "en": "The team adjusted its schedule cheerfully when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 쾌활하게 조정했다."
+        "en": "The team adjusted its workflow cheerfully as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 쾌활하게 조정했다."
       }
     ]
   },
@@ -54363,8 +54363,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "청소년, 청소년기의",
-        "en": "The speaker explained how an adolescent shapes modern work habits.",
-        "en_ko": "발표자는 청소년 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an adolescent shapes modern decision-making.",
+        "en_ko": "글쓴이는 청소년이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -54381,8 +54381,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "대체로, 폭넓게",
-        "en": "Public habits have shifted broadly over the past decade.",
-        "en_ko": "지난 10년 동안 대중의 습관은 대체로 변화해 왔다."
+        "en": "Study habits have shifted broadly over the past few years.",
+        "en_ko": "지난 몇 년간 학습 습관은 대체로 달라져 왔다."
       }
     ]
   },
@@ -54399,8 +54399,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대성당",
-        "en": "A clear cathedral helps everyone stay on the same page.",
-        "en_ko": "명확한 대성당 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear cathedral helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 대성당이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -54417,8 +54417,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불안해하는, 갈망하는",
-        "en": "Researchers found an anxious pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 불안해하는 양상을 발견했다."
+        "en": "Researchers noticed an anxious pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 불안해하는 양상을 확인했다."
       }
     ]
   },
@@ -54435,8 +54435,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기압계, 지표",
-        "en": "The speaker explained how a barometer shapes modern work habits.",
-        "en_ko": "발표자는 기압계 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a barometer shapes modern decision-making.",
+        "en_ko": "글쓴이는 기압계가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -54454,7 +54454,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "숨기다, 감추다",
         "en": "Yesterday afternoon, our team concealed the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 숨기다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 숨기았다/었다."
       }
     ]
   },
@@ -54471,8 +54471,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "정확하게",
-        "en": "He checked the safety gauge accurately before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 정확하게 점검했다."
+        "en": "We checked the schedule accurately so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 정확하게 확인했다."
       }
     ]
   },
@@ -54489,8 +54489,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "학사, 독신남",
-        "en": "Having a bachelor in mind makes long-term planning much clearer.",
-        "en_ko": "학사 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bachelor in mind makes long-term planning much clearer.",
+        "en_ko": "학사를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -54507,8 +54507,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "시민의, 도시의",
-        "en": "Keeping a civic attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 시민의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a civic attitude helps learners stay focused.",
+        "en_ko": "시민의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -54525,8 +54525,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "애정, 호감",
-        "en": "We discussed an affection during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 애정 두고 이야기를 나누었다."
+        "en": "We discussed an affection during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 애정을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -54543,8 +54543,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~의 바로 아래에",
-        "en": "He checked the safety gauge beneath before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 ~의 바로 아래에 점검했다."
+        "en": "We checked the schedule beneath so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 ~의 바로 아래에 확인했다."
       }
     ]
   },
@@ -54562,7 +54562,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "정화하다, 깨끗이 하다",
         "en": "Our study group decided to cleanse the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 정화하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 정화했다."
       }
     ]
   },
@@ -54579,8 +54579,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "성취하다, 완수하다",
-        "en": "Consistent practice helps learners accomplish key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 성취하다 돕는다."
+        "en": "Steady practice helps students accomplish key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 성취한다."
       }
     ]
   },
@@ -54597,8 +54597,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "브레이크, 제동장치",
-        "en": "We discussed a brake during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 브레이크 두고 이야기를 나누었다."
+        "en": "We discussed a brake during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 브레이크를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -54615,8 +54615,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "매력적인",
-        "en": "We noticed a charming difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 매력적인 차이를 알아차렸다."
+        "en": "We saw a clear, charming contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 매력적인 대조를 보았다."
       }
     ]
   },
@@ -54633,8 +54633,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "농업의",
-        "en": "Researchers found an agricultural pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 농업의 양상을 발견했다."
+        "en": "Researchers noticed an agricultural pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 농업의 양상을 확인했다."
       }
     ]
   },
@@ -54651,8 +54651,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "수여하다, 부여하다",
-        "en": "Consistent practice helps learners bestow key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 수여하다 돕는다."
+        "en": "Steady practice helps students bestow key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 수여한다."
       }
     ]
   },
@@ -54669,8 +54669,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경력, 직업, 진로",
-        "en": "We discussed a career during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 경력 두고 이야기를 나누었다."
+        "en": "We discussed a career during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 경력을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -54687,8 +54687,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "자동으로",
-        "en": "He checked the safety gauge automatically before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 자동으로 점검했다."
+        "en": "We checked the schedule automatically so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 자동으로 확인했다."
       }
     ]
   },
@@ -54705,8 +54705,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "집단적으로, 총괄하여",
-        "en": "The team adjusted its schedule collectively when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 집단적으로 조정했다."
+        "en": "The team adjusted its workflow collectively as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 집단적으로 조정했다."
       }
     ]
   },
@@ -54723,8 +54723,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "나란히 하다, 조정하다",
-        "en": "Consistent practice helps learners align key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 나란히 하다 돕는다."
+        "en": "Steady practice helps students align key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 나란히 한다."
       }
     ]
   },
@@ -54742,7 +54742,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "인용하다, 언급하다",
         "en": "Yesterday afternoon, our team cited the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 인용하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 인용했다."
       }
     ]
   },
@@ -54759,8 +54759,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "싫어하는, 반대하는",
-        "en": "We noticed a averse difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 싫어하는 차이를 알아차렸다."
+        "en": "We saw a clear, averse contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 싫어하는 대조를 보았다."
       }
     ]
   },
@@ -54777,8 +54777,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "합창의",
-        "en": "Researchers found a choral pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 합창의 양상을 발견했다."
+        "en": "Researchers noticed a choral pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 합창의 양상을 확인했다."
       }
     ]
   },
@@ -54795,8 +54795,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "나중에, 그 후에",
-        "en": "She responded afterward during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 나중에 반응하며 명확한 예시를 들었다."
+        "en": "She responded afterward during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 나중에 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -54813,8 +54813,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "호환되는, 양립할 수 있는",
-        "en": "The report highlighted a compatible factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 호환되는 요인을 강조했다."
+        "en": "The passage points to a compatible change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 호환되는 변화를 보여 준다."
       }
     ]
   },
@@ -54831,8 +54831,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "청소년기",
-        "en": "A clear adolescence helps everyone stay on the same page.",
-        "en_ko": "명확한 청소년기 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear adolescence helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 청소년기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -54849,8 +54849,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "심하게, 몹시, 서투르게",
-        "en": "The team adjusted its schedule badly when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 심하게 조정했다."
+        "en": "The team adjusted its workflow badly as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 심하게 조정했다."
       }
     ]
   },
@@ -54867,8 +54867,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연합, 연정",
-        "en": "The speaker explained how a coalition shapes modern work habits.",
-        "en_ko": "발표자는 연합 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a coalition shapes modern decision-making.",
+        "en_ko": "글쓴이는 연합이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -54885,8 +54885,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "야심 찬, 의욕적인",
-        "en": "The report highlighted an ambitious factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 야심 찬 요인을 강조했다."
+        "en": "The passage points to an ambitious change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 야심 찬 변화를 보여 준다."
       }
     ]
   },
@@ -54903,8 +54903,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "생물 다양성",
-        "en": "A clear biodiversity helps everyone stay on the same page.",
-        "en_ko": "명확한 생물 다양성 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear biodiversity helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 생물 다양성이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -54921,8 +54921,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "화학의, 화학 물질",
-        "en": "Researchers found a chemical pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 화학의 양상을 발견했다."
+        "en": "Researchers noticed a chemical pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 화학의 양상을 확인했다."
       }
     ]
   },
@@ -54939,8 +54939,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "활동가, 운동가",
-        "en": "The speaker explained how an activist shapes modern work habits.",
-        "en_ko": "발표자는 활동가 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an activist shapes modern decision-making.",
+        "en_ko": "글쓴이는 활동가가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -54957,8 +54957,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "뒤늦은",
-        "en": "The report highlighted a belated factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 뒤늦은 요인을 강조했다."
+        "en": "The passage points to a belated change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 뒤늦은 변화를 보여 준다."
       }
     ]
   },
@@ -54975,8 +54975,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "경쟁하다",
-        "en": "Careful planning makes it easier to compete unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 경쟁하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to compete unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 경쟁한다 더 쉽게 만든다."
       }
     ]
   },
@@ -54993,8 +54993,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "이타적인",
-        "en": "Researchers found an altruistic pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 이타적인 양상을 발견했다."
+        "en": "Researchers noticed an altruistic pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 이타적인 양상을 확인했다."
       }
     ]
   },
@@ -55011,8 +55011,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "타자, 반죽",
-        "en": "The speaker explained how a batter shapes modern work habits.",
-        "en_ko": "발표자는 타자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a batter shapes modern decision-making.",
+        "en_ko": "글쓴이는 타자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -55029,8 +55029,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "시계 방향으로",
-        "en": "Public habits have shifted clockwise over the past decade.",
-        "en_ko": "지난 10년 동안 대중의 습관은 시계 방향으로 변화해 왔다."
+        "en": "Study habits have shifted clockwise over the past few years.",
+        "en_ko": "지난 몇 년간 학습 습관은 시계 방향으로 달라져 왔다."
       }
     ]
   },
@@ -55047,8 +55047,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "그 대신에",
-        "en": "He checked the safety gauge alternatively before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 그 대신에 점검했다."
+        "en": "We checked the schedule alternatively so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 그 대신에 확인했다."
       }
     ]
   },
@@ -55066,7 +55066,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "지루하게 하다, 구멍을 뚫다",
         "en": "Our study group decided to bore the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 지루하게 하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 지루하게 했다."
       }
     ]
   },
@@ -55083,8 +55083,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "우려, 관심, 관련되다",
-        "en": "The speaker explained how a concern shapes modern work habits.",
-        "en_ko": "발표자는 우려 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a concern shapes modern decision-making.",
+        "en_ko": "글쓴이는 우려가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -55101,8 +55101,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "매력적인, 호소하는",
-        "en": "The report highlighted an appealing factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 매력적인 요인을 강조했다."
+        "en": "The passage points to an appealing change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 매력적인 변화를 보여 준다."
       }
     ]
   },
@@ -55119,8 +55119,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "균형 잡힌",
-        "en": "We noticed a balanced difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 균형 잡힌 차이를 알아차렸다."
+        "en": "We saw a clear, balanced contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 균형 잡힌 대조를 보았다."
       }
     ]
   },
@@ -55137,8 +55137,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "소형의, 조밀한, 협정",
-        "en": "Researchers found a compact pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 소형의 양상을 발견했다."
+        "en": "Researchers noticed a compact pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 소형의 양상을 확인했다."
       }
     ]
   },
@@ -55155,8 +55155,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "몹시, 끔찍하게",
-        "en": "She responded awfully during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 몹시 반응하며 명확한 예시를 들었다."
+        "en": "She responded awfully during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 몹시 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -55173,8 +55173,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "밝기, 총명함",
-        "en": "We discussed a brightness during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 밝기 두고 이야기를 나누었다."
+        "en": "We discussed a brightness during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 밝기를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -55191,8 +55191,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "저지르다, 헌신하다, 약속하다",
-        "en": "Careful planning makes it easier to commit unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 저지르다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to commit unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 저지르는다 더 쉽게 만든다."
       }
     ]
   },
@@ -55210,7 +55210,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "괴롭히다",
         "en": "Our study group decided to afflict the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 괴롭히다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 괴롭히았다/었다."
       }
     ]
   },
@@ -55227,8 +55227,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "뒤쪽으로, 거꾸로",
-        "en": "She responded backwards during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 뒤쪽으로 반응하며 명확한 예시를 들었다."
+        "en": "She responded backwards during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 뒤쪽으로 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -55246,7 +55246,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "식민지화하다",
         "en": "Yesterday afternoon, our team colonized the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 식민지화하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 식민지화했다."
       }
     ]
   },
@@ -55263,8 +55263,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기분 좋은, 동의하는",
-        "en": "We noticed a agreeable difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 기분 좋은 차이를 알아차렸다."
+        "en": "We saw a clear, agreeable contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 기분 좋은 대조를 보았다."
       }
     ]
   },
@@ -55281,8 +55281,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "건축업자",
-        "en": "Having a builder in mind makes long-term planning much clearer.",
-        "en_ko": "건축업자 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a builder in mind makes long-term planning much clearer.",
+        "en_ko": "건축업자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -55299,8 +55299,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "계산하다, 산출하다",
-        "en": "Consistent practice helps learners compute key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 계산하다 돕는다."
+        "en": "Steady practice helps students compute key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 계산한다."
       }
     ]
   },
@@ -55317,8 +55317,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "어쨌든, 아무렇게나",
-        "en": "Public habits have shifted anyhow over the past decade.",
-        "en_ko": "지난 10년 동안 대중의 습관은 어쨌든 변화해 왔다."
+        "en": "Study habits have shifted anyhow over the past few years.",
+        "en_ko": "지난 몇 년간 학습 습관은 어쨌든 달라져 왔다."
       }
     ]
   },
@@ -55337,14 +55337,14 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이익, 혜택",
-        "en": "A clear benefit helps everyone stay on the same page.",
-        "en_ko": "명확한 이익 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear benefit helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 이익이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       },
       {
         "pos": "동사",
         "ko": "도움이 되다, 혜택을 받다",
         "en": "Our study group decided to benefit the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 도움이 되다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 도움이 됐다."
       }
     ]
   },
@@ -55361,8 +55361,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "면밀히, 가까이",
-        "en": "The team adjusted its schedule closely when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 면밀히 조정했다."
+        "en": "The team adjusted its workflow closely as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 면밀히 조정했다."
       }
     ]
   },
@@ -55379,8 +55379,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "활성화하다, 작동시키다",
-        "en": "Consistent practice helps learners activate key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 활성화하다 돕는다."
+        "en": "Steady practice helps students activate key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 활성화한다."
       }
     ]
   },
@@ -55398,7 +55398,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "윙윙거리다, 화제",
         "en": "Yesterday afternoon, our team buzzed the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 윙윙거리다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 윙윙거리았다/었다."
       }
     ]
   },
@@ -55415,8 +55415,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유명 인사, 명성",
-        "en": "A clear celebrity helps everyone stay on the same page.",
-        "en_ko": "명확한 유명 인사 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear celebrity helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 유명 인사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -55433,8 +55433,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "힘든, 고된",
-        "en": "Researchers found an arduous pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 힘든 양상을 발견했다."
+        "en": "Researchers noticed an arduous pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 힘든 양상을 확인했다."
       }
     ]
   },
@@ -55451,8 +55451,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "맹목적으로",
-        "en": "She responded blindly during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 맹목적으로 반응하며 명확한 예시를 들었다."
+        "en": "She responded blindly during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 맹목적으로 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -55469,8 +55469,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "덮개, 임관",
-        "en": "We discussed a canopy during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 덮개 두고 이야기를 나누었다."
+        "en": "We discussed a canopy during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 덮개를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -55487,8 +55487,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "더 이상",
-        "en": "He checked the safety gauge anymore before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 더 이상 점검했다."
+        "en": "We checked the schedule anymore so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 더 이상 확인했다."
       }
     ]
   },
@@ -55505,8 +55505,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고장, 붕괴, 세부 분석",
-        "en": "Having a breakdown in mind makes long-term planning much clearer.",
-        "en_ko": "고장 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a breakdown in mind makes long-term planning much clearer.",
+        "en_ko": "고장을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -55523,8 +55523,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "흔히, 보통",
-        "en": "She responded commonly during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 흔히 반응하며 명확한 예시를 들었다."
+        "en": "She responded commonly during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 흔히 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -55542,7 +55542,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "퇴위하다, 포기하다",
         "en": "Yesterday afternoon, our team abdicated the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 퇴위하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 퇴위했다."
       }
     ]
   },
@@ -55559,8 +55559,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "번식하다, 기르다, 품종",
-        "en": "Careful planning makes it easier to breed unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 번식하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to breed unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 번식한다 더 쉽게 만든다."
       }
     ]
   },
@@ -55577,8 +55577,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "평상시의, 격식 없는, 우연한",
-        "en": "Researchers found a casual pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 평상시의 양상을 발견했다."
+        "en": "Researchers noticed a casual pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 평상시의 양상을 확인했다."
       }
     ]
   },
@@ -55595,8 +55595,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "거친, 연마제의, 신경을 거스르는",
-        "en": "Keeping an abrasive attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 거친 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an abrasive attitude helps learners stay focused.",
+        "en_ko": "거친 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -55613,8 +55613,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "활발한, 상쾌한",
-        "en": "The report highlighted a brisk factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 활발한 요인을 강조했다."
+        "en": "The passage points to a brisk change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 활발한 변화를 보여 준다."
       }
     ]
   },
@@ -55631,8 +55631,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "동시에 일어나다, 일치하다",
-        "en": "Careful planning makes it easier to coincide unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 동시에 일어나다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to coincide unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 동시에 일어나는다 더 쉽게 만든다."
       }
     ]
   },
@@ -55649,8 +55649,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유사한, 혈족의",
-        "en": "Researchers found an akin pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 유사한 양상을 발견했다."
+        "en": "Researchers noticed an akin pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 유사한 양상을 확인했다."
       }
     ]
   },
@@ -55667,8 +55667,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "대담하게",
-        "en": "She responded boldly during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 대담하게 반응하며 명확한 예시를 들었다."
+        "en": "She responded boldly during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 대담하게 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -55685,8 +55685,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "진료소, 클리닉",
-        "en": "We discussed a clinic during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 진료소 두고 이야기를 나누었다."
+        "en": "We discussed a clinic during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 진료소를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -55703,8 +55703,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "승인하다, 찬성하다",
-        "en": "Careful planning makes it easier to approve unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 승인하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to approve unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 승인한다 더 쉽게 만든다."
       }
     ]
   },
@@ -55721,8 +55721,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "존재, 생명체",
-        "en": "Having a being in mind makes long-term planning much clearer.",
-        "en_ko": "존재 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a being in mind makes long-term planning much clearer.",
+        "en_ko": "존재를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -55741,8 +55741,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "기여하다, 이바지하다",
-        "en": "Consistent practice helps learners contribute key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 기여하다 돕는다."
+        "en": "Steady practice helps students contribute key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 기여한다."
       }
     ]
   },
@@ -55759,8 +55759,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "경탄할 만한, 엄청난",
-        "en": "The report highlighted an awesome factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 경탄할 만한 요인을 강조했다."
+        "en": "The passage points to an awesome change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 경탄할 만한 변화를 보여 준다."
       }
     ]
   },
@@ -55777,8 +55777,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기본적인, 기초의",
-        "en": "We noticed a basic difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 기본적인 차이를 알아차렸다."
+        "en": "We saw a clear, basic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 기본적인 대조를 보았다."
       }
     ]
   },
@@ -55795,8 +55795,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "~의 가운데에",
-        "en": "The team adjusted its schedule amid when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 ~의 가운데에 조정했다."
+        "en": "The team adjusted its workflow amid as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 ~의 가운데에 조정했다."
       }
     ]
   },
@@ -55813,8 +55813,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "보다, 바라보다",
-        "en": "Consistent practice helps learners behold key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 보다 돕는다."
+        "en": "Steady practice helps students behold key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 보는다."
       }
     ]
   },
@@ -55832,7 +55832,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "습득하다, 획득하다",
         "en": "Yesterday afternoon, our team acquired the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 습득하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 습득했다."
       }
     ]
   },
@@ -55849,8 +55849,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부담, 짐, 부담을 주다",
-        "en": "A clear burden helps everyone stay on the same page.",
-        "en_ko": "명확한 부담 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear burden helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 부담이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -55867,8 +55867,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "인위적으로",
-        "en": "The team adjusted its schedule artificially when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 인위적으로 조정했다."
+        "en": "The team adjusted its workflow artificially as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 인위적으로 조정했다."
       }
     ]
   },
@@ -55885,8 +55885,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "해안으로, 육지에",
-        "en": "She responded ashore during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 해안으로 반응하며 명확한 예시를 들었다."
+        "en": "She responded ashore during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 해안으로 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -55904,7 +55904,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "비난하다, 탓하다, 책임",
         "en": "Yesterday afternoon, our team blamed the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 비난하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 비난했다."
       }
     ]
   },
@@ -55921,8 +55921,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "예상하다, 기대하다",
-        "en": "Careful planning makes it easier to anticipate unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 예상하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to anticipate unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 예상한다 더 쉽게 만든다."
       }
     ]
   },
@@ -55939,8 +55939,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "기본적으로, 근본적으로",
-        "en": "The team adjusted its schedule basically when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 기본적으로 조정했다."
+        "en": "The team adjusted its workflow basically as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 기본적으로 조정했다."
       }
     ]
   },
@@ -55957,8 +55957,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "익숙한",
-        "en": "Keeping an accustomed attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 익숙한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an accustomed attitude helps learners stay focused.",
+        "en_ko": "익숙한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -55976,7 +55976,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "풍부하다, 많이 있다",
         "en": "Yesterday afternoon, our team abounded the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 풍부하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 풍부했다."
       }
     ]
   },
@@ -55993,8 +55993,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "끊임없는",
-        "en": "We noticed a ceaseless difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 끊임없는 차이를 알아차렸다."
+        "en": "We saw a clear, ceaseless contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 끊임없는 대조를 보았다."
       }
     ]
   },
@@ -56011,8 +56011,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "갑자기, 불쑥",
-        "en": "The team adjusted its schedule abruptly when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 갑자기 조정했다."
+        "en": "The team adjusted its workflow abruptly as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 갑자기 조정했다."
       }
     ]
   },
@@ -56029,8 +56029,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칼럼니스트",
-        "en": "The speaker explained how a columnist shapes modern work habits.",
-        "en_ko": "발표자는 칼럼니스트 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a columnist shapes modern decision-making.",
+        "en_ko": "글쓴이는 칼럼니스트가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -56047,8 +56047,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "전적으로, 모두 합쳐",
-        "en": "Public habits have shifted altogether over the past decade.",
-        "en_ko": "지난 10년 동안 대중의 습관은 전적으로 변화해 왔다."
+        "en": "Study habits have shifted altogether over the past few years.",
+        "en_ko": "지난 몇 년간 학습 습관은 전적으로 달라져 왔다."
       }
     ]
   },
@@ -56065,8 +56065,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거리, 수단, 방안",
-        "en": "A clear avenue helps everyone stay on the same page.",
-        "en_ko": "명확한 거리 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear avenue helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 거리가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -56083,8 +56083,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "확실히, 물론",
-        "en": "The team adjusted its schedule certainly when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 확실히 조정했다."
+        "en": "The team adjusted its workflow certainly as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 확실히 조정했다."
       }
     ]
   },
@@ -56101,8 +56101,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "완충 장치, 완충하다",
-        "en": "The speaker explained how a buffer shapes modern work habits.",
-        "en_ko": "발표자는 완충 장치 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a buffer shapes modern decision-making.",
+        "en_ko": "글쓴이는 완충 장치가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -56119,8 +56119,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "받아들일 수 있는, 허용되는",
-        "en": "The report highlighted an acceptable factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 받아들일 수 있는 요인을 강조했다."
+        "en": "The passage points to an acceptable change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 받아들일 수 있는 변화를 보여 준다."
       }
     ]
   },
@@ -56137,8 +56137,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "혼돈스러운",
-        "en": "We noticed a chaotic difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 혼돈스러운 차이를 알아차렸다."
+        "en": "We saw a clear, chaotic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 혼돈스러운 대조를 보았다."
       }
     ]
   },
@@ -56156,7 +56156,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "적용하다, 지원하다, 바르다",
         "en": "Our study group decided to apply the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 적용하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 적용했다."
       }
     ]
   },
@@ -56173,8 +56173,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "빈집털이범",
-        "en": "The speaker explained how a burglar shapes modern work habits.",
-        "en_ko": "발표자는 빈집털이범 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a burglar shapes modern decision-making.",
+        "en_ko": "글쓴이는 빈집털이범이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -56191,8 +56191,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "신중하게",
-        "en": "Public habits have shifted cautiously over the past decade.",
-        "en_ko": "지난 10년 동안 대중의 습관은 신중하게 변화해 왔다."
+        "en": "Study habits have shifted cautiously over the past few years.",
+        "en_ko": "지난 몇 년간 학습 습관은 신중하게 달라져 왔다."
       }
     ]
   },
@@ -56209,8 +56209,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "책임이 있는",
-        "en": "We noticed a accountable difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 책임이 있는 차이를 알아차렸다."
+        "en": "We saw a clear, accountable contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 책임이 있는 대조를 보았다."
       }
     ]
   },
@@ -56227,8 +56227,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기본적인, 추기경",
-        "en": "Researchers found a cardinal pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 기본적인 양상을 발견했다."
+        "en": "Researchers noticed a cardinal pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 기본적인 양상을 확인했다."
       }
     ]
   },
@@ -56245,8 +56245,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수혜자",
-        "en": "The speaker explained how a beneficiary shapes modern work habits.",
-        "en_ko": "발표자는 수혜자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a beneficiary shapes modern decision-making.",
+        "en_ko": "글쓴이는 수혜자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -56263,8 +56263,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "길을 잃고, 잘못된 길로",
-        "en": "Public habits have shifted astray over the past decade.",
-        "en_ko": "지난 10년 동안 대중의 습관은 길을 잃고 변화해 왔다."
+        "en": "Study habits have shifted astray over the past few years.",
+        "en_ko": "지난 몇 년간 학습 습관은 길을 잃고 달라져 왔다."
       }
     ]
   },
@@ -56281,8 +56281,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "아주 흔한, 평범한",
-        "en": "We noticed a commonplace difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 아주 흔한 차이를 알아차렸다."
+        "en": "We saw a clear, commonplace contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 아주 흔한 대조를 보았다."
       }
     ]
   },
@@ -56299,8 +56299,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경매",
-        "en": "Having an auction in mind makes long-term planning much clearer.",
-        "en_ko": "경매 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an auction in mind makes long-term planning much clearer.",
+        "en_ko": "경매를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -56317,8 +56317,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "암살하다",
-        "en": "Consistent practice helps learners assassinate key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 암살하다 돕는다."
+        "en": "Steady practice helps students assassinate key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 암살한다."
       }
     ]
   },
@@ -56336,7 +56336,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "호소하다, 매력을 끌다, 항소",
         "en": "Yesterday afternoon, our team appealed the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 호소하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 호소했다."
       }
     ]
   },
@@ -56353,8 +56353,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "개념적인",
-        "en": "We noticed a conceptual difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 개념적인 차이를 알아차렸다."
+        "en": "We saw a clear, conceptual contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 개념적인 대조를 보았다."
       }
     ]
   },
@@ -56371,8 +56371,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "적절하게",
-        "en": "The team adjusted its schedule appropriately when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 적절하게 조정했다."
+        "en": "The team adjusted its workflow appropriately as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 적절하게 조정했다."
       }
     ]
   },
@@ -56389,8 +56389,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장벽, 장애물",
-        "en": "The speaker explained how a barrier shapes modern work habits.",
-        "en_ko": "발표자는 장벽 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a barrier shapes modern decision-making.",
+        "en_ko": "글쓴이는 장벽이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -56407,8 +56407,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "편안하게",
-        "en": "Public habits have shifted comfortably over the past decade.",
-        "en_ko": "지난 10년 동안 대중의 습관은 편안하게 변화해 왔다."
+        "en": "Study habits have shifted comfortably over the past few years.",
+        "en_ko": "지난 몇 년간 학습 습관은 편안하게 달라져 왔다."
       }
     ]
   },
@@ -56425,8 +56425,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "실제로, 사실은",
-        "en": "He checked the safety gauge actually before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 실제로 점검했다."
+        "en": "We checked the schedule actually so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 실제로 확인했다."
       }
     ]
   },
@@ -56443,8 +56443,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "간략히, 잠시",
-        "en": "The team adjusted its schedule briefly when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 간략히 조정했다."
+        "en": "The team adjusted its workflow briefly as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 간략히 조정했다."
       }
     ]
   },
@@ -56461,8 +56461,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "보완하다, 보충물",
-        "en": "Consistent practice helps learners complement key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 보완하다 돕는다."
+        "en": "Steady practice helps students complement key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 보완한다."
       }
     ]
   },
@@ -56479,8 +56479,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "위엄 있는, 장엄한",
-        "en": "The report highlighted an august factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 위엄 있는 요인을 강조했다."
+        "en": "The passage points to an august change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 위엄 있는 변화를 보여 준다."
       }
     ]
   },
@@ -56497,8 +56497,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "헛간, 외양간",
-        "en": "A clear barn helps everyone stay on the same page.",
-        "en_ko": "명확한 헛간 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear barn helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 헛간이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -56516,7 +56516,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "음식을 공급하다, 요구를 충족시키다",
         "en": "Our study group decided to cater the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 음식을 공급하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 음식을 공급했다."
       }
     ]
   },
@@ -56533,8 +56533,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "여러 가지가 섞인",
-        "en": "Keeping an assorted attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 여러 가지가 섞인 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an assorted attitude helps learners stay focused.",
+        "en_ko": "여러 가지가 섞인 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -56551,8 +56551,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "균형, 잔액, 균형을 잡다",
-        "en": "We discussed a balance during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 균형 두고 이야기를 나누었다."
+        "en": "We discussed a balance during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 균형을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -56569,8 +56569,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "의식의",
-        "en": "We noticed a ceremonial difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 의식의 차이를 알아차렸다."
+        "en": "We saw a clear, ceremonial contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 의식의 대조를 보았다."
       }
     ]
   },
@@ -56587,8 +56587,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "절대적으로, 전적으로",
-        "en": "The team adjusted its schedule absolutely when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 절대적으로 조정했다."
+        "en": "The team adjusted its workflow absolutely as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 절대적으로 조정했다."
       }
     ]
   },
@@ -56605,8 +56605,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가슴",
-        "en": "The speaker explained how a breast shapes modern work habits.",
-        "en_ko": "발표자는 가슴 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a breast shapes modern decision-making.",
+        "en_ko": "글쓴이는 가슴이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -56623,8 +56623,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "중앙의, 중심적인",
-        "en": "The report highlighted a central factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 중앙의 요인을 강조했다."
+        "en": "The passage points to a central change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 중앙의 변화를 보여 준다."
       }
     ]
   },
@@ -56641,8 +56641,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "원자의",
-        "en": "We noticed a atomic difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 원자의 차이를 알아차렸다."
+        "en": "We saw a clear, atomic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 원자의 대조를 보았다."
       }
     ]
   },
@@ -56660,7 +56660,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "얼굴을 붉히다",
         "en": "Our study group decided to blush the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 얼굴을 붉히다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 얼굴을 붉히았다/었다."
       }
     ]
   },
@@ -56677,8 +56677,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "집중하다, 농축하다",
-        "en": "Consistent practice helps learners concentrate key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 집중하다 돕는다."
+        "en": "Steady practice helps students concentrate key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 집중한다."
       }
     ]
   },
@@ -56695,8 +56695,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "북극의",
-        "en": "The report highlighted an arctic factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 북극의 요인을 강조했다."
+        "en": "The passage points to an arctic change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 북극의 변화를 보여 준다."
       }
     ]
   },
@@ -56713,8 +56713,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "금발의",
-        "en": "We noticed a blond difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 금발의 차이를 알아차렸다."
+        "en": "We saw a clear, blond contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 금발의 대조를 보았다."
       }
     ]
   },
@@ -56731,8 +56731,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개념, 구상",
-        "en": "Having a conception in mind makes long-term planning much clearer.",
-        "en_ko": "개념 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a conception in mind makes long-term planning much clearer.",
+        "en_ko": "개념을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -56749,8 +56749,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "매년, 일 년에 한 번",
-        "en": "She responded annually during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 매년 반응하며 명확한 예시를 들었다."
+        "en": "She responded annually during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 매년 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -56767,8 +56767,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "카나리아",
-        "en": "We discussed a canary during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 카나리아 두고 이야기를 나누었다."
+        "en": "We discussed a canary during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 카나리아를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -56785,8 +56785,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "깜짝 놀라게 하다",
-        "en": "Careful planning makes it easier to astonish unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 깜짝 놀라게 하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to astonish unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 깜짝 놀라게 한다 더 쉽게 만든다."
       }
     ]
   },
@@ -56803,8 +56803,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "우스꽝스러운",
-        "en": "Researchers found a comical pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 우스꽝스러운 양상을 발견했다."
+        "en": "Researchers noticed a comical pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 우스꽝스러운 양상을 확인했다."
       }
     ]
   },
@@ -56821,8 +56821,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "목적 없는",
-        "en": "Keeping an aimless attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 목적 없는 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an aimless attitude helps learners stay focused.",
+        "en_ko": "목적 없는 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -56839,8 +56839,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "식민지, 군집",
-        "en": "We discussed a colony during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 식민지 두고 이야기를 나누었다."
+        "en": "We discussed a colony during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 식민지를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -56857,8 +56857,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의회, 집회, 조립",
-        "en": "A clear assembly helps everyone stay on the same page.",
-        "en_ko": "명확한 의회 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear assembly helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 의회가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -56875,8 +56875,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부서지기 쉬운",
-        "en": "Researchers found a brittle pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 부서지기 쉬운 양상을 발견했다."
+        "en": "Researchers noticed a brittle pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 부서지기 쉬운 양상을 확인했다."
       }
     ]
   },
@@ -56893,8 +56893,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "꽉 쥐다, 악물다",
-        "en": "Consistent practice helps learners clench key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 꽉 쥐다 돕는다."
+        "en": "Steady practice helps students clench key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 꽉 쥐는다."
       }
     ]
   },
@@ -56912,7 +56912,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "분석하다",
         "en": "Yesterday afternoon, our team analyzed the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 분석하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 분석했다."
       }
     ]
   },
@@ -56929,8 +56929,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "터지다, 파열하다, 돌발",
-        "en": "Careful planning makes it easier to burst unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 터지다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to burst unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 터지는다 더 쉽게 만든다."
       }
     ]
   },
@@ -56947,8 +56947,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "파멸적인, 비극적인",
-        "en": "Researchers found a catastrophic pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 파멸적인 양상을 발견했다."
+        "en": "Researchers noticed a catastrophic pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 파멸적인 양상을 확인했다."
       }
     ]
   },
@@ -56965,8 +56965,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "어쨌든, 그나저나",
-        "en": "She responded anyway during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 어쨌든 반응하며 명확한 예시를 들었다."
+        "en": "She responded anyway during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 어쨌든 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -56983,8 +56983,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신호등, 봉화, 길잡이",
-        "en": "We discussed a beacon during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 신호등 두고 이야기를 나누었다."
+        "en": "We discussed a beacon during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 신호등을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -57001,8 +57001,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "100주년의",
-        "en": "We noticed a centennial difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 100주년의 차이를 알아차렸다."
+        "en": "We saw a clear, centennial contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 100주년의 대조를 보았다."
       }
     ]
   },
@@ -57019,8 +57019,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자율적인, 자치의",
-        "en": "Researchers found an autonomous pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 자율적인 양상을 발견했다."
+        "en": "Researchers noticed an autonomous pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 자율적인 양상을 확인했다."
       }
     ]
   },
@@ -57037,8 +57037,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "눈을 깜빡이다",
-        "en": "Consistent practice helps learners blink key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 눈을 깜빡이다 돕는다."
+        "en": "Steady practice helps students blink key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 눈을 깜빡이는다."
       }
     ]
   },
@@ -57056,7 +57056,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "따르다, 준수하다",
         "en": "Yesterday afternoon, our team complied the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 따르다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 따르았다/었다."
       }
     ]
   },
@@ -57073,8 +57073,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "대략, 약",
-        "en": "He checked the safety gauge approximately before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 대략 점검했다."
+        "en": "We checked the schedule approximately so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 대략 확인했다."
       }
     ]
   },
@@ -57092,8 +57092,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "필수적인, 본질적인",
-        "en": "Researchers found an essential pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 필수적인 양상을 발견했다."
+        "en": "Researchers noticed an essential pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 필수적인 양상을 확인했다."
       }
     ]
   },
@@ -57110,8 +57110,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "변덕스러운",
-        "en": "Keeping a capricious attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 변덕스러운 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a capricious attitude helps learners stay focused.",
+        "en_ko": "변덕스러운 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -57128,8 +57128,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통로, 복도",
-        "en": "We discussed an aisle during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 통로 두고 이야기를 나누었다."
+        "en": "We discussed an aisle during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 통로를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -57146,8 +57146,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "믿음, 신념",
-        "en": "A clear belief helps everyone stay on the same page.",
-        "en_ko": "명확한 믿음 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear belief helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 믿음이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -57165,7 +57165,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "문명화하다",
         "en": "Our study group decided to civilize the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 문명화하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 문명화했다."
       }
     ]
   },
@@ -57182,8 +57182,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "예술적인",
-        "en": "Keeping an artistic attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 예술적인 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an artistic attitude helps learners stay focused.",
+        "en_ko": "예술적인 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -57200,8 +57200,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "봉쇄",
-        "en": "We discussed a blockade during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 봉쇄 두고 이야기를 나누었다."
+        "en": "We discussed a blockade during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 봉쇄를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -57218,8 +57218,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "매혹하다, 사로잡다",
-        "en": "Careful planning makes it easier to captivate unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 매혹하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to captivate unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 매혹한다 더 쉽게 만든다."
       }
     ]
   },
@@ -57236,8 +57236,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "우연히, 실수로",
-        "en": "The team adjusted its schedule accidentally when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 우연히 조정했다."
+        "en": "The team adjusted its workflow accidentally as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 우연히 조정했다."
       }
     ]
   },
@@ -57254,8 +57254,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "훑어보다, 검색하다",
-        "en": "Consistent practice helps learners browse key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 훑어보다 돕는다."
+        "en": "Steady practice helps students browse key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 훑어보는다."
       }
     ]
   },
@@ -57272,8 +57272,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "공동의, 공용의",
-        "en": "The report highlighted a communal factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 공동의 요인을 강조했다."
+        "en": "The passage points to a communal change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 공동의 변화를 보여 준다."
       }
     ]
   },
@@ -57290,8 +57290,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "정리하다, 배열하다, 마련하다",
-        "en": "Careful planning makes it easier to arrange unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 정리하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to arrange unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 정리한다 더 쉽게 만든다."
       }
     ]
   },
@@ -57308,8 +57308,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부피가 큰",
-        "en": "Researchers found a bulky pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 부피가 큰 양상을 발견했다."
+        "en": "Researchers noticed a bulky pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 부피가 큰 양상을 확인했다."
       }
     ]
   },
@@ -57326,8 +57326,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "환호하다, 응원하다",
-        "en": "Consistent practice helps learners cheer key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 환호하다 돕는다."
+        "en": "Steady practice helps students cheer key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 환호한다."
       }
     ]
   },
@@ -57344,8 +57344,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "추가의",
-        "en": "The report highlighted an additional factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 추가의 요인을 강조했다."
+        "en": "The passage points to an additional change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 추가의 변화를 보여 준다."
       }
     ]
   },
@@ -57362,8 +57362,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "청사진, 설계도",
-        "en": "A clear blueprint helps everyone stay on the same page.",
-        "en_ko": "명확한 청사진 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear blueprint helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 청사진이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -57380,8 +57380,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "경쟁적인, 경쟁력 있는",
-        "en": "Researchers found a competitive pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 경쟁적인 양상을 발견했다."
+        "en": "Researchers noticed a competitive pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 경쟁적인 양상을 확인했다."
       }
     ]
   },
@@ -57398,8 +57398,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "비록 ~일지라도",
-        "en": "She responded albeit during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 비록 ~일지라도 반응하며 명확한 예시를 들었다."
+        "en": "She responded albeit during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 비록 ~일지라도 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -57417,7 +57417,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "손짓하다, 부르다",
         "en": "Yesterday afternoon, our team beckonned the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 손짓하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 손짓했다."
       }
     ]
   },
@@ -57434,8 +57434,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "죔쇠, 고정하다",
-        "en": "A clear clamp helps everyone stay on the same page.",
-        "en_ko": "명확한 죔쇠 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear clamp helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 죔쇠가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -57452,8 +57452,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "항생제",
-        "en": "Having an antibiotic in mind makes long-term planning much clearer.",
-        "en_ko": "항생제 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an antibiotic in mind makes long-term planning much clearer.",
+        "en_ko": "항생제를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -57470,8 +57470,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "풍성한, 아낌없는",
-        "en": "Keeping a bountiful attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 풍성한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a bountiful attitude helps learners stay focused.",
+        "en_ko": "풍성한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -57488,8 +57488,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "캐비닛, 내각",
-        "en": "We discussed a cabinet during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 캐비닛 두고 이야기를 나누었다."
+        "en": "We discussed a cabinet during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 캐비닛을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -57506,8 +57506,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "모이다, 조립하다",
-        "en": "Careful planning makes it easier to assemble unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 모이다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to assemble unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 모이는다 더 쉽게 만든다."
       }
     ]
   },
@@ -57525,7 +57525,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "땋다",
         "en": "Our study group decided to braid the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 땋다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 땋았다/었다."
       }
     ]
   },
@@ -57542,8 +57542,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "통근하다, 통학하다",
-        "en": "Consistent practice helps learners commute key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 통근하다 돕는다."
+        "en": "Steady practice helps students commute key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 통근한다."
       }
     ]
   },
@@ -57560,8 +57560,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "미적인, 심미적인",
-        "en": "The report highlighted an aesthetic factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 미적인 요인을 강조했다."
+        "en": "The passage points to an aesthetic change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 미적인 변화를 보여 준다."
       }
     ]
   },
@@ -57578,8 +57578,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "생분해성의",
-        "en": "We noticed a biodegradable difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 생분해성의 차이를 알아차렸다."
+        "en": "We saw a clear, biodegradable contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 생분해성의 대조를 보았다."
       }
     ]
   },
@@ -57597,7 +57597,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "충돌하다, 맞붙다, 충돌",
         "en": "Our study group decided to clash the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 충돌하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 충돌했다."
       }
     ]
   },
@@ -57614,8 +57614,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "적절히, 충분히",
-        "en": "She responded adequately during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 적절히 반응하며 명확한 예시를 들었다."
+        "en": "She responded adequately during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 적절히 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -57633,7 +57633,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "섞다, 조화되다, 혼합",
         "en": "Yesterday afternoon, our team blended the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 섞다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 섞았다/었다."
       }
     ]
   },
@@ -57650,8 +57650,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "구성하다, 작곡하다, 작문하다",
-        "en": "Careful planning makes it easier to compose unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 구성하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to compose unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 구성한다 더 쉽게 만든다."
       }
     ]
   },
@@ -57668,8 +57668,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중독자",
-        "en": "Having an addict in mind makes long-term planning much clearer.",
-        "en_ko": "중독자 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an addict in mind makes long-term planning much clearer.",
+        "en_ko": "중독자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -57686,8 +57686,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "브로치",
-        "en": "The speaker explained how a brooch shapes modern work habits.",
-        "en_ko": "발표자는 브로치 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a brooch shapes modern decision-making.",
+        "en_ko": "글쓴이는 브로치가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -57705,7 +57705,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "이해하다, 포함하다",
         "en": "Yesterday afternoon, our team comprehended the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 이해하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 이해했다."
       }
     ]
   },
@@ -57722,8 +57722,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상서로운, 길조의",
-        "en": "We noticed a auspicious difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 상서로운 차이를 알아차렸다."
+        "en": "We saw a clear, auspicious contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 상서로운 대조를 보았다."
       }
     ]
   },
@@ -57740,8 +57740,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뻣뻣한 털, 곤두서다",
-        "en": "Having a bristle in mind makes long-term planning much clearer.",
-        "en_ko": "뻣뻣한 털 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bristle in mind makes long-term planning much clearer.",
+        "en_ko": "뻣뻣한 털을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -57758,8 +57758,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "해안의, 연안의",
-        "en": "Keeping a coastal attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 해안의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a coastal attitude helps learners stay focused.",
+        "en_ko": "해안의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -57777,7 +57777,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "음향학, 음향 효과",
         "en": "New acoustics often emerge as technology reshapes daily routines.",
-        "en_ko": "기술이 일상을 재편하면서 새로운 음향학 종종 나타난다."
+        "en_ko": "기술이 일상을 재편하면서 새로운 음향학이 종종 생겨난다."
       }
     ]
   },
@@ -57794,8 +57794,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "더없는 행복",
-        "en": "A clear bliss helps everyone stay on the same page.",
-        "en_ko": "명확한 더없는 행복 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bliss helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 더없는 행복이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -57812,8 +57812,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "천체의, 하늘의",
-        "en": "Researchers found a celestial pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 천체의 양상을 발견했다."
+        "en": "Researchers noticed a celestial pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 천체의 양상을 확인했다."
       }
     ]
   },
@@ -57830,8 +57830,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "임명하다, 지정하다",
-        "en": "Consistent practice helps learners appoint key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 임명하다 돕는다."
+        "en": "Steady practice helps students appoint key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 임명한다."
       }
     ]
   },
@@ -57849,7 +57849,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "인정하다, 양보하다",
         "en": "Yesterday afternoon, our team conceded the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 인정하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 인정했다."
       }
     ]
   },
@@ -57866,8 +57866,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "그에 따라, 따라서",
-        "en": "He checked the safety gauge accordingly before starting the morning shift.",
-        "en_ko": "그는 아침 근무를 시작하기 전에 안전 계기를 그에 따라 점검했다."
+        "en": "We checked the schedule accordingly so no one missed a deadline.",
+        "en_ko": "마감 기한을 놓치는 사람이 없도록 일정을 그에 따라 확인했다."
       }
     ]
   },
@@ -57885,7 +57885,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "숨 쉬다, 호흡하다",
         "en": "Our study group decided to breathe the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 숨 쉬다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 숨 쉬았다/었다."
       }
     ]
   },
@@ -57902,8 +57902,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "화합하는, 응집력 있는",
-        "en": "Keeping a cohesive attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 화합하는 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a cohesive attitude helps learners stay focused.",
+        "en_ko": "화합하는 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -57921,7 +57921,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "열망하다, 동경하다",
         "en": "Yesterday afternoon, our team aspired the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 열망하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 열망했다."
       }
     ]
   },
@@ -57938,8 +57938,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수하물",
-        "en": "A clear baggage helps everyone stay on the same page.",
-        "en_ko": "명확한 수하물 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear baggage helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 수하물이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -57956,8 +57956,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "확실성",
-        "en": "Having a certainty in mind makes long-term planning much clearer.",
-        "en_ko": "확실성 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a certainty in mind makes long-term planning much clearer.",
+        "en_ko": "확실성을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -57974,8 +57974,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "끔찍한, 지독한",
-        "en": "Keeping an awful attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 끔찍한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an awful attitude helps learners stay focused.",
+        "en_ko": "끔찍한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -57993,7 +57993,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "짖다, 나무껍질",
         "en": "Yesterday afternoon, our team barked the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 짖다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 짖았다/었다."
       }
     ]
   },
@@ -58010,8 +58010,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비교의, 상대적인",
-        "en": "We noticed a comparative difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 비교의 차이를 알아차렸다."
+        "en": "We saw a clear, comparative contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 비교의 대조를 보았다."
       }
     ]
   },
@@ -58029,7 +58029,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "고수하다, 달라붙다",
         "en": "Our study group decided to adhere the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 고수하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 고수했다."
       }
     ]
   },
@@ -58046,8 +58046,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "보리",
-        "en": "The speaker explained how a barley shapes modern work habits.",
-        "en_ko": "발표자는 보리 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a barley shapes modern decision-making.",
+        "en_ko": "글쓴이는 보리가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -58065,7 +58065,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "배정하다, 할당하다, 지정하다",
         "en": "Yesterday afternoon, our team assigned the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 배정하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 배정했다."
       }
     ]
   },
@@ -58082,8 +58082,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "잔혹성",
-        "en": "A clear brutality helps everyone stay on the same page.",
-        "en_ko": "명확한 잔혹성 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear brutality helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 잔혹성이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -58100,8 +58100,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "옆에, 제쳐두고",
-        "en": "The team adjusted its schedule aside when the weather forecast changed.",
-        "en_ko": "일기 예보가 바뀌자 팀은 일정을 옆에 조정했다."
+        "en": "The team adjusted its workflow aside as new data came in.",
+        "en_ko": "새 자료가 들어오자 팀은 작업 흐름을 옆에 조정했다."
       }
     ]
   },
@@ -58118,8 +58118,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "인지적인",
-        "en": "Keeping a cognitive attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 인지적인 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a cognitive attitude helps learners stay focused.",
+        "en_ko": "인지적인 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -58136,8 +58136,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "국, 부서, 사무국",
-        "en": "We discussed a bureau during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 국 두고 이야기를 나누었다."
+        "en": "We discussed a bureau during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 국을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -58154,8 +58154,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "가속하다, 촉진하다",
-        "en": "Careful planning makes it easier to accelerate unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 가속하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to accelerate unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 가속한다 더 쉽게 만든다."
       }
     ]
   },
@@ -58173,7 +58173,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "중단하다, 그치다",
         "en": "Our study group decided to cease the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 중단하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 중단했다."
       }
     ]
   },
@@ -58190,8 +58190,8 @@ window.WORDS_DATA = [
       {
         "pos": "부사",
         "ko": "보기에, 분명히",
-        "en": "She responded apparently during the class discussion and gave a clear example.",
-        "en_ko": "그녀는 수업 토론 중에 보기에 반응하며 명확한 예시를 들었다."
+        "en": "She responded apparently during the discussion and gave a clear example.",
+        "en_ko": "그녀는 토론 중에 보기에 반응하며 명확한 예시를 들었다."
       }
     ]
   },
@@ -58209,7 +58209,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "폭격하다, 퍼붓다",
         "en": "Yesterday afternoon, our team bombarded the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 폭격하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 폭격했다."
       }
     ]
   },
@@ -58226,8 +58226,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "회로, 순회",
-        "en": "A clear circuit helps everyone stay on the same page.",
-        "en_ko": "명확한 회로 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear circuit helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 회로가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -58244,8 +58244,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "견습생, 도제",
-        "en": "Having an apprentice in mind makes long-term planning much clearer.",
-        "en_ko": "견습생 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an apprentice in mind makes long-term planning much clearer.",
+        "en_ko": "견습생을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -58262,8 +58262,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "식물의, 식물학의",
-        "en": "Keeping a botanical attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 식물의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a botanical attitude helps learners stay focused.",
+        "en_ko": "식물의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -58280,8 +58280,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "구어체의",
-        "en": "The report highlighted a colloquial factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 구어체의 요인을 강조했다."
+        "en": "The passage points to a colloquial change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 구어체의 변화를 보여 준다."
       }
     ]
   },
@@ -58298,8 +58298,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "~의 탓으로 돌리다",
-        "en": "Careful planning makes it easier to ascribe unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 ~의 탓으로 돌리다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to ascribe unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 ~의 탓으로 돌리는다 더 쉽게 만든다."
       }
     ]
   },
@@ -58316,8 +58316,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "용량, 수용력, 능력",
-        "en": "Having a capacity in mind makes long-term planning much clearer.",
-        "en_ko": "용량 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a capacity in mind makes long-term planning much clearer.",
+        "en_ko": "용량을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -58334,8 +58334,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "민첩한, 기민한",
-        "en": "Keeping an agile attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 민첩한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an agile attitude helps learners stay focused.",
+        "en_ko": "민첩한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -58353,7 +58353,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "강요하다, ~하게 만들다",
         "en": "Yesterday afternoon, our team compelled the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 강요하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 강요했다."
       }
     ]
   },
@@ -58370,8 +58370,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "적응하다, 개작하다",
-        "en": "Careful planning makes it easier to adapt unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 적응하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to adapt unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 적응한다 더 쉽게 만든다."
       }
     ]
   },
@@ -58388,8 +58388,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "파산한",
-        "en": "Researchers found a bankrupt pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 파산한 양상을 발견했다."
+        "en": "Researchers noticed a bankrupt pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 파산한 양상을 확인했다."
       }
     ]
   },
@@ -58406,8 +58406,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "현금, 현금화하다",
-        "en": "The speaker explained how a cash shapes modern work habits.",
-        "en_ko": "발표자는 현금 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cash shapes modern decision-making.",
+        "en_ko": "글쓴이는 현금이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -58424,8 +58424,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "분명히 표현하는, 또렷이 말하다",
-        "en": "The report highlighted an articulate factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 분명히 표현하는 요인을 강조했다."
+        "en": "The passage points to an articulate change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 분명히 표현하는 변화를 보여 준다."
       }
     ]
   },
@@ -58442,8 +58442,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "분류하다, 구분하다",
-        "en": "Careful planning makes it easier to classify unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 분류하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to classify unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 분류한다 더 쉽게 만든다."
       }
     ]
   },
@@ -58461,7 +58461,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "받아들이다, 수락하다",
         "en": "Our study group decided to accept the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 받아들이다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 받아들이았다/었다."
       }
     ]
   },
@@ -58478,8 +58478,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "공산주의",
-        "en": "The speaker explained how a communism shapes modern work habits.",
-        "en_ko": "발표자는 공산주의 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a communism shapes modern decision-making.",
+        "en_ko": "글쓴이는 공산주의가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -58496,8 +58496,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "갑작스러운, 퉁명스러운",
-        "en": "The report highlighted an abrupt factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 갑작스러운 요인을 강조했다."
+        "en": "The passage points to an abrupt change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 갑작스러운 변화를 보여 준다."
       }
     ]
   },
@@ -58514,8 +58514,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "괴롭히는 사람, 괴롭히다",
-        "en": "A clear bully helps everyone stay on the same page.",
-        "en_ko": "명확한 괴롭히는 사람 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bully helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 괴롭히는 사람이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -58533,7 +58533,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "복잡하게 만들다",
         "en": "Our study group decided to complicate the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 복잡하게 만들다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 복잡하게 만들았다/었다."
       }
     ]
   },
@@ -58550,8 +58550,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동맥, 간선도로",
-        "en": "The speaker explained how an artery shapes modern work habits.",
-        "en_ko": "발표자는 동맥 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an artery shapes modern decision-making.",
+        "en_ko": "글쓴이는 동맥이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -58568,8 +58568,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "개의",
-        "en": "The report highlighted a canine factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 개의 요인을 강조했다."
+        "en": "The passage points to a canine change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 개의 변화를 보여 준다."
       }
     ]
   },
@@ -58586,8 +58586,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "소외시키다, 멀어지게 하다",
-        "en": "Careful planning makes it easier to alienate unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 소외시키다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to alienate unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 소외시키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -58605,7 +58605,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "상상하다, 구상하다, 임신하다",
         "en": "Our study group decided to conceive the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 상상하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 상상했다."
       }
     ]
   },
@@ -58622,8 +58622,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "적대자, 악역",
-        "en": "The speaker explained how an antagonist shapes modern work habits.",
-        "en_ko": "발표자는 적대자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an antagonist shapes modern decision-making.",
+        "en_ko": "글쓴이는 적대자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -58640,8 +58640,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "도전적인, 힘든",
-        "en": "The report highlighted a challenging factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 도전적인 요인을 강조했다."
+        "en": "The passage points to a challenging change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 도전적인 변화를 보여 준다."
       }
     ]
   },
@@ -58658,8 +58658,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "가정하다, 추정하다, 맡다",
-        "en": "Careful planning makes it easier to assume unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 가정하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to assume unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 가정한다 더 쉽게 만든다."
       }
     ]
   },
@@ -58677,7 +58677,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "명확히 하다, 해명하다",
         "en": "Our study group decided to clarify the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 명확히 하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 명확히 했다."
       }
     ]
   },
@@ -58694,8 +58694,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "방송하다, 방송",
-        "en": "Consistent practice helps learners broadcast key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 방송하다 돕는다."
+        "en": "Steady practice helps students broadcast key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 방송한다."
       }
     ]
   },
@@ -58713,7 +58713,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "지도책",
         "en": "New atlas often emerge as technology reshapes daily routines.",
-        "en_ko": "기술이 일상을 재편하면서 새로운 지도책 종종 나타난다."
+        "en_ko": "기술이 일상을 재편하면서 새로운 지도책이 종종 생겨난다."
       }
     ]
   },
@@ -58730,8 +58730,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자본가",
-        "en": "A clear capitalist helps everyone stay on the same page.",
-        "en_ko": "명확한 자본가 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear capitalist helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 자본가가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -58748,8 +58748,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장, 창자",
-        "en": "Having a bowel in mind makes long-term planning much clearer.",
-        "en_ko": "장 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bowel in mind makes long-term planning much clearer.",
+        "en_ko": "장을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -58766,8 +58766,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "운동의, 건장한",
-        "en": "Keeping an athletic attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 운동의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an athletic attitude helps learners stay focused.",
+        "en_ko": "운동의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -58785,7 +58785,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "분류하다",
         "en": "Yesterday afternoon, our team categorized the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 분류하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 분류했다."
       }
     ]
   },
@@ -58802,8 +58802,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "입찰하다, 시도, 명하다",
-        "en": "Careful planning makes it easier to bid unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 입찰하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to bid unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 입찰한다 더 쉽게 만든다."
       }
     ]
   },
@@ -58820,8 +58820,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대리인, 요원, 행위자",
-        "en": "Having an agent in mind makes long-term planning much clearer.",
-        "en_ko": "대리인 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an agent in mind makes long-term planning much clearer.",
+        "en_ko": "대리인을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -58838,8 +58838,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "인과 관계",
-        "en": "The speaker explained how a causality shapes modern work habits.",
-        "en_ko": "발표자는 인과 관계 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a causality shapes modern decision-making.",
+        "en_ko": "글쓴이는 인과 관계가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -58856,8 +58856,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "암울한, 황량한",
-        "en": "The report highlighted a bleak factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 암울한 요인을 강조했다."
+        "en": "The passage points to a bleak change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 암울한 변화를 보여 준다."
       }
     ]
   },
@@ -58874,8 +58874,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경기장, 무대",
-        "en": "A clear arena helps everyone stay on the same page.",
-        "en_ko": "명확한 경기장 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear arena helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 경기장이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -58893,7 +58893,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "계산하다, 산출하다",
         "en": "Our study group decided to calculate the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 계산하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 계산했다."
       }
     ]
   },
@@ -58910,8 +58910,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부력이 있는, 쾌활한, 활황인",
-        "en": "Keeping a buoyant attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 부력이 있는 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a buoyant attitude helps learners stay focused.",
+        "en_ko": "부력이 있는 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -58928,8 +58928,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불안, 염려, 열망",
-        "en": "We discussed an anxiety during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 불안 두고 이야기를 나누었다."
+        "en": "We discussed an anxiety during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 불안을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -58946,8 +58946,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "거친, 굵은, 상스러운",
-        "en": "We noticed a coarse difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 거친 차이를 알아차렸다."
+        "en": "We saw a clear, coarse contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 거친 대조를 보았다."
       }
     ]
   },
@@ -58964,8 +58964,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "만, 구역",
-        "en": "Having a bay in mind makes long-term planning much clearer.",
-        "en_ko": "만 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bay in mind makes long-term planning much clearer.",
+        "en_ko": "만을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -58982,8 +58982,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "중독성이 있는",
-        "en": "Keeping an addictive attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 중독성이 있는 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an addictive attitude helps learners stay focused.",
+        "en_ko": "중독성이 있는 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -59000,8 +59000,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "숯",
-        "en": "We discussed a charcoal during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 숯 두고 이야기를 나누었다."
+        "en": "We discussed a charcoal during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 숯을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -59018,8 +59018,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "휘두르다",
-        "en": "Careful planning makes it easier to brandish unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 휘두르다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to brandish unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 휘두르는다 더 쉽게 만든다."
       }
     ]
   },
@@ -59037,7 +59037,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "발생하다, 일어나다",
         "en": "Our study group decided to arise the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 발생하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 발생했다."
       }
     ]
   },
@@ -59054,8 +59054,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "걱정하는, 관련된",
-        "en": "Keeping a concerned attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 걱정하는 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a concerned attitude helps learners stay focused.",
+        "en_ko": "걱정하는 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -59072,8 +59072,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "야만적인, 잔혹한",
-        "en": "The report highlighted a barbarous factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 야만적인 요인을 강조했다."
+        "en": "The passage points to a barbarous change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 야만적인 변화를 보여 준다."
       }
     ]
   },
@@ -59090,8 +59090,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "미안해하는, 사과하는",
-        "en": "We noticed a apologetic difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 미안해하는 차이를 알아차렸다."
+        "en": "We saw a clear, apologetic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 미안해하는 대조를 보았다."
       }
     ]
   },
@@ -59109,7 +59109,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "막히다, 막다",
         "en": "Our study group decided to clog the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 막히다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 막히았다/었다."
       }
     ]
   },
@@ -59126,8 +59126,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "큰 나뭇가지",
-        "en": "The speaker explained how a bough shapes modern work habits.",
-        "en_ko": "발표자는 큰 나뭇가지 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bough shapes modern decision-making.",
+        "en_ko": "글쓴이는 큰 나뭇가지가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -59144,8 +59144,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "알코올, 술",
-        "en": "We discussed an alcohol during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 알코올 두고 이야기를 나누었다."
+        "en": "We discussed an alcohol during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 알코올을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -59162,8 +59162,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "결론짓다, 끝내다",
-        "en": "Careful planning makes it easier to conclude unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 결론짓다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to conclude unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 결론짓는다 더 쉽게 만든다."
       }
     ]
   },
@@ -59181,7 +59181,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "유증하다, 물려주다",
         "en": "Our study group decided to bequeath the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 유증하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 유증했다."
       }
     ]
   },
@@ -59198,8 +59198,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사고, 우연",
-        "en": "The speaker explained how an accident shapes modern work habits.",
-        "en_ko": "발표자는 사고 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an accident shapes modern decision-making.",
+        "en_ko": "글쓴이는 사고가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -59216,8 +59216,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "거대한, 엄청난",
-        "en": "The report highlighted a colossal factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 거대한 요인을 강조했다."
+        "en": "The passage points to a colossal change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 거대한 변화를 보여 준다."
       }
     ]
   },
@@ -59234,8 +59234,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "묶다, 결속시키다, 제본하다",
-        "en": "Careful planning makes it easier to bind unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 묶다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to bind unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 묶는다 더 쉽게 만든다."
       }
     ]
   },
@@ -59252,8 +59252,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "우연한, 뜻밖의",
-        "en": "Researchers found an accidental pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 우연한 양상을 발견했다."
+        "en": "Researchers noticed an accidental pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 우연한 양상을 확인했다."
       }
     ]
   },
@@ -59270,8 +59270,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "중앙 집중화하다",
-        "en": "Consistent practice helps learners centralize key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 중앙 집중화하다 돕는다."
+        "en": "Steady practice helps students centralize key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 중앙 집중화한다."
       }
     ]
   },
@@ -59288,8 +59288,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "척박한, 불모의",
-        "en": "The report highlighted a barren factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 척박한 요인을 강조했다."
+        "en": "The passage points to a barren change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 척박한 변화를 보여 준다."
       }
     ]
   },
@@ -59306,8 +59306,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "긍정적인",
-        "en": "We noticed a affirmative difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 긍정적인 차이를 알아차렸다."
+        "en": "We saw a clear, affirmative contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 긍정적인 대조를 보았다."
       }
     ]
   },
@@ -59325,7 +59325,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "충돌하다, 부딪치다",
         "en": "Our study group decided to collide the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 충돌하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 충돌했다."
       }
     ]
   },
@@ -59342,8 +59342,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "물소, 버펄로",
-        "en": "The speaker explained how a buffalo shapes modern work habits.",
-        "en_ko": "발표자는 물소 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a buffalo shapes modern decision-making.",
+        "en_ko": "글쓴이는 물소가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -59360,8 +59360,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "모험심이 강한",
-        "en": "The report highlighted an adventurous factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 모험심이 강한 요인을 강조했다."
+        "en": "The passage points to an adventurous change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 모험심이 강한 변화를 보여 준다."
       }
     ]
   },
@@ -59378,8 +59378,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "은밀한, 비밀의",
-        "en": "We noticed a clandestine difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 은밀한 차이를 알아차렸다."
+        "en": "We saw a clear, clandestine contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 은밀한 대조를 보았다."
       }
     ]
   },
@@ -59397,7 +59397,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "당혹스럽게 하다",
         "en": "Our study group decided to bewilder the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 당혹스럽게 하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 당혹스럽게 했다."
       }
     ]
   },
@@ -59414,8 +59414,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "감당할 수 있는, 알맞은 가격의",
-        "en": "Keeping an affordable attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 감당할 수 있는 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an affordable attitude helps learners stay focused.",
+        "en_ko": "감당할 수 있는 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -59432,8 +59432,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계산, 연산",
-        "en": "We discussed a computation during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 계산 두고 이야기를 나누었다."
+        "en": "We discussed a computation during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 계산을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -59450,8 +59450,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "부풀다",
-        "en": "Careful planning makes it easier to bloat unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 부풀다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to bloat unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 부풀는다 더 쉽게 만든다."
       }
     ]
   },
@@ -59468,8 +59468,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "박수갈채",
-        "en": "Having an applause in mind makes long-term planning much clearer.",
-        "en_ko": "박수갈채 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an applause in mind makes long-term planning much clearer.",
+        "en_ko": "박수갈채를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -59486,8 +59486,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기병대",
-        "en": "The speaker explained how a cavalry shapes modern work habits.",
-        "en_ko": "발표자는 기병대 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cavalry shapes modern decision-making.",
+        "en_ko": "글쓴이는 기병대가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -59504,8 +59504,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "2개 국어를 구사하는",
-        "en": "The report highlighted a bilingual factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 2개 국어를 구사하는 요인을 강조했다."
+        "en": "The passage points to a bilingual change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 2개 국어를 구사하는 변화를 보여 준다."
       }
     ]
   },
@@ -59522,8 +59522,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "끌어들이다, 매료시키다",
-        "en": "Careful planning makes it easier to attract unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 끌어들이다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to attract unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 끌어들이는다 더 쉽게 만든다."
       }
     ]
   },
@@ -59540,8 +59540,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코코아",
-        "en": "Having a cocoa in mind makes long-term planning much clearer.",
-        "en_ko": "코코아 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cocoa in mind makes long-term planning much clearer.",
+        "en_ko": "코코아를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -59558,8 +59558,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "신장시키다, 북돋우다, 증가",
-        "en": "Consistent practice helps learners boost key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 신장시키다 돕는다."
+        "en": "Steady practice helps students boost key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 신장시키는다."
       }
     ]
   },
@@ -59576,8 +59576,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수족관, 어항",
-        "en": "We discussed an aquarium during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 수족관 두고 이야기를 나누었다."
+        "en": "We discussed an aquarium during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 수족관을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -59594,8 +59594,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "임상의, 냉정한",
-        "en": "We noticed a clinical difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 임상의 차이를 알아차렸다."
+        "en": "We saw a clear, clinical contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 임상의 대조를 보았다."
       }
     ]
   },
@@ -59612,8 +59612,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "야만인",
-        "en": "Having a barbarian in mind makes long-term planning much clearer.",
-        "en_ko": "야만인 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a barbarian in mind makes long-term planning much clearer.",
+        "en_ko": "야만인을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -59630,8 +59630,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "혐오하다, 몹시 싫어하다",
-        "en": "Consistent practice helps learners abhor key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 혐오하다 돕는다."
+        "en": "Steady practice helps students abhor key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 혐오한다."
       }
     ]
   },
@@ -59648,8 +59648,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "허가, 정리, 간격",
-        "en": "We discussed a clearance during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 허가 두고 이야기를 나누었다."
+        "en": "We discussed a clearance during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 허가를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -59666,8 +59666,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "흐려지다, 모호해지다",
-        "en": "Careful planning makes it easier to blur unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 흐려지다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to blur unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 흐려지는다 더 쉽게 만든다."
       }
     ]
   },
@@ -59684,8 +59684,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대기, 분위기",
-        "en": "Having an atmosphere in mind makes long-term planning much clearer.",
-        "en_ko": "대기 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an atmosphere in mind makes long-term planning much clearer.",
+        "en_ko": "대기를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -59702,8 +59702,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "포로, 사로잡힌",
-        "en": "The speaker explained how a captive shapes modern work habits.",
-        "en_ko": "발표자는 포로 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a captive shapes modern decision-making.",
+        "en_ko": "글쓴이는 포로가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -59720,8 +59720,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기이한, 별난",
-        "en": "The report highlighted a bizarre factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 기이한 요인을 강조했다."
+        "en": "The passage points to a bizarre change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 기이한 변화를 보여 준다."
       }
     ]
   },
@@ -59738,8 +59738,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "수생의, 물속의",
-        "en": "We noticed a aquatic difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 수생의 차이를 알아차렸다."
+        "en": "We saw a clear, aquatic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 수생의 대조를 보았다."
       }
     ]
   },
@@ -59756,8 +59756,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "카누",
-        "en": "Having a canoe in mind makes long-term planning much clearer.",
-        "en_ko": "카누 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a canoe in mind makes long-term planning much clearer.",
+        "en_ko": "카누를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -59774,8 +59774,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "뒤쪽의, 낙후된",
-        "en": "Keeping a backward attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 뒤쪽의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a backward attitude helps learners stay focused.",
+        "en_ko": "뒤쪽의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -59792,8 +59792,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "실제의, 현실의",
-        "en": "The report highlighted an actual factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 실제의 요인을 강조했다."
+        "en": "The passage points to an actual change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 실제의 변화를 보여 준다."
       }
     ]
   },
@@ -59810,8 +59810,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "우회하다, 우회도로",
-        "en": "Careful planning makes it easier to bypass unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 우회하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to bypass unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 우회한다 더 쉽게 만든다."
       }
     ]
   },
@@ -59829,7 +59829,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "번갈아 하다, 교대의",
         "en": "Our study group decided to alternate the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 번갈아 하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 번갈아 했다."
       }
     ]
   },
@@ -59846,8 +59846,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "묻다, 매장하다",
-        "en": "Consistent practice helps learners bury key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 묻다 돕는다."
+        "en": "Steady practice helps students bury key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 묻는다."
       }
     ]
   },
@@ -59864,8 +59864,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가전제품, 기구",
-        "en": "We discussed an appliance during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 가전제품 두고 이야기를 나누었다."
+        "en": "We discussed an appliance during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 가전제품을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -59882,8 +59882,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "생물학적인",
-        "en": "We noticed a biological difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 생물학적인 차이를 알아차렸다."
+        "en": "We saw a clear, biological contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 생물학적인 대조를 보았다."
       }
     ]
   },
@@ -59901,7 +59901,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "휴회하다, 연기하다",
         "en": "Our study group decided to adjourn the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 휴회하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 휴회했다."
       }
     ]
   },
@@ -59918,8 +59918,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "준수, 순응",
-        "en": "The speaker explained how a compliance shapes modern work habits.",
-        "en_ko": "발표자는 준수 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a compliance shapes modern decision-making.",
+        "en_ko": "글쓴이는 준수가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -59937,7 +59937,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "허세를 부리다, 절벽",
         "en": "Yesterday afternoon, our team bluffed the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 허세를 부리다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 허세를 부리았다/었다."
       }
     ]
   },
@@ -59954,8 +59954,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "주의 깊은, 세심한",
-        "en": "We noticed a attentive difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 주의 깊은 차이를 알아차렸다."
+        "en": "We saw a clear, attentive contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 주의 깊은 대조를 보았다."
       }
     ]
   },
@@ -59973,7 +59973,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "움켜쥐다, 걸쇠",
         "en": "Our study group decided to clasp the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 움켜쥐다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 움켜쥐았다/었다."
       }
     ]
   },
@@ -59990,8 +59990,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자극적이지 않은, 단조로운",
-        "en": "Keeping a bland attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 자극적이지 않은 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a bland attitude helps learners stay focused.",
+        "en_ko": "자극적이지 않은 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -60009,7 +60009,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "~의 덕분으로 돌리다, 속성",
         "en": "Yesterday afternoon, our team attributed the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 ~의 덕분으로 돌리다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 ~의 덕분으로 돌리았다/었다."
       }
     ]
   },
@@ -60026,8 +60026,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "원형의, 순환하는",
-        "en": "We noticed a circular difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 원형의 차이를 알아차렸다."
+        "en": "We saw a clear, circular contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 원형의 대조를 보았다."
       }
     ]
   },
@@ -60045,7 +60045,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "꽃이 피다, 번영하다, 꽃",
         "en": "Our study group decided to bloom the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 꽃이 피다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 꽃이 피았다/었다."
       }
     ]
   },
@@ -60062,8 +60062,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "분명한, 외견상의",
-        "en": "Keeping an apparent attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 분명한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an apparent attitude helps learners stay focused.",
+        "en_ko": "분명한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -60080,8 +60080,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구멍, 충치",
-        "en": "We discussed a cavity during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 구멍 두고 이야기를 나누었다."
+        "en": "We discussed a cavity during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 구멍을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -60098,8 +60098,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기구, 장치",
-        "en": "A clear apparatus helps everyone stay on the same page.",
-        "en_ko": "명확한 기구 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear apparatus helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 기구가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -60116,8 +60116,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "헌장, 전세 내다",
-        "en": "Having a charter in mind makes long-term planning much clearer.",
-        "en_ko": "헌장 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a charter in mind makes long-term planning much clearer.",
+        "en_ko": "헌장을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -60134,8 +60134,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "다가가다, 접근하다, 접근법",
-        "en": "Consistent practice helps learners approach key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 다가가다 돕는다."
+        "en": "Steady practice helps students approach key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 다가가는다."
       }
     ]
   },
@@ -60153,7 +60153,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "취소하다",
         "en": "Yesterday afternoon, our team cancelled the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 취소하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 취소했다."
       }
     ]
   },
@@ -60170,8 +60170,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비정상적인, 이례적인",
-        "en": "We noticed a abnormal difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 비정상적인 차이를 알아차렸다."
+        "en": "We saw a clear, abnormal contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 비정상적인 대조를 보았다."
       }
     ]
   },
@@ -60188,8 +60188,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "솔직한, 허심탄회한",
-        "en": "Researchers found a candid pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 솔직한 양상을 발견했다."
+        "en": "Researchers noticed a candid pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 솔직한 양상을 확인했다."
       }
     ]
   },
@@ -60206,8 +60206,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유물, 인공물",
-        "en": "The speaker explained how an artifact shapes modern work habits.",
-        "en_ko": "발표자는 유물 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an artifact shapes modern decision-making.",
+        "en_ko": "글쓴이는 유물이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -60224,8 +60224,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "쌀쌀한",
-        "en": "The report highlighted a chilly factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 쌀쌀한 요인을 강조했다."
+        "en": "The passage points to a chilly change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 쌀쌀한 변화를 보여 준다."
       }
     ]
   },
@@ -60242,8 +60242,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "나비",
-        "en": "A clear butterfly helps everyone stay on the same page.",
-        "en_ko": "명확한 나비 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear butterfly helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 나비가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -60260,8 +60260,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "교묘한, 솜씨 좋은",
-        "en": "Researchers found an artful pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 교묘한 양상을 발견했다."
+        "en": "Researchers noticed an artful pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 교묘한 양상을 확인했다."
       }
     ]
   },
@@ -60278,8 +60278,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "부산하게 움직이다, 활기",
-        "en": "Consistent practice helps learners bustle key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 부산하게 움직이다 돕는다."
+        "en": "Steady practice helps students bustle key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 부산하게 움직이는다."
       }
     ]
   },
@@ -60296,8 +60296,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "인접한, 가까운",
-        "en": "The report highlighted an adjacent factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 인접한 요인을 강조했다."
+        "en": "The passage points to an adjacent change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 인접한 변화를 보여 준다."
       }
     ]
   },
@@ -60314,8 +60314,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "괄호, 받침대",
-        "en": "A clear bracket helps everyone stay on the same page.",
-        "en_ko": "명확한 괄호 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bracket helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 괄호가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -60332,8 +60332,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불리한, 부정적인",
-        "en": "Researchers found an adverse pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 불리한 양상을 발견했다."
+        "en": "Researchers noticed an adverse pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 불리한 양상을 확인했다."
       }
     ]
   },
@@ -60350,8 +60350,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "생물학자",
-        "en": "The speaker explained how a biologist shapes modern work habits.",
-        "en_ko": "발표자는 생물학자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a biologist shapes modern decision-making.",
+        "en_ko": "글쓴이는 생물학자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -60368,8 +60368,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "변경, 개조",
-        "en": "We discussed an alteration during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 변경 두고 이야기를 나누었다."
+        "en": "We discussed an alteration during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 변경을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -60386,8 +60386,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "증폭시키다, 확대하다",
-        "en": "Careful planning makes it easier to amplify unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 증폭시키다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to amplify unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 증폭시키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -60404,8 +60404,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "화학자, 약사",
-        "en": "Having a chemist in mind makes long-term planning much clearer.",
-        "en_ko": "화학자 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a chemist in mind makes long-term planning much clearer.",
+        "en_ko": "화학자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -60422,8 +60422,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중독",
-        "en": "The speaker explained how an addiction shapes modern work habits.",
-        "en_ko": "발표자는 중독 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an addiction shapes modern decision-making.",
+        "en_ko": "글쓴이는 중독이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -60440,8 +60440,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "피투성이의, 잔혹한",
-        "en": "The report highlighted a bloody factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 피투성이의 요인을 강조했다."
+        "en": "The passage points to a bloody change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 피투성이의 변화를 보여 준다."
       }
     ]
   },
@@ -60458,8 +60458,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조수, 보조원",
-        "en": "A clear assistant helps everyone stay on the same page.",
-        "en_ko": "명확한 조수 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear assistant helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 조수가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -60477,7 +60477,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "움켜잡다, 클러치",
         "en": "Our study group decided to clutch the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 움켜잡다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 움켜잡았다/었다."
       }
     ]
   },
@@ -60494,8 +60494,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "등뼈, 중추, 기개",
-        "en": "The speaker explained how a backbone shapes modern work habits.",
-        "en_ko": "발표자는 등뼈 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a backbone shapes modern decision-making.",
+        "en_ko": "글쓴이는 등뼈가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -60512,8 +60512,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상냥한, 우호적인",
-        "en": "The report highlighted an amiable factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 상냥한 요인을 강조했다."
+        "en": "The passage points to an amiable change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 상냥한 변화를 보여 준다."
       }
     ]
   },
@@ -60530,8 +60530,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경계, 경계선",
-        "en": "A clear boundary helps everyone stay on the same page.",
-        "en_ko": "명확한 경계 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear boundary helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 경계가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -60548,8 +60548,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "학원, 학술원",
-        "en": "Having an academy in mind makes long-term planning much clearer.",
-        "en_ko": "학원 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an academy in mind makes long-term planning much clearer.",
+        "en_ko": "학원을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -60566,8 +60566,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "결합, 조합",
-        "en": "The speaker explained how a combination shapes modern work habits.",
-        "en_ko": "발표자는 결합 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a combination shapes modern decision-making.",
+        "en_ko": "글쓴이는 결합이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -60585,7 +60585,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "조언하다, 권고하다",
         "en": "Yesterday afternoon, our team advised the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 조언하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 조언했다."
       }
     ]
   },
@@ -60602,8 +60602,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "옷을 입히다",
-        "en": "Careful planning makes it easier to clothe unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 옷을 입히다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to clothe unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 옷을 입히는다 더 쉽게 만든다."
       }
     ]
   },
@@ -60620,8 +60620,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "놀라운, 굉장한",
-        "en": "Researchers found an amazing pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 놀라운 양상을 발견했다."
+        "en": "Researchers noticed an amazing pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 놀라운 양상을 확인했다."
       }
     ]
   },
@@ -60638,8 +60638,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유능한, ~할 수 있는",
-        "en": "Keeping a capable attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 유능한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a capable attitude helps learners stay focused.",
+        "en_ko": "유능한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -60656,8 +60656,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "역경, 불운",
-        "en": "We discussed an adversity during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 역경 두고 이야기를 나누었다."
+        "en": "We discussed an adversity during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 역경을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -60674,8 +60674,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "게시판, 소식지",
-        "en": "A clear bulletin helps everyone stay on the same page.",
-        "en_ko": "명확한 게시판 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bulletin helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 게시판이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -60693,7 +60693,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "속이다, 부정행위를 하다",
         "en": "Our study group decided to cheat the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 속이다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 속이았다/었다."
       }
     ]
   },
@@ -60710,8 +60710,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "귀족 계급",
-        "en": "The speaker explained how an aristocracy shapes modern work habits.",
-        "en_ko": "발표자는 귀족 계급 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an aristocracy shapes modern decision-making.",
+        "en_ko": "글쓴이는 귀족 계급이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -60728,8 +60728,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "끌, 새기다",
-        "en": "We discussed a chisel during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 끌 두고 이야기를 나누었다."
+        "en": "We discussed a chisel during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 끌을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -60746,8 +60746,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "~하기 쉬운, 적절한",
-        "en": "We noticed a apt difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 ~하기 쉬운 차이를 알아차렸다."
+        "en": "We saw a clear, apt contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 ~하기 쉬운 대조를 보았다."
       }
     ]
   },
@@ -60764,8 +60764,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "주요한, 우두머리",
-        "en": "Researchers found a chief pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 주요한 양상을 발견했다."
+        "en": "Researchers noticed a chief pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 주요한 양상을 확인했다."
       }
     ]
   },
@@ -60782,8 +60782,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "추가, 덧셈",
-        "en": "The speaker explained how an addition shapes modern work habits.",
-        "en_ko": "발표자는 추가 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an addition shapes modern decision-making.",
+        "en_ko": "글쓴이는 추가가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -60801,7 +60801,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "질식하다, 숨이 막히다",
         "en": "Yesterday afternoon, our team choked the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 질식하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 질식했다."
       }
     ]
   },
@@ -60818,8 +60818,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "공중의, 항공의",
-        "en": "We noticed a aerial difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 공중의 차이를 알아차렸다."
+        "en": "We saw a clear, aerial contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 공중의 대조를 보았다."
       }
     ]
   },
@@ -60836,8 +60836,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위원회",
-        "en": "Having a committee in mind makes long-term planning much clearer.",
-        "en_ko": "위원회 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a committee in mind makes long-term planning much clearer.",
+        "en_ko": "위원회를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -60854,8 +60854,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "확신시키다, 보장하다",
-        "en": "Consistent practice helps learners assure key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 확신시키다 돕는다."
+        "en": "Steady practice helps students assure key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 확신시키는다."
       }
     ]
   },
@@ -60872,8 +60872,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "연대순의",
-        "en": "The report highlighted a chronological factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 연대순의 요인을 강조했다."
+        "en": "The passage points to a chronological change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 연대순의 변화를 보여 준다."
       }
     ]
   },
@@ -60890,8 +60890,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "학업의, 학술적인",
-        "en": "We noticed a academic difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 학업의 차이를 알아차렸다."
+        "en": "We saw a clear, academic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 학업의 대조를 보았다."
       }
     ]
   },
@@ -60909,7 +60909,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "절하다, 활, 뱃머리",
         "en": "Our study group decided to bow the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 절하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 절했다."
       }
     ]
   },
@@ -60926,8 +60926,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "종이 상자, 팩",
-        "en": "The speaker explained how a carton shapes modern work habits.",
-        "en_ko": "발표자는 종이 상자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a carton shapes modern decision-making.",
+        "en_ko": "글쓴이는 종이 상자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -60944,8 +60944,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원자",
-        "en": "We discussed an atom during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 원자 두고 이야기를 나누었다."
+        "en": "We discussed an atom during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 원자를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -60962,8 +60962,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "협력, 공동 작업",
-        "en": "A clear collaboration helps everyone stay on the same page.",
-        "en_ko": "명확한 협력 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear collaboration helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 협력이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -60980,8 +60980,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "터무니없는, 불합리한",
-        "en": "Researchers found an absurd pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 터무니없는 양상을 발견했다."
+        "en": "Researchers noticed an absurd pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 터무니없는 양상을 확인했다."
       }
     ]
   },
@@ -60998,8 +60998,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "공존하다",
-        "en": "Consistent practice helps learners coexist key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 공존하다 돕는다."
+        "en": "Steady practice helps students coexist key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 공존한다."
       }
     ]
   },
@@ -61017,7 +61017,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "무죄를 선고하다",
         "en": "Yesterday afternoon, our team acquited the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 무죄를 선고하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 무죄를 선고했다."
       }
     ]
   },
@@ -61034,8 +61034,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "서투른, 어설픈",
-        "en": "We noticed a clumsy difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 서투른 차이를 알아차렸다."
+        "en": "We saw a clear, clumsy contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 서투른 대조를 보았다."
       }
     ]
   },
@@ -61052,8 +61052,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "열렬한, 탐욕스러운",
-        "en": "Researchers found an avid pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 열렬한 양상을 발견했다."
+        "en": "Researchers noticed an avid pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 열렬한 양상을 확인했다."
       }
     ]
   },
@@ -61070,8 +61070,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "순환, 유통, 발행 부수",
-        "en": "The speaker explained how a circulation shapes modern work habits.",
-        "en_ko": "발표자는 순환 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a circulation shapes modern decision-making.",
+        "en_ko": "글쓴이는 순환이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -61089,7 +61089,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "생기를 불어넣다, 살아 있는",
         "en": "Yesterday afternoon, our team animated the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 생기를 불어넣다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 생기를 불어넣았다/었다."
       }
     ]
   },
@@ -61106,8 +61106,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "인과의",
-        "en": "We noticed a causal difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 인과의 차이를 알아차렸다."
+        "en": "We saw a clear, causal contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 인과의 대조를 보았다."
       }
     ]
   },
@@ -61124,8 +61124,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "능력, 재능",
-        "en": "Having an ability in mind makes long-term planning much clearer.",
-        "en_ko": "능력 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an ability in mind makes long-term planning much clearer.",
+        "en_ko": "능력을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -61142,8 +61142,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "세포, 감방, 전지",
-        "en": "The speaker explained how a cell shapes modern work habits.",
-        "en_ko": "발표자는 세포 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cell shapes modern decision-making.",
+        "en_ko": "글쓴이는 세포가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -61161,7 +61161,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "동화되다, 흡수하다",
         "en": "Yesterday afternoon, our team assimilated the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 동화되다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 동화됐다."
       }
     ]
   },
@@ -61178,8 +61178,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "특징짓다",
-        "en": "Careful planning makes it easier to characterize unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 특징짓다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to characterize unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 특징짓는다 더 쉽게 만든다."
       }
     ]
   },
@@ -61196,8 +61196,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "고대의, 구식의",
-        "en": "Researchers found an archaic pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 고대의 양상을 발견했다."
+        "en": "Researchers noticed an archaic pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 고대의 양상을 확인했다."
       }
     ]
   },
@@ -61214,8 +61214,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "청동, 동메달",
-        "en": "The speaker explained how a bronze shapes modern work habits.",
-        "en_ko": "발표자는 청동 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bronze shapes modern decision-making.",
+        "en_ko": "글쓴이는 청동이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -61232,8 +61232,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "복잡한",
-        "en": "The report highlighted a complicated factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 복잡한 요인을 강조했다."
+        "en": "The passage points to a complicated change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 복잡한 변화를 보여 준다."
       }
     ]
   },
@@ -61250,8 +61250,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "피하다, 막다, 돌리다",
-        "en": "Careful planning makes it easier to avert unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 피하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to avert unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 피한다 더 쉽게 만든다."
       }
     ]
   },
@@ -61268,8 +61268,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자선, 자선 단체",
-        "en": "Having a charity in mind makes long-term planning much clearer.",
-        "en_ko": "자선 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a charity in mind makes long-term planning much clearer.",
+        "en_ko": "자선을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -61286,8 +61286,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "속하다, ~의 것이다",
-        "en": "Consistent practice helps learners belong key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 속하다 돕는다."
+        "en": "Steady practice helps students belong key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 속한다."
       }
     ]
   },
@@ -61304,8 +61304,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대략의, 근사한",
-        "en": "The report highlighted an approximate factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 대략의 요인을 강조했다."
+        "en": "The passage points to an approximate change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 대략의 변화를 보여 준다."
       }
     ]
   },
@@ -61322,8 +61322,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "씹다",
-        "en": "Careful planning makes it easier to chew unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 씹다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to chew unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 씹는다 더 쉽게 만든다."
       }
     ]
   },
@@ -61340,8 +61340,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기념일",
-        "en": "Having an anniversary in mind makes long-term planning much clearer.",
-        "en_ko": "기념일 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an anniversary in mind makes long-term planning much clearer.",
+        "en_ko": "기념일을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -61358,8 +61358,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "합성의, 복합의",
-        "en": "Keeping a composite attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 합성의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a composite attitude helps learners stay focused.",
+        "en_ko": "합성의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -61376,8 +61376,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "눈사태, 쇄도",
-        "en": "We discussed an avalanche during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 눈사태 두고 이야기를 나누었다."
+        "en": "We discussed an avalanche during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 눈사태를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -61394,8 +61394,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "불룩해지다, 팽창",
-        "en": "Careful planning makes it easier to bulge unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 불룩해지다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to bulge unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 불룩해지는다 더 쉽게 만든다."
       }
     ]
   },
@@ -61412,8 +61412,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의장, 회장",
-        "en": "Having a chairman in mind makes long-term planning much clearer.",
-        "en_ko": "의장 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a chairman in mind makes long-term planning much clearer.",
+        "en_ko": "의장을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -61430,8 +61430,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "존경할 만한, 훌륭한",
-        "en": "Keeping an admirable attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 존경할 만한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an admirable attitude helps learners stay focused.",
+        "en_ko": "존경할 만한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -61449,7 +61449,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "넓히다, 넓어지다",
         "en": "Yesterday afternoon, our team broadenned the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 넓히다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 넓히았다/었다."
       }
     ]
   },
@@ -61466,8 +61466,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "썰다, 자르다",
-        "en": "Careful planning makes it easier to chop unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 썰다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to chop unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 썰는다 더 쉽게 만든다."
       }
     ]
   },
@@ -61484,8 +61484,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기운, 분위기",
-        "en": "Having an aura in mind makes long-term planning much clearer.",
-        "en_ko": "기운 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an aura in mind makes long-term planning much clearer.",
+        "en_ko": "기운을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -61502,8 +61502,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "흥정, 싼 물건, 협상하다",
-        "en": "The speaker explained how a bargain shapes modern work habits.",
-        "en_ko": "발표자는 흥정 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bargain shapes modern decision-making.",
+        "en_ko": "글쓴이는 흥정이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -61520,8 +61520,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시가",
-        "en": "We discussed a cigar during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 시가 두고 이야기를 나누었다."
+        "en": "We discussed a cigar during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 시가를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -61538,8 +61538,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "발표하다, 알리다",
-        "en": "Careful planning makes it easier to announce unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 발표하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to announce unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 발표한다 더 쉽게 만든다."
       }
     ]
   },
@@ -61556,8 +61556,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "지루한",
-        "en": "Researchers found a boring pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 지루한 양상을 발견했다."
+        "en": "Researchers noticed a boring pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 지루한 양상을 확인했다."
       }
     ]
   },
@@ -61574,8 +61574,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비교할 만한, 비슷한",
-        "en": "Keeping a comparable attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 비교할 만한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a comparable attitude helps learners stay focused.",
+        "en_ko": "비교할 만한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -61592,8 +61592,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "사랑스러운",
-        "en": "The report highlighted an adorable factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 사랑스러운 요인을 강조했다."
+        "en": "The passage points to an adorable change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 사랑스러운 변화를 보여 준다."
       }
     ]
   },
@@ -61610,8 +61610,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "낙타",
-        "en": "A clear camel helps everyone stay on the same page.",
-        "en_ko": "명확한 낙타 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear camel helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 낙타가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -61629,7 +61629,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "수정하다, 개정하다",
         "en": "Our study group decided to amend the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 수정하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 수정했다."
       }
     ]
   },
@@ -61646,8 +61646,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "쌍안경",
-        "en": "We reviewed the binoculars carefully before writing our final report.",
-        "en_ko": "우리는 최종 보고서를 쓰기 전에 쌍안경 꼼꼼히 검토했다."
+        "en": "We examined the binoculars carefully before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 쌍안경을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -61665,7 +61665,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "포획하다, 포착하다, 담아내다",
         "en": "Yesterday afternoon, our team captured the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 포획하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 포획했다."
       }
     ]
   },
@@ -61682,8 +61682,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유리한, 이로운",
-        "en": "We noticed a advantageous difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 유리한 차이를 알아차렸다."
+        "en": "We saw a clear, advantageous contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 유리한 대조를 보았다."
       }
     ]
   },
@@ -61701,7 +61701,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "금지하다, 금지",
         "en": "Our study group decided to ban the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 금지하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 금지했다."
       }
     ]
   },
@@ -61718,8 +61718,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "화물",
-        "en": "The speaker explained how a cargo shapes modern work habits.",
-        "en_ko": "발표자는 화물 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cargo shapes modern decision-making.",
+        "en_ko": "글쓴이는 화물이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -61736,8 +61736,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "친밀감, 유사성",
-        "en": "We discussed an affinity during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 친밀감 두고 이야기를 나누었다."
+        "en": "We discussed an affinity during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 친밀감을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -61754,8 +61754,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "온화한, 양성의",
-        "en": "We noticed a benign difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 온화한 차이를 알아차렸다."
+        "en": "We saw a clear, benign contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 온화한 대조를 보았다."
       }
     ]
   },
@@ -61772,8 +61772,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수집품, 소장품, 모음",
-        "en": "Having a collection in mind makes long-term planning much clearer.",
-        "en_ko": "수집품 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a collection in mind makes long-term planning much clearer.",
+        "en_ko": "수집품을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -61790,8 +61790,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "도움, 지원",
-        "en": "The speaker explained how an assistance shapes modern work habits.",
-        "en_ko": "발표자는 도움 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an assistance shapes modern decision-making.",
+        "en_ko": "글쓴이는 도움이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -61809,7 +61809,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "내기하다, 확신하다",
         "en": "Yesterday afternoon, our team betted the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 내기하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 내기했다."
       }
     ]
   },
@@ -61826,8 +61826,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "근심 없는, 태평한",
-        "en": "We noticed a carefree difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 근심 없는 차이를 알아차렸다."
+        "en": "We saw a clear, carefree contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 근심 없는 대조를 보았다."
       }
     ]
   },
@@ -61845,7 +61845,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "광고하다, 알리다",
         "en": "Our study group decided to advertise the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 광고하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 광고했다."
       }
     ]
   },
@@ -61862,8 +61862,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "박쥐, 방망이",
-        "en": "The speaker explained how a bat shapes modern work habits.",
-        "en_ko": "발표자는 박쥐 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bat shapes modern decision-making.",
+        "en_ko": "글쓴이는 박쥐가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -61880,8 +61880,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해설자",
-        "en": "We discussed a commentator during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 해설자 두고 이야기를 나누었다."
+        "en": "We discussed a commentator during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 해설자를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -61898,8 +61898,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "엄격한, 소박한, 내핍의",
-        "en": "We noticed a austere difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 엄격한 차이를 알아차렸다."
+        "en": "We saw a clear, austere contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 엄격한 대조를 보았다."
       }
     ]
   },
@@ -61916,8 +61916,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "무딘, 직설적인",
-        "en": "Researchers found a blunt pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 무딘 양상을 발견했다."
+        "en": "Researchers noticed a blunt pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 무딘 양상을 확인했다."
       }
     ]
   },
@@ -61934,8 +61934,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "조심스러운, 신중한",
-        "en": "Keeping a cautious attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 조심스러운 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a cautious attitude helps learners stay focused.",
+        "en_ko": "조심스러운 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -61953,7 +61953,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "축약하다, 줄이다",
         "en": "Yesterday afternoon, our team abbreviated the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 축약하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 축약했다."
       }
     ]
   },
@@ -61970,8 +61970,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "명령, 지휘, 구사력, 명령하다",
-        "en": "A clear command helps everyone stay on the same page.",
-        "en_ko": "명확한 명령 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear command helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 명령이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -61988,8 +61988,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "분석적인",
-        "en": "Researchers found an analytical pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 분석적인 양상을 발견했다."
+        "en": "Researchers noticed an analytical pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 분석적인 양상을 확인했다."
       }
     ]
   },
@@ -62006,8 +62006,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "던지다, 배역을 정하다, 출연진",
-        "en": "Consistent practice helps learners cast key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 던지다 돕는다."
+        "en": "Steady practice helps students cast key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 던지는다."
       }
     ]
   },
@@ -62025,7 +62025,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "따르다, 준수하다, 견디다",
         "en": "Yesterday afternoon, our team abided the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 따르다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 따르았다/었다."
       }
     ]
   },
@@ -62042,8 +62042,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선인장",
-        "en": "A clear cactus helps everyone stay on the same page.",
-        "en_ko": "명확한 선인장 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear cactus helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 선인장이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -62060,8 +62060,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부끄러워하는",
-        "en": "Researchers found an ashamed pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 부끄러워하는 양상을 발견했다."
+        "en": "Researchers noticed an ashamed pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 부끄러워하는 양상을 확인했다."
       }
     ]
   },
@@ -62078,8 +62078,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코일, 감다",
-        "en": "The speaker explained how a coil shapes modern work habits.",
-        "en_ko": "발표자는 코일 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a coil shapes modern decision-making.",
+        "en_ko": "글쓴이는 코일이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -62097,7 +62097,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "깨우다, 눈뜨게 하다",
         "en": "Yesterday afternoon, our team awakenned the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 깨우다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 깨우었다."
       }
     ]
   },
@@ -62114,8 +62114,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "논평, 의견, 언급하다",
-        "en": "A clear comment helps everyone stay on the same page.",
-        "en_ko": "명확한 논평 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear comment helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 논평이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -62132,8 +62132,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "연례의, 매년의",
-        "en": "Researchers found an annual pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 연례의 양상을 발견했다."
+        "en": "Researchers noticed an annual pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 연례의 양상을 확인했다."
       }
     ]
   },
@@ -62150,8 +62150,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "고전주의의, 클래식의",
-        "en": "Keeping a classical attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 고전주의의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a classical attitude helps learners stay focused.",
+        "en_ko": "고전주의의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -62169,7 +62169,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "인정하다, 입장을 허락하다",
         "en": "Yesterday afternoon, our team admitted the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 인정하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 인정했다."
       }
     ]
   },
@@ -62186,8 +62186,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "골칫거리, 파멸의 원인",
-        "en": "A clear bane helps everyone stay on the same page.",
-        "en_ko": "명확한 골칫거리 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bane helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 골칫거리가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -62205,7 +62205,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "협력하다, 공동 작업하다",
         "en": "Our study group decided to collaborate the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 협력하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 협력했다."
       }
     ]
   },
@@ -62222,8 +62222,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "외국의, 이질적인, 외계인",
-        "en": "Keeping an alien attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 외국의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an alien attitude helps learners stay focused.",
+        "en_ko": "외국의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -62240,8 +62240,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "식물학",
-        "en": "We discussed a botany during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 식물학 두고 이야기를 나누었다."
+        "en": "We discussed a botany during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 식물학을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -62258,8 +62258,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "확실한, 어떤",
-        "en": "We noticed a certain difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 확실한 차이를 알아차렸다."
+        "en": "We saw a clear, certain contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 확실한 대조를 보았다."
       }
     ]
   },
@@ -62276,8 +62276,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이점, 장점, 유리함",
-        "en": "Having an advantage in mind makes long-term planning much clearer.",
-        "en_ko": "이점 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an advantage in mind makes long-term planning much clearer.",
+        "en_ko": "이점을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -62294,8 +62294,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "행동하다, 예의 바르게 굴다",
-        "en": "Consistent practice helps learners behave key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 행동하다 돕는다."
+        "en": "Steady practice helps students behave key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 행동한다."
       }
     ]
   },
@@ -62313,7 +62313,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "낄낄 웃다",
         "en": "Yesterday afternoon, our team chuckled the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 낄낄 웃다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 낄낄 웃았다/었다."
       }
     ]
   },
@@ -62330,8 +62330,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "확인하다, 규명하다",
-        "en": "Careful planning makes it easier to ascertain unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 확인하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to ascertain unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 확인한다 더 쉽게 만든다."
       }
     ]
   },
@@ -62348,8 +62348,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "~할 의무가 있는, ~행의, 경계",
-        "en": "Researchers found a bound pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 ~할 의무가 있는 양상을 발견했다."
+        "en": "Researchers noticed a bound pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 ~할 의무가 있는 양상을 확인했다."
       }
     ]
   },
@@ -62366,8 +62366,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "고전적인, 대표적인, 고전",
-        "en": "Keeping a classic attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 고전적인 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a classic attitude helps learners stay focused.",
+        "en_ko": "고전적인 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -62384,8 +62384,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "풍부한, 많은",
-        "en": "The report highlighted an abundant factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 풍부한 요인을 강조했다."
+        "en": "The passage points to an abundant change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 풍부한 변화를 보여 준다."
       }
     ]
   },
@@ -62402,8 +62402,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "역량, 구경",
-        "en": "A clear caliber helps everyone stay on the same page.",
-        "en_ko": "명확한 역량 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear caliber helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 역량이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -62420,8 +62420,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "행정의, 관리의",
-        "en": "Researchers found an administrative pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 행정의 양상을 발견했다."
+        "en": "Researchers noticed an administrative pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 행정의 양상을 확인했다."
       }
     ]
   },
@@ -62438,8 +62438,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "구슬리다, 달래다",
-        "en": "Consistent practice helps learners coax key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 구슬리다 돕는다."
+        "en": "Steady practice helps students coax key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 구슬리는다."
       }
     ]
   },
@@ -62457,7 +62457,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "감사하다, 진가를 알아보다, 감상하다",
         "en": "Yesterday afternoon, our team appreciated the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 감사하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 감사했다."
       }
     ]
   },
@@ -62474,8 +62474,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "포괄적인, 종합적인",
-        "en": "We noticed a comprehensive difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 포괄적인 차이를 알아차렸다."
+        "en": "We saw a clear, comprehensive contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 포괄적인 대조를 보았다."
       }
     ]
   },
@@ -62492,8 +62492,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고수, 집착",
-        "en": "Having an adherence in mind makes long-term planning much clearer.",
-        "en_ko": "고수 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an adherence in mind makes long-term planning much clearer.",
+        "en_ko": "고수를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -62510,8 +62510,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "출생률",
-        "en": "The speaker explained how a birthrate shapes modern work habits.",
-        "en_ko": "발표자는 출생률 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a birthrate shapes modern decision-making.",
+        "en_ko": "글쓴이는 출생률이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -62528,8 +62528,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "화음, 현",
-        "en": "We discussed a chord during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 화음 두고 이야기를 나누었다."
+        "en": "We discussed a chord during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 화음을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -62546,8 +62546,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "임의적인, 독단적인",
-        "en": "We noticed a arbitrary difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 임의적인 차이를 알아차렸다."
+        "en": "We saw a clear, arbitrary contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 임의적인 대조를 보았다."
       }
     ]
   },
@@ -62564,8 +62564,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "벌거벗은, 최소한의",
-        "en": "Researchers found a bare pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 벌거벗은 양상을 발견했다."
+        "en": "Researchers noticed a bare pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 벌거벗은 양상을 확인했다."
       }
     ]
   },
@@ -62582,8 +62582,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "도자기의",
-        "en": "Keeping a ceramic attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 도자기의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a ceramic attitude helps learners stay focused.",
+        "en_ko": "도자기의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -62601,7 +62601,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "시도하다, 시도",
         "en": "Yesterday afternoon, our team attempted the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 시도하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 시도했다."
       }
     ]
   },
@@ -62618,8 +62618,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이발사",
-        "en": "A clear barber helps everyone stay on the same page.",
-        "en_ko": "명확한 이발사 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear barber helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 이발사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -62637,7 +62637,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "편찬하다, 수집하다",
         "en": "Our study group decided to compile the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 편찬하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 편찬했다."
       }
     ]
   },
@@ -62654,8 +62654,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "추상적인, 요약",
-        "en": "Keeping an abstract attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 추상적인 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an abstract attitude helps learners stay focused.",
+        "en_ko": "추상적인 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -62673,7 +62673,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "당혹스럽게 하다",
         "en": "Yesterday afternoon, our team baffled the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 당혹스럽게 하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 당혹스럽게 했다."
       }
     ]
   },
@@ -62690,8 +62690,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "달라붙다, 집착하다",
-        "en": "Careful planning makes it easier to cling unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 달라붙다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to cling unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 달라붙는다 더 쉽게 만든다."
       }
     ]
   },
@@ -62708,8 +62708,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "권위, 권한, 당국",
-        "en": "Having an authority in mind makes long-term planning much clearer.",
-        "en_ko": "권위 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an authority in mind makes long-term planning much clearer.",
+        "en_ko": "권위를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -62726,8 +62726,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "숨이 찬, 숨 막히는",
-        "en": "Keeping a breathless attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 숨이 찬 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a breathless attitude helps learners stay focused.",
+        "en_ko": "숨이 찬 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -62744,8 +62744,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "목록, 카탈로그",
-        "en": "We discussed a catalog during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 목록 두고 이야기를 나누었다."
+        "en": "We discussed a catalog during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 목록을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -62762,8 +62762,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "채택하다, 입양하다",
-        "en": "Careful planning makes it easier to adopt unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 채택하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to adopt unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 채택한다 더 쉽게 만든다."
       }
     ]
   },
@@ -62780,8 +62780,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "보너스, 상여금",
-        "en": "Having a bonus in mind makes long-term planning much clearer.",
-        "en_ko": "보너스 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bonus in mind makes long-term planning much clearer.",
+        "en_ko": "보너스를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -62798,8 +62798,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "육식 동물",
-        "en": "The speaker explained how a carnivore shapes modern work habits.",
-        "en_ko": "발표자는 육식 동물 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a carnivore shapes modern decision-making.",
+        "en_ko": "글쓴이는 육식 동물이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -62816,8 +62816,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "열렬한, 열정적인",
-        "en": "The report highlighted an ardent factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 열렬한 요인을 강조했다."
+        "en": "The passage points to an ardent change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 열렬한 변화를 보여 준다."
       }
     ]
   },
@@ -62834,8 +62834,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "늘리다, 증대시키다",
-        "en": "Careful planning makes it easier to augment unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 늘리다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to augment unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 늘리는다 더 쉽게 만든다."
       }
     ]
   },
@@ -62853,7 +62853,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "튀다, 반송되다",
         "en": "Our study group decided to bounce the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 튀다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 튀았다/었다."
       }
     ]
   },
@@ -62870,8 +62870,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "세포의",
-        "en": "Keeping a cellular attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 세포의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a cellular attitude helps learners stay focused.",
+        "en_ko": "세포의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -62889,7 +62889,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "평가하다, 산정하다",
         "en": "Yesterday afternoon, our team assessed the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 평가하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 평가했다."
       }
     ]
   },
@@ -62906,8 +62906,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "폭, 너비",
-        "en": "A clear breadth helps everyone stay on the same page.",
-        "en_ko": "명확한 폭 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear breadth helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 폭이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -62924,8 +62924,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "우호적인, 원만한",
-        "en": "Researchers found an amicable pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 우호적인 양상을 발견했다."
+        "en": "Researchers noticed an amicable pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 우호적인 양상을 확인했다."
       }
     ]
   },
@@ -62942,8 +62942,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "작곡가",
-        "en": "The speaker explained how a composer shapes modern work habits.",
-        "en_ko": "발표자는 작곡가 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a composer shapes modern decision-making.",
+        "en_ko": "글쓴이는 작곡가가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -62960,8 +62960,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "잔인한, 야만적인",
-        "en": "The report highlighted a brutal factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 잔인한 요인을 강조했다."
+        "en": "The passage points to a brutal change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 잔인한 변화를 보여 준다."
       }
     ]
   },
@@ -62978,8 +62978,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "도래, 출현",
-        "en": "A clear advent helps everyone stay on the same page.",
-        "en_ko": "명확한 도래 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear advent helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 도래가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -62997,7 +62997,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "포함하다, ~로 구성되다",
         "en": "Our study group decided to comprise the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 포함하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 포함했다."
       }
     ]
   },
@@ -63014,8 +63014,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "남극의",
-        "en": "Keeping an antarctic attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 남극의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an antarctic attitude helps learners stay focused.",
+        "en_ko": "남극의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -63033,7 +63033,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "기념하다, 축하하다",
         "en": "Yesterday afternoon, our team celebrated the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 기념하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 기념했다."
       }
     ]
   },
@@ -63050,8 +63050,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "각진",
-        "en": "We noticed a angular difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 각진 차이를 알아차렸다."
+        "en": "We saw a clear, angular contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 각진 대조를 보았다."
       }
     ]
   },
@@ -63068,8 +63068,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "설득력 있는, 흥미진진한",
-        "en": "Researchers found a compelling pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 설득력 있는 양상을 발견했다."
+        "en": "Researchers noticed a compelling pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 설득력 있는 양상을 확인했다."
       }
     ]
   },
@@ -63086,8 +63086,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "놀라운",
-        "en": "Keeping an astonishing attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 놀라운 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an astonishing attitude helps learners stay focused.",
+        "en_ko": "놀라운 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -63104,8 +63104,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "전투, 싸움",
-        "en": "We discussed a battle during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 전투 두고 이야기를 나누었다."
+        "en": "We discussed a battle during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 전투를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -63122,8 +63122,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유능한, 능숙한",
-        "en": "We noticed a competent difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 유능한 차이를 알아차렸다."
+        "en": "We saw a clear, competent contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 유능한 대조를 보았다."
       }
     ]
   },
@@ -63140,8 +63140,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복장, 의복",
-        "en": "Having an attire in mind makes long-term planning much clearer.",
-        "en_ko": "복장 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an attire in mind makes long-term planning much clearer.",
+        "en_ko": "복장을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -63158,8 +63158,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관계, 태도, 방위",
-        "en": "The speaker explained how a bearing shapes modern work habits.",
-        "en_ko": "발표자는 관계 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bearing shapes modern decision-making.",
+        "en_ko": "글쓴이는 관계가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -63176,8 +63176,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자선의, 관대한",
-        "en": "The report highlighted a charitable factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 자선의 요인을 강조했다."
+        "en": "The passage points to a charitable change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 자선의 변화를 보여 준다."
       }
     ]
   },
@@ -63194,8 +63194,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "즐겁게 하다, 웃기다",
-        "en": "Careful planning makes it easier to amuse unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 즐겁게 하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to amuse unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 즐겁게 한다 더 쉽게 만든다."
       }
     ]
   },
@@ -63212,8 +63212,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "훌륭한, 눈부신, 명석한",
-        "en": "Researchers found a brilliant pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 훌륭한 양상을 발견했다."
+        "en": "Researchers noticed a brilliant pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 훌륭한 양상을 확인했다."
       }
     ]
   },
@@ -63230,8 +63230,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "뒤쫓다, 추격",
-        "en": "Consistent practice helps learners chase key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 뒤쫓다 돕는다."
+        "en": "Steady practice helps students chase key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 뒤쫓는다."
       }
     ]
   },
@@ -63248,8 +63248,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부유한, 풍족한",
-        "en": "The report highlighted an affluent factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 부유한 요인을 강조했다."
+        "en": "The passage points to an affluent change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 부유한 변화를 보여 준다."
       }
     ]
   },
@@ -63266,8 +63266,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구경꾼, 방관자",
-        "en": "A clear bystander helps everyone stay on the same page.",
-        "en_ko": "명확한 구경꾼 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bystander helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 구경꾼이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -63285,7 +63285,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "인접하다, 맞닿다",
         "en": "Our study group decided to adjoin the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 인접하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 인접했다."
       }
     ]
   },
@@ -63302,8 +63302,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "밝아지다, 활기를 띠다",
-        "en": "Consistent practice helps learners brighten key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 밝아지다 돕는다."
+        "en": "Steady practice helps students brighten key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 밝아지는다."
       }
     ]
   },
@@ -63320,8 +63320,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "매력적인",
-        "en": "The report highlighted an attractive factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 매력적인 요인을 강조했다."
+        "en": "The passage points to an attractive change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 매력적인 변화를 보여 준다."
       }
     ]
   },
@@ -63338,8 +63338,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "괴롭히다, 신경 쓰다",
-        "en": "Careful planning makes it easier to bother unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 괴롭히다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to bother unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 괴롭히는다 더 쉽게 만든다."
       }
     ]
   },
@@ -63356,8 +63356,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "의무적인, 강제적인",
-        "en": "Researchers found a compulsory pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 의무적인 양상을 발견했다."
+        "en": "Researchers noticed a compulsory pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 의무적인 양상을 확인했다."
       }
     ]
   },
@@ -63374,8 +63374,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "평가, 판단",
-        "en": "The speaker explained how an assessment shapes modern work habits.",
-        "en_ko": "발표자는 평가 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an assessment shapes modern decision-making.",
+        "en_ko": "글쓴이는 평가가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -63393,7 +63393,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "빼앗다",
         "en": "Yesterday afternoon, our team bereaved the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 빼앗다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 빼앗았다/었다."
       }
     ]
   },
@@ -63410,8 +63410,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "주장하다, 논쟁하다",
-        "en": "Careful planning makes it easier to argue unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 주장하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to argue unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 주장한다 더 쉽게 만든다."
       }
     ]
   },
@@ -63428,8 +63428,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기사도",
-        "en": "Having a chivalry in mind makes long-term planning much clearer.",
-        "en_ko": "기사도 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a chivalry in mind makes long-term planning much clearer.",
+        "en_ko": "기사도를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -63446,8 +63446,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자동의, 무의식적인",
-        "en": "Keeping an automatic attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 자동의 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an automatic attitude helps learners stay focused.",
+        "en_ko": "자동의 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -63464,8 +63464,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "동정심 많은",
-        "en": "The report highlighted a compassionate factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 동정심 많은 요인을 강조했다."
+        "en": "The passage points to a compassionate change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 동정심 많은 변화를 보여 준다."
       }
     ]
   },
@@ -63482,8 +63482,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "광채, 뛰어남",
-        "en": "A clear brilliance helps everyone stay on the same page.",
-        "en_ko": "명확한 광채 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear brilliance helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 광채가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -63501,7 +63501,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "익히게 하다, 알리다",
         "en": "Our study group decided to acquaint the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 익히게 하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 익히게 했다."
       }
     ]
   },
@@ -63518,8 +63518,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "추방하다, 떨쳐 버리다",
-        "en": "Consistent practice helps learners banish key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 추방하다 돕는다."
+        "en": "Steady practice helps students banish key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 추방한다."
       }
     ]
   },
@@ -63536,8 +63536,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "덩어리, 무더기",
-        "en": "We discussed a clump during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 덩어리 두고 이야기를 나누었다."
+        "en": "We discussed a clump during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 덩어리를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -63554,8 +63554,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "피하다, 방지하다",
-        "en": "Careful planning makes it easier to avoid unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 피하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to avoid unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 피한다 더 쉽게 만든다."
       }
     ]
   },
@@ -63572,8 +63572,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자애로운, 자비로운",
-        "en": "Researchers found a benevolent pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 자애로운 양상을 발견했다."
+        "en": "Researchers noticed a benevolent pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 자애로운 양상을 확인했다."
       }
     ]
   },
@@ -63590,8 +63590,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "기념하다, 추모하다",
-        "en": "Consistent practice helps learners commemorate key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 기념하다 돕는다."
+        "en": "Steady practice helps students commemorate key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 기념한다."
       }
     ]
   },
@@ -63608,8 +63608,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "권위 있는, 믿을 만한",
-        "en": "The report highlighted an authoritative factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 권위 있는 요인을 강조했다."
+        "en": "The passage points to an authoritative change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 권위 있는 변화를 보여 준다."
       }
     ]
   },
@@ -63626,8 +63626,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "조심하다, 경계하다",
-        "en": "Careful planning makes it easier to beware unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 조심하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to beware unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 조심한다 더 쉽게 만든다."
       }
     ]
   },
@@ -63644,8 +63644,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "옷, 의복",
-        "en": "Accurate clothes play an important role in everyday decision-making.",
-        "en_ko": "정확한 옷 일상적인 의사결정에서 중요한 역할을 한다."
+        "en": "Reliable clothes strengthen everyday decisions in complex situations.",
+        "en_ko": "신뢰할 만한 옷이 복잡한 상황에서 일상적 판단을 강화한다."
       }
     ]
   },
@@ -63662,8 +63662,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "공격하다, 공격",
-        "en": "Consistent practice helps learners attack key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 공격하다 돕는다."
+        "en": "Steady practice helps students attack key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 공격한다."
       }
     ]
   },
@@ -63680,8 +63680,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "빈, 멍한, 빈칸",
-        "en": "The report highlighted a blank factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 빈 요인을 강조했다."
+        "en": "The passage points to a blank change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 빈 변화를 보여 준다."
       }
     ]
   },
@@ -63698,8 +63698,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "소중히 여기다, 간직하다",
-        "en": "Careful planning makes it easier to cherish unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 소중히 여기다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to cherish unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 소중히 여기는다 더 쉽게 만든다."
       }
     ]
   },
@@ -63716,8 +63716,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "다정한, 애정 어린",
-        "en": "Researchers found an affectionate pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 다정한 양상을 발견했다."
+        "en": "Researchers noticed an affectionate pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 다정한 양상을 확인했다."
       }
     ]
   },
@@ -63734,8 +63734,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "멍, 타박상",
-        "en": "The speaker explained how a bruise shapes modern work habits.",
-        "en_ko": "발표자는 멍 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bruise shapes modern decision-making.",
+        "en_ko": "글쓴이는 멍이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -63753,7 +63753,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "체포하다, 파악하다",
         "en": "Yesterday afternoon, our team apprehended the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 체포하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 체포했다."
       }
     ]
   },
@@ -63770,8 +63770,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "양조하다, 끓이다, 일어나려 하다",
-        "en": "Careful planning makes it easier to brew unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 양조하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to brew unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 양조한다 더 쉽게 만든다."
       }
     ]
   },
@@ -63788,8 +63788,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "절대적인, 완전한",
-        "en": "Researchers found an absolute pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 절대적인 양상을 발견했다."
+        "en": "Researchers noticed an absolute pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 절대적인 양상을 확인했다."
       }
     ]
   },
@@ -63806,8 +63806,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "건강 검진, 점검",
-        "en": "The speaker explained how a checkup shapes modern work habits.",
-        "en_ko": "발표자는 건강 검진 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a checkup shapes modern decision-making.",
+        "en_ko": "글쓴이는 건강 검진이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -63824,8 +63824,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "떠들썩한, 활기찬",
-        "en": "The report highlighted a boisterous factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 떠들썩한 요인을 강조했다."
+        "en": "The passage points to a boisterous change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 떠들썩한 변화를 보여 준다."
       }
     ]
   },
@@ -63842,8 +63842,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "자동화하다",
-        "en": "Careful planning makes it easier to automate unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 자동화하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to automate unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 자동화한다 더 쉽게 만든다."
       }
     ]
   },
@@ -63860,8 +63860,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "상호 보완적인",
-        "en": "Researchers found a complementary pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 상호 보완적인 양상을 발견했다."
+        "en": "Researchers noticed a complementary pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 상호 보완적인 양상을 확인했다."
       }
     ]
   },
@@ -63878,8 +63878,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "벌레, 오류, 괴롭히다",
-        "en": "The speaker explained how a bug shapes modern work habits.",
-        "en_ko": "발표자는 벌레 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bug shapes modern decision-making.",
+        "en_ko": "글쓴이는 벌레가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -63896,8 +63896,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "활동",
-        "en": "We discussed an activity during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 활동 두고 이야기를 나누었다."
+        "en": "We discussed an activity during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 활동을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -63914,8 +63914,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조항, 절",
-        "en": "A clear clause helps everyone stay on the same page.",
-        "en_ko": "명확한 조항 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear clause helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 조항이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -63932,8 +63932,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "구속력 있는, 제본",
-        "en": "Researchers found a binding pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 구속력 있는 양상을 발견했다."
+        "en": "Researchers noticed a binding pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 구속력 있는 양상을 확인했다."
       }
     ]
   },
@@ -63950,8 +63950,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "적절한, 알맞은",
-        "en": "Keeping an appropriate attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 적절한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an appropriate attitude helps learners stay focused.",
+        "en_ko": "적절한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -63969,7 +63969,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "검열하다, 검열관",
         "en": "Yesterday afternoon, our team censorred the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 검열하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 검열했다."
       }
     ]
   },
@@ -63986,8 +63986,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "출생지, 발상지",
-        "en": "A clear birthplace helps everyone stay on the same page.",
-        "en_ko": "명확한 출생지 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear birthplace helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 출생지가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -64005,7 +64005,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "유괴하다, 납치하다",
         "en": "Our study group decided to abduct the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 유괴하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 유괴했다."
       }
     ]
   },
@@ -64022,8 +64022,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "끝없는, 무한한",
-        "en": "Keeping a boundless attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 끝없는 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping a boundless attitude helps learners stay focused.",
+        "en_ko": "끝없는 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -64040,8 +64040,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자산, 이점, 재산",
-        "en": "We discussed an asset during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 자산 두고 이야기를 나누었다."
+        "en": "We discussed an asset during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 자산을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -64058,8 +64058,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "간결함, 짧음",
-        "en": "A clear brevity helps everyone stay on the same page.",
-        "en_ko": "명확한 간결함 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear brevity helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 간결함이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -64077,7 +64077,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "주장하다, 단언하다",
         "en": "Our study group decided to assert the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 주장하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 주장했다."
       }
     ]
   },
@@ -64094,8 +64094,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원한, 쓴맛",
-        "en": "The speaker explained how a bitterness shapes modern work habits.",
-        "en_ko": "발표자는 원한 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bitterness shapes modern decision-making.",
+        "en_ko": "글쓴이는 원한이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -64112,8 +64112,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소질, 적성",
-        "en": "We discussed an aptitude during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 소질 두고 이야기를 나누었다."
+        "en": "We discussed an aptitude during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 소질을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -64130,8 +64130,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "산들바람이 부는, 경쾌한",
-        "en": "We noticed a breezy difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 산들바람이 부는 차이를 알아차렸다."
+        "en": "We saw a clear, breezy contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 산들바람이 부는 대조를 보았다."
       }
     ]
   },
@@ -64148,8 +64148,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "적응할 수 있는",
-        "en": "Researchers found an adaptable pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 적응할 수 있는 양상을 발견했다."
+        "en": "Researchers noticed an adaptable pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 적응할 수 있는 양상을 확인했다."
       }
     ]
   },
@@ -64166,8 +64166,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조금, 조각, 비트",
-        "en": "The speaker explained how a bit shapes modern work habits.",
-        "en_ko": "발표자는 조금 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bit shapes modern decision-making.",
+        "en_ko": "글쓴이는 조금이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -64184,8 +64184,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연소",
-        "en": "We discussed a combustion during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 연소 두고 이야기를 나누었다."
+        "en": "We discussed a combustion during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 연소를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -64202,8 +64202,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "충분한, 풍부한",
-        "en": "We noticed a ample difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 충분한 차이를 알아차렸다."
+        "en": "We saw a clear, ample contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 충분한 대조를 보았다."
       }
     ]
   },
@@ -64220,8 +64220,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "보석금, 물을 퍼내다",
-        "en": "Having a bail in mind makes long-term planning much clearer.",
-        "en_ko": "보석금 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bail in mind makes long-term planning much clearer.",
+        "en_ko": "보석금을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -64238,8 +64238,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "결합하다, 합치다",
-        "en": "Consistent practice helps learners combine key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 결합하다 돕는다."
+        "en": "Steady practice helps students combine key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 결합한다."
       }
     ]
   },
@@ -64257,7 +64257,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "참석하다, 돌보다, 주의를 기울이다",
         "en": "Yesterday afternoon, our team attended the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 참석하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 참석했다."
       }
     ]
   },
@@ -64274,8 +64274,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "사랑받는",
-        "en": "We noticed a beloved difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 사랑받는 차이를 알아차렸다."
+        "en": "We saw a clear, beloved contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 사랑받는 대조를 보았다."
       }
     ]
   },
@@ -64292,8 +64292,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상품, 원자재",
-        "en": "Having a commodity in mind makes long-term planning much clearer.",
-        "en_ko": "상품 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a commodity in mind makes long-term planning much clearer.",
+        "en_ko": "상품을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -64310,8 +64310,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "붙이다, 첨부하다",
-        "en": "Consistent practice helps learners attach key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 붙이다 돕는다."
+        "en": "Steady practice helps students attach key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 붙이는다."
       }
     ]
   },
@@ -64329,7 +64329,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "허풍을 떨다, 자랑하다",
         "en": "Yesterday afternoon, our team bragged the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 허풍을 떨다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 허풍을 떨았다/었다."
       }
     ]
   },
@@ -64346,8 +64346,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "캠퍼스, 교정",
-        "en": "A clear campus helps everyone stay on the same page.",
-        "en_ko": "명확한 캠퍼스 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear campus helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 캠퍼스가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -64364,8 +64364,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "들리는, 알아들을 수 있는",
-        "en": "Researchers found an audible pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 들리는 양상을 발견했다."
+        "en": "Researchers noticed an audible pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 들리는 양상을 확인했다."
       }
     ]
   },
@@ -64382,8 +64382,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "~이 되다, 어울리다",
-        "en": "Consistent practice helps learners become key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 ~이 되다 돕는다."
+        "en": "Steady practice helps students become key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 ~이 된다."
       }
     ]
   },
@@ -64401,7 +64401,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "체포하다, 막다, 체포",
         "en": "Yesterday afternoon, our team arrested the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 체포하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 체포했다."
       }
     ]
   },
@@ -64418,8 +64418,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "자랑하다, 뽐내다",
-        "en": "Careful planning makes it easier to boast unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 자랑하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to boast unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 자랑한다 더 쉽게 만든다."
       }
     ]
   },
@@ -64436,8 +64436,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "명확한, 뚜렷한",
-        "en": "Researchers found a clearcut pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 명확한 양상을 발견했다."
+        "en": "Researchers noticed a clearcut pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 명확한 양상을 확인했다."
       }
     ]
   },
@@ -64454,8 +64454,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "오만한, 거만한",
-        "en": "Keeping an arrogant attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 오만한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an arrogant attitude helps learners stay focused.",
+        "en_ko": "오만한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -64472,8 +64472,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "적용, 지원서, 애플리케이션",
-        "en": "We discussed an application during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 적용 두고 이야기를 나누었다."
+        "en": "We discussed an application during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 적용을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -64490,8 +64490,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "폐지하다, 없애다",
-        "en": "Careful planning makes it easier to abolish unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 폐지하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to abolish unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 폐지한다 더 쉽게 만든다."
       }
     ]
   },
@@ -64508,8 +64508,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정육점 주인",
-        "en": "Having a butcher in mind makes long-term planning much clearer.",
-        "en_ko": "정육점 주인 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a butcher in mind makes long-term planning much clearer.",
+        "en_ko": "정육점 주인을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -64526,8 +64526,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "적용할 수 있는, 해당하는",
-        "en": "Keeping an applicable attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 적용할 수 있는 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an applicable attitude helps learners stay focused.",
+        "en_ko": "적용할 수 있는 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -64544,8 +64544,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "말을 잘하는, 의사소통의",
-        "en": "The report highlighted a communicative factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 말을 잘하는 요인을 강조했다."
+        "en": "The passage points to a communicative change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 말을 잘하는 변화를 보여 준다."
       }
     ]
   },
@@ -64562,8 +64562,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "질병, 질환",
-        "en": "A clear ailment helps everyone stay on the same page.",
-        "en_ko": "명확한 질병 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear ailment helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 질병이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -64580,8 +64580,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코미디언, 희극 배우",
-        "en": "Having a comedian in mind makes long-term planning much clearer.",
-        "en_ko": "코미디언 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a comedian in mind makes long-term planning much clearer.",
+        "en_ko": "코미디언을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -64598,8 +64598,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "달래다, 진정시키다",
-        "en": "Consistent practice helps learners appease key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 달래다 돕는다."
+        "en": "Steady practice helps students appease key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 달래는다."
       }
     ]
   },
@@ -64616,8 +64616,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "시민의, 민간의, 예의 바른",
-        "en": "The report highlighted a civil factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 시민의 요인을 강조했다."
+        "en": "The passage points to a civil change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 시민의 변화를 보여 준다."
       }
     ]
   },
@@ -64634,8 +64634,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "익명의",
-        "en": "We noticed a anonymous difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 익명의 차이를 알아차렸다."
+        "en": "We saw a clear, anonymous contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 익명의 대조를 보았다."
       }
     ]
   },
@@ -64652,8 +64652,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "흐릿한",
-        "en": "Researchers found a blurred pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 흐릿한 양상을 발견했다."
+        "en": "Researchers noticed a blurred pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 흐릿한 양상을 확인했다."
       }
     ]
   },
@@ -64670,8 +64670,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "집안일, 잡일",
-        "en": "The speaker explained how a chore shapes modern work habits.",
-        "en_ko": "발표자는 집안일 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a chore shapes modern decision-making.",
+        "en_ko": "글쓴이는 집안일이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -64688,8 +64688,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "적응, 각색",
-        "en": "We discussed an adaptation during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 적응 두고 이야기를 나누었다."
+        "en": "We discussed an adaptation during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 적응을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -64706,8 +64706,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관",
-        "en": "A clear coffin helps everyone stay on the same page.",
-        "en_ko": "명확한 관 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear coffin helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 관이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -64724,8 +64724,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "할당, 배분",
-        "en": "Having an allocation in mind makes long-term planning much clearer.",
-        "en_ko": "할당 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an allocation in mind makes long-term planning much clearer.",
+        "en_ko": "할당을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -64742,8 +64742,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "쓸리다, 안달하다",
-        "en": "Consistent practice helps learners chafe key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 쓸리다 돕는다."
+        "en": "Steady practice helps students chafe key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 쓸리는다."
       }
     ]
   },
@@ -64761,7 +64761,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "축적하다, 쌓이다",
         "en": "Yesterday afternoon, our team accumulated the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 축적하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 축적했다."
       }
     ]
   },
@@ -64778,8 +64778,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "전쟁터",
-        "en": "A clear battlefield helps everyone stay on the same page.",
-        "en_ko": "명확한 전쟁터 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear battlefield helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 전쟁터가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -64796,8 +64796,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "자기만족적인, 현실에 안주하는",
-        "en": "Researchers found a complacent pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 자기만족적인 양상을 발견했다."
+        "en": "Researchers noticed a complacent pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 자기만족적인 양상을 확인했다."
       }
     ]
   },
@@ -64814,8 +64814,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "완화하다, 경감하다",
-        "en": "Consistent practice helps learners alleviate key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 완화하다 돕는다."
+        "en": "Steady practice helps students alleviate key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 완화한다."
       }
     ]
   },
@@ -64832,8 +64832,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "형제애, 동지애",
-        "en": "We discussed a brotherhood during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 형제애 두고 이야기를 나누었다."
+        "en": "We discussed a brotherhood during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 형제애를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -64850,8 +64850,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "우연의 일치",
-        "en": "A clear coincidence helps everyone stay on the same page.",
-        "en_ko": "명확한 우연의 일치 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear coincidence helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 우연의 일치가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -64869,7 +64869,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "불러일으키다, 깨우다",
         "en": "Our study group decided to arouse the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 불러일으키다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 불러일으키았다/었다."
       }
     ]
   },
@@ -64886,8 +64886,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "건물, 건축",
-        "en": "The speaker explained how a building shapes modern work habits.",
-        "en_ko": "발표자는 건물 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a building shapes modern decision-making.",
+        "en_ko": "글쓴이는 건물이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -64905,7 +64905,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "순환하다, 유통되다",
         "en": "Yesterday afternoon, our team circulated the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 순환하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 순환했다."
       }
     ]
   },
@@ -64922,8 +64922,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "보조의",
-        "en": "We noticed a auxiliary difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 보조의 차이를 알아차렸다."
+        "en": "We saw a clear, auxiliary contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 보조의 대조를 보았다."
       }
     ]
   },
@@ -64941,7 +64941,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "압축하다, 요약하다",
         "en": "Our study group decided to compress the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 압축하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 압축했다."
       }
     ]
   },
@@ -64958,8 +64958,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "목욕하다, 적시다",
-        "en": "Consistent practice helps learners bathe key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 목욕하다 돕는다."
+        "en": "Steady practice helps students bathe key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 목욕한다."
       }
     ]
   },
@@ -64976,8 +64976,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복부, 배",
-        "en": "We discussed an abdomen during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 복부 두고 이야기를 나누었다."
+        "en": "We discussed an abdomen during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 복부를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -64994,8 +64994,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "만성적인, 고질적인",
-        "en": "We noticed a chronic difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 만성적인 차이를 알아차렸다."
+        "en": "We saw a clear, chronic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 만성적인 대조를 보았다."
       }
     ]
   },
@@ -65012,8 +65012,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "놀라운, 두려운",
-        "en": "Researchers found an alarming pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 놀라운 양상을 발견했다."
+        "en": "Researchers noticed an alarming pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 놀라운 양상을 확인했다."
       }
     ]
   },
@@ -65030,8 +65030,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "무너지다, 붕괴하다, 붕괴",
-        "en": "Consistent practice helps learners collapse key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 무너지다 돕는다."
+        "en": "Steady practice helps students collapse key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 무너지는다."
       }
     ]
   },
@@ -65048,8 +65048,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "황동, 놋쇠",
-        "en": "We discussed a brass during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 황동 두고 이야기를 나누었다."
+        "en": "We discussed a brass during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 황동을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -65066,8 +65066,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주의, 관심, 주목",
-        "en": "A clear attention helps everyone stay on the same page.",
-        "en_ko": "명확한 주의 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear attention helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 주의가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -65084,8 +65084,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "집단적인, 공동의",
-        "en": "Researchers found a collective pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 집단적인 양상을 발견했다."
+        "en": "Researchers noticed a collective pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 집단적인 양상을 확인했다."
       }
     ]
   },
@@ -65102,8 +65102,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "인류학",
-        "en": "The speaker explained how an anthropology shapes modern work habits.",
-        "en_ko": "발표자는 인류학 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an anthropology shapes modern decision-making.",
+        "en_ko": "글쓴이는 인류학이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -65121,7 +65121,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "간청하다, 구걸하다",
         "en": "Yesterday afternoon, our team begged the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 간청하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 간청했다."
       }
     ]
   },
@@ -65138,8 +65138,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "캔버스, 화폭",
-        "en": "Paying attention to canvas improves both accuracy and speed.",
-        "en_ko": "캔버스 주의 깊게 살피면 정확도와 속도가 함께 높아진다."
+        "en": "Tracking canvas helps spot patterns that are easy to miss.",
+        "en_ko": "캔버스를 추적하면 놓치기 쉬운 패턴을 찾아내는 데 도움이 된다."
       }
     ]
   },
@@ -65156,8 +65156,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "예리한, 극심한, 급성의",
-        "en": "Researchers found an acute pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 예리한 양상을 발견했다."
+        "en": "Researchers noticed an acute pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 예리한 양상을 확인했다."
       }
     ]
   },
@@ -65174,8 +65174,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "북돋우다, 강화하다",
-        "en": "Consistent practice helps learners bolster key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 북돋우다 돕는다."
+        "en": "Steady practice helps students bolster key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 북돋우는다."
       }
     ]
   },
@@ -65193,7 +65193,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "증명하다, 인증하다",
         "en": "Yesterday afternoon, our team certified the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 증명하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 증명했다."
       }
     ]
   },
@@ -65210,8 +65210,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "동반하다, 수반하다, 반주하다",
-        "en": "Careful planning makes it easier to accompany unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 동반하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to accompany unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 동반한다 더 쉽게 만든다."
       }
     ]
   },
@@ -65228,8 +65228,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배경",
-        "en": "Having a backdrop in mind makes long-term planning much clearer.",
-        "en_ko": "배경 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a backdrop in mind makes long-term planning much clearer.",
+        "en_ko": "배경을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -65246,8 +65246,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "시작하다, 개시하다",
-        "en": "Consistent practice helps learners commence key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 시작하다 돕는다."
+        "en": "Steady practice helps students commence key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 시작한다."
       }
     ]
   },
@@ -65264,8 +65264,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기민한, 통찰력 있는",
-        "en": "The report highlighted an astute factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 기민한 요인을 강조했다."
+        "en": "The passage points to an astute change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 기민한 변화를 보여 준다."
       }
     ]
   },
@@ -65282,8 +65282,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "초보자",
-        "en": "A clear beginner helps everyone stay on the same page.",
-        "en_ko": "명확한 초보자 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear beginner helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 초보자가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -65300,8 +65300,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "진정성, 진짜임",
-        "en": "Having an authenticity in mind makes long-term planning much clearer.",
-        "en_ko": "진정성 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an authenticity in mind makes long-term planning much clearer.",
+        "en_ko": "진정성을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -65318,8 +65318,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "묶음, 꾸러미",
-        "en": "The speaker explained how a bundle shapes modern work habits.",
-        "en_ko": "발표자는 묶음 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bundle shapes modern decision-making.",
+        "en_ko": "글쓴이는 묶음이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -65336,8 +65336,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기민한, 경계하는, 알리다",
-        "en": "The report highlighted an alert factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 기민한 요인을 강조했다."
+        "en": "The passage points to an alert change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 기민한 변화를 보여 준다."
       }
     ]
   },
@@ -65354,8 +65354,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "일관성, 통일성",
-        "en": "A clear coherence helps everyone stay on the same page.",
-        "en_ko": "명확한 일관성 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear coherence helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 일관성이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -65373,7 +65373,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "축복하다",
         "en": "Our study group decided to bless the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 축복하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 축복했다."
       }
     ]
   },
@@ -65390,8 +65390,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "존경하다, 감탄하다",
-        "en": "Consistent practice helps learners admire key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 존경하다 돕는다."
+        "en": "Steady practice helps students admire key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 존경한다."
       }
     ]
   },
@@ -65408,8 +65408,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "고급의, 선진의",
-        "en": "The report highlighted an advanced factor behind the sudden drop in sales.",
-        "en_ko": "그 보고서는 갑작스러운 매출 감소 뒤에 있는 고급의 요인을 강조했다."
+        "en": "The passage points to an advanced change in daily routines.",
+        "en_ko": "그 글은 일상 루틴에서 나타난 고급의 변화를 보여 준다."
       }
     ]
   },
@@ -65426,8 +65426,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "악화시키다, 화나게 하다",
-        "en": "Careful planning makes it easier to aggravate unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 악화시키다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to aggravate unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 악화시키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -65445,7 +65445,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "옹호하다, 지지하다, 지지자",
         "en": "Our study group decided to advocate the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 옹호하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 옹호했다."
       }
     ]
   },
@@ -65462,8 +65462,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수집가",
-        "en": "The speaker explained how a collector shapes modern work habits.",
-        "en_ko": "발표자는 수집가 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a collector shapes modern decision-making.",
+        "en_ko": "글쓴이는 수집가가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -65481,7 +65481,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "제휴하다, 가입하다",
         "en": "Yesterday afternoon, our team affiliated the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 제휴하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 제휴했다."
       }
     ]
   },
@@ -65498,8 +65498,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "공격적인, 적극적인",
-        "en": "We noticed a aggressive difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 공격적인 차이를 알아차렸다."
+        "en": "We saw a clear, aggressive contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 공격적인 대조를 보았다."
       }
     ]
   },
@@ -65517,7 +65517,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "동요시키다, 선동하다",
         "en": "Our study group decided to agitate the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 동요시키다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 동요시키았다/었다."
       }
     ]
   },
@@ -65534,8 +65534,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거지",
-        "en": "The speaker explained how a beggar shapes modern work habits.",
-        "en_ko": "발표자는 거지 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a beggar shapes modern decision-making.",
+        "en_ko": "글쓴이는 거지가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -65553,7 +65553,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "오르다, 상승하다",
         "en": "Yesterday afternoon, our team ascended the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 오르다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 오르았다/었다."
       }
     ]
   },
@@ -65570,8 +65570,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재앙, 참사",
-        "en": "A clear calamity helps everyone stay on the same page.",
-        "en_ko": "명확한 재앙 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear calamity helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 재앙이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -65588,8 +65588,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "양면적인, 애증이 엇갈리는",
-        "en": "Researchers found an ambivalent pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 양면적인 양상을 발견했다."
+        "en": "Researchers noticed an ambivalent pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 양면적인 양상을 확인했다."
       }
     ]
   },
@@ -65606,8 +65606,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "짹짹거리다",
-        "en": "Consistent practice helps learners chirp key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 짹짹거리다 돕는다."
+        "en": "Steady practice helps students chirp key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 짹짹거리는다."
       }
     ]
   },
@@ -65625,7 +65625,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "~할 여유가 되다, 제공하다",
         "en": "Yesterday afternoon, our team afforded the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 ~할 여유가 되다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 ~할 여유가 됐다."
       }
     ]
   },
@@ -65642,8 +65642,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유혈 사태",
-        "en": "A clear bloodshed helps everyone stay on the same page.",
-        "en_ko": "명확한 유혈 사태 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bloodshed helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 유혈 사태가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -65660,8 +65660,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "만화, 애니메이션",
-        "en": "Having a cartoon in mind makes long-term planning much clearer.",
-        "en_ko": "만화 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cartoon in mind makes long-term planning much clearer.",
+        "en_ko": "만화를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -65678,8 +65678,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "인공적인, 인위적인",
-        "en": "Keeping an artificial attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 인공적인 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an artificial attitude helps learners stay focused.",
+        "en_ko": "인공적인 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -65696,8 +65696,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "집중, 농도",
-        "en": "We discussed a concentration during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 집중 두고 이야기를 나누었다."
+        "en": "We discussed a concentration during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 집중을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -65714,8 +65714,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "접근하기 쉬운, 이해하기 쉬운",
-        "en": "We noticed a accessible difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 접근하기 쉬운 차이를 알아차렸다."
+        "en": "We saw a clear, accessible contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 접근하기 쉬운 대조를 보았다."
       }
     ]
   },
@@ -65732,8 +65732,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "운송업체, 보균자, 항공모함",
-        "en": "Having a carrier in mind makes long-term planning much clearer.",
-        "en_ko": "운송업체 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a carrier in mind makes long-term planning much clearer.",
+        "en_ko": "운송업체를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -65750,8 +65750,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "수용하다, 편의를 도모하다, 적응시키다",
-        "en": "Consistent practice helps learners accommodate key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 수용하다 돕는다."
+        "en": "Steady practice helps students accommodate key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 수용한다."
       }
     ]
   },
@@ -65768,8 +65768,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "검열",
-        "en": "We discussed a censorship during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 검열 두고 이야기를 나누었다."
+        "en": "We discussed a censorship during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 검열을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -65786,8 +65786,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사업가",
-        "en": "A clear businessman helps everyone stay on the same page.",
-        "en_ko": "명확한 사업가 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear businessman helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 사업가가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -65804,8 +65804,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "골동품의, 고대의",
-        "en": "Researchers found an antique pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 골동품의 양상을 발견했다."
+        "en": "Researchers noticed an antique pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 골동품의 양상을 확인했다."
       }
     ]
   },
@@ -65822,8 +65822,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시민, 국민",
-        "en": "The speaker explained how a citizen shapes modern work habits.",
-        "en_ko": "발표자는 시민 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a citizen shapes modern decision-making.",
+        "en_ko": "글쓴이는 시민이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -65840,8 +65840,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "접근, 이용 권한, 접근하다",
-        "en": "We discussed an access during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 접근 두고 이야기를 나누었다."
+        "en": "We discussed an access during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 접근을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -65858,8 +65858,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "택시, 운전실",
-        "en": "A clear cab helps everyone stay on the same page.",
-        "en_ko": "명확한 택시 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear cab helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 택시가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -65876,8 +65876,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "어색한, 서투른",
-        "en": "Researchers found an awkward pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 어색한 양상을 발견했다."
+        "en": "Researchers noticed an awkward pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 어색한 양상을 확인했다."
       }
     ]
   },
@@ -65894,8 +65894,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "흉상, 파산, 단속",
-        "en": "The speaker explained how a bust shapes modern work habits.",
-        "en_ko": "발표자는 흉상 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bust shapes modern decision-making.",
+        "en_ko": "글쓴이는 흉상이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -65912,8 +65912,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복잡성",
-        "en": "We discussed a complexity during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 복잡성 두고 이야기를 나누었다."
+        "en": "We discussed a complexity during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 복잡성을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -65930,8 +65930,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "극심한 고통",
-        "en": "A clear agony helps everyone stay on the same page.",
-        "en_ko": "명확한 극심한 고통 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear agony helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 극심한 고통이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -65948,8 +65948,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조종석",
-        "en": "Having a cockpit in mind makes long-term planning much clearer.",
-        "en_ko": "조종석 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cockpit in mind makes long-term planning much clearer.",
+        "en_ko": "조종석을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -65966,8 +65966,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매장",
-        "en": "The speaker explained how a burial shapes modern work habits.",
-        "en_ko": "발표자는 매장 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a burial shapes modern decision-making.",
+        "en_ko": "글쓴이는 매장이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -65984,8 +65984,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "즐거움, 오락",
-        "en": "We discussed an amusement during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 즐거움 두고 이야기를 나누었다."
+        "en": "We discussed an amusement during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 즐거움을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66002,8 +66002,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의류",
-        "en": "A clear clothing helps everyone stay on the same page.",
-        "en_ko": "명확한 의류 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear clothing helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 의류가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -66021,7 +66021,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "전멸시키다",
         "en": "Our study group decided to annihilate the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 전멸시키다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 전멸시키았다/었다."
       }
     ]
   },
@@ -66038,8 +66038,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "박테리아, 세균",
-        "en": "The speaker explained how a bacteria shapes modern work habits.",
-        "en_ko": "발표자는 박테리아 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bacteria shapes modern decision-making.",
+        "en_ko": "글쓴이는 박테리아가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66056,8 +66056,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계산, 예측",
-        "en": "We discussed a calculation during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 계산 두고 이야기를 나누었다."
+        "en": "We discussed a calculation during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 계산을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66074,8 +66074,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "끔찍한, 잔악한",
-        "en": "We noticed a atrocious difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 끔찍한 차이를 알아차렸다."
+        "en": "We saw a clear, atrocious contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 끔찍한 대조를 보았다."
       }
     ]
   },
@@ -66092,8 +66092,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대량, 크기, 대부분",
-        "en": "Having a bulk in mind makes long-term planning much clearer.",
-        "en_ko": "대량 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bulk in mind makes long-term planning much clearer.",
+        "en_ko": "대량을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -66110,8 +66110,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "작은 상자, 관",
-        "en": "The speaker explained how a casket shapes modern work habits.",
-        "en_ko": "발표자는 작은 상자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a casket shapes modern decision-making.",
+        "en_ko": "글쓴이는 작은 상자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66129,7 +66129,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "조정하다, 적응하다",
         "en": "Yesterday afternoon, our team adjusted the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 조정하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 조정했다."
       }
     ]
   },
@@ -66146,8 +66146,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의식, 식전",
-        "en": "A clear ceremony helps everyone stay on the same page.",
-        "en_ko": "명확한 의식 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear ceremony helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 의식이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -66165,7 +66165,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "합병하다, 별관",
         "en": "Our study group decided to annex the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 합병하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 합병했다."
       }
     ]
   },
@@ -66182,8 +66182,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "문명",
-        "en": "The speaker explained how a civilization shapes modern work habits.",
-        "en_ko": "발표자는 문명 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a civilization shapes modern decision-making.",
+        "en_ko": "글쓴이는 문명이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66200,8 +66200,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부산물",
-        "en": "We discussed a byproduct during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 부산물 두고 이야기를 나누었다."
+        "en": "We discussed a byproduct during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 부산물을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66218,8 +66218,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "기다리다",
-        "en": "Careful planning makes it easier to await unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 기다리다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to await unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 기다리는다 더 쉽게 만든다."
       }
     ]
   },
@@ -66236,8 +66236,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "압축",
-        "en": "Having a compression in mind makes long-term planning much clearer.",
-        "en_ko": "압축 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a compression in mind makes long-term planning much clearer.",
+        "en_ko": "압축을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -66254,8 +66254,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "흡수하다, 열중하게 하다",
-        "en": "Consistent practice helps learners absorb key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 흡수하다 돕는다."
+        "en": "Steady practice helps students absorb key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 흡수한다."
       }
     ]
   },
@@ -66272,8 +66272,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "민간인",
-        "en": "We discussed a civilian during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 민간인 두고 이야기를 나누었다."
+        "en": "We discussed a civilian during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 민간인을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66290,8 +66290,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "이용 가능한, 시간이 있는",
-        "en": "We noticed a available difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 이용 가능한 차이를 알아차렸다."
+        "en": "We saw a clear, available contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 이용 가능한 대조를 보았다."
       }
     ]
   },
@@ -66308,8 +66308,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위반, 침해, 틈",
-        "en": "Having a breach in mind makes long-term planning much clearer.",
-        "en_ko": "위반 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a breach in mind makes long-term planning much clearer.",
+        "en_ko": "위반을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -66326,8 +66326,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개간지, 빈터",
-        "en": "The speaker explained how a clearing shapes modern work habits.",
-        "en_ko": "발표자는 개간지 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a clearing shapes modern decision-making.",
+        "en_ko": "글쓴이는 개간지가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66345,7 +66345,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "달성하다, 이르다",
         "en": "Yesterday afternoon, our team attained the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 달성하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 달성했다."
       }
     ]
   },
@@ -66362,8 +66362,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관료제",
-        "en": "A clear bureaucracy helps everyone stay on the same page.",
-        "en_ko": "명확한 관료제 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bureaucracy helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 관료제가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -66380,8 +66380,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계산원",
-        "en": "Having a cashier in mind makes long-term planning much clearer.",
-        "en_ko": "계산원 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cashier in mind makes long-term planning much clearer.",
+        "en_ko": "계산원을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -66398,8 +66398,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "충분한, 적절한",
-        "en": "Keeping an adequate attitude helps students stay calm during difficult exams.",
-        "en_ko": "어려운 시험 중에도 충분한 태도를 유지하면 침착함을 지키는 데 도움이 된다."
+        "en": "Keeping an adequate attitude helps learners stay focused.",
+        "en_ko": "충분한 태도를 유지하면 학습자들이 집중력을 지키는 데 도움이 된다."
       }
     ]
   },
@@ -66416,8 +66416,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "한 묶음, 일괄 처리",
-        "en": "We discussed a batch during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 한 묶음 두고 이야기를 나누었다."
+        "en": "We discussed a batch during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 한 묶음을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66434,8 +66434,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자본주의",
-        "en": "A clear capitalism helps everyone stay on the same page.",
-        "en_ko": "명확한 자본주의 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear capitalism helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 자본주의가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -66452,8 +66452,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "건조한, 메마른",
-        "en": "Researchers found an arid pattern in the recent survey data.",
-        "en_ko": "연구진은 최근 설문 자료에서 건조한 양상을 발견했다."
+        "en": "Researchers noticed an arid pattern in the survey results.",
+        "en_ko": "연구진은 설문 결과에서 건조한 양상을 확인했다."
       }
     ]
   },
@@ -66470,8 +66470,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신자, 신봉자",
-        "en": "The speaker explained how a believer shapes modern work habits.",
-        "en_ko": "발표자는 신자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a believer shapes modern decision-making.",
+        "en_ko": "글쓴이는 신자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66488,8 +66488,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "보상, 배상",
-        "en": "We discussed a compensation during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 보상 두고 이야기를 나누었다."
+        "en": "We discussed a compensation during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 보상을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66507,8 +66507,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "알고 있는, 의식하는",
-        "en": "We noticed a aware difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 알고 있는 차이를 알아차렸다."
+        "en": "We saw a clear, aware contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 알고 있는 대조를 보았다."
       }
     ]
   },
@@ -66525,8 +66525,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시내, 개울",
-        "en": "Having a brook in mind makes long-term planning much clearer.",
-        "en_ko": "시내 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a brook in mind makes long-term planning much clearer.",
+        "en_ko": "시내를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -66543,8 +66543,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "담배",
-        "en": "The speaker explained how a cigarette shapes modern work habits.",
-        "en_ko": "발표자는 담배 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cigarette shapes modern decision-making.",
+        "en_ko": "글쓴이는 담배가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66561,8 +66561,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성취, 업적",
-        "en": "We discussed an achievement during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 성취 두고 이야기를 나누었다."
+        "en": "We discussed an achievement during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 성취를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66579,8 +66579,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "얼룩, 오점",
-        "en": "A clear blot helps everyone stay on the same page.",
-        "en_ko": "명확한 얼룩 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear blot helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 얼룩이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -66597,8 +66597,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동료",
-        "en": "Having a colleague in mind makes long-term planning much clearer.",
-        "en_ko": "동료 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a colleague in mind makes long-term planning much clearer.",
+        "en_ko": "동료를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -66615,8 +66615,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "도착",
-        "en": "The speaker explained how an arrival shapes modern work habits.",
-        "en_ko": "발표자는 도착 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an arrival shapes modern decision-making.",
+        "en_ko": "글쓴이는 도착이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66633,8 +66633,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자치구",
-        "en": "We discussed a borough during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 자치구 두고 이야기를 나누었다."
+        "en": "We discussed a borough during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 자치구를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66651,8 +66651,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조심, 주의, 경고하다",
-        "en": "A clear caution helps everyone stay on the same page.",
-        "en_ko": "명확한 조심 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear caution helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 조심이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -66670,7 +66670,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "돕다, 지원하다",
         "en": "Our study group decided to assist the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 돕다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 돕았다/었다."
       }
     ]
   },
@@ -66687,8 +66687,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "총알",
-        "en": "The speaker explained how a bullet shapes modern work habits.",
-        "en_ko": "발표자는 총알 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bullet shapes modern decision-making.",
+        "en_ko": "글쓴이는 총알이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66705,8 +66705,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선수권 대회",
-        "en": "We discussed a championship during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 선수권 대회 두고 이야기를 나누었다."
+        "en": "We discussed a championship during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 선수권 대회를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66723,8 +66723,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "총계의, 집합적인",
-        "en": "We noticed a aggregate difference between the two proposals.",
-        "en_ko": "우리는 두 제안서 사이의 총계의 차이를 알아차렸다."
+        "en": "We saw a clear, aggregate contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 분명하고 총계의 대조를 보았다."
       }
     ]
   },
@@ -66741,8 +66741,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소책자, 안내서",
-        "en": "Having a brochure in mind makes long-term planning much clearer.",
-        "en_ko": "소책자 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a brochure in mind makes long-term planning much clearer.",
+        "en_ko": "소책자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -66759,8 +66759,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비교",
-        "en": "The speaker explained how a comparison shapes modern work habits.",
-        "en_ko": "발표자는 비교 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a comparison shapes modern decision-making.",
+        "en_ko": "글쓴이는 비교가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66777,8 +66777,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "습득, 인수",
-        "en": "We discussed an acquisition during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 습득 두고 이야기를 나누었다."
+        "en": "We discussed an acquisition during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 습득을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66795,8 +66795,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "농구",
-        "en": "A clear basketball helps everyone stay on the same page.",
-        "en_ko": "명확한 농구 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear basketball helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 농구가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -66813,8 +66813,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해설, 논평",
-        "en": "Having a commentary in mind makes long-term planning much clearer.",
-        "en_ko": "해설 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a commentary in mind makes long-term planning much clearer.",
+        "en_ko": "해설을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -66831,8 +66831,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "분석",
-        "en": "The speaker explained how an analysis shapes modern work habits.",
-        "en_ko": "발표자는 분석 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an analysis shapes modern decision-making.",
+        "en_ko": "글쓴이는 분석이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66849,8 +66849,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발레",
-        "en": "We discussed a ballet during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 발레 두고 이야기를 나누었다."
+        "en": "We discussed a ballet during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 발레를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66867,8 +66867,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "덩어리, 상당량",
-        "en": "A clear chunk helps everyone stay on the same page.",
-        "en_ko": "명확한 덩어리 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear chunk helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 덩어리가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -66886,7 +66886,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "사과하다",
         "en": "Our study group decided to apologize the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 사과하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 사과했다."
       }
     ]
   },
@@ -66903,8 +66903,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "마름병, 악영향",
-        "en": "The speaker explained how a blight shapes modern work habits.",
-        "en_ko": "발표자는 마름병 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a blight shapes modern decision-making.",
+        "en_ko": "글쓴이는 마름병이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66921,8 +66921,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "애벌레",
-        "en": "We discussed a caterpillar during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 애벌레 두고 이야기를 나누었다."
+        "en": "We discussed a caterpillar during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 애벌레를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -66939,8 +66939,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "청중, 관객, 시청자",
-        "en": "A clear audience helps everyone stay on the same page.",
-        "en_ko": "명확한 청중 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear audience helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 청중이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -66957,8 +66957,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "중개인, 브로커",
-        "en": "Having a broker in mind makes long-term planning much clearer.",
-        "en_ko": "중개인 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a broker in mind makes long-term planning much clearer.",
+        "en_ko": "중개인을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -66975,8 +66975,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계피, 시나몬",
-        "en": "The speaker explained how a cinnamon shapes modern work habits.",
-        "en_ko": "발표자는 계피 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cinnamon shapes modern decision-making.",
+        "en_ko": "글쓴이는 계피가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -66994,7 +66994,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "익숙하게 하다",
         "en": "Yesterday afternoon, our team accustommed the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 익숙하게 하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 익숙하게 했다."
       }
     ]
   },
@@ -67011,8 +67011,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "축하, 기념행사",
-        "en": "A clear celebration helps everyone stay on the same page.",
-        "en_ko": "명확한 축하 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear celebration helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 축하가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67030,7 +67030,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "단언하다, 확인하다",
         "en": "Our study group decided to affirm the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 단언하다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 단언했다."
       }
     ]
   },
@@ -67047,8 +67047,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "도전, 난제, 이의를 제기하다",
-        "en": "The speaker explained how a challenge shapes modern work habits.",
-        "en_ko": "발표자는 도전 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a challenge shapes modern decision-making.",
+        "en_ko": "글쓴이는 도전이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -67065,8 +67065,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "폭발, 돌풍, 폭파하다",
-        "en": "We discussed a blast during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 폭발 두고 이야기를 나누었다."
+        "en": "We discussed a blast during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 폭발을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67083,8 +67083,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "적, 상대방",
-        "en": "A clear adversary helps everyone stay on the same page.",
-        "en_ko": "명확한 적 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear adversary helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 적이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67101,8 +67101,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "삼나무",
-        "en": "Having a cedar in mind makes long-term planning much clearer.",
-        "en_ko": "삼나무 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cedar in mind makes long-term planning much clearer.",
+        "en_ko": "삼나무를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67119,8 +67119,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "면제하다, 사면하다",
-        "en": "Consistent practice helps learners absolve key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 면제하다 돕는다."
+        "en": "Steady practice helps students absolve key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 면제한다."
       }
     ]
   },
@@ -67137,8 +67137,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "총리, 대학 총장",
-        "en": "We discussed a chancellor during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 총리 두고 이야기를 나누었다."
+        "en": "We discussed a chancellor during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 총리를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67155,8 +67155,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "건축가, 설계자",
-        "en": "A clear architect helps everyone stay on the same page.",
-        "en_ko": "명확한 건축가 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear architect helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 건축가가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67173,8 +67173,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대구",
-        "en": "Having a cod in mind makes long-term planning much clearer.",
-        "en_ko": "대구 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cod in mind makes long-term planning much clearer.",
+        "en_ko": "대구를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67191,8 +67191,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "장식하다, 꾸미다",
-        "en": "Consistent practice helps learners adorn key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 장식하다 돕는다."
+        "en": "Steady practice helps students adorn key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 장식한다."
       }
     ]
   },
@@ -67209,8 +67209,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기둥, 칼럼, 열",
-        "en": "We discussed a column during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 기둥 두고 이야기를 나누었다."
+        "en": "We discussed a column during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 기둥을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67227,8 +67227,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "공격하다, 맹비난하다",
-        "en": "Careful planning makes it easier to assail unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 공격하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to assail unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 공격한다 더 쉽게 만든다."
       }
     ]
   },
@@ -67245,8 +67245,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "협곡",
-        "en": "Having a canyon in mind makes long-term planning much clearer.",
-        "en_ko": "협곡 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a canyon in mind makes long-term planning much clearer.",
+        "en_ko": "협곡을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67263,8 +67263,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가정, 추정",
-        "en": "The speaker explained how an assumption shapes modern work habits.",
-        "en_ko": "발표자는 가정 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an assumption shapes modern decision-making.",
+        "en_ko": "글쓴이는 가정이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -67281,8 +67281,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시리얼, 곡물",
-        "en": "We discussed a cereal during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 시리얼 두고 이야기를 나누었다."
+        "en": "We discussed a cereal during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 시리얼을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67299,8 +67299,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "놀라게 하다",
-        "en": "Careful planning makes it easier to amaze unexpected delays.",
-        "en_ko": "신중한 계획은 예상치 못한 지연을 놀라게 하다 더 쉽게 만든다."
+        "en": "Clear examples make it easier to amaze unfamiliar expressions.",
+        "en_ko": "명확한 예시는 낯선 표현을 놀라게 한다 더 쉽게 만든다."
       }
     ]
   },
@@ -67317,8 +67317,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "암",
-        "en": "Having a cancer in mind makes long-term planning much clearer.",
-        "en_ko": "암 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cancer in mind makes long-term planning much clearer.",
+        "en_ko": "암을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67335,8 +67335,8 @@ window.WORDS_DATA = [
       {
         "pos": "동사",
         "ko": "바꾸다, 변경하다",
-        "en": "Consistent practice helps learners alter key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 바꾸다 돕는다."
+        "en": "Steady practice helps students alter key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 바꾸는다."
       }
     ]
   },
@@ -67353,8 +67353,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "전투, 싸우다",
-        "en": "We discussed a combat during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 전투 두고 이야기를 나누었다."
+        "en": "We discussed a combat during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 전투를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67371,8 +67371,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자비심, 선행",
-        "en": "A clear benevolence helps everyone stay on the same page.",
-        "en_ko": "명확한 자비심 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear benevolence helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 자비심이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67390,7 +67390,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "박수갈채를 보내다, 칭찬하다",
         "en": "Our study group decided to applaud the plan before next week's test.",
-        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 박수갈채를 보내다 결정했다."
+        "en_ko": "우리 스터디 그룹은 다음 주 시험 전에 그 계획을 박수갈채를 보내았다."
       }
     ]
   },
@@ -67407,8 +67407,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연방, 공동체",
-        "en": "The speaker explained how a commonwealth shapes modern work habits.",
-        "en_ko": "발표자는 연방 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a commonwealth shapes modern decision-making.",
+        "en_ko": "글쓴이는 연방이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -67425,8 +67425,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부리",
-        "en": "We discussed a beak during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 부리 두고 이야기를 나누었다."
+        "en": "We discussed a beak during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 부리를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67443,8 +67443,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "평균, 보통의",
-        "en": "A clear average helps everyone stay on the same page.",
-        "en_ko": "명확한 평균 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear average helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 평균이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67461,8 +67461,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "능력, 역량",
-        "en": "Having a capability in mind makes long-term planning much clearer.",
-        "en_ko": "능력 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a capability in mind makes long-term planning much clearer.",
+        "en_ko": "능력을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67479,8 +67479,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "속박",
-        "en": "The speaker explained how a bondage shapes modern work habits.",
-        "en_ko": "발표자는 속박 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bondage shapes modern decision-making.",
+        "en_ko": "글쓴이는 속박이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -67497,8 +67497,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조정, 적응",
-        "en": "We discussed an adjustment during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 조정 두고 이야기를 나누었다."
+        "en": "We discussed an adjustment during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 조정을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67515,8 +67515,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아우성, 외침",
-        "en": "A clear clamor helps everyone stay on the same page.",
-        "en_ko": "명확한 아우성 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear clamor helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 아우성이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67533,8 +67533,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대사, 사절",
-        "en": "Having an ambassador in mind makes long-term planning much clearer.",
-        "en_ko": "대사 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an ambassador in mind makes long-term planning much clearer.",
+        "en_ko": "대사를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67551,8 +67551,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "완료, 완성",
-        "en": "The speaker explained how a completion shapes modern work habits.",
-        "en_ko": "발표자는 완료 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a completion shapes modern decision-making.",
+        "en_ko": "글쓴이는 완료가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -67569,8 +67569,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "태도, 사고방식",
-        "en": "We discussed an attitude during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 태도 두고 이야기를 나누었다."
+        "en": "We discussed an attitude during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 태도를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67587,8 +67587,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불평, 항의",
-        "en": "A clear complaint helps everyone stay on the same page.",
-        "en_ko": "명확한 불평 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear complaint helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 불평이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67605,8 +67605,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "협박, 갈취",
-        "en": "Having a blackmail in mind makes long-term planning much clearer.",
-        "en_ko": "협박 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a blackmail in mind makes long-term planning much clearer.",
+        "en_ko": "협박을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67623,8 +67623,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "일치, 조화",
-        "en": "The speaker explained how an accordance shapes modern work habits.",
-        "en_ko": "발표자는 일치 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an accordance shapes modern decision-making.",
+        "en_ko": "글쓴이는 일치가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -67641,8 +67641,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원주, 둘레",
-        "en": "We discussed a circumference during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 원주 두고 이야기를 나누었다."
+        "en": "We discussed a circumference during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 원주를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67659,8 +67659,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배지, 표식",
-        "en": "A clear badge helps everyone stay on the same page.",
-        "en_ko": "명확한 배지 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear badge helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 배지가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67677,8 +67677,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "산수, 연산",
-        "en": "Having an arithmetic in mind makes long-term planning much clearer.",
-        "en_ko": "산수 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an arithmetic in mind makes long-term planning much clearer.",
+        "en_ko": "산수를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67695,8 +67695,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "섭씨",
-        "en": "The speaker explained how a centigrade shapes modern work habits.",
-        "en_ko": "발표자는 섭씨 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a centigrade shapes modern decision-making.",
+        "en_ko": "글쓴이는 섭씨가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -67713,8 +67713,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "달러, 수사슴",
-        "en": "We discussed a buck during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 달러 두고 이야기를 나누었다."
+        "en": "We discussed a buck during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 달러를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67731,8 +67731,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오디션",
-        "en": "A clear audition helps everyone stay on the same page.",
-        "en_ko": "명확한 오디션 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear audition helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 오디션이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67749,8 +67749,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "나침반, 범위",
-        "en": "Having a compass in mind makes long-term planning much clearer.",
-        "en_ko": "나침반 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a compass in mind makes long-term planning much clearer.",
+        "en_ko": "나침반을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67769,14 +67769,14 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수요, 요구",
-        "en": "The speaker explained how a demand shapes modern work habits.",
-        "en_ko": "발표자는 수요 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a demand shapes modern decision-making.",
+        "en_ko": "글쓴이는 수요가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       },
       {
         "pos": "동사",
         "ko": "요구하다",
         "en": "Yesterday afternoon, our team demanded the main issue during the meeting.",
-        "en_ko": "어제 오후, 우리 팀은 회의 중에 주요 문제를 요구하다."
+        "en_ko": "어제 오후 우리 팀은 회의 중에 주요 사안을 요구했다."
       }
     ]
   },
@@ -67793,8 +67793,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조상, 선조",
-        "en": "We discussed an ancestor during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 조상 두고 이야기를 나누었다."
+        "en": "We discussed an ancestor during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 조상을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67811,8 +67811,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연대기, 기록하다",
-        "en": "A clear chronicle helps everyone stay on the same page.",
-        "en_ko": "명확한 연대기 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear chronicle helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 연대기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67829,8 +67829,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "바지선, 불쑥 들어가다",
-        "en": "Having a barge in mind makes long-term planning much clearer.",
-        "en_ko": "바지선 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a barge in mind makes long-term planning much clearer.",
+        "en_ko": "바지선을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67847,8 +67847,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "모호함, 애매모호성",
-        "en": "The speaker explained how an ambiguity shapes modern work habits.",
-        "en_ko": "발표자는 모호함 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an ambiguity shapes modern decision-making.",
+        "en_ko": "글쓴이는 모호함이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -67865,8 +67865,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "거미줄",
-        "en": "We discussed a cobweb during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 거미줄 두고 이야기를 나누었다."
+        "en": "We discussed a cobweb during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 거미줄을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67883,8 +67883,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "생화학",
-        "en": "A clear biochemistry helps everyone stay on the same page.",
-        "en_ko": "명확한 생화학 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear biochemistry helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 생화학이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67901,8 +67901,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "저자, 작가",
-        "en": "Having an author in mind makes long-term planning much clearer.",
-        "en_ko": "저자 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an author in mind makes long-term planning much clearer.",
+        "en_ko": "저자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67919,8 +67919,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "판지, 골판지",
-        "en": "The speaker explained how a cardboard shapes modern work habits.",
-        "en_ko": "발표자는 판지 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cardboard shapes modern decision-making.",
+        "en_ko": "글쓴이는 판지가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -67937,8 +67937,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "번식, 사육",
-        "en": "We discussed a breeding during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 번식 두고 이야기를 나누었다."
+        "en": "We discussed a breeding during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 번식을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -67955,8 +67955,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "혐오, 반감",
-        "en": "A clear aversion helps everyone stay on the same page.",
-        "en_ko": "명확한 혐오 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear aversion helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 혐오가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -67973,8 +67973,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대참사, 재앙",
-        "en": "Having a catastrophe in mind makes long-term planning much clearer.",
-        "en_ko": "대참사 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a catastrophe in mind makes long-term planning much clearer.",
+        "en_ko": "대참사를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -67991,8 +67991,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배신",
-        "en": "The speaker explained how a betrayal shapes modern work habits.",
-        "en_ko": "발표자는 배신 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a betrayal shapes modern decision-making.",
+        "en_ko": "글쓴이는 배신이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68009,8 +68009,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사과, 사죄",
-        "en": "We discussed an apology during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 사과 두고 이야기를 나누었다."
+        "en": "We discussed an apology during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 사과를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68027,8 +68027,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "방, 회의실",
-        "en": "A clear chamber helps everyone stay on the same page.",
-        "en_ko": "명확한 방 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear chamber helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 방이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68045,8 +68045,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부셸",
-        "en": "Having a bushel in mind makes long-term planning much clearer.",
-        "en_ko": "부셸 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bushel in mind makes long-term planning much clearer.",
+        "en_ko": "부셸을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68063,8 +68063,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부사",
-        "en": "The speaker explained how an adverb shapes modern work habits.",
-        "en_ko": "발표자는 부사 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an adverb shapes modern decision-making.",
+        "en_ko": "글쓴이는 부사가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68081,8 +68081,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "서점",
-        "en": "We discussed a bookstore during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 서점 두고 이야기를 나누었다."
+        "en": "We discussed a bookstore during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 서점을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68099,8 +68099,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "채택, 입양",
-        "en": "A clear adoption helps everyone stay on the same page.",
-        "en_ko": "명확한 채택 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear adoption helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 채택이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68117,8 +68117,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "한바탕, 시합",
-        "en": "Having a bout in mind makes long-term planning much clearer.",
-        "en_ko": "한바탕 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bout in mind makes long-term planning much clearer.",
+        "en_ko": "한바탕을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68135,8 +68135,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "충돌, 대립",
-        "en": "The speaker explained how a collision shapes modern work habits.",
-        "en_ko": "발표자는 충돌 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a collision shapes modern decision-making.",
+        "en_ko": "글쓴이는 충돌이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68153,8 +68153,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "누군가, 누구나",
-        "en": "We discussed an anyone during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 누군가 두고 이야기를 나누었다."
+        "en": "We discussed an anyone during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 누군가를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68171,8 +68171,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "팔찌",
-        "en": "A clear bracelet helps everyone stay on the same page.",
-        "en_ko": "명확한 팔찌 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bracelet helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 팔찌가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68189,8 +68189,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "범주, 부문",
-        "en": "Having a category in mind makes long-term planning much clearer.",
-        "en_ko": "범주 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a category in mind makes long-term planning much clearer.",
+        "en_ko": "범주를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68207,8 +68207,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "평가, 감정",
-        "en": "The speaker explained how an appraisal shapes modern work habits.",
-        "en_ko": "발표자는 평가 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an appraisal shapes modern decision-making.",
+        "en_ko": "글쓴이는 평가가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68225,8 +68225,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경호원",
-        "en": "We discussed a bodyguard during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 경호원 두고 이야기를 나누었다."
+        "en": "We discussed a bodyguard during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 경호원을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68243,8 +68243,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "케이블, 전선",
-        "en": "A clear cable helps everyone stay on the same page.",
-        "en_ko": "명확한 케이블 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear cable helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 케이블이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68261,8 +68261,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "원조, 도움, 돕다",
-        "en": "Having an aid in mind makes long-term planning much clearer.",
-        "en_ko": "원조 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an aid in mind makes long-term planning much clearer.",
+        "en_ko": "원조를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68279,8 +68279,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소지품",
-        "en": "We reviewed the belongings carefully before writing our final report.",
-        "en_ko": "우리는 최종 보고서를 쓰기 전에 소지품 꼼꼼히 검토했다."
+        "en": "We examined the belongings carefully before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 소지품을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -68297,8 +68297,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "회계 감사, 심사",
-        "en": "We discussed an audit during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 회계 감사 두고 이야기를 나누었다."
+        "en": "We discussed an audit during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 회계 감사를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68315,8 +68315,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "병영, 막사",
-        "en": "Paying attention to barracks improves both accuracy and speed.",
-        "en_ko": "병영 주의 깊게 살피면 정확도와 속도가 함께 높아진다."
+        "en": "Tracking barracks helps spot patterns that are easy to miss.",
+        "en_ko": "병영을 추적하면 놓치기 쉬운 패턴을 찾아내는 데 도움이 된다."
       }
     ]
   },
@@ -68333,8 +68333,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동맹, 연합",
-        "en": "Having an alliance in mind makes long-term planning much clearer.",
-        "en_ko": "동맹 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an alliance in mind makes long-term planning much clearer.",
+        "en_ko": "동맹을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68351,8 +68351,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "우정, 동료애",
-        "en": "The speaker explained how a companionship shapes modern work habits.",
-        "en_ko": "발표자는 우정 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a companionship shapes modern decision-making.",
+        "en_ko": "글쓴이는 우정이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68369,8 +68369,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "현수막, 배너",
-        "en": "We discussed a banner during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 현수막 두고 이야기를 나누었다."
+        "en": "We discussed a banner during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 현수막을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68387,8 +68387,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오만함",
-        "en": "A clear arrogance helps everyone stay on the same page.",
-        "en_ko": "명확한 오만함 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear arrogance helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 오만함이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68405,8 +68405,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "바리케이드, 장애물",
-        "en": "Having a barricade in mind makes long-term planning much clearer.",
-        "en_ko": "바리케이드 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a barricade in mind makes long-term planning much clearer.",
+        "en_ko": "바리케이드를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68423,8 +68423,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칼로리",
-        "en": "The speaker explained how a calorie shapes modern work habits.",
-        "en_ko": "발표자는 칼로리 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a calorie shapes modern decision-making.",
+        "en_ko": "글쓴이는 칼로리가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68441,8 +68441,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배열, 집합, 집합시키다",
-        "en": "We discussed an array during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 배열 두고 이야기를 나누었다."
+        "en": "We discussed an array during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 배열을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68459,8 +68459,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상표, 브랜드, 낙인을 찍다",
-        "en": "A clear brand helps everyone stay on the same page.",
-        "en_ko": "명확한 상표 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear brand helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 상표가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68477,8 +68477,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "풍자화",
-        "en": "Having a caricature in mind makes long-term planning much clearer.",
-        "en_ko": "풍자화 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a caricature in mind makes long-term planning much clearer.",
+        "en_ko": "풍자화를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68495,8 +68495,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "협회, 연관, 연상",
-        "en": "The speaker explained how an association shapes modern work habits.",
-        "en_ko": "발표자는 협회 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an association shapes modern decision-making.",
+        "en_ko": "글쓴이는 협회가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68513,8 +68513,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개념",
-        "en": "We discussed a concept during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 개념 두고 이야기를 나누었다."
+        "en": "We discussed a concept during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 개념을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68531,8 +68531,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동맹국, 협력자",
-        "en": "A clear ally helps everyone stay on the same page.",
-        "en_ko": "명확한 동맹국 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear ally helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 동맹국이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68549,8 +68549,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "예배당",
-        "en": "Having a chapel in mind makes long-term planning much clearer.",
-        "en_ko": "예배당 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a chapel in mind makes long-term planning much clearer.",
+        "en_ko": "예배당을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68567,8 +68567,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고고학",
-        "en": "The speaker explained how an archaeology shapes modern work habits.",
-        "en_ko": "발표자는 고고학 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an archaeology shapes modern decision-making.",
+        "en_ko": "글쓴이는 고고학이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68585,8 +68585,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상황, 환경, 사정",
-        "en": "We discussed a circumstance during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 상황 두고 이야기를 나누었다."
+        "en": "We discussed a circumstance during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 상황을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68603,8 +68603,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "딸기류, 열매",
-        "en": "A clear berry helps everyone stay on the same page.",
-        "en_ko": "명확한 딸기류 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear berry helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 딸기류가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68621,8 +68621,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배열, 준비, 합의",
-        "en": "Having an arrangement in mind makes long-term planning much clearer.",
-        "en_ko": "배열 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an arrangement in mind makes long-term planning much clearer.",
+        "en_ko": "배열을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68639,8 +68639,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "깊은 틈, 큰 차이",
-        "en": "The speaker explained how a chasm shapes modern work habits.",
-        "en_ko": "발표자는 깊은 틈 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a chasm shapes modern decision-making.",
+        "en_ko": "글쓴이는 깊은 틈이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68657,8 +68657,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "책꽂이",
-        "en": "We discussed a bookshelf during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 책꽂이 두고 이야기를 나누었다."
+        "en": "We discussed a bookshelf during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 책꽂이를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68675,8 +68675,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "괴로움, 비통",
-        "en": "A clear anguish helps everyone stay on the same page.",
-        "en_ko": "명확한 괴로움 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear anguish helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 괴로움이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68693,8 +68693,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소명, 천직",
-        "en": "Having a calling in mind makes long-term planning much clearer.",
-        "en_ko": "소명 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a calling in mind makes long-term planning much clearer.",
+        "en_ko": "소명을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68711,8 +68711,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아마추어, 비전문가",
-        "en": "The speaker explained how an amateur shapes modern work habits.",
-        "en_ko": "발표자는 아마추어 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an amateur shapes modern decision-making.",
+        "en_ko": "글쓴이는 아마추어가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68729,8 +68729,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칸막이, 객실",
-        "en": "We discussed a compartment during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 칸막이 두고 이야기를 나누었다."
+        "en": "We discussed a compartment during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 칸막이를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68747,8 +68747,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이타주의",
-        "en": "A clear altruism helps everyone stay on the same page.",
-        "en_ko": "명확한 이타주의 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear altruism helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 이타주의가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68765,8 +68765,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동반자, 친구",
-        "en": "Having a companion in mind makes long-term planning much clearer.",
-        "en_ko": "동반자 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a companion in mind makes long-term planning much clearer.",
+        "en_ko": "동반자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68783,8 +68783,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상, 수여하다",
-        "en": "The speaker explained how an award shapes modern work habits.",
-        "en_ko": "발표자는 상 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an award shapes modern decision-making.",
+        "en_ko": "글쓴이는 상이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68801,8 +68801,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고객, 의뢰인",
-        "en": "We discussed a client during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 고객 두고 이야기를 나누었다."
+        "en": "We discussed a client during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 고객을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68819,8 +68819,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "제빵사",
-        "en": "A clear baker helps everyone stay on the same page.",
-        "en_ko": "명확한 제빵사 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear baker helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 제빵사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68837,8 +68837,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "다락방",
-        "en": "Having an attic in mind makes long-term planning much clearer.",
-        "en_ko": "다락방 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an attic in mind makes long-term planning much clearer.",
+        "en_ko": "다락방을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68855,8 +68855,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매력, 부적, 매료시키다",
-        "en": "The speaker explained how a charm shapes modern work habits.",
-        "en_ko": "발표자는 매력 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a charm shapes modern decision-making.",
+        "en_ko": "글쓴이는 매력이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68873,8 +68873,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "여단, 부대",
-        "en": "We discussed a brigade during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 여단 두고 이야기를 나누었다."
+        "en": "We discussed a brigade during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 여단을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68891,8 +68891,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "변호사",
-        "en": "A clear attorney helps everyone stay on the same page.",
-        "en_ko": "명확한 변호사 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear attorney helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 변호사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68909,8 +68909,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시민권",
-        "en": "Having a citizenship in mind makes long-term planning much clearer.",
-        "en_ko": "시민권 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a citizenship in mind makes long-term planning much clearer.",
+        "en_ko": "시민권을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68927,8 +68927,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부스, 칸막이",
-        "en": "The speaker explained how a booth shapes modern work habits.",
-        "en_ko": "발표자는 부스 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a booth shapes modern decision-making.",
+        "en_ko": "글쓴이는 부스가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -68945,8 +68945,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "오디오, 음향",
-        "en": "We discussed an audio during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 오디오 두고 이야기를 나누었다."
+        "en": "We discussed an audio during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 오디오를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -68963,8 +68963,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "취소",
-        "en": "A clear cancellation helps everyone stay on the same page.",
-        "en_ko": "명확한 취소 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear cancellation helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 취소가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -68981,8 +68981,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "반발, 역풍",
-        "en": "Having a backlash in mind makes long-term planning much clearer.",
-        "en_ko": "반발 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a backlash in mind makes long-term planning much clearer.",
+        "en_ko": "반발을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -68999,8 +68999,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사면",
-        "en": "The speaker explained how an amnesty shapes modern work habits.",
-        "en_ko": "발표자는 사면 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an amnesty shapes modern decision-making.",
+        "en_ko": "글쓴이는 사면이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69017,8 +69017,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "캠페인, 운동, 선거 운동",
-        "en": "We discussed a campaign during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 캠페인 두고 이야기를 나누었다."
+        "en": "We discussed a campaign during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 캠페인을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69035,8 +69035,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뇌물 수수",
-        "en": "A clear bribery helps everyone stay on the same page.",
-        "en_ko": "명확한 뇌물 수수 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bribery helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 뇌물 수수가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69053,8 +69053,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "광고",
-        "en": "Having an advertisement in mind makes long-term planning much clearer.",
-        "en_ko": "광고 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an advertisement in mind makes long-term planning much clearer.",
+        "en_ko": "광고를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69071,8 +69071,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "식당, 수통",
-        "en": "The speaker explained how a canteen shapes modern work habits.",
-        "en_ko": "발표자는 식당 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a canteen shapes modern decision-making.",
+        "en_ko": "글쓴이는 식당이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69089,8 +69089,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아름다움, 미인",
-        "en": "We discussed a beauty during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 아름다움 두고 이야기를 나누었다."
+        "en": "We discussed a beauty during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 아름다움을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69107,8 +69107,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "알루미늄",
-        "en": "A clear aluminum helps everyone stay on the same page.",
-        "en_ko": "명확한 알루미늄 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear aluminum helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 알루미늄이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69125,8 +69125,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "합창단",
-        "en": "Having a choir in mind makes long-term planning much clearer.",
-        "en_ko": "합창단 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a choir in mind makes long-term planning much clearer.",
+        "en_ko": "합창단을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69143,8 +69143,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "호황, 붐, 굉음",
-        "en": "The speaker explained how a boom shapes modern work habits.",
-        "en_ko": "발표자는 호황 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a boom shapes modern decision-making.",
+        "en_ko": "글쓴이는 호황이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69161,8 +69161,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "강당, 객석",
-        "en": "We discussed an auditorium during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 강당 두고 이야기를 나누었다."
+        "en": "We discussed an auditorium during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 강당을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69179,8 +69179,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "서커스",
-        "en": "A clear circus helps everyone stay on the same page.",
-        "en_ko": "명확한 서커스 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear circus helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 서커스가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69197,8 +69197,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가장자리, 챙",
-        "en": "Having a brim in mind makes long-term planning much clearer.",
-        "en_ko": "가장자리 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a brim in mind makes long-term planning much clearer.",
+        "en_ko": "가장자리를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69215,8 +69215,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지원자, 신청자",
-        "en": "The speaker explained how an applicant shapes modern work habits.",
-        "en_ko": "발표자는 지원자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an applicant shapes modern decision-making.",
+        "en_ko": "글쓴이는 지원자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69234,7 +69234,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "혼돈, 무질서",
         "en": "New chaos often emerge as technology reshapes daily routines.",
-        "en_ko": "기술이 일상을 재편하면서 새로운 혼돈 종종 나타난다."
+        "en_ko": "기술이 일상을 재편하면서 새로운 혼돈이 종종 생겨난다."
       }
     ]
   },
@@ -69251,8 +69251,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "취침 시간",
-        "en": "A clear bedtime helps everyone stay on the same page.",
-        "en_ko": "명확한 취침 시간 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bedtime helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 취침 시간이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69269,8 +69269,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정렬, 제휴",
-        "en": "Having an alignment in mind makes long-term planning much clearer.",
-        "en_ko": "정렬 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an alignment in mind makes long-term planning much clearer.",
+        "en_ko": "정렬을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69287,8 +69287,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신랑",
-        "en": "The speaker explained how a bridegroom shapes modern work habits.",
-        "en_ko": "발표자는 신랑 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bridegroom shapes modern decision-making.",
+        "en_ko": "글쓴이는 신랑이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69305,8 +69305,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "측면, 양상, 관점",
-        "en": "We discussed an aspect during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 측면 두고 이야기를 나누었다."
+        "en": "We discussed an aspect during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 측면을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69323,8 +69323,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "마차, 객차, 운반",
-        "en": "A clear carriage helps everyone stay on the same page.",
-        "en_ko": "명확한 마차 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear carriage helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 마차가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69341,8 +69341,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지루함, 권태",
-        "en": "Having a boredom in mind makes long-term planning much clearer.",
-        "en_ko": "지루함 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a boredom in mind makes long-term planning much clearer.",
+        "en_ko": "지루함을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69359,8 +69359,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "갑옷, 장갑",
-        "en": "The speaker explained how an armor shapes modern work habits.",
-        "en_ko": "발표자는 갑옷 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an armor shapes modern decision-making.",
+        "en_ko": "글쓴이는 갑옷이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69377,8 +69377,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "상업, 무역",
-        "en": "We discussed a commerce during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 상업 두고 이야기를 나누었다."
+        "en": "We discussed a commerce during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 상업을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69395,8 +69395,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구슬, 방울",
-        "en": "A clear bead helps everyone stay on the same page.",
-        "en_ko": "명확한 구슬 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bead helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 구슬이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69413,8 +69413,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "망명, 보호소",
-        "en": "Having an asylum in mind makes long-term planning much clearer.",
-        "en_ko": "망명 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an asylum in mind makes long-term planning much clearer.",
+        "en_ko": "망명을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69431,8 +69431,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "씨족, 일족",
-        "en": "The speaker explained how a clan shapes modern work habits.",
-        "en_ko": "발표자는 씨족 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a clan shapes modern decision-making.",
+        "en_ko": "글쓴이는 씨족이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69449,8 +69449,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "풍선, 기구",
-        "en": "We discussed a balloon during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 풍선 두고 이야기를 나누었다."
+        "en": "We discussed a balloon during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 풍선을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69467,8 +69467,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "관리자, 행정관",
-        "en": "A clear administrator helps everyone stay on the same page.",
-        "en_ko": "명확한 관리자 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear administrator helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 관리자가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69485,8 +69485,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "세례",
-        "en": "Having a baptism in mind makes long-term planning much clearer.",
-        "en_ko": "세례 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a baptism in mind makes long-term planning much clearer.",
+        "en_ko": "세례를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69503,8 +69503,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "명확성, 명료함",
-        "en": "The speaker explained how a clarity shapes modern work habits.",
-        "en_ko": "발표자는 명확성 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a clarity shapes modern decision-making.",
+        "en_ko": "글쓴이는 명확성이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69521,8 +69521,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "곡예사",
-        "en": "We discussed an acrobat during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 곡예사 두고 이야기를 나누었다."
+        "en": "We discussed an acrobat during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 곡예사를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69539,8 +69539,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "십억",
-        "en": "A clear billion helps everyone stay on the same page.",
-        "en_ko": "명확한 십억 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear billion helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 십억이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69557,8 +69557,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "책임, 책무성",
-        "en": "Having an accountability in mind makes long-term planning much clearer.",
-        "en_ko": "책임 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an accountability in mind makes long-term planning much clearer.",
+        "en_ko": "책임을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69575,8 +69575,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정박지, 침대",
-        "en": "The speaker explained how a berth shapes modern work habits.",
-        "en_ko": "발표자는 정박지 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a berth shapes modern decision-making.",
+        "en_ko": "글쓴이는 정박지가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69593,8 +69593,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "폭행, 공격",
-        "en": "We discussed an assault during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 폭행 두고 이야기를 나누었다."
+        "en": "We discussed an assault during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 폭행을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69611,8 +69611,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "계산기",
-        "en": "A clear calculator helps everyone stay on the same page.",
-        "en_ko": "명확한 계산기 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear calculator helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 계산기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69629,8 +69629,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "표백제, 표백하다",
-        "en": "Having a bleach in mind makes long-term planning much clearer.",
-        "en_ko": "표백제 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bleach in mind makes long-term planning much clearer.",
+        "en_ko": "표백제를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69647,8 +69647,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "편의 시설",
-        "en": "The speaker explained how an amenity shapes modern work habits.",
-        "en_ko": "발표자는 편의 시설 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an amenity shapes modern decision-making.",
+        "en_ko": "글쓴이는 편의 시설이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69665,8 +69665,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "폐쇄, 종료",
-        "en": "We discussed a closure during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 폐쇄 두고 이야기를 나누었다."
+        "en": "We discussed a closure during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 폐쇄를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69683,8 +69683,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "장인, 기능공",
-        "en": "A clear artisan helps everyone stay on the same page.",
-        "en_ko": "명확한 장인 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear artisan helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 장인이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69701,8 +69701,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "혜성",
-        "en": "Having a comet in mind makes long-term planning much clearer.",
-        "en_ko": "혜성 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a comet in mind makes long-term planning much clearer.",
+        "en_ko": "혜성을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69719,8 +69719,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "각도, 관점",
-        "en": "The speaker explained how an angle shapes modern work habits.",
-        "en_ko": "발표자는 각도 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an angle shapes modern decision-making.",
+        "en_ko": "글쓴이는 각도가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69737,8 +69737,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지하 저장실",
-        "en": "We discussed a cellar during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 지하 저장실 두고 이야기를 나누었다."
+        "en": "We discussed a cellar during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 지하 저장실을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69755,8 +69755,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대나무",
-        "en": "A clear bamboo helps everyone stay on the same page.",
-        "en_ko": "명확한 대나무 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bamboo helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 대나무가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69773,8 +69773,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대안, 대체 가능한",
-        "en": "Having an alternative in mind makes long-term planning much clearer.",
-        "en_ko": "대안 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an alternative in mind makes long-term planning much clearer.",
+        "en_ko": "대안을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69791,8 +69791,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "헌신, 약속, 전념",
-        "en": "The speaker explained how a commitment shapes modern work habits.",
-        "en_ko": "발표자는 헌신 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a commitment shapes modern decision-making.",
+        "en_ko": "글쓴이는 헌신이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69809,8 +69809,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "전기, 일대기",
-        "en": "We discussed a biography during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 전기 두고 이야기를 나누었다."
+        "en": "We discussed a biography during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 전기를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69827,8 +69827,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자서전",
-        "en": "A clear autobiography helps everyone stay on the same page.",
-        "en_ko": "명확한 자서전 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear autobiography helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 자서전이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69845,8 +69845,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지역 사회, 공동체",
-        "en": "Having a community in mind makes long-term planning much clearer.",
-        "en_ko": "지역 사회 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a community in mind makes long-term planning much clearer.",
+        "en_ko": "지역 사회를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69863,8 +69863,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "호흡",
-        "en": "The speaker explained how a breathing shapes modern work habits.",
-        "en_ko": "발표자는 호흡 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a breathing shapes modern decision-making.",
+        "en_ko": "글쓴이는 호흡이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69881,8 +69881,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "적대감, 반감",
-        "en": "We discussed an antagonism during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 적대감 두고 이야기를 나누었다."
+        "en": "We discussed an antagonism during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 적대감을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69899,8 +69899,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이마, 눈썹",
-        "en": "A clear brow helps everyone stay on the same page.",
-        "en_ko": "명확한 이마 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear brow helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 이마가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69917,8 +69917,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "편안함, 위로, 위로하다",
-        "en": "Having a comfort in mind makes long-term planning much clearer.",
-        "en_ko": "편안함 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a comfort in mind makes long-term planning much clearer.",
+        "en_ko": "편안함을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -69935,8 +69935,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수락, 수용",
-        "en": "The speaker explained how an acceptance shapes modern work habits.",
-        "en_ko": "발표자는 수락 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an acceptance shapes modern decision-making.",
+        "en_ko": "글쓴이는 수락이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -69953,8 +69953,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "망토, 가리다",
-        "en": "We discussed a cloak during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 망토 두고 이야기를 나누었다."
+        "en": "We discussed a cloak during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 망토를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -69971,8 +69971,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "알레르기",
-        "en": "A clear allergy helps everyone stay on the same page.",
-        "en_ko": "명확한 알레르기 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear allergy helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 알레르기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -69989,8 +69989,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사업, 업무, 기업",
-        "en": "Having a business in mind makes long-term planning much clearer.",
-        "en_ko": "사업 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a business in mind makes long-term planning much clearer.",
+        "en_ko": "사업을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70007,8 +70007,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "곶, 망토",
-        "en": "The speaker explained how a cape shapes modern work habits.",
-        "en_ko": "발표자는 곶 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cape shapes modern decision-making.",
+        "en_ko": "글쓴이는 곶이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70025,8 +70025,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "승인, 찬성",
-        "en": "We discussed an approval during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 승인 두고 이야기를 나누었다."
+        "en": "We discussed an approval during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 승인을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70043,8 +70043,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기후, 분위기",
-        "en": "A clear climate helps everyone stay on the same page.",
-        "en_ko": "명확한 기후 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear climate helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 기후가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70061,8 +70061,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정전, 일시적 기억 상실",
-        "en": "Having a blackout in mind makes long-term planning much clearer.",
-        "en_ko": "정전 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a blackout in mind makes long-term planning much clearer.",
+        "en_ko": "정전을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70079,8 +70079,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "항공기",
-        "en": "The speaker explained how an aircraft shapes modern work habits.",
-        "en_ko": "발표자는 항공기 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an aircraft shapes modern decision-making.",
+        "en_ko": "글쓴이는 항공기가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70097,8 +70097,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "식인종",
-        "en": "We discussed a cannibal during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 식인종 두고 이야기를 나누었다."
+        "en": "We discussed a cannibal during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 식인종을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70115,8 +70115,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "흡수, 몰두",
-        "en": "A clear absorption helps everyone stay on the same page.",
-        "en_ko": "명확한 흡수 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear absorption helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 흡수가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70133,8 +70133,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "분류, 구분",
-        "en": "Having a classification in mind makes long-term planning much clearer.",
-        "en_ko": "분류 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a classification in mind makes long-term planning much clearer.",
+        "en_ko": "분류를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70151,8 +70151,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "용돈, 수당, 허용량",
-        "en": "The speaker explained how an allowance shapes modern work habits.",
-        "en_ko": "발표자는 용돈 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an allowance shapes modern decision-making.",
+        "en_ko": "글쓴이는 용돈이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70169,8 +70169,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "콜레스테롤",
-        "en": "We discussed a cholesterol during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 콜레스테롤 두고 이야기를 나누었다."
+        "en": "We discussed a cholesterol during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 콜레스테롤을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70187,8 +70187,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "형용사",
-        "en": "A clear adjective helps everyone stay on the same page.",
-        "en_ko": "명확한 형용사 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear adjective helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 형용사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70205,8 +70205,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소, 가축",
-        "en": "Having a cattle in mind makes long-term planning much clearer.",
-        "en_ko": "소 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cattle in mind makes long-term planning much clearer.",
+        "en_ko": "소를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70223,8 +70223,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "우주비행사",
-        "en": "The speaker explained how an astronaut shapes modern work habits.",
-        "en_ko": "발표자는 우주비행사 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an astronaut shapes modern decision-making.",
+        "en_ko": "글쓴이는 우주비행사가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70241,8 +70241,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "카펫, 양탄자",
-        "en": "We discussed a carpet during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 카펫 두고 이야기를 나누었다."
+        "en": "We discussed a carpet during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 카펫을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70259,8 +70259,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "축적, 누적",
-        "en": "A clear accumulation helps everyone stay on the same page.",
-        "en_ko": "명확한 축적 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear accumulation helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 축적이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70277,8 +70277,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복잡한 문제, 합병증",
-        "en": "Having a complication in mind makes long-term planning much clearer.",
-        "en_ko": "복잡한 문제 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a complication in mind makes long-term planning much clearer.",
+        "en_ko": "복잡한 문제를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70295,8 +70295,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자율성, 자치권",
-        "en": "The speaker explained how an autonomy shapes modern work habits.",
-        "en_ko": "발표자는 자율성 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an autonomy shapes modern decision-making.",
+        "en_ko": "글쓴이는 자율성이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70313,8 +70313,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "방갈로",
-        "en": "We discussed a bungalow during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 방갈로 두고 이야기를 나누었다."
+        "en": "We discussed a bungalow during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 방갈로를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70331,8 +70331,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "목수",
-        "en": "A clear carpenter helps everyone stay on the same page.",
-        "en_ko": "명확한 목수 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear carpenter helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 목수가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70349,8 +70349,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자동차",
-        "en": "Having an automobile in mind makes long-term planning much clearer.",
-        "en_ko": "자동차 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an automobile in mind makes long-term planning much clearer.",
+        "en_ko": "자동차를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70367,8 +70367,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "생명공학",
-        "en": "The speaker explained how a biotechnology shapes modern work habits.",
-        "en_ko": "발표자는 생명공학 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a biotechnology shapes modern decision-making.",
+        "en_ko": "글쓴이는 생명공학이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70385,8 +70385,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지휘관, 사령관",
-        "en": "We discussed a commander during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 지휘관 두고 이야기를 나누었다."
+        "en": "We discussed a commander during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 지휘관을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70403,8 +70403,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부속품, 액세서리",
-        "en": "A clear accessory helps everyone stay on the same page.",
-        "en_ko": "명확한 부속품 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear accessory helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 부속품이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70421,8 +70421,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연회, 만찬",
-        "en": "Having a banquet in mind makes long-term planning much clearer.",
-        "en_ko": "연회 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a banquet in mind makes long-term planning much clearer.",
+        "en_ko": "연회를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70439,8 +70439,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "복제 생물, 복제하다",
-        "en": "The speaker explained how a clone shapes modern work habits.",
-        "en_ko": "발표자는 복제 생물 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a clone shapes modern decision-making.",
+        "en_ko": "글쓴이는 복제 생물이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70457,8 +70457,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "확신, 보장, 보험",
-        "en": "We discussed an assurance during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 확신 두고 이야기를 나누었다."
+        "en": "We discussed an assurance during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 확신을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70475,8 +70475,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "용감함, 용기",
-        "en": "A clear bravery helps everyone stay on the same page.",
-        "en_ko": "명확한 용감함 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bravery helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 용감함이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70493,8 +70493,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "양보, 인정",
-        "en": "Having a concession in mind makes long-term planning much clearer.",
-        "en_ko": "양보 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a concession in mind makes long-term planning much clearer.",
+        "en_ko": "양보를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70511,8 +70511,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "축, 중심축",
-        "en": "The speaker explained how an axis shapes modern work habits.",
-        "en_ko": "발표자는 축 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an axis shapes modern decision-making.",
+        "en_ko": "글쓴이는 축이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70529,8 +70529,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유대, 결속, 채권",
-        "en": "We discussed a bond during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 유대 두고 이야기를 나누었다."
+        "en": "We discussed a bond during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 유대를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70547,8 +70547,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "돌보는 사람",
-        "en": "A clear caregiver helps everyone stay on the same page.",
-        "en_ko": "명확한 돌보는 사람 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear caregiver helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 돌보는 사람이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70565,8 +70565,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "회피",
-        "en": "Having an avoidance in mind makes long-term planning much clearer.",
-        "en_ko": "회피 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an avoidance in mind makes long-term planning much clearer.",
+        "en_ko": "회피를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70583,8 +70583,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "폭탄",
-        "en": "The speaker explained how a bomb shapes modern work habits.",
-        "en_ko": "발표자는 폭탄 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bomb shapes modern decision-making.",
+        "en_ko": "글쓴이는 폭탄이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70601,8 +70601,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구성, 작문, 작곡",
-        "en": "We discussed a composition during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 구성 두고 이야기를 나누었다."
+        "en": "We discussed a composition during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 구성을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70619,8 +70619,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "산, 산성의",
-        "en": "A clear acid helps everyone stay on the same page.",
-        "en_ko": "명확한 산 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear acid helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 산이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70637,8 +70637,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "권투 선수",
-        "en": "Having a boxer in mind makes long-term planning much clearer.",
-        "en_ko": "권투 선수 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a boxer in mind makes long-term planning much clearer.",
+        "en_ko": "권투 선수를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70655,8 +70655,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "능력, 역량",
-        "en": "The speaker explained how a competence shapes modern work habits.",
-        "en_ko": "발표자는 능력 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a competence shapes modern decision-making.",
+        "en_ko": "글쓴이는 능력이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70673,8 +70673,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "풍부함, 다량",
-        "en": "We discussed an abundance during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 풍부함 두고 이야기를 나누었다."
+        "en": "We discussed an abundance during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 풍부함을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70691,8 +70691,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "미끼, 유혹하다",
-        "en": "A clear bait helps everyone stay on the same page.",
-        "en_ko": "명확한 미끼 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bait helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 미끼가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70709,8 +70709,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "젓가락",
-        "en": "Having a chopstick in mind makes long-term planning much clearer.",
-        "en_ko": "젓가락 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a chopstick in mind makes long-term planning much clearer.",
+        "en_ko": "젓가락을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70727,8 +70727,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기관, 대리점, 행위 주체성",
-        "en": "The speaker explained how an agency shapes modern work habits.",
-        "en_ko": "발표자는 기관 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an agency shapes modern decision-making.",
+        "en_ko": "글쓴이는 기관이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70745,8 +70745,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "직전, 가장자리",
-        "en": "We discussed a brink during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 직전 두고 이야기를 나누었다."
+        "en": "We discussed a brink during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 직전을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70763,8 +70763,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사이다",
-        "en": "A clear cider helps everyone stay on the same page.",
-        "en_ko": "명확한 사이다 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear cider helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 cider가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70781,8 +70781,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지인, 면식",
-        "en": "Having an acquaintance in mind makes long-term planning much clearer.",
-        "en_ko": "지인 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an acquaintance in mind makes long-term planning much clearer.",
+        "en_ko": "지인을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70799,8 +70799,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시작, 처음",
-        "en": "The speaker explained how a beginning shapes modern work habits.",
-        "en_ko": "발표자는 시작 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a beginning shapes modern decision-making.",
+        "en_ko": "글쓴이는 시작이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70817,8 +70817,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조개",
-        "en": "We discussed a clam during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 조개 두고 이야기를 나누었다."
+        "en": "We discussed a clam during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 조개를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70835,8 +70835,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해독제, 해결책",
-        "en": "A clear antidote helps everyone stay on the same page.",
-        "en_ko": "명확한 해독제 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear antidote helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 해독제가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70853,8 +70853,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "병목 현상",
-        "en": "Having a bottleneck in mind makes long-term planning much clearer.",
-        "en_ko": "병목 현상 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bottleneck in mind makes long-term planning much clearer.",
+        "en_ko": "병목 현상을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70871,8 +70871,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "천장, 상한선",
-        "en": "The speaker explained how a ceiling shapes modern work habits.",
-        "en_ko": "발표자는 천장 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a ceiling shapes modern decision-making.",
+        "en_ko": "글쓴이는 천장이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70889,8 +70889,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "공격성, 침략",
-        "en": "We discussed an aggression during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 공격성 두고 이야기를 나누었다."
+        "en": "We discussed an aggression during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 공격성을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70907,8 +70907,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지하실",
-        "en": "A clear basement helps everyone stay on the same page.",
-        "en_ko": "명확한 지하실 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear basement helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 지하실이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70925,8 +70925,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "카리스마, 매력",
-        "en": "Having a charisma in mind makes long-term planning much clearer.",
-        "en_ko": "카리스마 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a charisma in mind makes long-term planning much clearer.",
+        "en_ko": "카리스마를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -70943,8 +70943,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "입장, 입학, 인정",
-        "en": "The speaker explained how an admission shapes modern work habits.",
-        "en_ko": "발표자는 입장 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an admission shapes modern decision-making.",
+        "en_ko": "글쓴이는 입장이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -70961,8 +70961,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "붕대",
-        "en": "We discussed a bandage during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 붕대 두고 이야기를 나누었다."
+        "en": "We discussed a bandage during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 붕대를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -70979,8 +70979,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의사소통, 통신",
-        "en": "A clear communication helps everyone stay on the same page.",
-        "en_ko": "명확한 의사소통 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear communication helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 의사소통이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -70997,8 +70997,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발전, 진보, 승진",
-        "en": "Having an advancement in mind makes long-term planning much clearer.",
-        "en_ko": "발전 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an advancement in mind makes long-term planning much clearer.",
+        "en_ko": "발전을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71015,8 +71015,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "서류 가방",
-        "en": "The speaker explained how a briefcase shapes modern work habits.",
-        "en_ko": "발표자는 서류 가방 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a briefcase shapes modern decision-making.",
+        "en_ko": "글쓴이는 서류 가방이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71033,8 +71033,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "카페",
-        "en": "We discussed a cafe during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 카페 두고 이야기를 나누었다."
+        "en": "We discussed a cafe during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 카페를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71051,8 +71051,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "정확성, 정밀도",
-        "en": "A clear accuracy helps everyone stay on the same page.",
-        "en_ko": "명확한 정확성 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear accuracy helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 정확성이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71069,8 +71069,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "파산",
-        "en": "Having a bankruptcy in mind makes long-term planning much clearer.",
-        "en_ko": "파산 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bankruptcy in mind makes long-term planning much clearer.",
+        "en_ko": "파산을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71087,8 +71087,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무리, 송이, 군집",
-        "en": "The speaker explained how a cluster shapes modern work habits.",
-        "en_ko": "발표자는 무리 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cluster shapes modern decision-making.",
+        "en_ko": "글쓴이는 무리가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71105,8 +71105,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "열망, 포부",
-        "en": "We discussed an aspiration during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 열망 두고 이야기를 나누었다."
+        "en": "We discussed an aspiration during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 열망을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71123,8 +71123,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "늪, 수렁",
-        "en": "A clear bog helps everyone stay on the same page.",
-        "en_ko": "명확한 늪 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear bog helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 늪이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71141,8 +71141,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "클로버",
-        "en": "Having a clover in mind makes long-term planning much clearer.",
-        "en_ko": "클로버 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a clover in mind makes long-term planning much clearer.",
+        "en_ko": "클로버를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71159,8 +71159,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "안락의자",
-        "en": "The speaker explained how an armchair shapes modern work habits.",
-        "en_ko": "발표자는 안락의자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an armchair shapes modern decision-making.",
+        "en_ko": "글쓴이는 안락의자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71177,8 +71177,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발라드, 민요",
-        "en": "We discussed a ballad during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 발라드 두고 이야기를 나누었다."
+        "en": "We discussed a ballad during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 발라드를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71195,8 +71195,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "차임벨, 종소리",
-        "en": "A clear chime helps everyone stay on the same page.",
-        "en_ko": "명확한 차임벨 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear chime helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 차임벨이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71213,8 +71213,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부록, 맹장",
-        "en": "Having an appendix in mind makes long-term planning much clearer.",
-        "en_ko": "부록 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an appendix in mind makes long-term planning much clearer.",
+        "en_ko": "부록을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71231,8 +71231,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "편견, 성향",
-        "en": "We reviewed the bias carefully before writing our final report.",
-        "en_ko": "우리는 최종 보고서를 쓰기 전에 편견 꼼꼼히 검토했다."
+        "en": "We examined the bias carefully before drawing a conclusion.",
+        "en_ko": "우리는 결론을 내리기 전에 편견을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -71249,8 +71249,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "작은 폭포, 연쇄",
-        "en": "We discussed a cascade during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 작은 폭포 두고 이야기를 나누었다."
+        "en": "We discussed a cascade during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 작은 폭포를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71267,8 +71267,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "행동, 조치, 작용",
-        "en": "A clear action helps everyone stay on the same page.",
-        "en_ko": "명확한 행동 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear action helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 행동이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71285,8 +71285,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이익, 대신",
-        "en": "Having a behalf in mind makes long-term planning much clearer.",
-        "en_ko": "이익 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a behalf in mind makes long-term planning much clearer.",
+        "en_ko": "이익을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71303,8 +71303,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "탄소",
-        "en": "The speaker explained how a carbon shapes modern work habits.",
-        "en_ko": "발표자는 탄소 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a carbon shapes modern decision-making.",
+        "en_ko": "글쓴이는 탄소가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71321,8 +71321,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "합의, 협정, 동의",
-        "en": "We discussed an agreement during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 합의 두고 이야기를 나누었다."
+        "en": "We discussed an agreement during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 합의를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71339,8 +71339,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "행동, 행실",
-        "en": "A clear behavior helps everyone stay on the same page.",
-        "en_ko": "명확한 행동 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear behavior helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 행동이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71357,8 +71357,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "결속, 응집력",
-        "en": "Having a cohesion in mind makes long-term planning much clearer.",
-        "en_ko": "결속 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a cohesion in mind makes long-term planning much clearer.",
+        "en_ko": "결속을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71375,8 +71375,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "농업",
-        "en": "The speaker explained how an agriculture shapes modern work habits.",
-        "en_ko": "발표자는 농업 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an agriculture shapes modern decision-making.",
+        "en_ko": "글쓴이는 농업이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71393,8 +71393,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "참고 문헌",
-        "en": "We discussed a bibliography during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 참고 문헌 두고 이야기를 나누었다."
+        "en": "We discussed a bibliography during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 참고 문헌을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71411,8 +71411,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "시멘트, 굳히다",
-        "en": "A clear cement helps everyone stay on the same page.",
-        "en_ko": "명확한 시멘트 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear cement helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 시멘트가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71429,8 +71429,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "앞치마",
-        "en": "Having an apron in mind makes long-term planning much clearer.",
-        "en_ko": "앞치마 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an apron in mind makes long-term planning much clearer.",
+        "en_ko": "앞치마를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71447,8 +71447,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칠판",
-        "en": "The speaker explained how a blackboard shapes modern work habits.",
-        "en_ko": "발표자는 칠판 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a blackboard shapes modern decision-making.",
+        "en_ko": "글쓴이는 칠판이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71465,8 +71465,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "운하, 수로",
-        "en": "We discussed a canal during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 운하 두고 이야기를 나누었다."
+        "en": "We discussed a canal during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 운하를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71483,8 +71483,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "일치, 협정, 부여하다",
-        "en": "A clear accord helps everyone stay on the same page.",
-        "en_ko": "명확한 일치 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear accord helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 일치가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71501,8 +71501,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "생물학",
-        "en": "Having a biology in mind makes long-term planning much clearer.",
-        "en_ko": "생물학 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a biology in mind makes long-term planning much clearer.",
+        "en_ko": "생물학을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71519,8 +71519,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통근자",
-        "en": "The speaker explained how a commuter shapes modern work habits.",
-        "en_ko": "발표자는 통근자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a commuter shapes modern decision-making.",
+        "en_ko": "글쓴이는 통근자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71537,8 +71537,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "의제, 안건",
-        "en": "We discussed an agenda during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 의제 두고 이야기를 나누었다."
+        "en": "We discussed an agenda during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 의제를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71555,8 +71555,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "돌파구, 획기적 발전",
-        "en": "A clear breakthrough helps everyone stay on the same page.",
-        "en_ko": "명확한 돌파구 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear breakthrough helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 돌파구가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71573,8 +71573,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코코넛",
-        "en": "Having a coconut in mind makes long-term planning much clearer.",
-        "en_ko": "코코넛 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a coconut in mind makes long-term planning much clearer.",
+        "en_ko": "코코넛을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71591,8 +71591,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "인식, 의식",
-        "en": "The speaker explained how an awareness shapes modern work habits.",
-        "en_ko": "발표자는 인식 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an awareness shapes modern decision-making.",
+        "en_ko": "글쓴이는 인식이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71609,8 +71609,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구성 요소, 부품",
-        "en": "We discussed a component during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 구성 요소 두고 이야기를 나누었다."
+        "en": "We discussed a component during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 구성 요소를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71627,8 +71627,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "일탈, 변칙",
-        "en": "A clear aberration helps everyone stay on the same page.",
-        "en_ko": "명확한 일탈 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear aberration helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 일탈이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71645,8 +71645,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "광선, 들보, 활짝 웃다",
-        "en": "Having a beam in mind makes long-term planning much clearer.",
-        "en_ko": "광선 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a beam in mind makes long-term planning much clearer.",
+        "en_ko": "광선을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71663,8 +71663,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "지팡이, 줄기",
-        "en": "The speaker explained how a cane shapes modern work habits.",
-        "en_ko": "발표자는 지팡이 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cane shapes modern decision-making.",
+        "en_ko": "글쓴이는 지팡이가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71681,8 +71681,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대포, 포병",
-        "en": "We discussed an artillery during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 대포 두고 이야기를 나누었다."
+        "en": "We discussed an artillery during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 대포를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71699,8 +71699,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칼슘",
-        "en": "A clear calcium helps everyone stay on the same page.",
-        "en_ko": "명확한 칼슘 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear calcium helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 칼슘이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71717,8 +71717,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "싹, 꽃봉오리",
-        "en": "Having a bud in mind makes long-term planning much clearer.",
-        "en_ko": "싹 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bud in mind makes long-term planning much clearer.",
+        "en_ko": "싹을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71735,8 +71735,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "남용, 학대, 오용하다",
-        "en": "The speaker explained how an abuse shapes modern work habits.",
-        "en_ko": "발표자는 남용 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an abuse shapes modern decision-making.",
+        "en_ko": "글쓴이는 남용이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71753,8 +71753,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "위원회, 수수료, 의뢰하다",
-        "en": "We discussed a commission during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 위원회 두고 이야기를 나누었다."
+        "en": "We discussed a commission during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 위원회를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71771,8 +71771,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "물집",
-        "en": "A clear blister helps everyone stay on the same page.",
-        "en_ko": "명확한 물집 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear blister helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 물집이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71789,8 +71789,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "탄약",
-        "en": "Having an ammunition in mind makes long-term planning much clearer.",
-        "en_ko": "탄약 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an ammunition in mind makes long-term planning much clearer.",
+        "en_ko": "탄약을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71807,8 +71807,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성직자",
-        "en": "The speaker explained how a clergy shapes modern work habits.",
-        "en_ko": "발표자는 성직자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a clergy shapes modern decision-making.",
+        "en_ko": "글쓴이는 성직자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71825,8 +71825,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "책갈피, 북마크",
-        "en": "We discussed a bookmark during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 책갈피 두고 이야기를 나누었다."
+        "en": "We discussed a bookmark during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 책갈피를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71843,8 +71843,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "안내원, 수행원",
-        "en": "A clear attendant helps everyone stay on the same page.",
-        "en_ko": "명확한 안내원 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear attendant helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 안내원이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71861,8 +71861,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "타협, 절충, 타협하다",
-        "en": "Having a compromise in mind makes long-term planning much clearer.",
-        "en_ko": "타협 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a compromise in mind makes long-term planning much clearer.",
+        "en_ko": "타협을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71879,8 +71879,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "후원, 지지",
-        "en": "The speaker explained how a backing shapes modern work habits.",
-        "en_ko": "발표자는 후원 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a backing shapes modern decision-making.",
+        "en_ko": "글쓴이는 후원이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71897,8 +71897,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "수정, 개정안",
-        "en": "We discussed an amendment during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 수정 두고 이야기를 나누었다."
+        "en": "We discussed an amendment during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 수정을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71915,8 +71915,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "영화관, 영화",
-        "en": "A clear cinema helps everyone stay on the same page.",
-        "en_ko": "명확한 영화관 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear cinema helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 영화관이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -71933,8 +71933,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "브리핑, 요약 보고",
-        "en": "Having a briefing in mind makes long-term planning much clearer.",
-        "en_ko": "브리핑 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a briefing in mind makes long-term planning much clearer.",
+        "en_ko": "브리핑을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -71951,8 +71951,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "회계사",
-        "en": "The speaker explained how an accountant shapes modern work habits.",
-        "en_ko": "발표자는 회계사 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an accountant shapes modern decision-making.",
+        "en_ko": "글쓴이는 회계사가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -71969,8 +71969,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "셀러리",
-        "en": "We discussed a celery during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 셀러리 두고 이야기를 나누었다."
+        "en": "We discussed a celery during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 셀러리를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -71987,8 +71987,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "벌집",
-        "en": "A clear beehive helps everyone stay on the same page.",
-        "en_ko": "명확한 벌집 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear beehive helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 벌집이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72005,8 +72005,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "누군가, 아무나",
-        "en": "Having an anybody in mind makes long-term planning much clearer.",
-        "en_ko": "누군가 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an anybody in mind makes long-term planning much clearer.",
+        "en_ko": "누군가를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72023,8 +72023,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구내식당",
-        "en": "The speaker explained how a cafeteria shapes modern work habits.",
-        "en_ko": "발표자는 구내식당 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a cafeteria shapes modern decision-making.",
+        "en_ko": "글쓴이는 구내식당이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72041,8 +72041,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자작나무",
-        "en": "We discussed a birch during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 자작나무 두고 이야기를 나누었다."
+        "en": "We discussed a birch during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 자작나무를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72059,8 +72059,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "놀라움, 경악",
-        "en": "A clear amazement helps everyone stay on the same page.",
-        "en_ko": "명확한 놀라움 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear amazement helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 놀라움이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72077,8 +72077,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "어린 시절",
-        "en": "Having a childhood in mind makes long-term planning much clearer.",
-        "en_ko": "어린 시절 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a childhood in mind makes long-term planning much clearer.",
+        "en_ko": "어린 시절을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72095,8 +72095,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "꽃, 꽃이 피다",
-        "en": "The speaker explained how a blossom shapes modern work habits.",
-        "en_ko": "발표자는 꽃 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a blossom shapes modern decision-making.",
+        "en_ko": "글쓴이는 꽃이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72113,8 +72113,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "아치, 무지개 모양",
-        "en": "We discussed an arch during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 아치 두고 이야기를 나누었다."
+        "en": "We discussed an arch during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 아치를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72131,8 +72131,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이해, 독해력",
-        "en": "A clear comprehension helps everyone stay on the same page.",
-        "en_ko": "명확한 이해 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear comprehension helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 이해가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72149,8 +72149,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부표",
-        "en": "Having a buoy in mind makes long-term planning much clearer.",
-        "en_ko": "부표 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a buoy in mind makes long-term planning much clearer.",
+        "en_ko": "부표를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72167,8 +72167,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "여파, 결과",
-        "en": "The speaker explained how an aftermath shapes modern work habits.",
-        "en_ko": "발표자는 여파 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an aftermath shapes modern decision-making.",
+        "en_ko": "글쓴이는 여파가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72185,8 +72185,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "센티미터",
-        "en": "We discussed a centimeter during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 센티미터 두고 이야기를 나누었다."
+        "en": "We discussed a centimeter during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 센티미터를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72203,8 +72203,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기초, 기지, 기반을 두다",
-        "en": "A clear base helps everyone stay on the same page.",
-        "en_ko": "명확한 기초 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear base helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 기초가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72221,8 +72221,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무엇이든",
-        "en": "Having an anything in mind makes long-term planning much clearer.",
-        "en_ko": "무엇이든 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an anything in mind makes long-term planning much clearer.",
+        "en_ko": "무엇이든을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72239,8 +72239,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "챔피언, 옹호자",
-        "en": "The speaker explained how a champion shapes modern work habits.",
-        "en_ko": "발표자는 챔피언 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a champion shapes modern decision-making.",
+        "en_ko": "글쓴이는 챔피언이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72257,8 +72257,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "축복, 감사한 일",
-        "en": "We discussed a blessing during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 축복 두고 이야기를 나누었다."
+        "en": "We discussed a blessing during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 축복을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72275,8 +72275,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "항공, 비행",
-        "en": "A clear aviation helps everyone stay on the same page.",
-        "en_ko": "명확한 항공 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear aviation helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 항공이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72293,8 +72293,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "컴퓨터",
-        "en": "Having a computer in mind makes long-term planning much clearer.",
-        "en_ko": "컴퓨터 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a computer in mind makes long-term planning much clearer.",
+        "en_ko": "컴퓨터를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72311,8 +72311,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "화염, 불길, 타오르다",
-        "en": "The speaker explained how a blaze shapes modern work habits.",
-        "en_ko": "발표자는 화염 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a blaze shapes modern decision-making.",
+        "en_ko": "글쓴이는 화염이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72329,8 +72329,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동의, 찬성",
-        "en": "We discussed an assent during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 동의 두고 이야기를 나누었다."
+        "en": "We discussed an assent during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 동의를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72347,8 +72347,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "인구 조사",
-        "en": "A clear census helps everyone stay on the same page.",
-        "en_ko": "명확한 인구 조사 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear census helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 인구 조사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72365,8 +72365,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "백업, 예비, 지원",
-        "en": "Having a backup in mind makes long-term planning much clearer.",
-        "en_ko": "백업 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a backup in mind makes long-term planning much clearer.",
+        "en_ko": "백업을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72383,8 +72383,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "개미",
-        "en": "The speaker explained how an ant shapes modern work habits.",
-        "en_ko": "발표자는 개미 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an ant shapes modern decision-making.",
+        "en_ko": "글쓴이는 개미가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72401,8 +72401,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "감금, 포로 상태",
-        "en": "We discussed a captivity during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 감금 두고 이야기를 나누었다."
+        "en": "We discussed a captivity during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 감금을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72419,8 +72419,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비난, 고발",
-        "en": "A clear accusation helps everyone stay on the same page.",
-        "en_ko": "명확한 비난 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear accusation helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 비난이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72437,8 +72437,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "코미디, 희극",
-        "en": "Having a comedy in mind makes long-term planning much clearer.",
-        "en_ko": "코미디 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a comedy in mind makes long-term planning much clearer.",
+        "en_ko": "코미디를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72455,8 +72455,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "부재, 결석",
-        "en": "The speaker explained how an absence shapes modern work habits.",
-        "en_ko": "발표자는 부재 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an absence shapes modern decision-making.",
+        "en_ko": "글쓴이는 부재가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72473,8 +72473,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "투표용지, 투표",
-        "en": "We discussed a ballot during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 투표용지 두고 이야기를 나누었다."
+        "en": "We discussed a ballot during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 투표용지를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72491,8 +72491,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대령",
-        "en": "A clear colonel helps everyone stay on the same page.",
-        "en_ko": "명확한 대령 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear colonel helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 대령이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72509,8 +72509,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고통, 재난",
-        "en": "Having an affliction in mind makes long-term planning much clearer.",
-        "en_ko": "고통 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an affliction in mind makes long-term planning much clearer.",
+        "en_ko": "고통을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72527,8 +72527,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "신부",
-        "en": "The speaker explained how a bride shapes modern work habits.",
-        "en_ko": "발표자는 신부 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bride shapes modern decision-making.",
+        "en_ko": "글쓴이는 신부가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72545,8 +72545,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "연민, 동정심",
-        "en": "We discussed a compassion during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 연민 두고 이야기를 나누었다."
+        "en": "We discussed a compassion during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 연민을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72563,8 +72563,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "선집, 문집",
-        "en": "A clear anthology helps everyone stay on the same page.",
-        "en_ko": "명확한 선집 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear anthology helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 선집이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72581,8 +72581,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대야, 분지, 유역",
-        "en": "Having a basin in mind makes long-term planning much clearer.",
-        "en_ko": "대야 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a basin in mind makes long-term planning much clearer.",
+        "en_ko": "대야를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72599,8 +72599,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "카니발, 축제",
-        "en": "The speaker explained how a carnival shapes modern work habits.",
-        "en_ko": "발표자는 카니발 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a carnival shapes modern decision-making.",
+        "en_ko": "글쓴이는 카니발이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72617,8 +72617,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "구급차",
-        "en": "We discussed an ambulance during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 구급차 두고 이야기를 나누었다."
+        "en": "We discussed an ambulance during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 구급차를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72635,8 +72635,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "대포",
-        "en": "A clear cannon helps everyone stay on the same page.",
-        "en_ko": "명확한 대포 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear cannon helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 대포가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72653,8 +72653,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "항공사",
-        "en": "Having an airline in mind makes long-term planning much clearer.",
-        "en_ko": "항공사 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an airline in mind makes long-term planning much clearer.",
+        "en_ko": "항공사를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72671,8 +72671,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "남작, 거물",
-        "en": "The speaker explained how a baron shapes modern work habits.",
-        "en_ko": "발표자는 남작 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a baron shapes modern decision-making.",
+        "en_ko": "글쓴이는 남작이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72689,8 +72689,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소동, 소란",
-        "en": "We discussed a commotion during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 소동 두고 이야기를 나누었다."
+        "en": "We discussed a commotion during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 소동을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72707,8 +72707,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "천사",
-        "en": "A clear angel helps everyone stay on the same page.",
-        "en_ko": "명확한 천사 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear angel helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 천사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72725,8 +72725,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "버클, 휘어지다",
-        "en": "Having a buckle in mind makes long-term planning much clearer.",
-        "en_ko": "버클 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a buckle in mind makes long-term planning much clearer.",
+        "en_ko": "버클을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72743,8 +72743,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "동료, 전우",
-        "en": "The speaker explained how a comrade shapes modern work habits.",
-        "en_ko": "발표자는 동료 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a comrade shapes modern decision-making.",
+        "en_ko": "글쓴이는 동료가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72761,8 +72761,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기대, 예측",
-        "en": "We discussed an anticipation during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 기대 두고 이야기를 나누었다."
+        "en": "We discussed an anticipation during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 기대를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72779,8 +72779,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "숨, 호흡",
-        "en": "A clear breath helps everyone stay on the same page.",
-        "en_ko": "명확한 숨 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear breath helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 숨이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72797,8 +72797,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "석탄",
-        "en": "Having a coal in mind makes long-term planning much clearer.",
-        "en_ko": "석탄 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a coal in mind makes long-term planning much clearer.",
+        "en_ko": "석탄을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72815,8 +72815,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "이용 가능성",
-        "en": "The speaker explained how an availability shapes modern work habits.",
-        "en_ko": "발표자는 이용 가능성 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an availability shapes modern decision-making.",
+        "en_ko": "글쓴이는 이용 가능성이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72833,8 +72833,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배경, 이력",
-        "en": "We discussed a background during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 배경 두고 이야기를 나누었다."
+        "en": "We discussed a background during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 배경을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72851,8 +72851,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "절정, 클라이맥스",
-        "en": "A clear climax helps everyone stay on the same page.",
-        "en_ko": "명확한 절정 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear climax helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 절정이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72869,8 +72869,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "출석, 참석",
-        "en": "Having an attendance in mind makes long-term planning much clearer.",
-        "en_ko": "출석 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an attendance in mind makes long-term planning much clearer.",
+        "en_ko": "출석을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72887,8 +72887,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "큰 꾸러미",
-        "en": "The speaker explained how a bale shapes modern work habits.",
-        "en_ko": "발표자는 큰 꾸러미 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bale shapes modern decision-making.",
+        "en_ko": "글쓴이는 큰 꾸러미가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72905,8 +72905,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경쟁자, 경쟁업체",
-        "en": "We discussed a competitor during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 경쟁자 두고 이야기를 나누었다."
+        "en": "We discussed a competitor during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 경쟁자를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72923,8 +72923,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주장, 단언",
-        "en": "A clear assertion helps everyone stay on the same page.",
-        "en_ko": "명확한 주장 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear assertion helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 주장이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -72941,8 +72941,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "볼트, 빗장, 뛰쳐나가다",
-        "en": "Having a bolt in mind makes long-term planning much clearer.",
-        "en_ko": "볼트 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bolt in mind makes long-term planning much clearer.",
+        "en_ko": "볼트를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -72959,8 +72959,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "클립, 영상 조각, 자르다",
-        "en": "The speaker explained how a clip shapes modern work habits.",
-        "en_ko": "발표자는 클립 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a clip shapes modern decision-making.",
+        "en_ko": "글쓴이는 클립이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -72977,8 +72977,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "야망, 포부",
-        "en": "We discussed an ambition during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 야망 두고 이야기를 나누었다."
+        "en": "We discussed an ambition during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 야망을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -72995,8 +72995,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "빌리는 사람, 차용인",
-        "en": "A clear borrower helps everyone stay on the same page.",
-        "en_ko": "명확한 빌리는 사람 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear borrower helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 빌리는 사람이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73013,8 +73013,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "촉매, 기폭제",
-        "en": "Having a catalyst in mind makes long-term planning much clearer.",
-        "en_ko": "촉매 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a catalyst in mind makes long-term planning much clearer.",
+        "en_ko": "촉매를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73031,8 +73031,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "숙박 시설, 조정",
-        "en": "The speaker explained how an accommodation shapes modern work habits.",
-        "en_ko": "발표자는 숙박 시설 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an accommodation shapes modern decision-making.",
+        "en_ko": "글쓴이는 숙박 시설이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73049,8 +73049,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "침구",
-        "en": "We discussed a bedding during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 침구 두고 이야기를 나누었다."
+        "en": "We discussed a bedding during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 침구를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73067,8 +73067,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "단서, 실마리",
-        "en": "A clear clue helps everyone stay on the same page.",
-        "en_ko": "명확한 단서 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear clue helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 단서가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73085,8 +73085,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "외모, 출현, 등장",
-        "en": "Having an appearance in mind makes long-term planning much clearer.",
-        "en_ko": "외모 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an appearance in mind makes long-term planning much clearer.",
+        "en_ko": "외모를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73103,8 +73103,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "증명서, 자격증",
-        "en": "The speaker explained how a certificate shapes modern work habits.",
-        "en_ko": "발표자는 증명서 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a certificate shapes modern decision-making.",
+        "en_ko": "글쓴이는 증명서가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73121,8 +73121,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "눈보라",
-        "en": "We discussed a blizzard during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 눈보라 두고 이야기를 나누었다."
+        "en": "We discussed a blizzard during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 눈보라를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73139,8 +73139,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "성취, 업적",
-        "en": "A clear accomplishment helps everyone stay on the same page.",
-        "en_ko": "명확한 성취 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear accomplishment helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 성취가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73157,8 +73157,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "특징, 특유의",
-        "en": "Having a characteristic in mind makes long-term planning much clearer.",
-        "en_ko": "특징 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a characteristic in mind makes long-term planning much clearer.",
+        "en_ko": "특징을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73175,8 +73175,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "짜증, 성가심",
-        "en": "The speaker explained how an annoyance shapes modern work habits.",
-        "en_ko": "발표자는 짜증 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an annoyance shapes modern decision-making.",
+        "en_ko": "글쓴이는 짜증이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73193,8 +73193,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "딱정벌레",
-        "en": "We discussed a beetle during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 딱정벌레 두고 이야기를 나누었다."
+        "en": "We discussed a beetle during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 딱정벌레를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73211,8 +73211,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "칭찬, 칭찬하다",
-        "en": "A clear compliment helps everyone stay on the same page.",
-        "en_ko": "명확한 칭찬 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear compliment helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 칭찬이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73229,8 +73229,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "식욕, 욕구",
-        "en": "Having an appetite in mind makes long-term planning much clearer.",
-        "en_ko": "식욕 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an appetite in mind makes long-term planning much clearer.",
+        "en_ko": "식욕을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73247,8 +73247,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "국경, 경계, 가장자리",
-        "en": "The speaker explained how a border shapes modern work habits.",
-        "en_ko": "발표자는 국경 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a border shapes modern decision-making.",
+        "en_ko": "글쓴이는 국경이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73265,8 +73265,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "자만심",
-        "en": "We discussed a conceit during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 자만심 두고 이야기를 나누었다."
+        "en": "We discussed a conceit during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 자만심을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73283,8 +73283,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "운동선수",
-        "en": "A clear athlete helps everyone stay on the same page.",
-        "en_ko": "명확한 운동선수 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear athlete helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 운동선수가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73301,8 +73301,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "바비큐",
-        "en": "Having a barbecue in mind makes long-term planning much clearer.",
-        "en_ko": "바비큐 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a barbecue in mind makes long-term planning much clearer.",
+        "en_ko": "바비큐를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73319,8 +73319,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "화합물, 복합의, 악화시키다",
-        "en": "The speaker explained how a compound shapes modern work habits.",
-        "en_ko": "발표자는 화합물 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a compound shapes modern decision-making.",
+        "en_ko": "글쓴이는 화합물이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73337,8 +73337,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "기록 보관소, 아카이브",
-        "en": "We discussed an archive during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 기록 보관소 두고 이야기를 나누었다."
+        "en": "We discussed an archive during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 기록 보관소를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73355,8 +73355,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "친구, 단짝",
-        "en": "A clear buddy helps everyone stay on the same page.",
-        "en_ko": "명확한 친구 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear buddy helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 친구가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73373,8 +73373,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "한기, 냉기, 식히다",
-        "en": "Having a chill in mind makes long-term planning much clearer.",
-        "en_ko": "한기 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a chill in mind makes long-term planning much clearer.",
+        "en_ko": "한기를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73391,8 +73391,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "감사, 감상, 이해",
-        "en": "The speaker explained how an appreciation shapes modern work habits.",
-        "en_ko": "발표자는 감사 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an appreciation shapes modern decision-making.",
+        "en_ko": "글쓴이는 감사가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73409,8 +73409,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "음료",
-        "en": "We discussed a beverage during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 음료 두고 이야기를 나누었다."
+        "en": "We discussed a beverage during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 음료를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73427,8 +73427,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "합창, 후렴구",
-        "en": "A clear chorus helps everyone stay on the same page.",
-        "en_ko": "명확한 합창 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear chorus helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 합창이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73445,8 +73445,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통증, 아프다",
-        "en": "Having an ache in mind makes long-term planning much clearer.",
-        "en_ko": "통증 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an ache in mind makes long-term planning much clearer.",
+        "en_ko": "통증을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73463,8 +73463,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "배, 복부",
-        "en": "The speaker explained how a belly shapes modern work habits.",
-        "en_ko": "발표자는 배 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a belly shapes modern decision-making.",
+        "en_ko": "글쓴이는 배가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73481,8 +73481,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "점성술",
-        "en": "We discussed an astrology during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 점성술 두고 이야기를 나누었다."
+        "en": "We discussed an astrology during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 점성술을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73499,8 +73499,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통, 배럴",
-        "en": "A clear barrel helps everyone stay on the same page.",
-        "en_ko": "명확한 통 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear barrel helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 통이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73517,8 +73517,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "행정, 관리, 정부",
-        "en": "Having an administration in mind makes long-term planning much clearer.",
-        "en_ko": "행정 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an administration in mind makes long-term planning much clearer.",
+        "en_ko": "행정을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73535,8 +73535,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "경쟁, 대회",
-        "en": "The speaker explained how a competition shapes modern work habits.",
-        "en_ko": "발표자는 경쟁 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a competition shapes modern decision-making.",
+        "en_ko": "글쓴이는 경쟁이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73553,8 +73553,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "권투",
-        "en": "We discussed a boxing during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 권투 두고 이야기를 나누었다."
+        "en": "We discussed a boxing during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 권투를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73571,8 +73571,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "향기, 방향",
-        "en": "A clear aroma helps everyone stay on the same page.",
-        "en_ko": "명확한 향기 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear aroma helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 향기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73589,8 +73589,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "공존",
-        "en": "Having a coexistence in mind makes long-term planning much clearer.",
-        "en_ko": "공존 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a coexistence in mind makes long-term planning much clearer.",
+        "en_ko": "공존을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73607,8 +73607,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "산적, 강도",
-        "en": "The speaker explained how a bandit shapes modern work habits.",
-        "en_ko": "발표자는 산적 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how a bandit shapes modern decision-making.",
+        "en_ko": "글쓴이는 산적이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73625,8 +73625,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "고도, 높이",
-        "en": "We discussed an altitude during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 고도 두고 이야기를 나누었다."
+        "en": "We discussed an altitude during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 고도를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73643,8 +73643,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "사상자, 피해자",
-        "en": "A clear casualty helps everyone stay on the same page.",
-        "en_ko": "명확한 사상자 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear casualty helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 사상자가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73661,8 +73661,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주교",
-        "en": "Having a bishop in mind makes long-term planning much clearer.",
-        "en_ko": "주교 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bishop in mind makes long-term planning much clearer.",
+        "en_ko": "주교를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73679,8 +73679,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소용, 이익",
-        "en": "The speaker explained how an avail shapes modern work habits.",
-        "en_ko": "발표자는 소용 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an avail shapes modern decision-making.",
+        "en_ko": "글쓴이는 소용이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73697,8 +73697,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "짐승, 야수",
-        "en": "We discussed a beast during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 짐승 두고 이야기를 나누었다."
+        "en": "We discussed a beast during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 짐승을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73715,8 +73715,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "감탄, 존경",
-        "en": "A clear admiration helps everyone stay on the same page.",
-        "en_ko": "명확한 감탄 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear admiration helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 감탄이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73733,8 +73733,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뒷마당",
-        "en": "Having a backyard in mind makes long-term planning much clearer.",
-        "en_ko": "뒷마당 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a backyard in mind makes long-term planning much clearer.",
+        "en_ko": "뒷마당을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73751,8 +73751,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "폐지",
-        "en": "The speaker explained how an abolition shapes modern work habits.",
-        "en_ko": "발표자는 폐지 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an abolition shapes modern decision-making.",
+        "en_ko": "글쓴이는 폐지가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73769,8 +73769,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "콩",
-        "en": "We discussed a bean during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 콩 두고 이야기를 나누었다."
+        "en": "We discussed a bean during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 콩을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73787,8 +73787,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "약속, 임명",
-        "en": "A clear appointment helps everyone stay on the same page.",
-        "en_ko": "명확한 약속 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear appointment helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 약속이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73805,8 +73805,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "통, 쓰레기통",
-        "en": "Having a bin in mind makes long-term planning much clearer.",
-        "en_ko": "통 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bin in mind makes long-term planning much clearer.",
+        "en_ko": "통을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73823,8 +73823,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가속, 촉진",
-        "en": "The speaker explained how an acceleration shapes modern work habits.",
-        "en_ko": "발표자는 가속 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an acceleration shapes modern decision-making.",
+        "en_ko": "글쓴이는 가속이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73841,8 +73841,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "큰 바위",
-        "en": "We discussed a boulder during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 큰 바위 두고 이야기를 나누었다."
+        "en": "We discussed a boulder during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 큰 바위를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73859,8 +73859,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "재, 물푸레나무",
-        "en": "A clear ash helps everyone stay on the same page.",
-        "en_ko": "명확한 재 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear ash helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 재가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73877,8 +73877,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "막대, 장벽, 금지하다",
-        "en": "Having a bar in mind makes long-term planning much clearer.",
-        "en_ko": "막대 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a bar in mind makes long-term planning much clearer.",
+        "en_ko": "막대를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73895,8 +73895,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "억양, 강조, 강세",
-        "en": "The speaker explained how an accent shapes modern work habits.",
-        "en_ko": "발표자는 억양 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an accent shapes modern decision-making.",
+        "en_ko": "글쓴이는 억양이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73913,8 +73913,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "큰 실수",
-        "en": "We discussed a blunder during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 큰 실수 두고 이야기를 나누었다."
+        "en": "We discussed a blunder during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 큰 실수를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -73931,8 +73931,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "활기, 애니메이션",
-        "en": "A clear animation helps everyone stay on the same page.",
-        "en_ko": "명확한 활기 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear animation helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 활기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -73949,8 +73949,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "뷔페",
-        "en": "Having a buffet in mind makes long-term planning much clearer.",
-        "en_ko": "뷔페 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping a buffet in mind makes long-term planning much clearer.",
+        "en_ko": "뷔페를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -73967,8 +73967,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "에이커",
-        "en": "The speaker explained how an acre shapes modern work habits.",
-        "en_ko": "발표자는 에이커 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an acre shapes modern decision-making.",
+        "en_ko": "글쓴이는 에이커가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -73985,8 +73985,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "비스킷",
-        "en": "We discussed a biscuit during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 비스킷 두고 이야기를 나누었다."
+        "en": "We discussed a biscuit during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 비스킷을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -74003,8 +74003,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "분석가",
-        "en": "A clear analyst helps everyone stay on the same page.",
-        "en_ko": "명확한 분석가 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear analyst helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 분석가가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -74021,8 +74021,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "가계, 혈통",
-        "en": "Having an ancestry in mind makes long-term planning much clearer.",
-        "en_ko": "가계 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an ancestry in mind makes long-term planning much clearer.",
+        "en_ko": "가계를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -74039,8 +74039,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "호, 원호",
-        "en": "The speaker explained how an arc shapes modern work habits.",
-        "en_ko": "발표자는 호 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an arc shapes modern decision-making.",
+        "en_ko": "글쓴이는 호가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -74057,8 +74057,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "해부학, 구조",
-        "en": "We discussed an anatomy during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 해부학 두고 이야기를 나누었다."
+        "en": "We discussed an anatomy during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 해부학을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -74075,8 +74075,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "천문학",
-        "en": "A clear astronomy helps everyone stay on the same page.",
-        "en_ko": "명확한 천문학 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear astronomy helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 천문학이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -74093,8 +74093,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "논쟁, 주장, 논거",
-        "en": "Having an argument in mind makes long-term planning much clearer.",
-        "en_ko": "논쟁 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an argument in mind makes long-term planning much clearer.",
+        "en_ko": "논쟁을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -74111,8 +74111,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "애착, 첨부 파일",
-        "en": "The speaker explained how an attachment shapes modern work habits.",
-        "en_ko": "발표자는 애착 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an attachment shapes modern decision-making.",
+        "en_ko": "글쓴이는 애착이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -74129,8 +74129,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "매력, 명소, 인력",
-        "en": "We discussed an attraction during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 매력 두고 이야기를 나누었다."
+        "en": "We discussed an attraction during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 매력을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -74147,8 +74147,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "소외감, 소외",
-        "en": "A clear alienation helps everyone stay on the same page.",
-        "en_ko": "명확한 소외감 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear alienation helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 소외감이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -74165,8 +74165,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유추, 비유",
-        "en": "Having an analogy in mind makes long-term planning much clearer.",
-        "en_ko": "유추 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an analogy in mind makes long-term planning much clearer.",
+        "en_ko": "유추를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -74183,8 +74183,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "과제, 임무, 배정",
-        "en": "The speaker explained how an assignment shapes modern work habits.",
-        "en_ko": "발표자는 과제 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an assignment shapes modern decision-making.",
+        "en_ko": "글쓴이는 과제가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -74201,8 +74201,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "닻, 앵커, 고정하다",
-        "en": "We discussed an anchor during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 닻 두고 이야기를 나누었다."
+        "en": "We discussed an anchor during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 닻을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -74219,8 +74219,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "국가, 찬가",
-        "en": "A clear anthem helps everyone stay on the same page.",
-        "en_ko": "명확한 국가 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear anthem helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 국가가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -74237,8 +74237,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "건축, 건축학, 구조",
-        "en": "Having an architecture in mind makes long-term planning much clearer.",
-        "en_ko": "건축 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an architecture in mind makes long-term planning much clearer.",
+        "en_ko": "건축을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -74255,8 +74255,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "조언자, 고문",
-        "en": "The speaker explained how an adviser shapes modern work habits.",
-        "en_ko": "발표자는 조언자 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an adviser shapes modern decision-making.",
+        "en_ko": "글쓴이는 조언자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -74273,8 +74273,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "일, 사건, 사무",
-        "en": "We discussed an affair during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 일 두고 이야기를 나누었다."
+        "en": "We discussed an affair during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 일을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -74291,8 +74291,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "방화",
-        "en": "A clear arson helps everyone stay on the same page.",
-        "en_ko": "명확한 방화 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear arson helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 방화가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -74309,8 +74309,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "일화, 비화",
-        "en": "Having an anecdote in mind makes long-term planning much clearer.",
-        "en_ko": "일화 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an anecdote in mind makes long-term planning much clearer.",
+        "en_ko": "일화를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -74327,8 +74327,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "무기고",
-        "en": "The speaker explained how an arsenal shapes modern work habits.",
-        "en_ko": "발표자는 무기고 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an arsenal shapes modern decision-making.",
+        "en_ko": "글쓴이는 무기고가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -74345,8 +74345,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "발표, 공고",
-        "en": "We discussed an announcement during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 발표 두고 이야기를 나누었다."
+        "en": "We discussed an announcement during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 발표를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -74363,8 +74363,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "불안, 우려, 이해",
-        "en": "A clear apprehension helps everyone stay on the same page.",
-        "en_ko": "명확한 불안 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear apprehension helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 불안이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -74381,8 +74381,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "골목길",
-        "en": "Having an alley in mind makes long-term planning much clearer.",
-        "en_ko": "골목길 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an alley in mind makes long-term planning much clearer.",
+        "en_ko": "골목길을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -74399,8 +74399,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "달성, 성취",
-        "en": "The speaker explained how an attainment shapes modern work habits.",
-        "en_ko": "발표자는 달성 어떻게 현대의 작업 습관을 형성하는지 설명했다."
+        "en": "The author explained how an attainment shapes modern decision-making.",
+        "en_ko": "글쓴이는 달성이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -74417,8 +74417,8 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "유인원, 흉내 내다",
-        "en": "We discussed an ape during today's reading session.",
-        "en_ko": "우리는 오늘 독해 시간에 유인원 두고 이야기를 나누었다."
+        "en": "We discussed an ape during today's reading seminar.",
+        "en_ko": "우리는 오늘 독해 세미나에서 유인원을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -74437,20 +74437,20 @@ window.WORDS_DATA = [
       {
         "pos": "명사",
         "ko": "주소",
-        "en": "A clear address helps everyone stay on the same page.",
-        "en_ko": "명확한 주소 모두가 같은 방향을 유지하도록 돕는다."
+        "en": "A clear address helps everyone stay aligned on the main goal.",
+        "en_ko": "명확한 주소가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       },
       {
         "pos": "명사",
         "ko": "연설",
-        "en": "Having an address in mind makes long-term planning much clearer.",
-        "en_ko": "연설 염두에 두면 장기 계획을 훨씬 더 명확하게 세울 수 있다."
+        "en": "Keeping an address in mind makes long-term planning much clearer.",
+        "en_ko": "연설을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       },
       {
         "pos": "동사",
         "ko": "다루다, 해결하다",
-        "en": "Consistent practice helps learners address key ideas without rushing.",
-        "en_ko": "꾸준한 연습은 학습자들이 서두르지 않고 핵심 내용을 다루다 돕는다."
+        "en": "Steady practice helps students address key ideas without rushing.",
+        "en_ko": "꾸준한 연습은 학생들이 서두르지 않고 핵심 내용을 다루는다."
       }
     ]
   },
@@ -74468,7 +74468,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "오이",
         "en": "Keeping a cucumber in mind makes long-term planning much clearer.",
-        "en_ko": "오이 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "오이를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -74486,7 +74486,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "고안하다, 창안하다",
         "en": "Careful analysis helps students devise complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 고안하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 고안한다."
       }
     ]
   },
@@ -74504,7 +74504,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "필터, 여과기, 거르다",
         "en": "We discussed a filter during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 필터 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 필터를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -74522,7 +74522,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "현재, 지금",
         "en": "We monitored the system currently to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 현재 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 현재 살폈다."
       }
     ]
   },
@@ -74576,7 +74576,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "소비하다, 먹다, 소모하다",
         "en": "Yesterday afternoon, the committee consumed the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 소비하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 소비했다."
       }
     ]
   },
@@ -74594,7 +74594,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "해고, 기각",
         "en": "A clear dismissal helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 해고 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 해고가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -74648,7 +74648,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "이어폰",
         "en": "We discussed an earphone during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 이어폰 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 이어폰을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -74665,8 +74665,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "용감한, 당당한",
-        "en": "We noticed a gallant contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 용감한 대조를 알아차렸다."
+        "en": "We noticed a distinct, gallant contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 용감한 대조를 알아차렸다."
       }
     ]
   },
@@ -74702,7 +74702,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "진화하다, 발전하다",
         "en": "Careful analysis helps students evolve complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 진화하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 진화한다."
       }
     ]
   },
@@ -74738,7 +74738,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "갈라지다, 금이 가다, 틈",
         "en": "Structured practice makes it easier to crack difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 갈라지다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 갈라지는다 더 쉽게 만든다."
       }
     ]
   },
@@ -74756,7 +74756,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "노력, 시도, 노력하다",
         "en": "Keeping an endeavor in mind makes long-term planning much clearer.",
-        "en_ko": "노력 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "노력을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -74774,7 +74774,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "펄럭이다, 설레다",
         "en": "Careful analysis helps students flutter complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 펄럭이다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 펄럭이는다."
       }
     ]
   },
@@ -74810,7 +74810,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "극도로, 매우",
         "en": "We monitored the system extremely to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 극도로 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 극도로 살폈다."
       }
     ]
   },
@@ -74828,7 +74828,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "실망시키다",
         "en": "Our team decided to disappoint the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 실망시키다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 실망시키았다/었다."
       }
     ]
   },
@@ -74846,7 +74846,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "전환, 개조",
         "en": "The author explained how a conversion shapes modern decision-making.",
-        "en_ko": "글쓴이는 전환 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 전환이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -74881,8 +74881,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불만족스러운",
-        "en": "We noticed a dissatisfied contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 불만족스러운 대조를 알아차렸다."
+        "en": "We noticed a distinct, dissatisfied contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 불만족스러운 대조를 알아차렸다."
       }
     ]
   },
@@ -74900,7 +74900,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "노출시키다, 폭로하다",
         "en": "Our team decided to expose the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 노출시키다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 노출시키았다/었다."
       }
     ]
   },
@@ -74936,7 +74936,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "딜레마, 진퇴양난",
         "en": "We discussed a dilemma during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 딜레마 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 딜레마를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -74954,7 +74954,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "본질적으로",
         "en": "We monitored the system essentially to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 본질적으로 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 본질적으로 살폈다."
       }
     ]
   },
@@ -74972,7 +74972,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기준, 표준",
         "en": "Keeping a criterion in mind makes long-term planning much clearer.",
-        "en_ko": "기준 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "기준을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -75008,7 +75008,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "전문 지식, 전문 기술",
         "en": "We discussed an expertise during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 전문 지식 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 전문 지식을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -75026,7 +75026,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "비판적으로, 대단히",
         "en": "We monitored the system critically to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 비판적으로 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 비판적으로 살폈다."
       }
     ]
   },
@@ -75044,7 +75044,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "드론, 윙윙거리는 소리",
         "en": "Keeping a drone in mind makes long-term planning much clearer.",
-        "en_ko": "드론 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "드론을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -75062,7 +75062,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "도박하다, 모험하다, 도박",
         "en": "Careful analysis helps students gamble complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 도박하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 도박한다."
       }
     ]
   },
@@ -75098,7 +75098,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "사취하다",
         "en": "Structured practice makes it easier to defraud difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 사취하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 사취한다 더 쉽게 만든다."
       }
     ]
   },
@@ -75170,7 +75170,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "제거, 탈락",
         "en": "A clear elimination helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 제거 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 제거가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -75206,7 +75206,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "감지하다, 발견하다",
         "en": "Careful analysis helps students detect complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 감지하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 감지한다."
       }
     ]
   },
@@ -75241,8 +75241,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "동시대의, 현대의",
-        "en": "We noticed a contemporary contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 동시대의 대조를 알아차렸다."
+        "en": "We noticed a distinct, contemporary contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 동시대의 대조를 알아차렸다."
       }
     ]
   },
@@ -75278,7 +75278,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "유혹하다, 꾀다",
         "en": "Careful analysis helps students entice complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 유혹하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 유혹한다."
       }
     ]
   },
@@ -75314,7 +75314,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "떼어내다, 분리하다",
         "en": "Structured practice makes it easier to detach difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 떼어내다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 떼어내는다 더 쉽게 만든다."
       }
     ]
   },
@@ -75332,7 +75332,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "평등",
         "en": "Keeping an equality in mind makes long-term planning much clearer.",
-        "en_ko": "평등 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "평등을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -75350,7 +75350,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "응축하다, 요약하다",
         "en": "Careful analysis helps students condense complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 응축하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 응축한다."
       }
     ]
   },
@@ -75386,7 +75386,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "감탄, 외침",
         "en": "A clear exclamation helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 감탄 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 감탄이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -75422,7 +75422,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "법령, 포고",
         "en": "The author explained how a decree shapes modern decision-making.",
-        "en_ko": "글쓴이는 법령 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 법령이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -75458,7 +75458,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "상당히",
         "en": "We monitored the system considerably to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 상당히 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 상당히 살폈다."
       }
     ]
   },
@@ -75476,7 +75476,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "악화되다, 저하되다",
         "en": "Our team decided to deteriorate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 악화되다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 악화됐다."
       }
     ]
   },
@@ -75494,7 +75494,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "구현하다, 상징하다",
         "en": "Careful analysis helps students embody complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 구현하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 구현한다."
       }
     ]
   },
@@ -75512,7 +75512,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "기어가다, 서행하다",
         "en": "Yesterday afternoon, the committee crawled the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 기어가다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 기어가았다."
       }
     ]
   },
@@ -75529,8 +75529,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "대담한, 용감한",
-        "en": "We noticed a daring contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 대담한 대조를 알아차렸다."
+        "en": "We noticed a distinct, daring contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 대담한 대조를 알아차렸다."
       }
     ]
   },
@@ -75584,7 +75584,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기질, 성향, 배치",
         "en": "We discussed a disposition during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 기질 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 기질을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -75602,7 +75602,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "광범위하게",
         "en": "We monitored the system extensively to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 광범위하게 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 광범위하게 살폈다."
       }
     ]
   },
@@ -75620,7 +75620,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "요람, 발상지",
         "en": "Keeping a cradle in mind makes long-term planning much clearer.",
-        "en_ko": "요람 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "요람을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -75638,7 +75638,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "방향을 바꾸다, 주의를 돌리다",
         "en": "Careful analysis helps students divert complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 방향을 바꾸다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 방향을 바꾸는다."
       }
     ]
   },
@@ -75674,7 +75674,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "말다, 곱슬머리",
         "en": "Structured practice makes it easier to curl difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 말다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 말는다 더 쉽게 만든다."
       }
     ]
   },
@@ -75692,7 +75692,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "불신, 불신하다",
         "en": "Keeping a distrust in mind makes long-term planning much clearer.",
-        "en_ko": "불신 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "불신을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -75746,7 +75746,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "극적으로, 급격히",
         "en": "We monitored the system dramatically to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 극적으로 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 극적으로 살폈다."
       }
     ]
   },
@@ -75764,7 +75764,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "피하다, 빠져나가다",
         "en": "Our team decided to elude the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 피하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 피했다."
       }
     ]
   },
@@ -75800,7 +75800,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결심, 투지, 결정",
         "en": "We discussed a determination during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 결심 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 결심을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -75817,8 +75817,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "초보의, 기본적인, 초등의",
-        "en": "We noticed a elementary contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 초보의 대조를 알아차렸다."
+        "en": "We noticed a distinct, elementary contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 초보의 대조를 알아차렸다."
       }
     ]
   },
@@ -75854,7 +75854,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "축 처지다, 시들다",
         "en": "Careful analysis helps students droop complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 축 처지다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 축 처지는다."
       }
     ]
   },
@@ -75872,7 +75872,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "과장",
         "en": "We discussed an exaggeration during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 과장 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 과장을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -75890,7 +75890,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "희미해지다, 바래다",
         "en": "Structured practice makes it easier to fade difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 희미해지다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 희미해지는다 더 쉽게 만든다."
       }
     ]
   },
@@ -75926,7 +75926,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "개굴개굴 울다",
         "en": "Careful analysis helps students croak complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 개굴개굴 울다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 개굴개굴 울는다."
       }
     ]
   },
@@ -75962,7 +75962,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "헌신, 전념",
         "en": "A clear devotion helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 헌신 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 헌신이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -76016,7 +76016,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "발달, 개발, 전개",
         "en": "We discussed a development during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 발달 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 발달을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -76034,7 +76034,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "비용, 경비",
         "en": "A clear expense helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 비용 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 비용이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -76052,7 +76052,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "안뜰, 마당",
         "en": "Keeping a courtyard in mind makes long-term planning much clearer.",
-        "en_ko": "안뜰 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "안뜰을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -76070,7 +76070,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "깊이, 심도",
         "en": "The author explained how a depth shapes modern decision-making.",
-        "en_ko": "글쓴이는 깊이 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 깊이가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -76088,7 +76088,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "제작하다, 날조하다",
         "en": "Yesterday afternoon, the committee fabricated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 제작하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 제작했다."
       }
     ]
   },
@@ -76105,8 +76105,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "경제의, 경제학의",
-        "en": "We noticed a economic contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 경제의 대조를 알아차렸다."
+        "en": "We noticed a distinct, economic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 경제의 대조를 알아차렸다."
       }
     ]
   },
@@ -76124,7 +76124,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "무력화하다, 장애를 입히다",
         "en": "Our team decided to disable the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 무력화하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 무력화했다."
       }
     ]
   },
@@ -76142,7 +76142,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기여, 공헌, 기부",
         "en": "The author explained how a contribution shapes modern decision-making.",
-        "en_ko": "글쓴이는 기여 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 기여가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -76177,8 +76177,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "밀집한, 짙은, 빽빽한",
-        "en": "We noticed a dense contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 밀집한 대조를 알아차렸다."
+        "en": "We noticed a distinct, dense contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 밀집한 대조를 알아차렸다."
       }
     ]
   },
@@ -76196,7 +76196,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "~을 응시하다",
         "en": "Our team decided to gaze at the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 ~을 응시하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 ~을 응시했다."
       }
     ]
   },
@@ -76250,7 +76250,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "불러일으키다, 환기하다",
         "en": "Structured practice makes it easier to evoke difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 불러일으키다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 불러일으키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -76286,7 +76286,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결함, 결점",
         "en": "The author explained how a defect shapes modern decision-making.",
-        "en_ko": "글쓴이는 결함 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 결함이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -76322,7 +76322,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "충실함, 정확도",
         "en": "A clear fidelity helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 충실함 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 충실함이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -76376,7 +76376,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "조건, 상태, 질환",
         "en": "We discussed a condition during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 조건 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 조건을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -76394,7 +76394,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "대체하다, 쫓아내다",
         "en": "Structured practice makes it easier to displace difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 대체하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 대체한다 더 쉽게 만든다."
       }
     ]
   },
@@ -76412,7 +76412,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "설립하다, 기초를 두다",
         "en": "Our team decided to found the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 설립하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 설립했다."
       }
     ]
   },
@@ -76466,7 +76466,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "반대로, 역으로",
         "en": "We monitored the system conversely to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 반대로 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 반대로 살폈다."
       }
     ]
   },
@@ -76538,7 +76538,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "맹렬히, 심하게",
         "en": "We monitored the system fiercely to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 맹렬히 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 맹렬히 살폈다."
       }
     ]
   },
@@ -76556,7 +76556,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "어려움, 곤란",
         "en": "Keeping a difficulty in mind makes long-term planning much clearer.",
-        "en_ko": "어려움 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "어려움을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -76610,7 +76610,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "퇴보하다, 악화되다",
         "en": "Structured practice makes it easier to degenerate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 퇴보하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 퇴보한다 더 쉽게 만든다."
       }
     ]
   },
@@ -76628,7 +76628,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "세대, 발생, 발전",
         "en": "Keeping a generation in mind makes long-term planning much clearer.",
-        "en_ko": "세대 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "세대를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -76682,7 +76682,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "자격을 주다, 제목을 붙이다",
         "en": "Structured practice makes it easier to entitle difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 자격을 주다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 자격을 주는다 더 쉽게 만든다."
       }
     ]
   },
@@ -76700,7 +76700,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "범인, 원인",
         "en": "Keeping a culprit in mind makes long-term planning much clearer.",
-        "en_ko": "범인 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "범인을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -76718,7 +76718,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "졸업장, 학위증",
         "en": "The author explained how a diploma shapes modern decision-making.",
-        "en_ko": "글쓴이는 졸업장 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 졸업장이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -76754,7 +76754,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "천재, 천재성",
         "en": "A clear genius helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 천재 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 천재가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -76772,7 +76772,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "공제하다, 빼다",
         "en": "Our team decided to deduct the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 공제하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 공제했다."
       }
     ]
   },
@@ -76790,7 +76790,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "마음속에 그리다, 구상하다",
         "en": "Careful analysis helps students envision complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 마음속에 그리다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 마음속에 그리는다."
       }
     ]
   },
@@ -76825,8 +76825,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "직접적인, 지시하다, 안내하다",
-        "en": "We noticed a direct contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 직접적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, direct contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 직접적인 대조를 알아차렸다."
       }
     ]
   },
@@ -76862,7 +76862,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "조정하다, 조화시키다, 좌표",
         "en": "Careful analysis helps students coordinate complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 조정하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 조정한다."
       }
     ]
   },
@@ -76880,7 +76880,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "폭로, 공개",
         "en": "We discussed a disclosure during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 폭로 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 폭로를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -76898,7 +76898,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "분출, 폭발",
         "en": "A clear eruption helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 분출 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 분출이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -76934,7 +76934,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "녹다, 용해되다, 해산하다",
         "en": "Careful analysis helps students dissolve complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 녹다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 녹는다."
       }
     ]
   },
@@ -76970,7 +76970,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "피로, 피곤",
         "en": "A clear fatigue helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 피로 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 피로가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -76988,7 +76988,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "헌신, 전념",
         "en": "Keeping a dedication in mind makes long-term planning much clearer.",
-        "en_ko": "헌신 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "헌신을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -77006,7 +77006,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "견디다, 인내하다",
         "en": "Careful analysis helps students endure complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 견디다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 견디는다."
       }
     ]
   },
@@ -77024,7 +77024,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "펄럭이다, 날갯짓하다",
         "en": "Yesterday afternoon, the committee flapped the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 펄럭이다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 펄럭이았다/었다."
       }
     ]
   },
@@ -77042,7 +77042,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "격하시키다, 하향 조정하다",
         "en": "Structured practice makes it easier to downgrade difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 격하시키다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 격하시키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -77113,8 +77113,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "반대의, 정반대",
-        "en": "We noticed a contrary contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 반대의 대조를 알아차렸다."
+        "en": "We noticed a distinct, contrary contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 반대의 대조를 알아차렸다."
       }
     ]
   },
@@ -77132,7 +77132,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "운명, 숙명",
         "en": "Keeping a fate in mind makes long-term planning much clearer.",
-        "en_ko": "운명 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "운명을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -77150,7 +77150,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "부패하다, 쇠퇴하다, 부패",
         "en": "Careful analysis helps students decay complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 부패하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 부패한다."
       }
     ]
   },
@@ -77185,8 +77185,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "다가오는, 곧 있을",
-        "en": "We noticed a forthcoming contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 다가오는 대조를 알아차렸다."
+        "en": "We noticed a distinct, forthcoming contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 다가오는 대조를 알아차렸다."
       }
     ]
   },
@@ -77222,7 +77222,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "확대되다, 고조되다",
         "en": "Careful analysis helps students escalate complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 확대되다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 확대된다."
       }
     ]
   },
@@ -77240,7 +77240,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "번영하다, 무성하게 자라다",
         "en": "Yesterday afternoon, the committee flourished the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 번영하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 번영했다."
       }
     ]
   },
@@ -77258,7 +77258,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "일부러, 신중하게",
         "en": "We monitored the system deliberately to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 일부러 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 일부러 살폈다."
       }
     ]
   },
@@ -77294,7 +77294,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "재정, 금융, 자금을 대다",
         "en": "The author explained how a finance shapes modern decision-making.",
-        "en_ko": "글쓴이는 재정 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 재정이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -77312,7 +77312,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "일탈, 편차",
         "en": "We discussed a deviation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 일탈 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 일탈을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -77330,7 +77330,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "효율적으로",
         "en": "We monitored the system efficiently to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 효율적으로 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 효율적으로 살폈다."
       }
     ]
   },
@@ -77348,7 +77348,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "저주, 욕설, 저주하다",
         "en": "Keeping a curse in mind makes long-term planning much clearer.",
-        "en_ko": "저주 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "저주를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -77366,7 +77366,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "디자이너",
         "en": "The author explained how a designer shapes modern decision-making.",
-        "en_ko": "글쓴이는 디자이너 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 디자이너가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -77384,7 +77384,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "맡기다, 위탁하다",
         "en": "Yesterday afternoon, the committee entrusted the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 맡기다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 맡기았다/었다."
       }
     ]
   },
@@ -77402,7 +77402,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "구성하다, ~이 되다",
         "en": "Structured practice makes it easier to constitute difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 구성하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 구성한다 더 쉽게 만든다."
       }
     ]
   },
@@ -77456,7 +77456,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "방어, 수비, 변호",
         "en": "We discussed a defense during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 방어 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 방어를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -77473,8 +77473,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "다음의, 그다음에",
-        "en": "We noticed a following contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 다음의 대조를 알아차렸다."
+        "en": "We noticed a distinct, following contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 다음의 대조를 알아차렸다."
       }
     ]
   },
@@ -77510,7 +77510,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "연역하다, 추론하다",
         "en": "Careful analysis helps students deduce complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 연역하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 연역한다."
       }
     ]
   },
@@ -77528,7 +77528,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "상관관계",
         "en": "We discussed a correlation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 상관관계 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 상관관계를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -77545,8 +77545,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "마냥 기쁜, 의기양양한",
-        "en": "We noticed a elated contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 마냥 기쁜 대조를 알아차렸다."
+        "en": "We noticed a distinct, elated contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 마냥 기쁜 대조를 알아차렸다."
       }
     ]
   },
@@ -77564,7 +77564,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "입증하다, 시연하다, 시위하다",
         "en": "Our team decided to demonstrate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 입증하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 입증했다."
       }
     ]
   },
@@ -77618,7 +77618,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기숙사",
         "en": "A clear dormitory helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 기숙사 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 기숙사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -77672,7 +77672,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "주의를 산만하게 하다",
         "en": "Yesterday afternoon, the committee distracted the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 주의를 산만하게 하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 주의를 산만하게 했다."
       }
     ]
   },
@@ -77690,7 +77690,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "끊임없이, 늘",
         "en": "We monitored the system constantly to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 끊임없이 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 끊임없이 살폈다."
       }
     ]
   },
@@ -77744,7 +77744,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "~로 이루어지다, 존재하다",
         "en": "Yesterday afternoon, the committee consisted the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 ~로 이루어지다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 ~로 이루어지았다/었다."
       }
     ]
   },
@@ -77762,7 +77762,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "포옹하다, 받아들이다, 포용",
         "en": "Structured practice makes it easier to embrace difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 포옹하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 포옹한다 더 쉽게 만든다."
       }
     ]
   },
@@ -77780,7 +77780,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "문서, 서류, 기록하다",
         "en": "Keeping a document in mind makes long-term planning much clearer.",
-        "en_ko": "문서 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "문서를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -77834,7 +77834,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "개탄하다, 비통해하다",
         "en": "Structured practice makes it easier to deplore difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 개탄하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 개탄한다 더 쉽게 만든다."
       }
     ]
   },
@@ -77852,7 +77852,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "계약, 수축하다",
         "en": "Keeping a contract in mind makes long-term planning much clearer.",
-        "en_ko": "계약 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "계약을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -77870,7 +77870,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "효과, 유효성",
         "en": "The author explained how an effectiveness shapes modern decision-making.",
-        "en_ko": "글쓴이는 효과 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 효과가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -77888,7 +77888,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "존엄성, 품위",
         "en": "We discussed a dignity during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 존엄성 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 존엄성을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -77905,8 +77905,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "모순되는",
-        "en": "We noticed a contradictory contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 모순되는 대조를 알아차렸다."
+        "en": "We noticed a distinct, contradictory contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 모순되는 대조를 알아차렸다."
       }
     ]
   },
@@ -77977,8 +77977,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "문화적인",
-        "en": "We noticed a cultural contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 문화적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, cultural contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 문화적인 대조를 알아차렸다."
       }
     ]
   },
@@ -78032,7 +78032,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대화",
         "en": "We discussed a conversation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 대화 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 대화를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -78050,7 +78050,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "다르게",
         "en": "We monitored the system differently to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 다르게 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 다르게 살폈다."
       }
     ]
   },
@@ -78104,7 +78104,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "갑판, 덱",
         "en": "We discussed a deck during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 갑판 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 갑판을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -78122,7 +78122,7 @@ window.WORDS_DATA = [
         "pos": "부사",
         "ko": "분명히, 보아하니",
         "en": "We monitored the system evidently to catch early signs of trouble.",
-        "en_ko": "우리는 문제의 초기 징후를 포착하기 위해 시스템을 분명히 살폈다."
+        "en_ko": "문제의 초기 징후를 포착하기 위해 시스템을 분명히 살폈다."
       }
     ]
   },
@@ -78140,7 +78140,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "오염",
         "en": "Keeping a contamination in mind makes long-term planning much clearer.",
-        "en_ko": "오염 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "오염을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -78158,7 +78158,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "흩어지다, 분산시키다",
         "en": "Careful analysis helps students disperse complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 흩어지다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 흩어지는다."
       }
     ]
   },
@@ -78193,8 +78193,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유전의, 유전학의",
-        "en": "We noticed a genetic contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 유전의 대조를 알아차렸다."
+        "en": "We noticed a distinct, genetic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 유전의 대조를 알아차렸다."
       }
     ]
   },
@@ -78230,7 +78230,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "성취, 이행, 만족감",
         "en": "The author explained how a fulfillment shapes modern decision-making.",
-        "en_ko": "글쓴이는 성취 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 성취가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -78266,7 +78266,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "파괴하다",
         "en": "Structured practice makes it easier to destroy difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 파괴하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 파괴한다 더 쉽게 만든다."
       }
     ]
   },
@@ -78284,7 +78284,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "평평하게 하다",
         "en": "Our team decided to flatten the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 평평하게 하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 평평하게 했다."
       }
     ]
   },
@@ -78302,7 +78302,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "경멸, 모욕",
         "en": "The author explained how a contempt shapes modern decision-making.",
-        "en_ko": "글쓴이는 경멸 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 경멸이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -78320,7 +78320,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "염료, 염색하다",
         "en": "We discussed a dye during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 염료 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 염료를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -78338,7 +78338,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기초, 토대, 재단",
         "en": "A clear foundation helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 기초 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 기초가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -78356,7 +78356,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "보존하다, 아끼다",
         "en": "Our team decided to conserve the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 보존하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 보존했다."
       }
     ]
   },
@@ -78374,7 +78374,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "~받을 만하다, 가치가 있다",
         "en": "Careful analysis helps students deserve complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 ~받을 만하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 ~받을 만한다."
       }
     ]
   },
@@ -78409,8 +78409,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "효율적인, 능률적인",
-        "en": "We noticed a efficient contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 효율적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, efficient contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 효율적인 대조를 알아차렸다."
       }
     ]
   },
@@ -78446,7 +78446,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "강풍, 질풍",
         "en": "The author explained how a gale shapes modern decision-making.",
-        "en_ko": "글쓴이는 강풍 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 강풍이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -78464,7 +78464,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "내뿜다, 방출하다",
         "en": "Yesterday afternoon, the committee emitted the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 내뿜다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 내뿜았다/었다."
       }
     ]
   },
@@ -78482,7 +78482,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "모래 언덕, 사구",
         "en": "A clear dune helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 모래 언덕 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 모래 언덕이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -78518,7 +78518,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "위로하다, 콘솔",
         "en": "Careful analysis helps students console complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 위로하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 위로한다."
       }
     ]
   },
@@ -78536,7 +78536,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "감히 ~하다, 도전하다",
         "en": "Yesterday afternoon, the committee dared the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 감히 ~하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 감히 ~했다."
       }
     ]
   },
@@ -78553,8 +78553,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "환상적인, 굉장한",
-        "en": "We noticed a fantastic contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 환상적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, fantastic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 환상적인 대조를 알아차렸다."
       }
     ]
   },
@@ -78590,7 +78590,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "우울하게 하다, 침체시키다",
         "en": "Careful analysis helps students depress complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 우울하게 하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 우울하게 한다."
       }
     ]
   },
@@ -78608,7 +78608,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "측면, 옆구리",
         "en": "We discussed a flank during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 측면 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 측면을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -78626,7 +78626,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "존재하다, 살아가다",
         "en": "Structured practice makes it easier to exist difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 존재하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 존재한다 더 쉽게 만든다."
       }
     ]
   },
@@ -78644,7 +78644,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "그림, 소묘",
         "en": "Keeping a drawing in mind makes long-term planning much clearer.",
-        "en_ko": "그림 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "그림을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -78662,7 +78662,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "지질학",
         "en": "The author explained how a geology shapes modern decision-making.",
-        "en_ko": "글쓴이는 지질학 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 지질학이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -78698,7 +78698,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "방울져 떨어지다",
         "en": "Structured practice makes it easier to drip difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 방울져 떨어지다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 방울져 떨어지는다 더 쉽게 만든다."
       }
     ]
   },
@@ -78734,7 +78734,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "용서",
         "en": "The author explained how a forgiveness shapes modern decision-making.",
-        "en_ko": "글쓴이는 용서 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 용서가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -78752,7 +78752,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "비난하다, 고발하다",
         "en": "Yesterday afternoon, the committee denounced the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 비난하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 비난했다."
       }
     ]
   },
@@ -78770,7 +78770,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "심부름, 볼일",
         "en": "A clear errand helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 심부름 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 심부름이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -78788,7 +78788,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "내던지다",
         "en": "Our team decided to fling the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 내던지다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 내던지았다/었다."
       }
     ]
   },
@@ -78806,7 +78806,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "돌진하다, 다트",
         "en": "Careful analysis helps students dart complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 돌진하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 돌진한다."
       }
     ]
   },
@@ -78824,7 +78824,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "근절하다, 뿌리 뽑다",
         "en": "Yesterday afternoon, the committee eradicated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 근절하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 근절했다."
       }
     ]
   },
@@ -78842,7 +78842,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "피드백, 반응",
         "en": "A clear feedback helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 피드백 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 피드백이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -78914,7 +78914,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "분배하다, 유통하다",
         "en": "Structured practice makes it easier to distribute difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 분배하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 분배한다 더 쉽게 만든다."
       }
     ]
   },
@@ -78932,7 +78932,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "확인하다, 확정하다",
         "en": "Our team decided to confirm the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 확인하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 확인했다."
       }
     ]
   },
@@ -78950,7 +78950,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "동료, 친구",
         "en": "The author explained how a fellow shapes modern decision-making.",
-        "en_ko": "글쓴이는 동료 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 동료가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -78968,7 +78968,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "학위 논문",
         "en": "We discussed a dissertation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 학위 논문 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 학위 논문을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -78985,8 +78985,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "창의적인, 독창적인",
-        "en": "We noticed a creative contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 창의적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, creative contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 창의적인 대조를 알아차렸다."
       }
     ]
   },
@@ -79004,7 +79004,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "평형, 균형",
         "en": "Keeping an equilibrium in mind makes long-term planning much clearer.",
-        "en_ko": "평형 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "평형을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -79022,7 +79022,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "몰락, 폭우",
         "en": "The author explained how a downfall shapes modern decision-making.",
-        "en_ko": "글쓴이는 몰락 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 몰락이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -79040,7 +79040,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "연결하다, 잇다",
         "en": "Yesterday afternoon, the committee connected the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 연결하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 연결했다."
       }
     ]
   },
@@ -79058,7 +79058,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "가져오다, 데려오다",
         "en": "Structured practice makes it easier to fetch difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 가져오다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 가져오는다 더 쉽게 만든다."
       }
     ]
   },
@@ -79076,7 +79076,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "기부하다, 기증하다",
         "en": "Our team decided to donate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 기부하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 기부했다."
       }
     ]
   },
@@ -79112,7 +79112,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결말, 끝",
         "en": "We discussed an ending during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 결말 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 결말을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -79129,8 +79129,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "먼, 냉담한",
-        "en": "We noticed a distant contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 먼 대조를 알아차렸다."
+        "en": "We noticed a distinct, distant contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 먼 대조를 알아차렸다."
       }
     ]
   },
@@ -79166,7 +79166,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "윤리학, 윤리",
         "en": "We examined the ethics carefully before drawing a conclusion.",
-        "en_ko": "우리는 결론을 내리기 전에 윤리학 꼼꼼히 살펴보았다."
+        "en_ko": "우리는 결론을 내리기 전에 윤리학을 꼼꼼히 살펴보았다."
       }
     ]
   },
@@ -79184,7 +79184,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "근면, 성실",
         "en": "We discussed a diligence during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 근면 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 근면을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -79202,7 +79202,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "닳다, 해지다",
         "en": "Structured practice makes it easier to fray difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 닳다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 닳는다 더 쉽게 만든다."
       }
     ]
   },
@@ -79220,7 +79220,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "연예인",
         "en": "Keeping an entertainer in mind makes long-term planning much clearer.",
-        "en_ko": "연예인 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "연예인을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -79238,7 +79238,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "중단, 혼란",
         "en": "The author explained how a disruption shapes modern decision-making.",
-        "en_ko": "글쓴이는 중단 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 중단이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -79273,8 +79273,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "가짜의, 위조하다",
-        "en": "We noticed a fake contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 가짜의 대조를 알아차렸다."
+        "en": "We noticed a distinct, fake contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 가짜의 대조를 알아차렸다."
       }
     ]
   },
@@ -79292,7 +79292,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "불쾌하게 하다",
         "en": "Our team decided to displease the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 불쾌하게 하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 불쾌하게 했다."
       }
     ]
   },
@@ -79310,7 +79310,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "비난, 규탄",
         "en": "The author explained how a condemnation shapes modern decision-making.",
-        "en_ko": "글쓴이는 비난 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 비난이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -79328,7 +79328,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "임원, 경영진, 행정의",
         "en": "We discussed an executive during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 임원 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 임원을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -79346,7 +79346,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "빈둥거리다, 꾸물거리다",
         "en": "Structured practice makes it easier to dawdle difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 빈둥거리다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 빈둥거리는다 더 쉽게 만든다."
       }
     ]
   },
@@ -79364,7 +79364,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "부식시키다, 침식하다",
         "en": "Our team decided to corrode the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 부식시키다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 부식시키았다/었다."
       }
     ]
   },
@@ -79382,7 +79382,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "골절, 균열",
         "en": "The author explained how a fracture shapes modern decision-making.",
-        "en_ko": "글쓴이는 골절 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 골절이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -79418,7 +79418,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "모순되다, 반박하다",
         "en": "Structured practice makes it easier to contradict difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 모순되다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 모순된다 더 쉽게 만든다."
       }
     ]
   },
@@ -79454,7 +79454,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "선언하다, 발표하다",
         "en": "Careful analysis helps students declare complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 선언하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 선언한다."
       }
     ]
   },
@@ -79472,7 +79472,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "따르다, 순응하다",
         "en": "Yesterday afternoon, the committee conformed the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 따르다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 따르았다/었다."
       }
     ]
   },
@@ -79490,7 +79490,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "당혹감, 난처함",
         "en": "A clear embarrassment helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 당혹감 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 당혹감이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -79526,7 +79526,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "지휘자, 도체, 차장",
         "en": "The author explained how a conductor shapes modern decision-making.",
-        "en_ko": "글쓴이는 지휘자 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 지휘자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -79544,7 +79544,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "수반하다, 필요로 하다",
         "en": "Yesterday afternoon, the committee entailed the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 수반하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 수반했다."
       }
     ]
   },
@@ -79562,7 +79562,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "운명 짓다",
         "en": "Structured practice makes it easier to destine difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 운명 짓다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 운명 짓는다 더 쉽게 만든다."
       }
     ]
   },
@@ -79580,7 +79580,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "자신감, 신뢰",
         "en": "Keeping a confidence in mind makes long-term planning much clearer.",
-        "en_ko": "자신감 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "자신감을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -79616,7 +79616,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대표자, 위임하다",
         "en": "We discussed a delegate during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 대표자 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 대표자를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -79633,8 +79633,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "적절한, 어울리는",
-        "en": "We noticed a fitting contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 적절한 대조를 알아차렸다."
+        "en": "We noticed a distinct, fitting contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 적절한 대조를 알아차렸다."
       }
     ]
   },
@@ -79652,7 +79652,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "교육하다, 가르치다",
         "en": "Our team decided to educate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 교육하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 교육했다."
       }
     ]
   },
@@ -79670,7 +79670,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "왜곡",
         "en": "The author explained how a distortion shapes modern decision-making.",
-        "en_ko": "글쓴이는 왜곡 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 왜곡이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -79688,7 +79688,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "모임, 수집",
         "en": "We discussed a gathering during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 모임 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 모임을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -79706,7 +79706,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "축하하다",
         "en": "Structured practice makes it easier to congratulate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 축하하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 축하한다 더 쉽게 만든다."
       }
     ]
   },
@@ -79724,7 +79724,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "버리다, 쓰레기장",
         "en": "Our team decided to dump the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 버리다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 버리았다/었다."
       }
     ]
   },
@@ -79760,7 +79760,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "제약, 통제",
         "en": "We discussed a constraint during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 제약 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 제약을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -79777,8 +79777,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "디지털의",
-        "en": "We noticed a digital contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 디지털의 대조를 알아차렸다."
+        "en": "We noticed a distinct, digital contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 디지털의 대조를 알아차렸다."
       }
     ]
   },
@@ -79814,7 +79814,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "동의하다, 동시에 발생하다",
         "en": "Careful analysis helps students concur complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 동의하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 동의한다."
       }
     ]
   },
@@ -79832,7 +79832,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "바치다, 헌신하다",
         "en": "Yesterday afternoon, the committee devoted the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 바치다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 바치았다/었다."
       }
     ]
   },
@@ -79852,7 +79852,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "인정하다, 알리다",
         "en": "Structured practice makes it easier to acknowledge difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 인정하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 인정한다 더 쉽게 만든다."
       }
     ]
   },
@@ -79870,7 +79870,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "정상, 물마루",
         "en": "Keeping a crest in mind makes long-term planning much clearer.",
-        "en_ko": "정상 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "정상을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -79924,7 +79924,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "경작하다, 기르다, 함양하다",
         "en": "Structured practice makes it easier to cultivate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 경작하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 경작한다 더 쉽게 만든다."
       }
     ]
   },
@@ -79978,7 +79978,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대륙",
         "en": "We discussed a continent during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 대륙 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 대륙을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -79996,7 +79996,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "단념시키다, 막다",
         "en": "Structured practice makes it easier to deter difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 단념시키다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 단념시키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -80014,7 +80014,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "고갈시키다, 지치게 하다, 배기가스",
         "en": "Our team decided to exhaust the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 고갈시키다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 고갈시키았다/었다."
       }
     ]
   },
@@ -80032,7 +80032,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "대처하다, 극복하다",
         "en": "Careful analysis helps students cope complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 대처하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 대처한다."
       }
     ]
   },
@@ -80067,8 +80067,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "끝없는, 무한한",
-        "en": "We noticed a endless contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 끝없는 대조를 알아차렸다."
+        "en": "We noticed a distinct, endless contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 끝없는 대조를 알아차렸다."
       }
     ]
   },
@@ -80086,7 +80086,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "악어",
         "en": "Keeping a crocodile in mind makes long-term planning much clearer.",
-        "en_ko": "악어 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "악어를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -80104,7 +80104,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "묘사, 서술",
         "en": "The author explained how a depiction shapes modern decision-making.",
-        "en_ko": "글쓴이는 묘사 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 묘사가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -80122,7 +80122,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "거품",
         "en": "We discussed a foam during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 거품 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 거품을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -80140,7 +80140,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "상관관계가 있다",
         "en": "Structured practice makes it easier to correlate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 상관관계가 있다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 상관관계가 있는다 더 쉽게 만든다."
       }
     ]
   },
@@ -80194,7 +80194,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "일치하다, 해당하다, 서신을 주고받다",
         "en": "Yesterday afternoon, the committee corresponded the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 일치하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 일치했다."
       }
     ]
   },
@@ -80212,7 +80212,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "미루다, 연기하다",
         "en": "Structured practice makes it easier to defer difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 미루다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 미루는다 더 쉽게 만든다."
       }
     ]
   },
@@ -80230,7 +80230,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "윤리, 도덕",
         "en": "Keeping an ethic in mind makes long-term planning much clearer.",
-        "en_ko": "윤리 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "윤리를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -80284,7 +80284,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "추출하다, 발췌하다, 발췌",
         "en": "Structured practice makes it easier to extract difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 추출하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 추출한다 더 쉽게 만든다."
       }
     ]
   },
@@ -80302,7 +80302,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "직물, 천, 구조",
         "en": "Keeping a fabric in mind makes long-term planning much clearer.",
-        "en_ko": "직물 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "직물을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -80320,7 +80320,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "지름, 직경",
         "en": "The author explained how a diameter shapes modern decision-making.",
-        "en_ko": "글쓴이는 지름 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 지름이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -80338,7 +80338,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "마비시키다, 심각하게 손상시키다",
         "en": "Yesterday afternoon, the committee crippled the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 마비시키다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 마비시키았다/었다."
       }
     ]
   },
@@ -80355,8 +80355,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "명시적인, 분명한",
-        "en": "We noticed a explicit contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 명시적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, explicit contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 명시적인 대조를 알아차렸다."
       }
     ]
   },
@@ -80374,7 +80374,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "구별하다, 차별화하다",
         "en": "Our team decided to differentiate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 구별하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 구별했다."
       }
     ]
   },
@@ -80410,7 +80410,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "불굴의 용기, 인내",
         "en": "We discussed a fortitude during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 불굴의 용기 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 불굴의 용기를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -80427,8 +80427,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "의존하는, 좌우되는",
-        "en": "We noticed a dependent contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 의존하는 대조를 알아차렸다."
+        "en": "We noticed a distinct, dependent contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 의존하는 대조를 알아차렸다."
       }
     ]
   },
@@ -80446,7 +80446,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "의상, 복장",
         "en": "Keeping a costume in mind makes long-term planning much clearer.",
-        "en_ko": "의상 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "의상을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -80464,7 +80464,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "타오르다, 불꽃",
         "en": "Careful analysis helps students flare complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 타오르다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 타오르는다."
       }
     ]
   },
@@ -80482,7 +80482,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "가치가 떨어지다",
         "en": "Yesterday afternoon, the committee depreciated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 가치가 떨어지다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 가치가 떨어지았다/었다."
       }
     ]
   },
@@ -80500,7 +80500,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "계몽하다, 깨우쳐 주다",
         "en": "Structured practice makes it easier to enlighten difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 계몽하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 계몽한다 더 쉽게 만든다."
       }
     ]
   },
@@ -80536,7 +80536,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "속임수, 기만",
         "en": "The author explained how a deceit shapes modern decision-making.",
-        "en_ko": "글쓴이는 속임수 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 속임수가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -80554,7 +80554,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "은하, 은하계",
         "en": "We discussed a galaxy during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 은하 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 은하를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -80571,8 +80571,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불타는, 열정적인",
-        "en": "We noticed a fiery contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 불타는 대조를 알아차렸다."
+        "en": "We noticed a distinct, fiery contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 불타는 대조를 알아차렸다."
       }
     ]
   },
@@ -80608,7 +80608,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "정도, 범위, 규모",
         "en": "The author explained how an extent shapes modern decision-making.",
-        "en_ko": "글쓴이는 정도 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 정도가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -80644,7 +80644,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "불리한 점, 약점",
         "en": "A clear disadvantage helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 불리한 점 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 불리한 점이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -80662,7 +80662,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "폭발하다, 급증하다",
         "en": "Our team decided to explode the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 폭발하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 폭발했다."
       }
     ]
   },
@@ -80680,7 +80680,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "깜빡이다, 흔들리다",
         "en": "Careful analysis helps students flicker complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 깜빡이다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 깜빡이는다."
       }
     ]
   },
@@ -80698,7 +80698,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "속임수, 기만",
         "en": "We discussed a deception during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 속임수 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 속임수를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -80715,8 +80715,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "지구의, 세속적인",
-        "en": "We noticed a earthly contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 지구의 대조를 알아차렸다."
+        "en": "We noticed a distinct, earthly contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 지구의 대조를 알아차렸다."
       }
     ]
   },
@@ -80752,7 +80752,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "환멸을 느끼게 하다",
         "en": "Careful analysis helps students disillusion complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 환멸을 느끼게 하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 환멸을 느끼게 한다."
       }
     ]
   },
@@ -80770,7 +80770,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "시대, 획기적 사건",
         "en": "We discussed an epoch during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 시대 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 시대를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -80787,8 +80787,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "검소한, 절약하는",
-        "en": "We noticed a frugal contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 검소한 대조를 알아차렸다."
+        "en": "We noticed a distinct, frugal contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 검소한 대조를 알아차렸다."
       }
     ]
   },
@@ -80806,7 +80806,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "민주주의자",
         "en": "Keeping a democrat in mind makes long-term planning much clearer.",
-        "en_ko": "민주주의자 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "민주주의자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -80824,7 +80824,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "편집하다, 수정하다",
         "en": "Careful analysis helps students edit complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 편집하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 편집한다."
       }
     ]
   },
@@ -80842,7 +80842,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "양심",
         "en": "We discussed a conscience during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 양심 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 양심을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -80859,8 +80859,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "필사적인, 절망적인",
-        "en": "We noticed a desperate contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 필사적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, desperate contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 필사적인 대조를 알아차렸다."
       }
     ]
   },
@@ -80878,7 +80878,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "실행하다, 처형하다",
         "en": "Our team decided to execute the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 실행하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 실행했다."
       }
     ]
   },
@@ -80896,7 +80896,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "예견하다, 내다보다",
         "en": "Careful analysis helps students foresee complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 예견하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 예견한다."
       }
     ]
   },
@@ -80932,7 +80932,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "격려, 장려",
         "en": "A clear encouragement helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 격려 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 격려가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -80968,7 +80968,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "주거지, 주택",
         "en": "The author explained how a dwelling shapes modern decision-making.",
-        "en_ko": "글쓴이는 주거지 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 주거지가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -81004,7 +81004,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "관문, 출입구",
         "en": "A clear gateway helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 관문 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 관문이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -81022,7 +81022,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "게걸스럽게 먹다, 집어삼키다",
         "en": "Our team decided to devour the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 게걸스럽게 먹다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 게걸스럽게 먹았다/었다."
       }
     ]
   },
@@ -81075,8 +81075,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "내구성이 있는, 오래가는",
-        "en": "We noticed a durable contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 내구성이 있는 대조를 알아차렸다."
+        "en": "We noticed a distinct, durable contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 내구성이 있는 대조를 알아차렸다."
       }
     ]
   },
@@ -81094,7 +81094,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "추정하다, 견적, 평가",
         "en": "Our team decided to estimate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 추정하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 추정했다."
       }
     ]
   },
@@ -81130,7 +81130,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "바치다, 헌신하다",
         "en": "Yesterday afternoon, the committee dedicated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 바치다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 바치았다/었다."
       }
     ]
   },
@@ -81148,7 +81148,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "조사, 시험, 검진",
         "en": "A clear examination helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 조사 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 조사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -81166,7 +81166,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "조정, 협응",
         "en": "Keeping a coordination in mind makes long-term planning much clearer.",
-        "en_ko": "조정 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "조정을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -81184,7 +81184,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "외교관",
         "en": "The author explained how a diplomat shapes modern decision-making.",
-        "en_ko": "글쓴이는 외교관 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 외교관이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -81222,7 +81222,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "지속하다, 끈기 있게 나아가다",
         "en": "Structured practice makes it easier to persist difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 지속하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 지속한다 더 쉽게 만든다."
       }
     ]
   },
@@ -81240,7 +81240,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "할인, 무시하다",
         "en": "Keeping a discount in mind makes long-term planning much clearer.",
-        "en_ko": "할인 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "할인을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -81276,7 +81276,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "못마땅하게 여기다",
         "en": "Yesterday afternoon, the committee frowned upon the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 못마땅하게 여기다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 못마땅하게 여기았다/었다."
       }
     ]
   },
@@ -81294,7 +81294,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "운전하다, 추진하다, 추진력",
         "en": "Structured practice makes it easier to drive difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 운전하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 운전한다 더 쉽게 만든다."
       }
     ]
   },
@@ -81312,7 +81312,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "상담하다, 참고하다",
         "en": "Our team decided to consult the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 상담하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 상담했다."
       }
     ]
   },
@@ -81365,8 +81365,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "진홍색의",
-        "en": "We noticed a crimson contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 진홍색의 대조를 알아차렸다."
+        "en": "We noticed a distinct, crimson contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 진홍색의 대조를 알아차렸다."
       }
     ]
   },
@@ -81402,7 +81402,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "이슬비",
         "en": "The author explained how a drizzle shapes modern decision-making.",
-        "en_ko": "글쓴이는 이슬비 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 이슬비가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -81420,7 +81420,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "부패, 타락",
         "en": "We discussed a corruption during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 부패 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 부패를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -81438,7 +81438,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "메아리, 반향, 되울리다",
         "en": "A clear echo helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 메아리 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 메아리가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -81474,7 +81474,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "고려, 배려",
         "en": "The author explained how a consideration shapes modern decision-making.",
-        "en_ko": "글쓴이는 고려 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 고려가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -81492,7 +81492,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "발견, 연구 결과",
         "en": "We discussed a finding during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 발견 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 발견을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -81510,7 +81510,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "저하시키다, 비하하다",
         "en": "Structured practice makes it easier to degrade difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 저하시키다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 저하시키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -81546,7 +81546,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "매료시키다, 사로잡다",
         "en": "Careful analysis helps students fascinate complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 매료시키다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 매료시키는다."
       }
     ]
   },
@@ -81564,7 +81564,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "규율, 훈련, 학문 분야",
         "en": "We discussed a discipline during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 규율 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 규율을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -81581,8 +81581,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "결과로서 일어나는",
-        "en": "We noticed a consequent contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 결과로서 일어나는 대조를 알아차렸다."
+        "en": "We noticed a distinct, consequent contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 결과로서 일어나는 대조를 알아차렸다."
       }
     ]
   },
@@ -81600,7 +81600,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "장비를 갖추다",
         "en": "Our team decided to equip the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 장비를 갖추다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 장비를 갖추었다."
       }
     ]
   },
@@ -81618,7 +81618,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "혐오하다",
         "en": "Careful analysis helps students detest complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 혐오하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 혐오한다."
       }
     ]
   },
@@ -81636,7 +81636,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "양육권, 구금, 보관",
         "en": "We discussed a custody during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 양육권 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 양육권을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -81653,8 +81653,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "실행 가능한, 타당한",
-        "en": "We noticed a feasible contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 실행 가능한 대조를 알아차렸다."
+        "en": "We noticed a distinct, feasible contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 실행 가능한 대조를 알아차렸다."
       }
     ]
   },
@@ -81672,7 +81672,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "구별, 차이, 뛰어남",
         "en": "Keeping a distinction in mind makes long-term planning much clearer.",
-        "en_ko": "구별 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "구별을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -81690,7 +81690,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "상대방, 대응물",
         "en": "The author explained how a counterpart shapes modern decision-making.",
-        "en_ko": "글쓴이는 상대방 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 상대방이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -81726,7 +81726,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "증류하다, 추출하다",
         "en": "Structured practice makes it easier to distill difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 증류하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 증류한다 더 쉽게 만든다."
       }
     ]
   },
@@ -81744,7 +81744,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "음모를 꾸미다",
         "en": "Our team decided to conspire the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 음모를 꾸미다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 음모를 꾸미았다/었다."
       }
     ]
   },
@@ -81762,7 +81762,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "장르, 유형",
         "en": "The author explained how a genre shapes modern decision-making.",
-        "en_ko": "글쓴이는 장르 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 장르가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -81780,7 +81780,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "변형시키다",
         "en": "Yesterday afternoon, the committee deformed the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 변형시키다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 변형시키았다/었다."
       }
     ]
   },
@@ -81798,7 +81798,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "계약자, 도급업자",
         "en": "A clear contractor helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 계약자 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 계약자가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -81816,7 +81816,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "제거하다, 없애다",
         "en": "Our team decided to eliminate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 제거하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 제거했다."
       }
     ]
   },
@@ -81852,7 +81852,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "유죄를 선고하다, 죄수",
         "en": "Yesterday afternoon, the committee convicted the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 유죄를 선고하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 유죄를 선고했다."
       }
     ]
   },
@@ -81870,7 +81870,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "증발하다, 사라지다",
         "en": "Structured practice makes it easier to evaporate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 증발하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 증발한다 더 쉽게 만든다."
       }
     ]
   },
@@ -81888,7 +81888,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "지속 기간",
         "en": "Keeping a duration in mind makes long-term planning much clearer.",
-        "en_ko": "지속 기간 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "지속 기간을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -81906,7 +81906,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "핵심, 중심부",
         "en": "The author explained how a core shapes modern decision-making.",
-        "en_ko": "글쓴이는 핵심 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 핵심이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -81942,7 +81942,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "세제",
         "en": "A clear detergent helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 세제 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 세제가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -81978,7 +81978,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "교육자",
         "en": "The author explained how an educator shapes modern decision-making.",
-        "en_ko": "글쓴이는 교육자 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 교육자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -81996,7 +81996,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "장식하다, 꾸미다",
         "en": "Yesterday afternoon, the committee decorated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 장식하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 장식했다."
       }
     ]
   },
@@ -82014,7 +82014,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대조, 대비, 대조하다",
         "en": "A clear contrast helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 대조 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 대조가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -82032,7 +82032,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "수수료, 요금",
         "en": "Keeping a fee in mind makes long-term planning much clearer.",
-        "en_ko": "수수료 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "수수료를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -82050,7 +82050,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "나누어 주다, 조제하다",
         "en": "Careful analysis helps students dispense complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 나누어 주다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 나누어 주는다."
       }
     ]
   },
@@ -82086,7 +82086,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "당황하게 하다",
         "en": "Structured practice makes it easier to embarrass difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 당황하게 하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 당황하게 한다 더 쉽게 만든다."
       }
     ]
   },
@@ -82104,7 +82104,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "출발, 일탈",
         "en": "Keeping a departure in mind makes long-term planning much clearer.",
-        "en_ko": "출발 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "출발을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -82158,7 +82158,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "영역, 분야, 도메인",
         "en": "A clear domain helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 영역 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 영역이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -82176,7 +82176,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "은박지, 좌절시키다",
         "en": "Keeping a foil in mind makes long-term planning much clearer.",
-        "en_ko": "은박지 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "은박지를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -82194,7 +82194,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "비판하다, 비난하다",
         "en": "Careful analysis helps students criticize complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 비판하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 비판한다."
       }
     ]
   },
@@ -82212,7 +82212,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "눈부시게 하다, 현혹하다",
         "en": "Yesterday afternoon, the committee dazzled the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 눈부시게 하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 눈부시게 했다."
       }
     ]
   },
@@ -82229,8 +82229,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "이국적인, 외래의",
-        "en": "We noticed a exotic contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 이국적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, exotic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 이국적인 대조를 알아차렸다."
       }
     ]
   },
@@ -82248,7 +82248,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "상담사",
         "en": "Keeping a counselor in mind makes long-term planning much clearer.",
-        "en_ko": "상담사 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "상담사를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -82284,7 +82284,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "입장, 출품작, 항목",
         "en": "We discussed an entry during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 입장 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 입장을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -82301,8 +82301,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "교활한, 교묘한",
-        "en": "We noticed a cunning contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 교활한 대조를 알아차렸다."
+        "en": "We noticed a distinct, cunning contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 교활한 대조를 알아차렸다."
       }
     ]
   },
@@ -82320,7 +82320,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "거역하다, 반항하다, 불가능하게 하다",
         "en": "Our team decided to defy the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 거역하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 거역했다."
       }
     ]
   },
@@ -82338,7 +82338,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "수출하다, 수출",
         "en": "Careful analysis helps students export complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 수출하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 수출한다."
       }
     ]
   },
@@ -82356,7 +82356,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "통합하다, 강화하다",
         "en": "Yesterday afternoon, the committee consolidated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 통합하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 통합했다."
       }
     ]
   },
@@ -82374,7 +82374,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "방출하다, 퇴원시키다, 이행",
         "en": "Structured practice makes it easier to discharge difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 방출하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 방출한다 더 쉽게 만든다."
       }
     ]
   },
@@ -82392,7 +82392,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "부러움, 질투, 부러워하다",
         "en": "Keeping an envy in mind makes long-term planning much clearer.",
-        "en_ko": "부러움 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "부러움을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -82410,7 +82410,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "번쩍이다, 섬광",
         "en": "Careful analysis helps students flash complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 번쩍이다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 번쩍이는다."
       }
     ]
   },
@@ -82428,7 +82428,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "부인하다, 거부하다",
         "en": "Yesterday afternoon, the committee denied the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 부인하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 부인했다."
       }
     ]
   },
@@ -82445,8 +82445,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "외부의, 외관",
-        "en": "We noticed a exterior contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 외부의 대조를 알아차렸다."
+        "en": "We noticed a distinct, exterior contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 외부의 대조를 알아차렸다."
       }
     ]
   },
@@ -82500,7 +82500,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "경제학",
         "en": "New economics often emerge as technology reshapes daily routines.",
-        "en_ko": "기술이 일상을 재편하면서 새로운 경제학 종종 생겨난다."
+        "en_ko": "기술이 일상을 재편하면서 새로운 경제학이 종종 생겨난다."
       }
     ]
   },
@@ -82517,8 +82517,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비뚤어진, 부정직한",
-        "en": "We noticed a crooked contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 비뚤어진 대조를 알아차렸다."
+        "en": "We noticed a distinct, crooked contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 비뚤어진 대조를 알아차렸다."
       }
     ]
   },
@@ -82536,7 +82536,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결투",
         "en": "Keeping a duel in mind makes long-term planning much clearer.",
-        "en_ko": "결투 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "결투를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -82572,7 +82572,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "삭감, 축소",
         "en": "We discussed a cutback during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 삭감 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 삭감을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -82589,8 +82589,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "괜찮은, 품위 있는, 적절한",
-        "en": "We noticed a decent contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 괜찮은 대조를 알아차렸다."
+        "en": "We noticed a distinct, decent contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 괜찮은 대조를 알아차렸다."
       }
     ]
   },
@@ -82608,7 +82608,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "향상, 강화",
         "en": "Keeping an enhancement in mind makes long-term planning much clearer.",
-        "en_ko": "향상 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "향상을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -82626,7 +82626,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "치료하다, 해결하다, 치료법",
         "en": "Careful analysis helps students cure complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 치료하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 치료한다."
       }
     ]
   },
@@ -82644,7 +82644,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "떨쳐 버리다, 해소하다",
         "en": "Yesterday afternoon, the committee dispelled the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 떨쳐 버리다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 떨쳐 버리았다/었다."
       }
     ]
   },
@@ -82662,7 +82662,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "실패, 고장",
         "en": "A clear failure helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 실패 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 실패가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -82698,7 +82698,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "두려워하다, 공포",
         "en": "Careful analysis helps students dread complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 두려워하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 두려워한다."
       }
     ]
   },
@@ -82716,7 +82716,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "에피소드, 사건",
         "en": "We discussed an episode during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 에피소드 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 에피소드를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -82734,7 +82734,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "복사하다, 모방하다, 사본",
         "en": "Structured practice makes it easier to copy difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 복사하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 복사한다 더 쉽게 만든다."
       }
     ]
   },
@@ -82788,7 +82788,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "유람선 여행, 순항하다",
         "en": "We discussed a cruise during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 유람선 여행 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 유람선 여행을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -82806,7 +82806,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "전환, 우회, 오락",
         "en": "A clear diversion helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 전환 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 전환이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -82824,7 +82824,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결함, 흠",
         "en": "Keeping a flaw in mind makes long-term planning much clearer.",
-        "en_ko": "결함 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "결함을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -82842,7 +82842,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "부서지다, 무너지다",
         "en": "Careful analysis helps students crumble complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 부서지다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 부서지는다."
       }
     ]
   },
@@ -82860,7 +82860,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "여기다, 생각하다",
         "en": "Yesterday afternoon, the committee deemed the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 여기다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 여기았다/었다."
       }
     ]
   },
@@ -82878,7 +82878,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "시행하다, 집행하다, 강요하다",
         "en": "Structured practice makes it easier to enforce difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 시행하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 시행한다 더 쉽게 만든다."
       }
     ]
   },
@@ -82950,7 +82950,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "계속하다",
         "en": "Structured practice makes it easier to continue difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 계속하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 계속한다 더 쉽게 만든다."
       }
     ]
   },
@@ -82968,7 +82968,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "왜곡하다, 비틀다",
         "en": "Our team decided to distort the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 왜곡하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 왜곡했다."
       }
     ]
   },
@@ -83004,7 +83004,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "부식",
         "en": "We discussed a corrosion during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 부식 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 부식을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -83022,7 +83022,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "분배, 분포, 유통",
         "en": "A clear distribution helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 분배 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 분배가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -83040,7 +83040,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "광신자, 열광자",
         "en": "Keeping a fanatic in mind makes long-term planning much clearer.",
-        "en_ko": "광신자 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "광신자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -83058,7 +83058,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "억제하다, 연석",
         "en": "Careful analysis helps students curb complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 억제하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 억제한다."
       }
     ]
   },
@@ -83094,7 +83094,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "먹이를 찾다",
         "en": "Structured practice makes it easier to forage difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 먹이를 찾다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 먹이를 찾는다 더 쉽게 만든다."
       }
     ]
   },
@@ -83130,7 +83130,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "탈수시키다, 건조하다",
         "en": "Careful analysis helps students dehydrate complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 탈수시키다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 탈수시키는다."
       }
     ]
   },
@@ -83148,7 +83148,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "발전기, 발생기",
         "en": "We discussed a generator during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 발전기 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 발전기를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -83166,7 +83166,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "배제, 제외",
         "en": "A clear exclusion helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 배제 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 배제가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -83184,7 +83184,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "진단",
         "en": "Keeping a diagnosis in mind makes long-term planning much clearer.",
-        "en_ko": "진단 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "진단을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -83202,7 +83202,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "구축하다, 단조하다, 위조하다",
         "en": "Careful analysis helps students forge complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 구축하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 구축한다."
       }
     ]
   },
@@ -83238,7 +83238,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "내려오다, 물려주다",
         "en": "Structured practice makes it easier to descend difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 내려오다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 내려오는다 더 쉽게 만든다."
       }
     ]
   },
@@ -83256,7 +83256,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "형성, 대형",
         "en": "Keeping a formation in mind makes long-term planning much clearer.",
-        "en_ko": "형성 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "형성을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -83292,7 +83292,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "발견",
         "en": "We discussed a discovery during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 발견 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 발견을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -83309,8 +83309,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "유연한, 융통성 있는",
-        "en": "We noticed a flexible contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 유연한 대조를 알아차렸다."
+        "en": "We noticed a distinct, flexible contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 유연한 대조를 알아차렸다."
       }
     ]
   },
@@ -83328,7 +83328,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "지지하다, 보증하다",
         "en": "Our team decided to endorse the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 지지하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 지지했다."
       }
     ]
   },
@@ -83346,7 +83346,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "방해하다, 혼란에 빠뜨리다",
         "en": "Careful analysis helps students disrupt complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 방해하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 방해한다."
       }
     ]
   },
@@ -83364,7 +83364,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "일부, 파편, 분수",
         "en": "We discussed a fraction during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 일부 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 일부를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -83381,8 +83381,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "기진맥진한, 고갈된",
-        "en": "We noticed a exhausted contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 기진맥진한 대조를 알아차렸다."
+        "en": "We noticed a distinct, exhausted contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 기진맥진한 대조를 알아차렸다."
       }
     ]
   },
@@ -83418,7 +83418,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "곡선, 구부러지다",
         "en": "The author explained how a curve shapes modern decision-making.",
-        "en_ko": "글쓴이는 곡선 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 곡선이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -83436,7 +83436,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "과잉, 초과",
         "en": "We discussed an excess during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 과잉 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 과잉을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -83454,7 +83454,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "정의하다, 규정하다",
         "en": "Structured practice makes it easier to define difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 정의하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 정의한다 더 쉽게 만든다."
       }
     ]
   },
@@ -83490,7 +83490,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "설립하다, 확립하다",
         "en": "Careful analysis helps students establish complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 설립하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 설립한다."
       }
     ]
   },
@@ -83527,7 +83527,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "할당하다, 배분하다",
         "en": "Structured practice makes it easier to allocate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 할당하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 할당한다 더 쉽게 만든다."
       }
     ]
   },
@@ -83545,7 +83545,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "평가하다, 감정하다",
         "en": "Our team decided to evaluate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 평가하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 평가했다."
       }
     ]
   },
@@ -83563,7 +83563,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "배치하다, 처분하다, ~할 마음이 내키게 하다",
         "en": "Careful analysis helps students dispose complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 배치하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 배치한다."
       }
     ]
   },
@@ -83599,7 +83599,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "뒤이어 일어나다",
         "en": "Structured practice makes it easier to ensue difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 뒤이어 일어나다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 뒤이어 일어나는다 더 쉽게 만든다."
       }
     ]
   },
@@ -83635,7 +83635,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "소형 기기, 도구",
         "en": "The author explained how a gadget shapes modern decision-making.",
-        "en_ko": "글쓴이는 소형 기기 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 소형 기기가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -83653,7 +83653,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "침식, 약화",
         "en": "We discussed an erosion during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 침식 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 침식을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -83671,7 +83671,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "깊어지다, 심화시키다",
         "en": "Structured practice makes it easier to deepen difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 깊어지다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 깊어지는다 더 쉽게 만든다."
       }
     ]
   },
@@ -83707,7 +83707,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "적, 원수",
         "en": "The author explained how an enemy shapes modern decision-making.",
-        "en_ko": "글쓴이는 적 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 적이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -83725,7 +83725,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "받아쓰게 하다, 지시하다, 좌우하다",
         "en": "Yesterday afternoon, the committee dictated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 받아쓰게 하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 받아쓰게 했다."
       }
     ]
   },
@@ -83743,7 +83743,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "비치하다, 제공하다",
         "en": "Structured practice makes it easier to furnish difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 비치하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 비치한다 더 쉽게 만든다."
       }
     ]
   },
@@ -83761,7 +83761,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "이민 가다",
         "en": "Our team decided to emigrate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 이민 가다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 이민 가았다."
       }
     ]
   },
@@ -83779,7 +83779,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "신",
         "en": "The author explained how a deity shapes modern decision-making.",
-        "en_ko": "글쓴이는 신 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 신이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -83797,7 +83797,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결과, 중요성",
         "en": "We discussed a consequence during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 결과 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 결과를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -83814,8 +83814,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "탄력 있는, 유연한",
-        "en": "We noticed a elastic contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 탄력 있는 대조를 알아차렸다."
+        "en": "We noticed a distinct, elastic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 탄력 있는 대조를 알아차렸다."
       }
     ]
   },
@@ -83887,7 +83887,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "이혼, 분리하다",
         "en": "A clear divorce helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 이혼 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 이혼이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -83923,7 +83923,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "즐겁게 하다, 대접하다",
         "en": "Careful analysis helps students entertain complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 즐겁게 하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 즐겁게 한다."
       }
     ]
   },
@@ -83959,7 +83959,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "대응하다, 상쇄하다",
         "en": "Structured practice makes it easier to counteract difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 대응하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 대응한다 더 쉽게 만든다."
       }
     ]
   },
@@ -83977,7 +83977,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "장비, 설비",
         "en": "Keeping an equipment in mind makes long-term planning much clearer.",
-        "en_ko": "장비 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "장비를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -83995,7 +83995,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "살다, 거주하다, 깊이 생각하다",
         "en": "Careful analysis helps students dwell complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 살다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 살는다."
       }
     ]
   },
@@ -84013,7 +84013,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "혼동하다, 혼란스럽게 하다",
         "en": "Yesterday afternoon, the committee confused the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 혼동하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 혼동했다."
       }
     ]
   },
@@ -84031,7 +84031,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "생태계",
         "en": "A clear ecosystem helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 생태계 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 생태계가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -84049,7 +84049,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대홍수, 쇄도",
         "en": "Keeping a deluge in mind makes long-term planning much clearer.",
-        "en_ko": "대홍수 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "대홍수를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -84105,7 +84105,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "줄어들다, 감소시키다",
         "en": "Structured practice makes it easier to diminish difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 줄어들다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 줄어들는다 더 쉽게 만든다."
       }
     ]
   },
@@ -84123,7 +84123,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "의회, 국회",
         "en": "Keeping a congress in mind makes long-term planning much clearer.",
-        "en_ko": "의회 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "의회를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -84141,7 +84141,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "외치다, 감탄하다",
         "en": "Careful analysis helps students exclaim complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 외치다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 외치는다."
       }
     ]
   },
@@ -84159,7 +84159,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "공룡",
         "en": "We discussed a dinosaur during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 공룡 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 공룡을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -84176,8 +84176,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "결함이 있는",
-        "en": "We noticed a flawed contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 결함이 있는 대조를 알아차렸다."
+        "en": "We noticed a distinct, flawed contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 결함이 있는 대조를 알아차렸다."
       }
     ]
   },
@@ -84195,7 +84195,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "합의, 의견 일치",
         "en": "Keeping a consensus in mind makes long-term planning much clearer.",
-        "en_ko": "합의 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "합의를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -84213,7 +84213,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "재난, 재앙",
         "en": "The author explained how a disaster shapes modern decision-making.",
-        "en_ko": "글쓴이는 재난 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 재난이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -84231,7 +84231,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "설립, 기관",
         "en": "We discussed an establishment during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 설립 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 설립을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -84248,8 +84248,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "보수적인",
-        "en": "We noticed a conservative contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 보수적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, conservative contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 보수적인 대조를 알아차렸다."
       }
     ]
   },
@@ -84267,7 +84267,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "무시하다, 경시",
         "en": "Our team decided to disregard the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 무시하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 무시했다."
       }
     ]
   },
@@ -84303,7 +84303,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "쑤셔 넣다, 벼락치기 공부를 하다",
         "en": "Yesterday afternoon, the committee crammed the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 쑤셔 넣다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 쑤셔 넣았다/었다."
       }
     ]
   },
@@ -84320,8 +84320,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "아주 즐거운, 유쾌한",
-        "en": "We noticed a delightful contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 아주 즐거운 대조를 알아차렸다."
+        "en": "We noticed a distinct, delightful contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 아주 즐거운 대조를 알아차렸다."
       }
     ]
   },
@@ -84357,7 +84357,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "망명, 추방",
         "en": "The author explained how an exile shapes modern decision-making.",
-        "en_ko": "글쓴이는 망명 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 망명이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -84375,7 +84375,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "감소하다, 거절하다, 쇠퇴",
         "en": "Yesterday afternoon, the committee declined the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 감소하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 감소했다."
       }
     ]
   },
@@ -84392,8 +84392,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "겁먹은, 무서워하는",
-        "en": "We noticed a frightened contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 겁먹은 대조를 알아차렸다."
+        "en": "We noticed a distinct, frightened contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 겁먹은 대조를 알아차렸다."
       }
     ]
   },
@@ -84411,7 +84411,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "음모, 공모",
         "en": "Keeping a conspiracy in mind makes long-term planning much clearer.",
-        "en_ko": "음모 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "음모를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -84429,7 +84429,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "해체하다, 철거하다",
         "en": "Careful analysis helps students dismantle complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 해체하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 해체한다."
       }
     ]
   },
@@ -84447,7 +84447,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "추방하다, 쫓아내다",
         "en": "Yesterday afternoon, the committee expelled the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 추방하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 추방했다."
       }
     ]
   },
@@ -84464,8 +84464,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "동시의",
-        "en": "We noticed a concurrent contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 동시의 대조를 알아차렸다."
+        "en": "We noticed a distinct, concurrent contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 동시의 대조를 알아차렸다."
       }
     ]
   },
@@ -84483,7 +84483,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "교리, 독단",
         "en": "Keeping a dogma in mind makes long-term planning much clearer.",
-        "en_ko": "교리 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "교리를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -84519,7 +84519,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "수여하다, 협의하다",
         "en": "Yesterday afternoon, the committee conferred the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 수여하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 수여했다."
       }
     ]
   },
@@ -84537,7 +84537,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "연결을 끊다, 분리하다",
         "en": "Structured practice makes it easier to disconnect difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 연결을 끊다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 연결을 끊는다 더 쉽게 만든다."
       }
     ]
   },
@@ -84573,7 +84573,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "수정, 교정",
         "en": "The author explained how a correction shapes modern decision-making.",
-        "en_ko": "글쓴이는 수정 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 수정이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -84591,7 +84591,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "역학, 움직임",
         "en": "New dynamics often emerge as technology reshapes daily routines.",
-        "en_ko": "기술이 일상을 재편하면서 새로운 역학 종종 생겨난다."
+        "en_ko": "기술이 일상을 재편하면서 새로운 역학이 종종 생겨난다."
       }
     ]
   },
@@ -84609,7 +84609,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "발휘하다, 가하다",
         "en": "Structured practice makes it easier to exert difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 발휘하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 발휘한다 더 쉽게 만든다."
       }
     ]
   },
@@ -84627,7 +84627,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "잔인함, 학대",
         "en": "Keeping a cruelty in mind makes long-term planning much clearer.",
-        "en_ko": "잔인함 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "잔인함을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -84645,7 +84645,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "안내 책자, 디렉터리",
         "en": "The author explained how a directory shapes modern decision-making.",
-        "en_ko": "글쓴이는 안내 책자 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 안내 책자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -84663,7 +84663,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "선견지명",
         "en": "We discussed a foresight during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 선견지명 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 선견지명을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -84680,8 +84680,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "지속적인, 끊임없는",
-        "en": "We noticed a continuous contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 지속적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, continuous contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 지속적인 대조를 알아차렸다."
       }
     ]
   },
@@ -84699,7 +84699,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "희석하다, 묽게 하다",
         "en": "Our team decided to dilute the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 희석하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 희석했다."
       }
     ]
   },
@@ -84735,7 +84735,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "정복하다, 극복하다",
         "en": "Yesterday afternoon, the committee conquered the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 정복하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 정복했다."
       }
     ]
   },
@@ -84752,8 +84752,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "파괴적인, 충격적인",
-        "en": "We noticed a devastating contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 파괴적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, devastating contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 파괴적인 대조를 알아차렸다."
       }
     ]
   },
@@ -84771,7 +84771,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "폴더, 서류철",
         "en": "Keeping a folder in mind makes long-term planning much clearer.",
-        "en_ko": "폴더 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "폴더를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -84807,7 +84807,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "나타내다, 의미하다",
         "en": "Yesterday afternoon, the committee denoted the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 나타내다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 나타내았다."
       }
     ]
   },
@@ -84825,7 +84825,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "만들어 내다, 공식화하다",
         "en": "Structured practice makes it easier to formulate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 만들어 내다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 만들어 내는다 더 쉽게 만든다."
       }
     ]
   },
@@ -84843,7 +84843,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "집행, 시행",
         "en": "Keeping an enforcement in mind makes long-term planning much clearer.",
-        "en_ko": "집행 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "집행을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -84879,7 +84879,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "갈라지다, 달라지다",
         "en": "Yesterday afternoon, the committee diverged the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 갈라지다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 갈라지았다/었다."
       }
     ]
   },
@@ -84897,7 +84897,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "동봉하다, 둘러싸다",
         "en": "Structured practice makes it easier to enclose difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 동봉하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 동봉한다 더 쉽게 만든다."
       }
     ]
   },
@@ -84915,7 +84915,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "논란, 논쟁",
         "en": "Keeping a controversy in mind makes long-term planning much clearer.",
-        "en_ko": "논란 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "논란을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -84951,7 +84951,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "열정, 열의",
         "en": "We discussed an enthusiasm during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 열정 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 열정을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -84968,8 +84968,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "아늑한, 편안한",
-        "en": "We noticed a cozy contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 아늑한 대조를 알아차렸다."
+        "en": "We noticed a distinct, cozy contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 아늑한 대조를 알아차렸다."
       }
     ]
   },
@@ -84987,7 +84987,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "지배",
         "en": "Keeping a domination in mind makes long-term planning much clearer.",
-        "en_ko": "지배 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "지배를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -85023,7 +85023,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "시내, 개울",
         "en": "We discussed a creek during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 시내 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 시내를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -85041,7 +85041,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "방해하다, 불안하게 하다",
         "en": "Structured practice makes it easier to disturb difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 방해하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 방해한다 더 쉽게 만든다."
       }
     ]
   },
@@ -85059,7 +85059,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "육성하다, 촉진하다, 위탁의",
         "en": "Our team decided to foster the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 육성하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 육성했다."
       }
     ]
   },
@@ -85077,7 +85077,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "폭발, 급증",
         "en": "The author explained how an explosion shapes modern decision-making.",
-        "en_ko": "글쓴이는 폭발 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 폭발이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -85095,7 +85095,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "다르다, 의견을 달리하다",
         "en": "Yesterday afternoon, the committee differred the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 다르다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 다르았다/었다."
       }
     ]
   },
@@ -85113,7 +85113,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "쭈그리다",
         "en": "Structured practice makes it easier to crouch difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 쭈그리다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 쭈그리는다 더 쉽게 만든다."
       }
     ]
   },
@@ -85131,7 +85131,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "교육",
         "en": "Keeping an education in mind makes long-term planning much clearer.",
-        "en_ko": "교육 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "교육을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -85167,7 +85167,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "촉진하다, 용이하게 하다",
         "en": "Yesterday afternoon, the committee facilitated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 촉진하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 촉진했다."
       }
     ]
   },
@@ -85185,7 +85185,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "확장하다, 넓히다",
         "en": "Structured practice makes it easier to expand difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 확장하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 확장한다 더 쉽게 만든다."
       }
     ]
   },
@@ -85239,7 +85239,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "고도, 상승",
         "en": "We discussed an elevation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 고도 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 고도를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -85256,8 +85256,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비행의, 연체된",
-        "en": "We noticed a delinquent contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 비행의 대조를 알아차렸다."
+        "en": "We noticed a distinct, delinquent contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 비행의 대조를 알아차렸다."
       }
     ]
   },
@@ -85275,7 +85275,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "편의, 편리함",
         "en": "Keeping a convenience in mind makes long-term planning much clearer.",
-        "en_ko": "편의 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "편의를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -85293,7 +85293,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "호위하다, 동행하다",
         "en": "Careful analysis helps students escort complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 호위하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 호위한다."
       }
     ]
   },
@@ -85329,7 +85329,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "밀가루",
         "en": "A clear flour helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 밀가루 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 밀가루가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -85347,7 +85347,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "수행하다, 지휘하다, 행동",
         "en": "Our team decided to conduct the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 수행하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 수행했다."
       }
     ]
   },
@@ -85365,7 +85365,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "줄어들다, 축소되다",
         "en": "Careful analysis helps students dwindle complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 줄어들다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 줄어들는다."
       }
     ]
   },
@@ -85383,7 +85383,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "틀, 뼈대, 체계",
         "en": "We discussed a framework during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 틀 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 틀을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -85400,8 +85400,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "우주의",
-        "en": "We noticed a cosmic contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 우주의 대조를 알아차렸다."
+        "en": "We noticed a distinct, cosmic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 우주의 대조를 알아차렸다."
       }
     ]
   },
@@ -85437,7 +85437,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "휘발유, 가솔린",
         "en": "The author explained how a gasoline shapes modern decision-making.",
-        "en_ko": "글쓴이는 휘발유 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 휘발유가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -85455,7 +85455,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "삐걱거리다",
         "en": "Yesterday afternoon, the committee creaked the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 삐걱거리다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 삐걱거리았다/었다."
       }
     ]
   },
@@ -85472,8 +85472,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "멋진, 굉장한",
-        "en": "We noticed a fabulous contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 멋진 대조를 알아차렸다."
+        "en": "We noticed a distinct, fabulous contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 멋진 대조를 알아차렸다."
       }
     ]
   },
@@ -85491,7 +85491,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "결정하다, 밝히다",
         "en": "Our team decided to determine the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 결정하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 결정했다."
       }
     ]
   },
@@ -85509,7 +85509,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "정육면체, 입방체",
         "en": "The author explained how a cube shapes modern decision-making.",
-        "en_ko": "글쓴이는 정육면체 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 정육면체가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -85527,7 +85527,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "위험에 빠뜨리다",
         "en": "Yesterday afternoon, the committee endangerred the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 위험에 빠뜨리다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 위험에 빠뜨리았다/었다."
       }
     ]
   },
@@ -85544,8 +85544,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "음울한, 지루한",
-        "en": "We noticed a dreary contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 음울한 대조를 알아차렸다."
+        "en": "We noticed a distinct, dreary contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 음울한 대조를 알아차렸다."
       }
     ]
   },
@@ -85581,7 +85581,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "통제하다, 제어하다, 통제",
         "en": "Careful analysis helps students control complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 통제하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 통제한다."
       }
     ]
   },
@@ -85599,7 +85599,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "담론, 강연",
         "en": "We discussed a discourse during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 담론 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 담론을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -85617,7 +85617,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "비옥함, 출산율",
         "en": "A clear fertility helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 비옥함 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 비옥함이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -85635,7 +85635,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "문화, 교양",
         "en": "Keeping a culture in mind makes long-term planning much clearer.",
-        "en_ko": "문화 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "문화를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -85653,7 +85653,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "반대 의견, 이의",
         "en": "The author explained how a dissent shapes modern decision-making.",
-        "en_ko": "글쓴이는 반대 의견 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 반대 의견이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -85671,7 +85671,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "승선하다, 착수하다",
         "en": "Yesterday afternoon, the committee embarked the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 승선하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 승선했다."
       }
     ]
   },
@@ -85689,7 +85689,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "복도, 회랑",
         "en": "A clear corridor helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 복도 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 복도가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -85761,7 +85761,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "지배하다, 우세하다",
         "en": "Structured practice makes it easier to dominate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 지배하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 지배한다 더 쉽게 만든다."
       }
     ]
   },
@@ -85779,7 +85779,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "마주치다, 직면하다, 만남",
         "en": "Our team decided to encounter the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 마주치다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 마주치았다/었다."
       }
     ]
   },
@@ -85797,7 +85797,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "용기, 컨테이너",
         "en": "The author explained how a container shapes modern decision-making.",
-        "en_ko": "글쓴이는 용기 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 용기가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -85833,7 +85833,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "초과하다, 넘어서다",
         "en": "Structured practice makes it easier to exceed difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 초과하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 초과한다 더 쉽게 만든다."
       }
     ]
   },
@@ -85869,7 +85869,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "구금하다, 붙들다",
         "en": "Careful analysis helps students detain complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 구금하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 구금한다."
       }
     ]
   },
@@ -85887,7 +85887,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "황홀경",
         "en": "We discussed an ecstasy during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 황홀경 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 황홀경을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -85904,8 +85904,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "가공하지 않은, 투박한",
-        "en": "We noticed a crude contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 가공하지 않은 대조를 알아차렸다."
+        "en": "We noticed a distinct, crude contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 가공하지 않은 대조를 알아차렸다."
       }
     ]
   },
@@ -85941,7 +85941,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "기부하다, 부여하다",
         "en": "Careful analysis helps students endow complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 기부하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 기부한다."
       }
     ]
   },
@@ -85959,7 +85959,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "연기, 가스, 몹시 화내다",
         "en": "We discussed a fume during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 연기 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 연기를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -85977,7 +85977,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "묘사, 설명",
         "en": "A clear description helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 묘사 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 묘사가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -85995,7 +85995,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "애도, 조의",
         "en": "Keeping a condolence in mind makes long-term planning much clearer.",
-        "en_ko": "애도 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "애도를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -86013,7 +86013,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "대피시키다, 철수하다",
         "en": "Careful analysis helps students evacuate complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 대피시키다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 대피시키는다."
       }
     ]
   },
@@ -86031,7 +86031,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "떠돌다, 표류하다, 흐름",
         "en": "Yesterday afternoon, the committee drifted the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 떠돌다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 떠돌았다/었다."
       }
     ]
   },
@@ -86048,8 +86048,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "혼란스러워하는",
-        "en": "We noticed a confused contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 혼란스러워하는 대조를 알아차렸다."
+        "en": "We noticed a distinct, confused contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 혼란스러워하는 대조를 알아차렸다."
       }
     ]
   },
@@ -86067,7 +86067,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "강조하다",
         "en": "Our team decided to emphasize the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 강조하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 강조했다."
       }
     ]
   },
@@ -86103,7 +86103,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "목발, 의지물",
         "en": "We discussed a crutch during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 목발 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 목발을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -86120,8 +86120,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "치명적인",
-        "en": "We noticed a fatal contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 치명적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, fatal contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 치명적인 대조를 알아차렸다."
       }
     ]
   },
@@ -86139,7 +86139,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "복제하다, 중복된",
         "en": "Our team decided to duplicate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 복제하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 복제했다."
       }
     ]
   },
@@ -86193,7 +86193,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "잔해, 파편",
         "en": "A clear debris helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 잔해 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 잔해가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -86211,7 +86211,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "겁쟁이",
         "en": "Keeping a coward in mind makes long-term planning much clearer.",
-        "en_ko": "겁쟁이 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "겁쟁이를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -86229,7 +86229,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "섬유, 섬유질",
         "en": "The author explained how a fiber shapes modern decision-making.",
-        "en_ko": "글쓴이는 섬유 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 섬유가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -86265,7 +86265,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "순응, 일치",
         "en": "A clear conformity helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 순응 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 순응이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -86283,7 +86283,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "강화하다, 요새화하다",
         "en": "Our team decided to fortify the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 강화하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 강화했다."
       }
     ]
   },
@@ -86301,7 +86301,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "익사하다, 압도하다",
         "en": "Careful analysis helps students drown complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 익사하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 익사한다."
       }
     ]
   },
@@ -86319,7 +86319,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "고백하다, 자백하다",
         "en": "Yesterday afternoon, the committee confessed the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 고백하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 고백했다."
       }
     ]
   },
@@ -86337,7 +86337,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "아첨하다, 돋보이게 하다",
         "en": "Structured practice makes it easier to flatter difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 아첨하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 아첨한다 더 쉽게 만든다."
       }
     ]
   },
@@ -86409,7 +86409,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "우세, 지배",
         "en": "A clear dominance helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 우세 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 우세가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -86427,7 +86427,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "감금, 제한",
         "en": "Keeping a confinement in mind makes long-term planning much clearer.",
-        "en_ko": "감금 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "감금을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -86445,7 +86445,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "성, 성별",
         "en": "The author explained how a gender shapes modern decision-making.",
-        "en_ko": "글쓴이는 성 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 성이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -86463,7 +86463,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "빼앗다, 박탈하다",
         "en": "Yesterday afternoon, the committee deprived the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 빼앗다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 빼앗았다/었다."
       }
     ]
   },
@@ -86481,7 +86481,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "모이다",
         "en": "Structured practice makes it easier to congregate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 모이다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 모이는다 더 쉽게 만든다."
       }
     ]
   },
@@ -86535,7 +86535,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "창의성, 독창성",
         "en": "We discussed a creativity during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 창의성 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 창의성을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -86553,7 +86553,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "전염병, 유행",
         "en": "A clear epidemic helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 전염병 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 전염병이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -86589,7 +86589,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "충돌하다, 추락하다, 충돌",
         "en": "Careful analysis helps students crash complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 충돌하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 충돌한다."
       }
     ]
   },
@@ -86607,7 +86607,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "연장하다, 넓히다, 뻗다",
         "en": "Yesterday afternoon, the committee extended the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 연장하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 연장했다."
       }
     ]
   },
@@ -86624,8 +86624,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "국내의, 가정의, 길들여진",
-        "en": "We noticed a domestic contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 국내의 대조를 알아차렸다."
+        "en": "We noticed a distinct, domestic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 국내의 대조를 알아차렸다."
       }
     ]
   },
@@ -86643,7 +86643,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "귀뚜라미, 크리켓",
         "en": "Keeping a cricket in mind makes long-term planning much clearer.",
-        "en_ko": "귀뚜라미 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "귀뚜라미를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -86679,7 +86679,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "버리다, 폐기하다",
         "en": "Yesterday afternoon, the committee discarded the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 버리다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 버리았다/었다."
       }
     ]
   },
@@ -86697,7 +86697,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "절정에 달하다",
         "en": "Structured practice makes it easier to culminate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 절정에 달하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 절정에 달한다 더 쉽게 만든다."
       }
     ]
   },
@@ -86715,7 +86715,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기업, 사업, 진취성",
         "en": "Keeping an enterprise in mind makes long-term planning much clearer.",
-        "en_ko": "기업 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "기업을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -86751,7 +86751,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "비평가, 평론가",
         "en": "We discussed a critic during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 비평가 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 비평가를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -86769,7 +86769,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "공학, 설계",
         "en": "A clear engineering helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 공학 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 공학이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -86787,7 +86787,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "파멸, 운명",
         "en": "Keeping a doom in mind makes long-term planning much clearer.",
-        "en_ko": "파멸 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "파멸을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -86805,7 +86805,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "직면하다, 맞서다",
         "en": "Careful analysis helps students confront complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 직면하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 직면한다."
       }
     ]
   },
@@ -86841,7 +86841,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "흠뻑 적시다",
         "en": "Structured practice makes it easier to drench difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 흠뻑 적시다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 흠뻑 적시는다 더 쉽게 만든다."
       }
     ]
   },
@@ -86859,7 +86859,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "모여들다, 수렴하다",
         "en": "Our team decided to converge the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 모여들다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 모여들았다/었다."
       }
     ]
   },
@@ -86895,7 +86895,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "반대하다, 못마땅해하다",
         "en": "Yesterday afternoon, the committee disapproved the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 반대하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 반대했다."
       }
     ]
   },
@@ -86913,7 +86913,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "축소하다, 삭감하다",
         "en": "Structured practice makes it easier to curtail difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 축소하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 축소한다 더 쉽게 만든다."
       }
     ]
   },
@@ -86931,7 +86931,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "오류, 실수",
         "en": "Keeping an error in mind makes long-term planning much clearer.",
-        "en_ko": "오류 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "오류를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -86967,7 +86967,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "군, 자치주",
         "en": "We discussed a county during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 군 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 군을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -86984,8 +86984,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "폭발적인, 폭발물",
-        "en": "We noticed a explosive contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 폭발적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, explosive contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 폭발적인 대조를 알아차렸다."
       }
     ]
   },
@@ -87003,7 +87003,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "우울증, 불황",
         "en": "Keeping a depression in mind makes long-term planning much clearer.",
-        "en_ko": "우울증 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "우울증을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -87039,7 +87039,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "지진",
         "en": "We discussed an earthquake during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 지진 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 지진을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -87057,7 +87057,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "밝히다, 폭로하다",
         "en": "Structured practice makes it easier to disclose difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 밝히다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 밝히는다 더 쉽게 만든다."
       }
     ]
   },
@@ -87075,7 +87075,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "추파를 던지다",
         "en": "Our team decided to flirt the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 추파를 던지다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 추파를 던지았다/었다."
       }
     ]
   },
@@ -87129,7 +87129,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "계기, 척도, 측정하다",
         "en": "A clear gauge helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 계기 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 계기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -87148,7 +87148,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "보상하다, 상쇄하다",
         "en": "Our team decided to compensate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 보상하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 보상했다."
       }
     ]
   },
@@ -87166,7 +87166,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "퍼뜨리다, 보급하다",
         "en": "Careful analysis helps students disseminate complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 퍼뜨리다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 퍼뜨리는다."
       }
     ]
   },
@@ -87202,7 +87202,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "소비, 섭취",
         "en": "A clear consumption helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 소비 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 소비가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -87220,7 +87220,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "난쟁이, 왜소하게 만들다",
         "en": "Keeping a dwarf in mind makes long-term planning much clearer.",
-        "en_ko": "난쟁이 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "난쟁이를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -87256,7 +87256,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "창조, 창작물",
         "en": "We discussed a creation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 창조 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 창조를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -87273,8 +87273,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "불안감을 주는, 충격적인",
-        "en": "We noticed a disturbing contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 불안감을 주는 대조를 알아차렸다."
+        "en": "We noticed a distinct, disturbing contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 불안감을 주는 대조를 알아차렸다."
       }
     ]
   },
@@ -87310,7 +87310,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "나무 상자",
         "en": "The author explained how a crate shapes modern decision-making.",
-        "en_ko": "글쓴이는 나무 상자 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 나무 상자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -87328,7 +87328,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "낙담시키다, 막다",
         "en": "Yesterday afternoon, the committee discouraged the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 낙담시키다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 낙담시키았다/었다."
       }
     ]
   },
@@ -87345,8 +87345,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "민족의, 인종의",
-        "en": "We noticed a ethnic contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 민족의 대조를 알아차렸다."
+        "en": "We noticed a distinct, ethnic contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 민족의 대조를 알아차렸다."
       }
     ]
   },
@@ -87364,7 +87364,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "일관성, 농도",
         "en": "Keeping a consistency in mind makes long-term planning much clearer.",
-        "en_ko": "일관성 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "일관성을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -87382,7 +87382,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "파견하다, 발송하다",
         "en": "Careful analysis helps students dispatch complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 파견하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 파견한다."
       }
     ]
   },
@@ -87400,7 +87400,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "입대하다, 협력을 얻다",
         "en": "Yesterday afternoon, the committee enlisted the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 입대하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 입대했다."
       }
     ]
   },
@@ -87418,7 +87418,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "오염시키다",
         "en": "Structured practice makes it easier to contaminate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 오염시키다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 오염시키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -87436,7 +87436,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "속이다, 기만하다",
         "en": "Our team decided to deceive the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 속이다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 속이았다/었다."
       }
     ]
   },
@@ -87472,7 +87472,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "조언, 상담, 변호인",
         "en": "We discussed a counsel during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 조언 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 조언을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -87490,7 +87490,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "졸다",
         "en": "Structured practice makes it easier to doze difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 졸다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 졸는다 더 쉽게 만든다."
       }
     ]
   },
@@ -87508,7 +87508,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "흥분, 설렘",
         "en": "Keeping an excitement in mind makes long-term planning much clearer.",
-        "en_ko": "흥분 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "흥분을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -87526,7 +87526,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "털어놓다, 신뢰하다",
         "en": "Careful analysis helps students confide complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 털어놓다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 털어놓는다."
       }
     ]
   },
@@ -87544,7 +87544,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기쁨, 즐겁게 하다",
         "en": "We discussed a delight during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 기쁨 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 기쁨을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -87561,8 +87561,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "전체의, 온전한",
-        "en": "We noticed a entire contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 전체의 대조를 알아차렸다."
+        "en": "We noticed a distinct, entire contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 전체의 대조를 알아차렸다."
       }
     ]
   },
@@ -87580,7 +87580,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "맥락, 문맥, 상황",
         "en": "Keeping a context in mind makes long-term planning much clearer.",
-        "en_ko": "맥락 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "맥락을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -87617,7 +87617,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "변동하다, 오르내리다",
         "en": "Yesterday afternoon, the committee fluctuated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 변동하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 변동했다."
       }
     ]
   },
@@ -87634,8 +87634,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "비범한, 놀라운",
-        "en": "We noticed a extraordinary contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 비범한 대조를 알아차렸다."
+        "en": "We noticed a distinct, extraordinary contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 비범한 대조를 알아차렸다."
       }
     ]
   },
@@ -87653,7 +87653,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "고백, 자백",
         "en": "Keeping a confession in mind makes long-term planning much clearer.",
-        "en_ko": "고백 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "고백을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -87689,7 +87689,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "선거",
         "en": "We discussed an election during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 선거 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 선거를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -87707,7 +87707,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "유전학",
         "en": "Tracking genetics helps spot patterns that are easy to miss.",
-        "en_ko": "유전학 추적하면 놓치기 쉬운 패턴을 찾아내는 데 도움이 된다."
+        "en_ko": "유전학을 추적하면 놓치기 쉬운 패턴을 찾아내는 데 도움이 된다."
       }
     ]
   },
@@ -87725,7 +87725,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "구기다, 찌그러지다",
         "en": "Our team decided to crumple the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 구기다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 구기았다/었다."
       }
     ]
   },
@@ -87743,7 +87743,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "확대하다, 확장하다",
         "en": "Careful analysis helps students enlarge complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 확대하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 확대한다."
       }
     ]
   },
@@ -87779,7 +87779,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "대화하다, 정반대",
         "en": "Structured practice makes it easier to converse difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 대화하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 대화한다 더 쉽게 만든다."
       }
     ]
   },
@@ -87797,7 +87797,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "들어 올리다, 높이다",
         "en": "Our team decided to elevate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 들어 올리다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 들어 올리았다/었다."
       }
     ]
   },
@@ -87815,7 +87815,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "거주자",
         "en": "The author explained how a dweller shapes modern decision-making.",
-        "en_ko": "글쓴이는 거주자 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 거주자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -87833,7 +87833,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "빵 부스러기",
         "en": "We discussed a crumb during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 빵 부스러기 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 빵 부스러기를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -87850,8 +87850,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "극단적인, 극도의",
-        "en": "We noticed a extreme contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 극단적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, extreme contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 극단적인 대조를 알아차렸다."
       }
     ]
   },
@@ -87905,7 +87905,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "권한을 주다, 힘을 실어 주다",
         "en": "Yesterday afternoon, the committee empowerred the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 권한을 주다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 권한을 주었다."
       }
     ]
   },
@@ -87923,7 +87923,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "차별하다, 구별하다",
         "en": "Structured practice makes it easier to discriminate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 차별하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 차별한다 더 쉽게 만든다."
       }
     ]
   },
@@ -87977,7 +87977,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "배달, 전달, 출산",
         "en": "We discussed a delivery during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 배달 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 배달을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -87995,7 +87995,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "국경, 개척지, 최전선",
         "en": "A clear frontier helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 국경 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 국경이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -88013,7 +88013,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "갈등, 충돌, 상충하다",
         "en": "Keeping a conflict in mind makes long-term planning much clearer.",
-        "en_ko": "갈등 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "갈등을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -88031,7 +88031,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "차별, 식별력",
         "en": "The author explained how a discrimination shapes modern decision-making.",
-        "en_ko": "글쓴이는 차별 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 차별이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -88049,7 +88049,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "플루트",
         "en": "We discussed a flute during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 플루트 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 플루트를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -88067,7 +88067,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "갈망하다, 열망하다",
         "en": "Structured practice makes it easier to crave difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 갈망하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 갈망한다 더 쉽게 만든다."
       }
     ]
   },
@@ -88085,7 +88085,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "감소하다, 줄어들다, 감소",
         "en": "Our team decided to decrease the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 감소하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 감소했다."
       }
     ]
   },
@@ -88121,7 +88121,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "건설하다, 구성하다",
         "en": "Yesterday afternoon, the committee constructed the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 건설하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 건설했다."
       }
     ]
   },
@@ -88139,7 +88139,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "기죽게 하다",
         "en": "Structured practice makes it easier to daunt difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 기죽게 하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 기죽게 한다 더 쉽게 만든다."
       }
     ]
   },
@@ -88157,7 +88157,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "형식, 포맷",
         "en": "Keeping a format in mind makes long-term planning much clearer.",
-        "en_ko": "형식 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "형식을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -88175,7 +88175,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "고안하다, 꾀하다",
         "en": "Careful analysis helps students contrive complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 고안하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 고안한다."
       }
     ]
   },
@@ -88210,8 +88210,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "근본적인, 기본적인",
-        "en": "We noticed a fundamental contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 근본적인 대조를 알아차렸다."
+        "en": "We noticed a distinct, fundamental contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 근본적인 대조를 알아차렸다."
       }
     ]
   },
@@ -88265,7 +88265,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "균류, 곰팡이",
         "en": "We discussed a fungi during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 균류 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 균류를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -88283,7 +88283,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "세우다, 똑바로 선",
         "en": "Structured practice makes it easier to erect difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 세우다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 세우는다 더 쉽게 만든다."
       }
     ]
   },
@@ -88301,7 +88301,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "변장하다, 숨기다, 변장",
         "en": "Our team decided to disguise the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 변장하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 변장했다."
       }
     ]
   },
@@ -88319,7 +88319,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "교육과정, 커리큘럼",
         "en": "The author explained how a curriculum shapes modern decision-making.",
-        "en_ko": "글쓴이는 교육과정 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 교육과정이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -88355,7 +88355,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "의존, 의지",
         "en": "A clear dependence helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 의존 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 의존이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -88373,7 +88373,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "쓰레기",
         "en": "Keeping a garbage in mind makes long-term planning much clearer.",
-        "en_ko": "쓰레기 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "쓰레기를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -88409,7 +88409,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "구별하다, 식별하다",
         "en": "Yesterday afternoon, the committee distinguished the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 구별하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 구별했다."
       }
     ]
   },
@@ -88427,7 +88427,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "회의, 학회",
         "en": "A clear conference helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 회의 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 회의가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -88481,7 +88481,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "살금살금 기어가다",
         "en": "Yesterday afternoon, the committee creeped the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 살금살금 기어가다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 살금살금 기어가았다."
       }
     ]
   },
@@ -88499,7 +88499,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "향기",
         "en": "A clear fragrance helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 향기 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 향기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -88517,7 +88517,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "공작",
         "en": "Keeping a duke in mind makes long-term planning much clearer.",
-        "en_ko": "공작 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "공작을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -88571,7 +88571,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "진단하다",
         "en": "Structured practice makes it easier to diagnose difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 진단하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 진단한다 더 쉽게 만든다."
       }
     ]
   },
@@ -88589,7 +88589,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "참여하다, 사로잡다, 약혼하다",
         "en": "Our team decided to engage the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 참여하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 참여했다."
       }
     ]
   },
@@ -88643,7 +88643,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "빵 껍질, 지각",
         "en": "A clear crust helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 빵 껍질 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 빵 껍질이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -88679,7 +88679,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "어두워지다",
         "en": "Careful analysis helps students darken complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 어두워지다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 어두워지는다."
       }
     ]
   },
@@ -88697,7 +88697,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "효과, 영향, 결과",
         "en": "We discussed an effect during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 효과 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 효과를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -88714,8 +88714,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "화려한, 대담한",
-        "en": "We noticed a flamboyant contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 화려한 대조를 알아차렸다."
+        "en": "We noticed a distinct, flamboyant contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 화려한 대조를 알아차렸다."
       }
     ]
   },
@@ -88751,7 +88751,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "주장하다, 다투다",
         "en": "Careful analysis helps students contend complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 주장하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 주장한다."
       }
     ]
   },
@@ -88769,7 +88769,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "붉어지다, 물을 내리다",
         "en": "Yesterday afternoon, the committee flushed the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 붉어지다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 붉어지았다/었다."
       }
     ]
   },
@@ -88787,7 +88787,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "도랑, 버리다",
         "en": "A clear ditch helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 도랑 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 도랑이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -88823,7 +88823,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "이용하다, 착취하다, 위업",
         "en": "Careful analysis helps students exploit complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 이용하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 이용한다."
       }
     ]
   },
@@ -88841,7 +88841,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "담그다, 하락하다",
         "en": "Yesterday afternoon, the committee dipped the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 담그다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 담그았다/었다."
       }
     ]
   },
@@ -88859,7 +88859,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "제약하다, 강요하다",
         "en": "Structured practice makes it easier to constrain difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 제약하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 제약한다 더 쉽게 만든다."
       }
     ]
   },
@@ -88877,7 +88877,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "유전자",
         "en": "Keeping a gene in mind makes long-term planning much clearer.",
-        "en_ko": "유전자 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "유전자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -88895,7 +88895,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "빗나가게 하다, 막다",
         "en": "Careful analysis helps students deflect complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 빗나가게 하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 빗나가게 한다."
       }
     ]
   },
@@ -88913,7 +88913,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "우주",
         "en": "New cosmos often emerge as technology reshapes daily routines.",
-        "en_ko": "기술이 일상을 재편하면서 새로운 우주 종종 생겨난다."
+        "en_ko": "기술이 일상을 재편하면서 새로운 우주가 종종 생겨난다."
       }
     ]
   },
@@ -88931,7 +88931,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "침식하다, 약화시키다",
         "en": "Structured practice makes it easier to erode difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 침식하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 침식한다 더 쉽게 만든다."
       }
     ]
   },
@@ -88949,7 +88949,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "초안, 징병, 초안을 작성하다",
         "en": "Keeping a draft in mind makes long-term planning much clearer.",
-        "en_ko": "초안 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "초안을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -88985,7 +88985,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "풍요롭게 하다, 질을 높이다",
         "en": "Yesterday afternoon, the committee enriched the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 풍요롭게 하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 풍요롭게 했다."
       }
     ]
   },
@@ -89003,7 +89003,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "싫어하다, 반감",
         "en": "Structured practice makes it easier to dislike difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 싫어하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 싫어한다 더 쉽게 만든다."
       }
     ]
   },
@@ -89021,7 +89021,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "통화, 화폐, 통용",
         "en": "Keeping a currency in mind makes long-term planning much clearer.",
-        "en_ko": "통화 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "통화를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -89039,7 +89039,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "고용, 취업",
         "en": "The author explained how an employment shapes modern decision-making.",
-        "en_ko": "글쓴이는 고용 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 고용이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -89057,7 +89057,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "탐정, 형사",
         "en": "We discussed a detective during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 탐정 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 탐정을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -89075,7 +89075,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "산호",
         "en": "A clear coral helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 산호 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 산호가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -89093,7 +89093,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "발생시키다, 만들어 내다",
         "en": "Our team decided to generate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 발생시키다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 발생시키았다/었다."
       }
     ]
   },
@@ -89129,7 +89129,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "신조, 교리",
         "en": "We discussed a creed during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 신조 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 신조를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -89147,7 +89147,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "살, 육체, 과육",
         "en": "A clear flesh helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 살 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 살이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -89165,7 +89165,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "고통, 괴로움, 괴롭히다",
         "en": "Keeping a distress in mind makes long-term planning much clearer.",
-        "en_ko": "고통 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "고통을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -89183,7 +89183,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "심사숙고하다, 응시하다",
         "en": "Careful analysis helps students contemplate complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 심사숙고하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 심사숙고한다."
       }
     ]
   },
@@ -89201,7 +89201,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "가능하게 하다",
         "en": "Yesterday afternoon, the committee enabled the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 가능하게 하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 가능하게 했다."
       }
     ]
   },
@@ -89219,7 +89219,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "사라지다, 낭비하다",
         "en": "Structured practice makes it easier to dissipate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 사라지다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 사라지는다 더 쉽게 만든다."
       }
     ]
   },
@@ -89273,7 +89273,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "부서, 학과, 백화점",
         "en": "We discussed a department during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 부서 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 부서를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -89291,7 +89291,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "비난하다, 선고를 내리다",
         "en": "Structured practice makes it easier to condemn difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 비난하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 비난한다 더 쉽게 만든다."
       }
     ]
   },
@@ -89309,7 +89309,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "세균, 싹",
         "en": "Keeping a germ in mind makes long-term planning much clearer.",
-        "en_ko": "세균 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "세균을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -89327,7 +89327,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "끌어내다, 유래하다",
         "en": "Careful analysis helps students derive complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 끌어내다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 끌어내는다."
       }
     ]
   },
@@ -89345,7 +89345,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대립, 대치",
         "en": "We discussed a confrontation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 대립 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 대립을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -89363,7 +89363,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "집중하다, 초점",
         "en": "Structured practice makes it easier to focus difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 집중하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 집중한다 더 쉽게 만든다."
       }
     ]
   },
@@ -89381,7 +89381,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "해체되다, 산산조각 나다",
         "en": "Our team decided to disintegrate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 해체되다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 해체됐다."
       }
     ]
   },
@@ -89417,7 +89417,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "실험, 실험하다",
         "en": "We discussed an experiment during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 실험 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 실험을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -89435,7 +89435,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "토론, 논의",
         "en": "A clear discussion helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 토론 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 토론이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -89471,7 +89471,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "분출하다, 폭발하다",
         "en": "Careful analysis helps students erupt complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 분출하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 분출한다."
       }
     ]
   },
@@ -89507,7 +89507,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "모순, 반박",
         "en": "A clear contradiction helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 모순 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 모순이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -89525,7 +89525,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "화석",
         "en": "Keeping a fossil in mind makes long-term planning much clearer.",
-        "en_ko": "화석 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "화석을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -89543,7 +89543,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "전시하다, 드러내다, 화면",
         "en": "Careful analysis helps students display complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 전시하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 전시한다."
       }
     ]
   },
@@ -89561,7 +89561,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "사유지, 부동산, 재산",
         "en": "We discussed an estate during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 사유지 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 사유지를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -89579,7 +89579,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "좌절시키다",
         "en": "Structured practice makes it easier to frustrate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 좌절시키다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 좌절시키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -89615,7 +89615,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "전시하다, 보이다, 전시품",
         "en": "Careful analysis helps students exhibit complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 전시하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 전시한다."
       }
     ]
   },
@@ -89633,7 +89633,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "무리, 갱단",
         "en": "We discussed a gang during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 무리 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 무리를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -89650,8 +89650,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "음울한, 참담한",
-        "en": "We noticed a dismal contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 음울한 대조를 알아차렸다."
+        "en": "We noticed a distinct, dismal contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 음울한 대조를 알아차렸다."
       }
     ]
   },
@@ -89669,7 +89669,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대사관",
         "en": "Keeping an embassy in mind makes long-term planning much clearer.",
-        "en_ko": "대사관 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "대사관을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -89687,7 +89687,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "전달하다, 운반하다",
         "en": "Careful analysis helps students convey complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 전달하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 전달한다."
       }
     ]
   },
@@ -89723,7 +89723,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "제정하다, 상연하다",
         "en": "Structured practice makes it easier to enact difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 제정하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 제정한다 더 쉽게 만든다."
       }
     ]
   },
@@ -89741,7 +89741,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "환상, 공상",
         "en": "Keeping a fantasy in mind makes long-term planning much clearer.",
-        "en_ko": "환상 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "환상을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -89759,7 +89759,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "개발자",
         "en": "The author explained how a developer shapes modern decision-making.",
-        "en_ko": "글쓴이는 개발자 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 개발자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -89777,7 +89777,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "증거, 근거",
         "en": "We discussed an evidence during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 증거 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 증거를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -89795,7 +89795,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "깔때기, 집중시키다",
         "en": "A clear funnel helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 깔때기 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 깔때기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -89831,7 +89831,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "향상시키다, 높이다",
         "en": "Careful analysis helps students enhance complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 향상시키다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 향상시키는다."
       }
     ]
   },
@@ -89849,7 +89849,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "신호, 단서",
         "en": "We discussed a cue during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 신호 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 신호를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -89866,8 +89866,8 @@ window.WORDS_DATA = [
       {
         "pos": "형용사",
         "ko": "부족한, 결함이 있는",
-        "en": "We noticed a deficient contrast between the two explanations.",
-        "en_ko": "우리는 두 설명 사이의 부족한 대조를 알아차렸다."
+        "en": "We noticed a distinct, deficient contrast between the two explanations.",
+        "en_ko": "우리는 두 설명 사이에 뚜렷하고 부족한 대조를 알아차렸다."
       }
     ]
   },
@@ -89885,7 +89885,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "수필, 에세이, 소논문",
         "en": "Keeping an essay in mind makes long-term planning much clearer.",
-        "en_ko": "수필 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "수필을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -89903,7 +89903,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "융합하다, 퓨즈",
         "en": "Careful analysis helps students fuse complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 융합하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 융합한다."
       }
     ]
   },
@@ -89921,7 +89921,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "분별하다, 알아차리다",
         "en": "Yesterday afternoon, the committee discerned the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 분별하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 분별했다."
       }
     ]
   },
@@ -89939,7 +89939,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "조사하다, 검토하다, 진찰하다",
         "en": "Structured practice makes it easier to examine difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 조사하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 조사한다 더 쉽게 만든다."
       }
     ]
   },
@@ -89957,7 +89957,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "몰수당하다, 상실하다",
         "en": "Our team decided to forfeit the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 몰수당하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 몰수당했다."
       }
     ]
   },
@@ -89975,7 +89975,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "차원, 크기, 측면",
         "en": "The author explained how a dimension shapes modern decision-making.",
-        "en_ko": "글쓴이는 차원 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 차원이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -89993,7 +89993,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "존경, 존중하다",
         "en": "We discussed an esteem during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 존경 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 존경을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -90011,7 +90011,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "야단법석, 소란",
         "en": "A clear fuss helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 야단법석 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 야단법석이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -90029,7 +90029,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "벗어나다, 일탈하다",
         "en": "Our team decided to deviate the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 벗어나다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 벗어나았다."
       }
     ]
   },
@@ -90047,7 +90047,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "우아함",
         "en": "The author explained how an elegance shapes modern decision-making.",
-        "en_ko": "글쓴이는 우아함 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 우아함이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -90065,7 +90065,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "협력하다, 협동하다",
         "en": "Yesterday afternoon, the committee cooperated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 협력하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 협력했다."
       }
     ]
   },
@@ -90083,7 +90083,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "명명하다",
         "en": "Structured practice makes it easier to denominate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 명명하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 명명한다 더 쉽게 만든다."
       }
     ]
   },
@@ -90101,7 +90101,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "에티켓, 예의범절",
         "en": "Keeping an etiquette in mind makes long-term planning much clearer.",
-        "en_ko": "에티켓 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "에티켓을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -90119,7 +90119,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "작별, 작별 인사",
         "en": "The author explained how a farewell shapes modern decision-making.",
-        "en_ko": "글쓴이는 작별 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 작별이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -90137,7 +90137,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "장애, 무능력",
         "en": "We discussed a disability during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 장애 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 장애를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -90155,7 +90155,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "배출, 방출",
         "en": "A clear emission helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 배출 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 배출이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -90173,7 +90173,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "건설, 공사, 구조",
         "en": "Keeping a construction in mind makes long-term planning much clearer.",
-        "en_ko": "건설 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "건설을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -90191,7 +90191,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "묘사하다, 그리다",
         "en": "Careful analysis helps students depict complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 묘사하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 묘사한다."
       }
     ]
   },
@@ -90209,7 +90209,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "공감, 감정 이입",
         "en": "We discussed an empathy during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 공감 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 공감을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -90227,7 +90227,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "납득시키다, 확신시키다",
         "en": "Structured practice makes it easier to convince difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 납득시키다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 납득시키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -90245,7 +90245,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기부자, 기증자",
         "en": "Keeping a donor in mind makes long-term planning much clearer.",
-        "en_ko": "기부자 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "기부자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -90263,7 +90263,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "버리다, 저버리다",
         "en": "Careful analysis helps students forsake complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 버리다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 버리는다."
       }
     ]
   },
@@ -90281,7 +90281,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "주름, 접힌 자국",
         "en": "We discussed a crease during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 주름 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 주름을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -90299,7 +90299,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "다운로드하다, 내려받다",
         "en": "Structured practice makes it easier to download difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 다운로드하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 다운로드한다 더 쉽게 만든다."
       }
     ]
   },
@@ -90317,7 +90317,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "마찰, 불화",
         "en": "Keeping a friction in mind makes long-term planning much clearer.",
-        "en_ko": "마찰 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "마찰을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -90335,7 +90335,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기여자, 기고가",
         "en": "The author explained how a contributor shapes modern decision-making.",
-        "en_ko": "글쓴이는 기여자 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 기여자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -90353,7 +90353,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "문서화, 기록 자료",
         "en": "We discussed a documentation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 문서화 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 문서화를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -90371,7 +90371,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "등록하다, 입학하다",
         "en": "Structured practice makes it easier to enroll difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 등록하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 등록한다 더 쉽게 만든다."
       }
     ]
   },
@@ -90389,7 +90389,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "위조",
         "en": "Keeping a forgery in mind makes long-term planning much clearer.",
-        "en_ko": "위조 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "위조를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -90407,7 +90407,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "배수하다, 고갈시키다, 배수구",
         "en": "Careful analysis helps students drain complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 배수하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 배수한다."
       }
     ]
   },
@@ -90425,7 +90425,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "과장하다",
         "en": "Yesterday afternoon, the committee exaggerated the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 과장하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 과장했다."
       }
     ]
   },
@@ -90443,7 +90443,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "페리, 연락선",
         "en": "A clear ferry helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 페리 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 페리가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -90461,7 +90461,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "돌진하다, 대시",
         "en": "Our team decided to dash the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 돌진하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 돌진했다."
       }
     ]
   },
@@ -90479,7 +90479,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "끈, 전선",
         "en": "The author explained how a cord shapes modern decision-making.",
-        "en_ko": "글쓴이는 끈 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 끈이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -90497,7 +90497,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "끄다, 소멸시키다",
         "en": "Yesterday afternoon, the committee extinguished the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 끄다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 끄았다/었다."
       }
     ]
   },
@@ -90515,7 +90515,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "황폐화시키다, 큰 충격을 주다",
         "en": "Structured practice makes it easier to devastate difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 황폐화시키다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 황폐화시키는다 더 쉽게 만든다."
       }
     ]
   },
@@ -90533,7 +90533,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "시설, 편의, 재능",
         "en": "Keeping a facility in mind makes long-term planning much clearer.",
-        "en_ko": "시설 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "시설을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -90551,7 +90551,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "깨달음, 계몽",
         "en": "The author explained how an enlightenment shapes modern decision-making.",
-        "en_ko": "글쓴이는 깨달음 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 깨달음이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -90569,7 +90569,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "시연, 입증, 시위",
         "en": "We discussed a demonstration during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 시연 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 시연을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -90587,7 +90587,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "전환하다, 개조하다",
         "en": "Structured practice makes it easier to convert difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 전환하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 전환한다 더 쉽게 만든다."
       }
     ]
   },
@@ -90605,7 +90605,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "보장하다, 반드시 ~하게 하다",
         "en": "Our team decided to ensure the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 보장하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 보장했다."
       }
     ]
   },
@@ -90623,7 +90623,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "지정하다, 지명하다",
         "en": "Careful analysis helps students designate complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 지정하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 지정한다."
       }
     ]
   },
@@ -90641,7 +90641,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "논쟁, 주장",
         "en": "We discussed a contention during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 논쟁 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 논쟁을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -90659,7 +90659,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "피하다, 회피하다",
         "en": "Structured practice makes it easier to evade difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 피하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 피한다 더 쉽게 만든다."
       }
     ]
   },
@@ -90677,7 +90677,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "삭제하다, 지우다",
         "en": "Our team decided to delete the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 삭제하다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 삭제했다."
       }
     ]
   },
@@ -90695,7 +90695,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "제한하다, 가두다",
         "en": "Careful analysis helps students confine complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 제한하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 제한한다."
       }
     ]
   },
@@ -90713,7 +90713,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "강조, 중점",
         "en": "We discussed an emphasis during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 강조 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 강조를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -90731,7 +90731,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "일축하다, 해고하다, 해산시키다",
         "en": "Structured practice makes it easier to dismiss difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 일축하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 일축한다 더 쉽게 만든다."
       }
     ]
   },
@@ -90749,7 +90749,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "위업, 공적",
         "en": "Keeping a feat in mind makes long-term planning much clearer.",
-        "en_ko": "위업 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "위업을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -90767,7 +90767,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "방정식, 동일시",
         "en": "The author explained how an equation shapes modern decision-making.",
-        "en_ko": "글쓴이는 방정식 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 방정식이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -90785,7 +90785,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "걸치다, 휘장",
         "en": "Yesterday afternoon, the committee draped the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 걸치다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 걸치았다/었다."
       }
     ]
   },
@@ -90803,7 +90803,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "연맹, 연합",
         "en": "A clear federation helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 연맹 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 연맹이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -90821,7 +90821,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "끼워 넣다, 깊이 새기다",
         "en": "Our team decided to embed the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 끼워 넣다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 끼워 넣았다/었다."
       }
     ]
   },
@@ -90839,7 +90839,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "다양화하다",
         "en": "Careful analysis helps students diversify complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 다양화하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 다양화한다."
       }
     ]
   },
@@ -90857,7 +90857,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기업, 법인",
         "en": "We discussed a corporation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 기업 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 기업을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -90875,7 +90875,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "만료되다, 숨을 거두다",
         "en": "Structured practice makes it easier to expire difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 만료되다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 만료된다 더 쉽게 만든다."
       }
     ]
   },
@@ -90893,7 +90893,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "불일치, 차이",
         "en": "Keeping a discrepancy in mind makes long-term planning much clearer.",
-        "en_ko": "불일치 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "불일치를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -90911,7 +90911,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "저작권",
         "en": "The author explained how a copyright shapes modern decision-making.",
-        "en_ko": "글쓴이는 저작권 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 저작권이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -90929,7 +90929,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "나타나다, 드러나다",
         "en": "Yesterday afternoon, the committee emerged the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 나타나다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 나타나았다."
       }
     ]
   },
@@ -90947,7 +90947,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "철거하다, 파괴하다",
         "en": "Structured practice makes it easier to demolish difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 철거하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 철거한다 더 쉽게 만든다."
       }
     ]
   },
@@ -90965,7 +90965,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "구성 요소, 유권자",
         "en": "Keeping a constituent in mind makes long-term planning much clearer.",
-        "en_ko": "구성 요소 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "구성 요소를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -90983,7 +90983,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "연장, 확대, 내선",
         "en": "The author explained how an extension shapes modern decision-making.",
-        "en_ko": "글쓴이는 연장 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 연장이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91001,7 +91001,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "분해되다, 부패하다",
         "en": "Yesterday afternoon, the committee decomposed the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 분해되다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 분해됐다."
       }
     ]
   },
@@ -91019,7 +91019,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "의회, 위원회",
         "en": "A clear council helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 의회 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 의회가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -91037,7 +91037,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "뛰어나다, 능가하다",
         "en": "Our team decided to excel the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 뛰어나다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 뛰어나았다."
       }
     ]
   },
@@ -91055,7 +91055,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "고갈시키다, 격감시키다",
         "en": "Careful analysis helps students deplete complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 고갈시키다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 고갈시키는다."
       }
     ]
   },
@@ -91073,7 +91073,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "정복, 극복",
         "en": "We discussed a conquest during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 정복 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 정복을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91091,7 +91091,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "배제하다, 제외하다",
         "en": "Structured practice makes it easier to exclude difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 배제하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 배제한다 더 쉽게 만든다."
       }
     ]
   },
@@ -91109,7 +91109,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "이슬",
         "en": "Keeping a dew in mind makes long-term planning much clearer.",
-        "en_ko": "이슬 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "이슬을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91127,7 +91127,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "동의, 허락, 동의하다",
         "en": "The author explained how a consent shapes modern decision-making.",
-        "en_ko": "글쓴이는 동의 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 동의가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91145,7 +91145,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "도망자",
         "en": "We discussed a fugitive during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 도망자 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 도망자를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91163,7 +91163,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "식사하다",
         "en": "Structured practice makes it easier to dine difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 식사하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 식사한다 더 쉽게 만든다."
       }
     ]
   },
@@ -91181,7 +91181,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "찬장",
         "en": "Keeping a cupboard in mind makes long-term planning much clearer.",
-        "en_ko": "찬장 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "찬장을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91199,7 +91199,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "경제, 절약",
         "en": "The author explained how an economy shapes modern decision-making.",
-        "en_ko": "글쓴이는 경제 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 경제가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91217,7 +91217,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "경멸하다, 얕보다",
         "en": "Yesterday afternoon, the committee despised the key proposal.",
-        "en_ko": "어제 오후 위원회는 핵심 제안을 경멸하다."
+        "en_ko": "어제 오후 위원회는 핵심 제안을 경멸했다."
       }
     ]
   },
@@ -91235,7 +91235,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결합, 접속사",
         "en": "A clear conjunction helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 결합 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 결합이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -91253,7 +91253,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "사설, 편집의",
         "en": "Keeping an editorial in mind makes long-term planning much clearer.",
-        "en_ko": "사설 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "사설을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91271,7 +91271,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "독재자",
         "en": "The author explained how a dictator shapes modern decision-making.",
-        "en_ko": "글쓴이는 독재자 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 독재자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91289,7 +91289,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "위기",
         "en": "We discussed a crisis during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 위기 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 위기를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91307,7 +91307,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "일식, 월식, 빛을 잃게 하다",
         "en": "A clear eclipse helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 일식 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 일식이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -91325,7 +91325,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "퍼뜨리다, 확산시키다",
         "en": "Our team decided to diffuse the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 퍼뜨리다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 퍼뜨리았다/었다."
       }
     ]
   },
@@ -91343,7 +91343,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "임업",
         "en": "The author explained how a forestry shapes modern decision-making.",
-        "en_ko": "글쓴이는 임업 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 임업이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91361,7 +91361,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "소득, 수익",
         "en": "New earnings often emerge as technology reshapes daily routines.",
-        "en_ko": "기술이 일상을 재편하면서 새로운 소득 종종 생겨난다."
+        "en_ko": "기술이 일상을 재편하면서 새로운 소득이 종종 생겨난다."
       }
     ]
   },
@@ -91379,7 +91379,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "소화하다, 이해하다, 요약",
         "en": "Structured practice makes it easier to digest difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 소화하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 소화한다 더 쉽게 만든다."
       }
     ]
   },
@@ -91397,7 +91397,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "가맹점, 선거권",
         "en": "Keeping a franchise in mind makes long-term planning much clearer.",
-        "en_ko": "가맹점 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "가맹점을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91415,7 +91415,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "횡단보도, 건널목",
         "en": "The author explained how a crossing shapes modern decision-making.",
-        "en_ko": "글쓴이는 횡단보도 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 횡단보도가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91433,7 +91433,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "실망",
         "en": "We discussed a disappointment during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 실망 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 실망을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91451,7 +91451,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "정면, 겉모습",
         "en": "A clear facade helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 정면 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 정면이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -91469,7 +91469,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "편집자",
         "en": "Keeping an editor in mind makes long-term planning much clearer.",
-        "en_ko": "편집자 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "편집자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91487,7 +91487,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "배치하다, 효율적으로 사용하다",
         "en": "Careful analysis helps students deploy complex arguments clearly.",
-        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 배치하다 돕는다."
+        "en_ko": "꼼꼼한 분석은 학생들이 복잡한 논리를 명확히 배치한다."
       }
     ]
   },
@@ -91505,7 +91505,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "창조자, 창작자",
         "en": "We discussed a creator during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 창조자 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 창조자를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91523,7 +91523,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "본질, 정수",
         "en": "A clear essence helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 본질 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 본질이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -91541,7 +91541,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "끌다, 끌리다",
         "en": "Our team decided to drag the strategy before the final review.",
-        "en_ko": "우리 팀은 최종 검토 전에 전략을 끌다 결정했다."
+        "en_ko": "우리 팀은 최종 검토 전에 전략을 끌았다/었다."
       }
     ]
   },
@@ -91559,7 +91559,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "고정물, 붙박이 설비",
         "en": "The author explained how a fixture shapes modern decision-making.",
-        "en_ko": "글쓴이는 고정물 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 고정물이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91577,7 +91577,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "전기, 전력",
         "en": "We discussed an electricity during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 전기 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 전기를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91595,7 +91595,7 @@ window.WORDS_DATA = [
         "pos": "동사",
         "ko": "현혹하다, 속이다",
         "en": "Structured practice makes it easier to delude difficult passages.",
-        "en_ko": "체계적인 연습은 어려운 지문을 현혹하다 더 쉽게 만든다."
+        "en_ko": "체계적인 연습은 어려운 지문을 현혹한다 더 쉽게 만든다."
       }
     ]
   },
@@ -91613,7 +91613,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "공식, 처방, 방식",
         "en": "Keeping a formula in mind makes long-term planning much clearer.",
-        "en_ko": "공식 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "공식을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91631,7 +91631,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "장인, 공예가",
         "en": "The author explained how a craftsman shapes modern decision-making.",
-        "en_ko": "글쓴이는 장인 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 장인이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91649,7 +91649,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "악마",
         "en": "We discussed a demon during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 악마 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 악마를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91667,7 +91667,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기대, 예상",
         "en": "A clear expectation helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 기대 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 기대가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -91685,7 +91685,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "윤곽, 등고선",
         "en": "Keeping a contour in mind makes long-term planning much clearer.",
-        "en_ko": "윤곽 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "윤곽을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91703,7 +91703,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "반항, 도전",
         "en": "The author explained how a defiance shapes modern decision-making.",
-        "en_ko": "글쓴이는 반항 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 반항이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91721,7 +91721,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "탐험, 탐구",
         "en": "We discussed an exploration during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 탐험 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 탐험을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91739,7 +91739,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "원통, 실린더",
         "en": "A clear cylinder helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 원통 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 원통이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -91757,7 +91757,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "데이터, 자료",
         "en": "Keeping a data in mind makes long-term planning much clearer.",
-        "en_ko": "데이터 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "데이터를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91775,7 +91775,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "직원, 종업원",
         "en": "The author explained how an employee shapes modern decision-making.",
-        "en_ko": "글쓴이는 직원 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 직원이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91793,7 +91793,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "별자리",
         "en": "We discussed a constellation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 별자리 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 별자리를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91811,7 +91811,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "독재 정치",
         "en": "A clear dictatorship helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 독재 정치 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 독재 정치가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -91829,7 +91829,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "자아, 자존심",
         "en": "Keeping an ego in mind makes long-term planning much clearer.",
-        "en_ko": "자아 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "자아를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91847,7 +91847,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "계속, 연장",
         "en": "The author explained how a continuation shapes modern decision-making.",
-        "en_ko": "글쓴이는 계속 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 계속이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91865,7 +91865,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "적자, 부족액",
         "en": "We discussed a deficit during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 적자 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 적자를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91883,7 +91883,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "착취, 개발",
         "en": "A clear exploitation helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 착취 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 착취가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -91901,7 +91901,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "숙고, 명상",
         "en": "Keeping a contemplation in mind makes long-term planning much clearer.",
-        "en_ko": "숙고 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "숙고를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91919,7 +91919,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대표단, 위임",
         "en": "The author explained how a delegation shapes modern decision-making.",
-        "en_ko": "글쓴이는 대표단 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 대표단이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -91937,7 +91937,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "적, 반대자",
         "en": "We discussed a foe during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 적 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 적을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -91955,7 +91955,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기중기, 두루미",
         "en": "A clear crane helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 기중기 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 기중기가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -91973,7 +91973,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "원반, 디스크",
         "en": "Keeping a disk in mind makes long-term planning much clearer.",
-        "en_ko": "원반 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "원반을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -91991,7 +91991,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "소풍, 짧은 여행",
         "en": "The author explained how an excursion shapes modern decision-making.",
-        "en_ko": "글쓴이는 소풍 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 소풍이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92009,7 +92009,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "연락, 접촉, 연락하다",
         "en": "We discussed a contact during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 연락 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 연락을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92027,7 +92027,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기본값, 채무 불이행",
         "en": "A clear default helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 기본값 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 기본값이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92045,7 +92045,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "변동, 오르내림",
         "en": "Keeping a fluctuation in mind makes long-term planning much clearer.",
-        "en_ko": "변동 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "변동을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92063,7 +92063,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "수정, 결정체",
         "en": "The author explained how a crystal shapes modern decision-making.",
-        "en_ko": "글쓴이는 수정 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 수정이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92081,7 +92081,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "파괴",
         "en": "We discussed a destruction during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 파괴 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 파괴를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92099,7 +92099,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "등록, 입학",
         "en": "A clear enrollment helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 등록 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 등록이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92117,7 +92117,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "호기심",
         "en": "Keeping a curiosity in mind makes long-term planning much clearer.",
-        "en_ko": "호기심 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "호기심을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92135,7 +92135,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "장식, 장식품",
         "en": "The author explained how a decoration shapes modern decision-making.",
-        "en_ko": "글쓴이는 장식 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 장식이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92153,7 +92153,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "설명, 해명",
         "en": "We discussed an explanation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 설명 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 설명을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92171,7 +92171,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "협력, 협동",
         "en": "A clear cooperation helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 협력 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 협력이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92189,7 +92189,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결핍, 부족",
         "en": "Keeping a deficiency in mind makes long-term planning much clearer.",
-        "en_ko": "결핍 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "결핍을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92207,7 +92207,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "요소, 성분, 원소",
         "en": "The author explained how an element shapes modern decision-making.",
-        "en_ko": "글쓴이는 요소 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 요소가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92225,7 +92225,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "코르크",
         "en": "We discussed a cork during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 코르크 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 코르크를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92243,7 +92243,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "다이아몬드",
         "en": "A clear diamond helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 다이아몬드 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 다이아몬드가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92261,7 +92261,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "시대",
         "en": "Keeping an era in mind makes long-term planning much clearer.",
-        "en_ko": "시대 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "시대를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92279,7 +92279,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대유행, 열풍",
         "en": "The author explained how a craze shapes modern decision-making.",
-        "en_ko": "글쓴이는 대유행 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 대유행이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92297,7 +92297,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "지하 감옥",
         "en": "We discussed a dungeon during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 지하 감옥 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 지하 감옥을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92315,7 +92315,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "즐거움, 향유",
         "en": "A clear enjoyment helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 즐거움 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 즐거움이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92333,7 +92333,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "숭배, 이단",
         "en": "Keeping a cult in mind makes long-term planning much clearer.",
-        "en_ko": "숭배 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "숭배를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92351,7 +92351,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "구역, 지구, 지역",
         "en": "The author explained how a district shapes modern decision-making.",
-        "en_ko": "글쓴이는 구역 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 구역이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92369,7 +92369,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "노출, 폭로",
         "en": "We discussed an exposure during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 노출 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 노출을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92387,7 +92387,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "보도, 범위, 보상 범위",
         "en": "A clear coverage helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 보도 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 보도가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92405,7 +92405,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "감독, 이사, 책임자",
         "en": "Keeping a director in mind makes long-term planning much clearer.",
-        "en_ko": "감독 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "감독을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92423,7 +92423,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "생태학, 생태계",
         "en": "The author explained how an ecology shapes modern decision-making.",
-        "en_ko": "글쓴이는 생태학 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 생태학이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92441,7 +92441,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대회, 경쟁, 이의를 제기하다",
         "en": "We discussed a contest during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 대회 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 대회를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92459,7 +92459,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "경악, 실망",
         "en": "A clear dismay helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 경악 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 경악이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92477,7 +92477,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "감정, 정서",
         "en": "Keeping an emotion in mind makes long-term planning much clearer.",
-        "en_ko": "감정 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "감정을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92495,7 +92495,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "유창함",
         "en": "The author explained how a fluency shapes modern decision-making.",
-        "en_ko": "글쓴이는 유창함 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 유창함이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92513,7 +92513,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "절망, 절망하다",
         "en": "We discussed a despair during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 절망 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 절망을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92531,7 +92531,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기업가, 사업가",
         "en": "A clear entrepreneur helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 기업가 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 기업가가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92549,7 +92549,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "축하",
         "en": "Keeping a congratulation in mind makes long-term planning much clearer.",
-        "en_ko": "축하 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "축하를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92567,7 +92567,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "디저트, 후식",
         "en": "The author explained how a dessert shapes modern decision-making.",
-        "en_ko": "글쓴이는 디저트 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 디저트가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92585,7 +92585,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "멸종, 소멸",
         "en": "We discussed an extinction during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 멸종 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 멸종을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92603,7 +92603,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "비판, 비평",
         "en": "A clear criticism helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 비판 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 비판이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92621,7 +92621,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대리인, 부관",
         "en": "Keeping a deputy in mind makes long-term planning much clearer.",
-        "en_ko": "대리인 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "대리인을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92639,7 +92639,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "불화, 반목",
         "en": "The author explained how a feud shapes modern decision-making.",
-        "en_ko": "글쓴이는 불화 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 불화가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92657,7 +92657,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "경작, 배양",
         "en": "We discussed a cultivation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 경작 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 경작을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92675,7 +92675,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기부, 기증",
         "en": "A clear donation helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 기부 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 기부가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92693,7 +92693,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "화물, 화물 운송",
         "en": "Keeping a freight in mind makes long-term planning much clearer.",
-        "en_ko": "화물 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "화물을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92711,7 +92711,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "관대함, 너그러움",
         "en": "The author explained how a generosity shapes modern decision-making.",
-        "en_ko": "글쓴이는 관대함 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 관대함이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92729,7 +92729,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "경멸, 멸시하다",
         "en": "We discussed a disdain during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 경멸 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 경멸을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92747,7 +92747,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "경제학자",
         "en": "A clear economist helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 경제학자 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 경제학자가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92765,7 +92765,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "비료",
         "en": "Keeping a fertilizer in mind makes long-term planning much clearer.",
-        "en_ko": "비료 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "비료를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92783,7 +92783,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "복용량, 1회분",
         "en": "The author explained how a dose shapes modern decision-making.",
-        "en_ko": "글쓴이는 복용량 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 복용량이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92801,7 +92801,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "출현, 발생",
         "en": "We discussed an emergence during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 출현 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 출현을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92819,7 +92819,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "자격, 신임장",
         "en": "A clear credential helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 자격 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 자격이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92837,7 +92837,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "다큐멘터리",
         "en": "Keeping a documentary in mind makes long-term planning much clearer.",
-        "en_ko": "다큐멘터리 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "다큐멘터리를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92855,7 +92855,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "수비대, 주둔지",
         "en": "The author explained how a garrison shapes modern decision-making.",
-        "en_ko": "글쓴이는 수비대 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 수비대가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92873,7 +92873,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "소비자",
         "en": "We discussed a consumer during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 소비자 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 소비자를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92891,7 +92891,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "유제품, 낙농업",
         "en": "A clear dairy helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 유제품 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 유제품이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92909,7 +92909,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "오류, 그릇된 믿음",
         "en": "Keeping a fallacy in mind makes long-term planning much clearer.",
-        "en_ko": "오류 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "오류를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92927,7 +92927,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "시신",
         "en": "The author explained how a corpse shapes modern decision-making.",
-        "en_ko": "글쓴이는 시신 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 시신이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -92945,7 +92945,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "다양성",
         "en": "We discussed a diversity during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 다양성 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 다양성을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -92963,7 +92963,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "엘리트, 정예",
         "en": "A clear elite helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 엘리트 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 엘리트가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -92981,7 +92981,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "정복자",
         "en": "Keeping a conqueror in mind makes long-term planning much clearer.",
-        "en_ko": "정복자 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "정복자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -92999,7 +92999,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "드라마, 연극, 극적인 사건",
         "en": "The author explained how a drama shapes modern decision-making.",
-        "en_ko": "글쓴이는 드라마 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 드라마가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93017,7 +93017,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "건강, 적합성",
         "en": "We discussed a fitness during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 건강 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 건강을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93035,7 +93035,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "진화, 발전",
         "en": "A clear evolution helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 진화 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 진화가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93053,7 +93053,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "행위, 업적, 증서",
         "en": "Keeping a deed in mind makes long-term planning much clearer.",
-        "en_ko": "행위 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "행위를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93071,7 +93071,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "요인, 요소",
         "en": "The author explained how a factor shapes modern decision-making.",
-        "en_ko": "글쓴이는 요인 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 요인이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93089,7 +93089,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "채권자",
         "en": "We discussed a creditor during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 채권자 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 채권자를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93107,7 +93107,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "출입구",
         "en": "A clear doorway helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 출입구 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 출입구가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93125,7 +93125,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "지지, 보증",
         "en": "Keeping an endorsement in mind makes long-term planning much clearer.",
-        "en_ko": "지지 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "지지를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93143,7 +93143,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "함대, 선단",
         "en": "The author explained how a fleet shapes modern decision-making.",
-        "en_ko": "글쓴이는 함대 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 함대가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93161,7 +93161,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "10년",
         "en": "We discussed a decade during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 10년 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 10년을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93179,7 +93179,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "백과사전",
         "en": "A clear encyclopedia helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 백과사전 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 백과사전이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93197,7 +93197,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "고랑, 주름",
         "en": "Keeping a furrow in mind makes long-term planning much clearer.",
-        "en_ko": "고랑 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "고랑을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93215,7 +93215,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "돔, 둥근 지붕",
         "en": "The author explained how a dome shapes modern decision-making.",
-        "en_ko": "글쓴이는 돔 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 돔이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93233,7 +93233,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "일치, 서신 왕래",
         "en": "We discussed a correspondence during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 일치 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 일치를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93251,7 +93251,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "서사시, 대서사시의",
         "en": "A clear epic helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 서사시 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 서사시가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93269,7 +93269,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "목적지",
         "en": "Keeping a destination in mind makes long-term planning much clearer.",
-        "en_ko": "목적지 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "목적지를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93287,7 +93287,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "공정성, 공평",
         "en": "The author explained how a fairness shapes modern decision-making.",
-        "en_ko": "글쓴이는 공정성 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 공정성이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93305,7 +93305,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "탁월함, 우수성",
         "en": "We discussed an excellence during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 탁월함 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 탁월함을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93323,7 +93323,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "선언, 신고",
         "en": "A clear declaration helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 선언 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 선언이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93341,7 +93341,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "좌절감, 불만",
         "en": "Keeping a frustration in mind makes long-term planning much clearer.",
-        "en_ko": "좌절감 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "좌절감을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93359,7 +93359,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "예의, 호의",
         "en": "The author explained how a courtesy shapes modern decision-making.",
-        "en_ko": "글쓴이는 예의 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 예의가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93377,7 +93377,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "밀가루 반죽",
         "en": "We discussed a dough during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 밀가루 반죽 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 밀가루 반죽을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93395,7 +93395,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "실체, 독립체",
         "en": "A clear entity helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 실체 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 실체가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93413,7 +93413,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "명성, 인기",
         "en": "Keeping a fame in mind makes long-term planning much clearer.",
-        "en_ko": "명성 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "명성을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93431,7 +93431,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "하강, 침체",
         "en": "The author explained how a downturn shapes modern decision-making.",
-        "en_ko": "글쓴이는 하강 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 하강이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93449,7 +93449,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "열광자, 애호가",
         "en": "We discussed an enthusiast during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 열광자 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 열광자를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93467,7 +93467,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "오물, 더러움",
         "en": "A clear filth helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 오물 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 오물이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93485,7 +93485,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "탐지, 발견",
         "en": "Keeping a detection in mind makes long-term planning much clearer.",
-        "en_ko": "탐지 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "탐지를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93503,7 +93503,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "우발 사태, 대비책",
         "en": "The author explained how a contingency shapes modern decision-making.",
-        "en_ko": "글쓴이는 우발 사태 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 우발 사태가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93521,7 +93521,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "격노, 맹렬함",
         "en": "We discussed a fury during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 격노 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 격노를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93539,7 +93539,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "무질서, 장애, 질환",
         "en": "A clear disorder helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 무질서 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 무질서가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93557,7 +93557,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "관습, 대회, 협약",
         "en": "Keeping a convention in mind makes long-term planning much clearer.",
-        "en_ko": "관습 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "관습을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93575,7 +93575,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "유연성, 융통성",
         "en": "The author explained how a flexibility shapes modern decision-making.",
-        "en_ko": "글쓴이는 유연성 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 유연성이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93593,7 +93593,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "차이, 다름",
         "en": "We discussed a difference during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 차이 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 차이를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93611,7 +93611,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "원뿔, 솔방울",
         "en": "A clear cone helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 원뿔 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 원뿔이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93629,7 +93629,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "어리석음",
         "en": "Keeping a folly in mind makes long-term planning much clearer.",
-        "en_ko": "어리석음 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "어리석음을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93647,7 +93647,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "나누어 주다, 실업 수당",
         "en": "The author explained how a dole shapes modern decision-making.",
-        "en_ko": "글쓴이는 나누어 주다 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 실업 수당이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93665,7 +93665,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "군단, 단체",
         "en": "New corps often emerge as technology reshapes daily routines.",
-        "en_ko": "기술이 일상을 재편하면서 새로운 군단 종종 생겨난다."
+        "en_ko": "기술이 일상을 재편하면서 새로운 군단이 종종 생겨난다."
       }
     ]
   },
@@ -93683,7 +93683,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "동료애, 장학금",
         "en": "A clear fellowship helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 동료애 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 동료애가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93701,7 +93701,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "혐오감, 역겹게 하다",
         "en": "Keeping a disgust in mind makes long-term planning much clearer.",
-        "en_ko": "혐오감 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "혐오감을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93719,7 +93719,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "자음, 일치하는",
         "en": "The author explained how a consonant shapes modern decision-making.",
-        "en_ko": "글쓴이는 자음 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 자음이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93737,7 +93737,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "영상 장면",
         "en": "We discussed a footage during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 영상 장면 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 영상 장면을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93755,7 +93755,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "외교, 수완",
         "en": "A clear diplomacy helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 외교 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 외교가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93773,7 +93773,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "효소",
         "en": "Keeping an enzyme in mind makes long-term planning much clearer.",
-        "en_ko": "효소 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "효소를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93791,7 +93791,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기금, 자금, 자금을 대다",
         "en": "The author explained how a fund shapes modern decision-making.",
-        "en_ko": "글쓴이는 기금 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 기금이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93809,7 +93809,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "운명",
         "en": "We discussed a destiny during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 운명 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 운명을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93827,7 +93827,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "표현, 표정",
         "en": "A clear expression helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 표현 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 표현이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93845,7 +93845,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "사기, 사기꾼",
         "en": "Keeping a fraud in mind makes long-term planning much clearer.",
-        "en_ko": "사기 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "사기를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93863,7 +93863,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "시내 중심가",
         "en": "The author explained how a downtown shapes modern decision-making.",
-        "en_ko": "글쓴이는 시내 중심가 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 시내 중심가가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93881,7 +93881,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "보존, 보호",
         "en": "We discussed a conservation during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 보존 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 보존을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93899,7 +93899,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "토론회, 광장, 포럼",
         "en": "A clear forum helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 토론회 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 토론회가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93917,7 +93917,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "사랑하는 사람",
         "en": "Keeping a darling in mind makes long-term planning much clearer.",
-        "en_ko": "사랑하는 사람 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "사랑하는 사람을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -93935,7 +93935,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "평가",
         "en": "The author explained how an evaluation shapes modern decision-making.",
-        "en_ko": "글쓴이는 평가 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 평가가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -93953,7 +93953,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "나뭇잎, 잎사귀",
         "en": "We discussed a foliage during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 나뭇잎 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 나뭇잎을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -93971,7 +93971,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "교리, 원칙",
         "en": "A clear doctrine helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 교리 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 교리가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -93989,7 +93989,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "내용물, 콘텐츠, 만족하는",
         "en": "Keeping a content in mind makes long-term planning much clearer.",
-        "en_ko": "내용물 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "내용물을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94007,7 +94007,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "신사",
         "en": "The author explained how a gentleman shapes modern decision-making.",
-        "en_ko": "글쓴이는 신사 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 신사가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94025,7 +94025,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "불만",
         "en": "We discussed a discontent during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 불만 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 불만을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94043,7 +94043,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결론, 결말",
         "en": "A clear conclusion helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 결론 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 결론이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94061,7 +94061,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "가장자리, 주변부",
         "en": "Keeping a fringe in mind makes long-term planning much clearer.",
-        "en_ko": "가장자리 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "가장자리를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94079,7 +94079,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "움푹 들어간 곳",
         "en": "The author explained how a dent shapes modern decision-making.",
-        "en_ko": "글쓴이는 움푹 들어간 곳 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 움푹 들어간 곳이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94097,7 +94097,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "적도",
         "en": "We discussed an equator during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 적도 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 적도를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94115,7 +94115,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "설립자, 창립자",
         "en": "A clear founder helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 설립자 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 설립자가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94133,7 +94133,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "섬세함, 진미",
         "en": "Keeping a delicacy in mind makes long-term planning much clearer.",
-        "en_ko": "섬세함 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "섬세함을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94151,7 +94151,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "운동, 캠페인",
         "en": "The author explained how a crusade shapes modern decision-making.",
-        "en_ko": "글쓴이는 운동 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 운동이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94169,7 +94169,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "연회, 잔치, 즐기다",
         "en": "We discussed a feast during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 연회 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 연회를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94187,7 +94187,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "처분, 처리",
         "en": "A clear disposal helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 처분 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 처분이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94205,7 +94205,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "새끼 짐승",
         "en": "Keeping a cub in mind makes long-term planning much clearer.",
-        "en_ko": "새끼 짐승 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "새끼 짐승을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94223,7 +94223,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "능력, 교수진, 학부",
         "en": "The author explained how a faculty shapes modern decision-making.",
-        "en_ko": "글쓴이는 능력 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 능력이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94241,7 +94241,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "폭우",
         "en": "We discussed a downpour during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 폭우 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 폭우를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94259,7 +94259,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "열의, 갈망",
         "en": "A clear eagerness helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 열의 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 열의가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94277,7 +94277,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "광란, 열광",
         "en": "Keeping a frenzy in mind makes long-term planning much clearer.",
-        "en_ko": "광란 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "광란을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94295,7 +94295,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "민주주의",
         "en": "The author explained how a democracy shapes modern decision-making.",
-        "en_ko": "글쓴이는 민주주의 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 민주주의가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94313,7 +94313,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "참여, 약속, 약혼",
         "en": "We discussed an engagement during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 참여 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 참여를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94331,7 +94331,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "빈도, 주파수",
         "en": "A clear frequency helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 빈도 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 빈도가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94349,7 +94349,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "분할, 나눗셈, 부서, 분열",
         "en": "Keeping a division in mind makes long-term planning much clearer.",
-        "en_ko": "분할 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "분할을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94367,7 +94367,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "혼란, 혼동",
         "en": "The author explained how a confusion shapes modern decision-making.",
-        "en_ko": "글쓴이는 혼란 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 혼란이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94385,7 +94385,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "쉬움, 편안함, 덜어 주다",
         "en": "We discussed an ease during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 쉬움 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 쉬움을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94403,7 +94403,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "방언, 사투리",
         "en": "A clear dialect helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 방언 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 방언이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94421,7 +94421,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "바보, 속이다",
         "en": "Keeping a fool in mind makes long-term planning much clearer.",
-        "en_ko": "바보 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "바보를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94439,7 +94439,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "판, 에디션",
         "en": "The author explained how an edition shapes modern decision-making.",
-        "en_ko": "글쓴이는 판 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 판이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94457,7 +94457,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "망상, 착각",
         "en": "We discussed a delusion during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 망상 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 망상을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94475,7 +94475,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "특파원, 통신원",
         "en": "A clear correspondent helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 특파원 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 특파원이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94493,7 +94493,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "고용주",
         "en": "Keeping an employer in mind makes long-term planning much clearer.",
-        "en_ko": "고용주 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "고용주를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94511,7 +94511,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "도표, 도해",
         "en": "The author explained how a diagram shapes modern decision-making.",
-        "en_ko": "글쓴이는 도표 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 도표가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94529,7 +94529,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기능, 함수, 작동하다",
         "en": "We discussed a function during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 기능 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 기능을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94547,7 +94547,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "울타리 친 구역, 동봉물",
         "en": "A clear enclosure helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 울타리 친 구역 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 울타리 친 구역이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94565,7 +94565,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "정의, 선명도",
         "en": "Keeping a definition in mind makes long-term planning much clearer.",
-        "en_ko": "정의 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "정의를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94583,7 +94583,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "의식, 자각",
         "en": "The author explained how a consciousness shapes modern decision-making.",
-        "en_ko": "글쓴이는 의식 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 의식이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94601,7 +94601,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기근, 굶주림",
         "en": "We discussed a famine during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 기근 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 기근을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94619,7 +94619,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "질병, 병",
         "en": "A clear disease helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 질병 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 질병이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94637,7 +94637,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "계산대, 반박하다, 반대의",
         "en": "Keeping a counter in mind makes long-term planning much clearer.",
-        "en_ko": "계산대 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "계산대를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94655,7 +94655,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "극도의 피로, 고갈",
         "en": "The author explained how an exhaustion shapes modern decision-making.",
-        "en_ko": "글쓴이는 극도의 피로 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 극도의 피로가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94673,7 +94673,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "소수, 십진법의",
         "en": "We discussed a decimal during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 소수 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 소수를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94691,7 +94691,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "구리, 동",
         "en": "A clear copper helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 구리 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 구리가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94709,7 +94709,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "효율성, 능률",
         "en": "Keeping an efficiency in mind makes long-term planning much clearer.",
-        "en_ko": "효율성 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "효율성을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94727,7 +94727,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "재량, 신중함",
         "en": "The author explained how a discretion shapes modern decision-making.",
-        "en_ko": "글쓴이는 재량 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 재량이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94745,7 +94745,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "연결, 관계, 인맥",
         "en": "We discussed a connection during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 연결 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 연결을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94763,7 +94763,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "플라스크, 보온병",
         "en": "A clear flask helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 플라스크 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 플라스크가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94781,7 +94781,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "작은 방울",
         "en": "Keeping a droplet in mind makes long-term planning much clearer.",
-        "en_ko": "작은 방울 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "작은 방울을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94799,7 +94799,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "비상사태, 응급",
         "en": "The author explained how an emergency shapes modern decision-making.",
-        "en_ko": "글쓴이는 비상사태 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 비상사태가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94817,7 +94817,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "의복, 옷",
         "en": "We discussed a garment during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 의복 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 의복을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94835,7 +94835,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "밀도, 농도",
         "en": "A clear density helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 밀도 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 밀도가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94853,7 +94853,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "기술자, 엔지니어, 설계하다",
         "en": "Keeping an engineer in mind makes long-term planning much clearer.",
-        "en_ko": "기술자 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "기술자를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94871,7 +94871,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "헌법, 구성, 체질",
         "en": "The author explained how a constitution shapes modern decision-making.",
-        "en_ko": "글쓴이는 헌법 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 헌법이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94889,7 +94889,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "약물, 마약",
         "en": "We discussed a drug during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 약물 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 약물을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94907,7 +94907,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "융합, 핵융합",
         "en": "A clear fusion helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 융합 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 융합이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94925,7 +94925,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "갈라진 틈",
         "en": "Keeping a crevice in mind makes long-term planning much clearer.",
-        "en_ko": "갈라진 틈 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "갈라진 틈을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -94943,7 +94943,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "식단, 다이어트",
         "en": "The author explained how a diet shapes modern decision-making.",
-        "en_ko": "글쓴이는 식단 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 식단이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -94961,7 +94961,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "매력, 매혹",
         "en": "We discussed a fascination during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 매력 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 매력을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -94979,7 +94979,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "장어, 뱀장어",
         "en": "A clear eel helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 장어 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 장어가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -94997,7 +94997,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "욕망, 갈망, 바라다",
         "en": "Keeping a desire in mind makes long-term planning much clearer.",
-        "en_ko": "욕망 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "욕망을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95015,7 +95015,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "측면, 양상",
         "en": "The author explained how a facet shapes modern decision-making.",
-        "en_ko": "글쓴이는 측면 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 측면이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95033,7 +95033,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "전자 공학, 전자 기기",
         "en": "New electronics often emerge as technology reshapes daily routines.",
-        "en_ko": "기술이 일상을 재편하면서 새로운 전자 공학 종종 생겨난다."
+        "en_ko": "기술이 일상을 재편하면서 새로운 전자 공학이 종종 생겨난다."
       }
     ]
   },
@@ -95051,7 +95051,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "악마",
         "en": "A clear devil helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 악마 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 악마가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95069,7 +95069,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "공예, 기술, 선박",
         "en": "Keeping a craft in mind makes long-term planning much clearer.",
-        "en_ko": "공예 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "공예를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95087,7 +95087,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "파편, 조각",
         "en": "The author explained how a fragment shapes modern decision-making.",
-        "en_ko": "글쓴이는 파편 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 파편이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95105,7 +95105,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "우회로, 우회하다",
         "en": "We discussed a detour during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 우회로 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 우회로를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95123,7 +95123,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "소파",
         "en": "A clear couch helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 소파 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 소파가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95141,7 +95141,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "지출, 비용",
         "en": "Keeping an expenditure in mind makes long-term planning much clearer.",
-        "en_ko": "지출 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "지출을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95159,7 +95159,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "댐, 둑",
         "en": "The author explained how a dam shapes modern decision-making.",
-        "en_ko": "글쓴이는 댐 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 댐이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95177,7 +95177,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "신념, 확신, 유죄 판결",
         "en": "We discussed a conviction during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 신념 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 신념을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95195,7 +95195,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "격차, 틈, 공백",
         "en": "A clear gap helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 격차 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 격차가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95213,7 +95213,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "예금, 보증금, 퇴적물, 맡기다",
         "en": "Keeping a deposit in mind makes long-term planning much clearer.",
-        "en_ko": "예금 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "예금을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95231,7 +95231,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "괴짜, 기이한 현상",
         "en": "The author explained how a freak shapes modern decision-making.",
-        "en_ko": "글쓴이는 괴짜 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 괴짜가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95249,7 +95249,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "확장, 팽창",
         "en": "We discussed an expansion during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 확장 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 확장을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95267,7 +95267,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "부인, 거부",
         "en": "A clear denial helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 부인 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 부인이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95285,7 +95285,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "비평, 평론",
         "en": "Keeping a critique in mind makes long-term planning much clearer.",
-        "en_ko": "비평 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "비평을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95303,7 +95303,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "예외",
         "en": "The author explained how an exception shapes modern decision-making.",
-        "en_ko": "글쓴이는 예외 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 예외가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95321,7 +95321,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "다이얼, 전화를 걸다",
         "en": "We discussed a dial during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 다이얼 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 다이얼을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95339,7 +95339,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "공포, 놀람",
         "en": "A clear fright helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 공포 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 공포가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95357,7 +95357,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "인내, 지구력",
         "en": "Keeping an endurance in mind makes long-term planning much clearer.",
-        "en_ko": "인내 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "인내를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95375,7 +95375,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "주의 산만, 기분 전환",
         "en": "The author explained how a distraction shapes modern decision-making.",
-        "en_ko": "글쓴이는 주의 산만 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 주의 산만이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95393,7 +95393,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "분화구, 구덩이",
         "en": "We discussed a crater during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 분화구 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 분화구를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95411,7 +95411,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "전시회, 발휘",
         "en": "A clear exhibition helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 전시회 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 전시회가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95429,7 +95429,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "고갈, 소모",
         "en": "Keeping a depletion in mind makes long-term planning much clearer.",
-        "en_ko": "고갈 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "고갈을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95447,7 +95447,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "오두막, 시골집",
         "en": "The author explained how a cottage shapes modern decision-making.",
-        "en_ko": "글쓴이는 오두막 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 오두막이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95465,7 +95465,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "존재, 생존",
         "en": "We discussed an existence during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 존재 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 존재를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95483,7 +95483,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "방해, 소란",
         "en": "A clear disturbance helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 방해 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 방해가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95501,7 +95501,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "유체, 액체, 유동적인",
         "en": "Keeping a fluid in mind makes long-term planning much clearer.",
-        "en_ko": "유체 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "유체를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95519,7 +95519,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "실행, 집행",
         "en": "The author explained how an execution shapes modern decision-making.",
-        "en_ko": "글쓴이는 실행 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 실행이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95537,7 +95537,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "빚, 부채",
         "en": "We discussed a debt during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 빚 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 빚을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95555,7 +95555,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "신입생, 1학년",
         "en": "A clear freshman helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 신입생 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 신입생이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95573,7 +95573,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "정원사",
         "en": "Keeping a gardener in mind makes long-term planning much clearer.",
-        "en_ko": "정원사 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "정원사를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95591,7 +95591,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "제자, 신봉자",
         "en": "The author explained how a disciple shapes modern decision-making.",
-        "en_ko": "글쓴이는 제자 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 제자가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95609,7 +95609,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "교차로, 기로",
         "en": "New crossroads often emerge as technology reshapes daily routines.",
-        "en_ko": "기술이 일상을 재편하면서 새로운 교차로 종종 생겨난다."
+        "en_ko": "기술이 일상을 재편하면서 새로운 교차로가 종종 생겨난다."
       }
     ]
   },
@@ -95627,7 +95627,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "용광로, 보일러",
         "en": "A clear furnace helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 용광로 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 용광로가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95645,7 +95645,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "분쟁, 논쟁, 반박하다",
         "en": "Keeping a dispute in mind makes long-term planning much clearer.",
-        "en_ko": "분쟁 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "분쟁을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95663,7 +95663,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "오락, 연예",
         "en": "The author explained how an entertainment shapes modern decision-making.",
-        "en_ko": "글쓴이는 오락 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 오락이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95681,7 +95681,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "화장품, 표면적인",
         "en": "We discussed a cosmetic during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 화장품 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 화장품을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95699,7 +95699,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결정, 판단",
         "en": "A clear decision helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 결정 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 결정이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95717,7 +95717,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "탐험, 원정",
         "en": "Keeping an expedition in mind makes long-term planning much clearer.",
-        "en_ko": "탐험 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "탐험을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95735,7 +95735,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "확인, 확정",
         "en": "The author explained how a confirmation shapes modern decision-making.",
-        "en_ko": "글쓴이는 확인 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 확인이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95753,7 +95753,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "가뭄",
         "en": "We discussed a drought during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 가뭄 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 가뭄을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95771,7 +95771,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "벼룩",
         "en": "A clear flea helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 벼룩 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 벼룩이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95789,7 +95789,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "상담, 협의",
         "en": "Keeping a consultation in mind makes long-term planning much clearer.",
-        "en_ko": "상담 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "상담을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95807,7 +95807,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "문간",
         "en": "The author explained how a doorstep shapes modern decision-making.",
-        "en_ko": "글쓴이는 문간 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 문간이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95825,7 +95825,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "불꽃놀이",
         "en": "We discussed a firework during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 불꽃놀이 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 불꽃놀이를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95843,7 +95843,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "상담가, 컨설턴트",
         "en": "A clear consultant helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 상담가 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 상담가가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95861,7 +95861,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "자손, 후손",
         "en": "Keeping a descendant in mind makes long-term planning much clearer.",
-        "en_ko": "자손 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "자손을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95879,7 +95879,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "경련, 쥐",
         "en": "The author explained how a cramp shapes modern decision-making.",
-        "en_ko": "글쓴이는 경련 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 경련이 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95897,7 +95897,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "황혼, 땅거미",
         "en": "We discussed a dusk during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 황혼 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 황혼을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95915,7 +95915,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "배수, 배수 시설",
         "en": "A clear drainage helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 배수 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 배수가 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -95933,7 +95933,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "하강, 혈통",
         "en": "Keeping a descent in mind makes long-term planning much clearer.",
-        "en_ko": "하강 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "하강을 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -95951,7 +95951,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "대화",
         "en": "The author explained how a dialogue shapes modern decision-making.",
-        "en_ko": "글쓴이는 대화 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 대화가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -95969,7 +95969,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "데이터베이스",
         "en": "We discussed a database during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 데이터베이스 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 데이터베이스를 두고 이야기를 나누었다."
       }
     ]
   },
@@ -95987,7 +95987,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "의견 충돌, 불일치",
         "en": "A clear disagreement helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 의견 충돌 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 의견 충돌이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
@@ -96005,7 +96005,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "왕조",
         "en": "Keeping a dynasty in mind makes long-term planning much clearer.",
-        "en_ko": "왕조 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
+        "en_ko": "왕조를 염두에 두면 장기 계획을 훨씬 더 분명하게 세울 수 있다."
       }
     ]
   },
@@ -96023,7 +96023,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "소화",
         "en": "The author explained how a digestion shapes modern decision-making.",
-        "en_ko": "글쓴이는 소화 어떻게 현대의 의사결정을 형성하는지 설명했다."
+        "en_ko": "글쓴이는 소화가 어떻게 현대의 의사결정을 형성하는지 설명했다."
       }
     ]
   },
@@ -96041,7 +96041,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "불편, 불쾌",
         "en": "We discussed a discomfort during today's reading seminar.",
-        "en_ko": "우리는 오늘 독해 세미나에서 불편 두고 이야기를 나누었다."
+        "en_ko": "우리는 오늘 독해 세미나에서 불편을 두고 이야기를 나누었다."
       }
     ]
   },
@@ -96059,7 +96059,7 @@ window.WORDS_DATA = [
         "pos": "명사",
         "ko": "결점, 불리한 점",
         "en": "A clear drawback helps everyone stay aligned on the main goal.",
-        "en_ko": "명확한 결점 모두가 주된 목표에 보조를 맞추도록 돕는다."
+        "en_ko": "명확한 결점이 모두가 주된 목표에 보조를 맞추도록 돕는다."
       }
     ]
   },
