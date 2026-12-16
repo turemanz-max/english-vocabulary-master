@@ -382,6 +382,7 @@
     background: rgba(56, 189, 248, 0.15); color: var(--primary);
   }
   .tag.suneung { background: rgba(251, 191, 36, 0.2); color: var(--warn); }
+  .tag.core { background: rgba(52, 211, 153, 0.18); color: var(--accent); }
   .tag.mastered { background: rgba(52, 211, 153, 0.2); color: var(--accent); }
   .tag.wrong-tag { background: rgba(248, 113, 113, 0.22); color: var(--danger); }
 
@@ -860,13 +861,10 @@
     <button class="mode-pill" id="modeForcedBtn" onclick="switchLearningMode('forced')">🎯미션학습</button>
   </div>
   <select id="levelFilter" class="level-select" onchange="onFilterChanged()">
-    <option value="1" selected>중1기초 700</option>
-    <option value="2">중2기본 1,000</option>
-    <option value="3">중3실력 1,200</option>
-    <option value="4">고1필수 1,200</option>
-    <option value="5">고2실력 1,200</option>
-    <option value="6">고3심화 1,200</option>
-    <option value="7">수능고난도 1,000</option>
+    <option value="1" selected>중등필수 1,700</option>
+    <option value="2">고등기본 2,400</option>
+    <option value="3">고등심화 2,400</option>
+    <option value="4">수능1등급 1,000</option>
     <option value="all">전체 7,500</option>
   </select>
 </header>
@@ -874,6 +872,7 @@
 <div id="toast">저장되었습니다</div>
 
 <div class="quick-bar" id="vocabQuickBar">
+  <button class="q-btn" id="coreOnlyBtn" onclick="toggleCoreOnly()">⭐ 중고등필수</button>
   <button class="q-btn" id="viewModeBtn" onclick="toggleViewMode()">📋 심플모드</button>
   <button class="q-btn" id="hideEnBtn" onclick="toggleHideEn()">🙈 영어숨김</button>
   <button class="q-btn" id="hideKoBtn" onclick="toggleHideKo()">🙈 뜻숨김</button>
@@ -1165,6 +1164,7 @@ let state = {
     streakDays: 0
   }),
   wrongOnly: false,
+  coreOnly: Boolean(loadStorage("vm_core_only", false)),
   includeExampleCourse: loadStorage("vm_include_example_course", true) !== false,
   missionPauseSec: Number(loadStorage("vm_mission_pause_sec", 1.5)) || 1.5,
   theme: loadStorage("vm_theme", "dark"),
@@ -1225,6 +1225,7 @@ function saveStorage() {
     localStorage.setItem("vm_forced_progress_by_level", JSON.stringify(state.forcedProgressByLevel));
     localStorage.setItem("vm_diagnostic", JSON.stringify(state.diagnostic));
     localStorage.setItem("vm_habit", JSON.stringify(state.habit));
+    localStorage.setItem("vm_core_only", JSON.stringify(state.coreOnly));
     localStorage.setItem("vm_include_example_course", JSON.stringify(state.includeExampleCourse));
     localStorage.setItem("vm_mission_pause_sec", JSON.stringify(state.missionPauseSec));
     localStorage.setItem("vm_theme", JSON.stringify(state.theme));
@@ -2255,26 +2256,25 @@ function getActiveMissionLevel() {
   const val = lvEl ? lvEl.value : "1";
   if (val === "all") return 1;
   const num = Number(val);
-  return (num >= 1 && num <= 7) ? num : 1;
+  return (num >= 1 && num <= 4) ? num : 1;
 }
 
 function getMissionLevelLabel(lv) {
   const names = {
-    1: "중1기초",
-    2: "중2기본",
-    3: "중3실력",
-    4: "고1필수",
-    5: "고2실력",
-    6: "고3심화",
-    7: "수능고난도"
+    1: "중등필수",
+    2: "고등기본",
+    3: "고등심화",
+    4: "수능1등급"
   };
-  return names[lv] || "중1기초";
+  return names[lv] || "중등필수";
 }
 
 function getMissionWordsForCurrentLevel() {
   const lv = getActiveMissionLevel();
-  const list = WORDS_DATA.filter(w => Number(w.level) === lv);
-  return list.length > 0 ? list : WORDS_DATA.filter(w => Number(w.level) === 1);
+  const list = WORDS_DATA.filter(w => Number(w.level) === lv && (!state.coreOnly || w.core === true));
+  if (list.length > 0) return list;
+  const fallback = WORDS_DATA.filter(w => Number(w.level) === lv);
+  return fallback.length > 0 ? fallback : WORDS_DATA.filter(w => Number(w.level) === 1);
 }
 
 function getLevelForcedProgress() {
@@ -3488,7 +3488,7 @@ function renderForcedWorkspace() {
         <span class="level-pill">${lvMeta.name}</span>
         <span class="streak-chip">🔥 연속 ${state.habit && state.habit.streakDays ? state.habit.streakDays : 0}일</span>
       </div>
-      <div class="forced-title">[${getMissionLevelLabel(getActiveMissionLevel())}] Part ${p} · ${overallDay}일차 (20단어)</div>
+      <div class="forced-title">[${getMissionLevelLabel(getActiveMissionLevel())}${state.coreOnly ? " · 핵심필수" : ""}] Part ${p} · ${overallDay}일차 (20단어)</div>
       <div class="row" style="margin-top:10px; margin-bottom:0;">
         <button class="btn btn-accent" style="width:100%; padding:13px; font-size:15px;" onclick="startFullAutoMission()">
           🚀 오늘의 미션 시작 (${state.includeExampleCourse ? "예문 포함" : "단어 집중"} · 간격 ${(state.missionPauseSec || 1.5).toFixed(1)}초)
@@ -3559,31 +3559,33 @@ function renderForcedWorkspace() {
 }
 
 const LEVEL_LABELS_SHORT = {
-  "1": "중1기초",
-  "2": "중2기본",
-  "3": "중3실력",
-  "4": "고1필수",
-  "5": "고2실력",
-  "6": "고3심화",
-  "7": "수능고난도",
+  "1": "중등필수",
+  "2": "고등기본",
+  "3": "고등심화",
+  "4": "수능1등급",
   "all": "전체"
 };
 const LEVEL_LABELS_FULL = {
-  "1": "중1기초 700",
-  "2": "중2기본 1,000",
-  "3": "중3실력 1,200",
-  "4": "고1필수 1,200",
-  "5": "고2실력 1,200",
-  "6": "고3심화 1,200",
-  "7": "수능고난도 1,000",
+  "1": "중등필수 1,700",
+  "2": "고등기본 2,400",
+  "3": "고등심화 2,400",
+  "4": "수능1등급 1,000",
   "all": "전체 7,500"
+};
+const LEVEL_LABELS_CORE = {
+  "1": "중등필수 1,100",
+  "2": "고등기본 1,100",
+  "3": "고등심화 650",
+  "4": "수능1등급 150",
+  "all": "필수전체 3,000"
 };
 
 function syncLevelSelectLabels() {
   const sel = document.getElementById("levelFilter");
   if (!sel) return;
+  const map = state.coreOnly ? LEVEL_LABELS_CORE : LEVEL_LABELS_FULL;
   Array.from(sel.options).forEach(opt => {
-    if (LEVEL_LABELS_FULL[opt.value]) opt.textContent = LEVEL_LABELS_FULL[opt.value];
+    if (map[opt.value]) opt.textContent = map[opt.value];
   });
 }
 
@@ -3609,6 +3611,12 @@ function applyVisualSettings() {
   if (enBtn) {
     enBtn.textContent = state.hideEn ? "👁️ 영어표시" : "🙈 영어숨김";
     enBtn.classList.toggle("active-warn", state.hideEn);
+  }
+
+  const coreBtn = document.getElementById("coreOnlyBtn");
+  if (coreBtn) {
+    coreBtn.textContent = state.coreOnly ? "⭐ 필수 3,000" : "⭐ 중고등필수";
+    coreBtn.classList.toggle("active", !!state.coreOnly);
   }
 
   const koBtn = document.getElementById("hideKoBtn");
@@ -3933,6 +3941,25 @@ function toggleHideKo() {
   });
 }
 
+function toggleCoreOnly() {
+  state.coreOnly = !state.coreOnly;
+  state.seqDay = 1;
+  state.revealedEn = {};
+  state.revealedKo = {};
+  saveStorage();
+  applyVisualSettings();
+  if (state.learningMode === "forced") {
+    forcedSession.stage = "hub";
+    renderForcedWorkspace();
+  } else {
+    renderSeqRangePanel();
+    renderVocabList();
+    applySpeakingHighlight();
+  }
+  cacheCurrentListToNative();
+  showToast(state.coreOnly ? "⭐ 중·고등 필수 핵심 3,000단어 코스로 전환했습니다!" : "📚 전체 7,500단어 모드로 전환했습니다!");
+}
+
 function toggleWrongOnly() {
   state.wrongOnly = !state.wrongOnly;
   applyVisualSettings();
@@ -4042,7 +4069,7 @@ function switchTab(name, btn) {
 function getSeqBaseLevelWords() {
   const lvEl = document.getElementById("levelFilter");
   const lv = lvEl ? lvEl.value : "1";
-  return WORDS_DATA.filter(w => lv === "all" || String(w.level) === lv);
+  return WORDS_DATA.filter(w => (lv === "all" || String(w.level) === lv) && (!state.coreOnly || w.core === true));
 }
 
 function getSeqTotalDays() {
@@ -4451,7 +4478,7 @@ function renderVocabList() {
       <div class="word-card" id="card-${safeId}" data-action="play" data-id="${safeId}" style="cursor:pointer;">
         <div class="tags">
           <span class="tag">#${idx + 1}</span>
-          ${w.tags.map(t => `<span class="tag ${t.indexOf("수능") >= 0 ? "suneung" : ""}">${escapeAttr(t)}</span>`).join("")}
+          ${w.tags.map(t => `<span class="tag ${t.indexOf("수능") >= 0 ? "suneung" : (t.indexOf("중고등 필수") >= 0 ? "core" : "")}">${escapeAttr(t)}</span>`).join("")}
           ${wInfo.wrong > 0 ? `<span class="tag wrong-tag">오답률 ${wInfo.rate}% (${wInfo.wrong}회)</span>` : ""}
           ${isMastered ? `<span class="tag mastered">완료</span>` : ""}
         </div>
@@ -4581,7 +4608,7 @@ function playFromWord(id) {
     // Fallback to current level words if mastered word was tapped while hideMastered is ON
     const lvEl = document.getElementById("levelFilter");
     const lv = lvEl ? lvEl.value : "1";
-    list = WORDS_DATA.filter(w => lv === "all" || String(w.level) === lv);
+    list = WORDS_DATA.filter(w => (lv === "all" || String(w.level) === lv) && (!state.coreOnly || w.core === true));
     idx = list.findIndex(w => w.id === id);
   }
   if (idx < 0) return;
@@ -4705,6 +4732,12 @@ function renderReviewList() {
 
 const lvInitEl = document.getElementById("levelFilter");
 if (lvInitEl && state.levelFilter) {
+  const validVals = ["1", "2", "3", "4", "all"];
+  if (!validVals.includes(String(state.levelFilter))) {
+    const legacyMap = { "5": "3", "6": "3", "7": "4" };
+    state.levelFilter = legacyMap[String(state.levelFilter)] || "1";
+    saveStorage();
+  }
   lvInitEl.value = String(state.levelFilter);
 }
 applyVisualSettings();
