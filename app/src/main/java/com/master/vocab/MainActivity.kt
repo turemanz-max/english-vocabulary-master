@@ -292,9 +292,9 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                     notifyQuickTtsDone(uttId)
                     return@runOnUiThread
                 }
-                val safeSpeed = speed.coerceIn(0.5f, 1.4f)
+                val safeSpeed = speed.coerceIn(0.4f, 1.4f)
                 applyQuickVoiceStyle(if (lang.startsWith("ko")) Locale.KOREAN else Locale.US)
-                quickTts?.setSpeechRate(if (lang.startsWith("ko")) safeSpeed else (safeSpeed * 0.95f).coerceIn(0.5f, 1.45f))
+                quickTts?.setSpeechRate(if (lang.startsWith("ko")) 1.0f else safeSpeed)
                 quickTts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, uttId)
             }
         }

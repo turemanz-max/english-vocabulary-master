@@ -63,7 +63,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
     private var enCount = 1
     private var spellCount = 0
     private var koCount = 1
-    private var speechSpeed = 0.7f
+    private var speechSpeed = 1.0f
     private var speakExEn = false
     private var speakExKo = false
     private var loopMode = "all"
@@ -179,7 +179,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
                 enCount = intent.getIntExtra(EXTRA_EN_COUNT, 1)
                 spellCount = intent.getIntExtra(EXTRA_SPELL_COUNT, 0)
                 koCount = intent.getIntExtra(EXTRA_KO_COUNT, 1)
-                speechSpeed = intent.getFloatExtra(EXTRA_SPEECH_SPEED, 0.7f).coerceIn(0.5f, 1.4f)
+                speechSpeed = intent.getFloatExtra(EXTRA_SPEECH_SPEED, 1.0f).coerceIn(0.5f, 1.4f)
                 repeatCount = intent.getIntExtra(EXTRA_REPEATS, 5)
                 loopMode = intent.getStringExtra(EXTRA_LOOP_MODE) ?: "all"
                 speakExEn = intent.getBooleanExtra(EXTRA_SPEAK_EX_EN, false)
@@ -343,7 +343,7 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         enCount = prefs.getInt("last_en_count", 1)
         spellCount = prefs.getInt("last_spell_count", 0)
         koCount = prefs.getInt("last_ko_count", 1)
-        speechSpeed = prefs.getFloat("last_speech_speed", 0.7f).coerceIn(0.5f, 1.4f)
+        speechSpeed = prefs.getFloat("last_speech_speed", 1.0f).coerceIn(0.5f, 1.4f)
         repeatCount = prefs.getInt("last_repeats", 5)
         loopMode = prefs.getString("last_loop", "all") ?: "all"
         speakExEn = prefs.getBoolean("last_speak_ex_en", false)
@@ -387,28 +387,29 @@ class VocabTtsService : Service(), TextToSpeech.OnInitListener {
         val safeKo = koCount.coerceIn(0, 10)
 
         val spellRate = (speechSpeed * 0.68f).coerceIn(0.42f, 1.15f)
-        val enRate = (speechSpeed * 0.95f).coerceIn(0.50f, 1.45f)
-        val koRate = speechSpeed.coerceIn(0.50f, 1.50f)
+        val enWordRate = speechSpeed.coerceIn(0.50f, 1.40f)
+        val enExRate = (speechSpeed * 0.80f).coerceIn(0.45f, 1.25f)
+        val koRate = 1.0f
 
         if (playOrder == "ko_en") {
             repeat(safeKo) { steps.add(SpeakStep(item.koSpeak, "ko-KR", koRate)) }
             repeat(safeSpell) { steps.add(SpeakStep(item.letters, "en-US", spellRate)) }
-            repeat(safeEn) { steps.add(SpeakStep(item.word, "en-US", enRate)) }
+            repeat(safeEn) { steps.add(SpeakStep(item.word, "en-US", enWordRate)) }
         } else {
-            repeat(safeEn) { steps.add(SpeakStep(item.word, "en-US", enRate)) }
+            repeat(safeEn) { steps.add(SpeakStep(item.word, "en-US", enWordRate)) }
             repeat(safeSpell) { steps.add(SpeakStep(item.letters, "en-US", spellRate)) }
             repeat(safeKo) { steps.add(SpeakStep(item.koSpeak, "ko-KR", koRate)) }
         }
 
         if (speakExEn && item.exEn.isNotEmpty()) {
-            steps.add(SpeakStep(item.exEn, "en-US", enRate))
+            steps.add(SpeakStep(item.exEn, "en-US", enExRate))
         }
         if (speakExKo && item.exKo.isNotEmpty()) {
             steps.add(SpeakStep(item.exKo, "ko-KR", koRate))
         }
 
         if (steps.isEmpty()) {
-            steps.add(SpeakStep(item.word, "en-US", enRate))
+            steps.add(SpeakStep(item.word, "en-US", enWordRate))
             steps.add(SpeakStep(item.koSpeak, "ko-KR", koRate))
         }
         return steps
