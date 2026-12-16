@@ -872,7 +872,6 @@
 <div id="toast">저장되었습니다</div>
 
 <div class="quick-bar" id="vocabQuickBar">
-  <button class="q-btn" id="coreOnlyBtn" onclick="toggleCoreOnly()">⭐ 중고등필수</button>
   <button class="q-btn" id="viewModeBtn" onclick="toggleViewMode()">📋 심플모드</button>
   <button class="q-btn" id="hideEnBtn" onclick="toggleHideEn()">🙈 영어숨김</button>
   <button class="q-btn" id="hideKoBtn" onclick="toggleHideKo()">🙈 뜻숨김</button>
@@ -921,6 +920,20 @@
     <div class="modal-head">
       <h2>⚙️ 듣기 모드 & 화면 설정</h2>
       <button class="modal-close" onclick="closeSettings()">닫기 ✕</button>
+    </div>
+
+    <div class="set-group">
+      <div class="set-title">📚 단어선택</div>
+      <div class="set-row">
+        <div>
+          <div class="set-label">학습 범위 선택</div>
+          <div class="set-desc">중등필수 1,700개는 필수·심화 양쪽 모두 포함</div>
+        </div>
+        <div class="seg-group">
+          <button class="seg-btn" id="courseEssentialBtn" onclick="setCourseMode(true)">필수 3700</button>
+          <button class="seg-btn" id="courseDeepBtn" onclick="setCourseMode(false)">심화 7500</button>
+        </div>
+      </div>
     </div>
 
     <div class="set-group">
@@ -3573,11 +3586,11 @@ const LEVEL_LABELS_FULL = {
   "all": "전체 7,500"
 };
 const LEVEL_LABELS_CORE = {
-  "1": "중등필수 1,100",
+  "1": "중등필수 1,700",
   "2": "고등기본 1,100",
   "3": "고등심화 650",
-  "4": "수능1등급 150",
-  "all": "필수전체 3,000"
+  "4": "수능1등급 250",
+  "all": "필수 3,700"
 };
 
 function syncLevelSelectLabels() {
@@ -3650,7 +3663,32 @@ function applyVisualSettings() {
   refreshSettingsModalUi();
 }
 
+function setCourseMode(isCore) {
+  state.coreOnly = Boolean(isCore);
+  state.seqDay = 1;
+  state.revealedEn = {};
+  state.revealedKo = {};
+  saveStorage();
+  refreshSettingsModalUi();
+  applyVisualSettings();
+  if (state.learningMode === "forced") {
+    forcedSession.stage = "hub";
+    renderForcedWorkspace();
+  } else {
+    renderSeqRangePanel();
+    renderVocabList();
+    applySpeakingHighlight();
+  }
+  cacheCurrentListToNative();
+  showToast(state.coreOnly ? "필수 3700으로 설정되었습니다." : "심화 7500으로 설정되었습니다.");
+}
+
 function refreshSettingsModalUi() {
+  const bEss = document.getElementById("courseEssentialBtn");
+  const bDeep = document.getElementById("courseDeepBtn");
+  if (bEss) bEss.classList.toggle("active", Boolean(state.coreOnly));
+  if (bDeep) bDeep.classList.toggle("active", !state.coreOnly);
+
   ["default", "female_hq", "male_hq", "soft_hq"].forEach(vs => {
     const b = document.getElementById("vs_" + vs);
     if (b) b.classList.toggle("active", state.voiceStyle === vs);

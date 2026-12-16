@@ -67,7 +67,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 01"
+      "Day 01",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -77,7 +78,7 @@ window.WORDS_DATA = [
         "en_ko": "아빠는 일요일 아침마다 온 가족을 위해 팬케이크를 만드신다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_279",
@@ -167,7 +168,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 01"
+      "Day 01",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -177,7 +179,7 @@ window.WORDS_DATA = [
         "en_ko": "레모네이드 주전자에 얼음 조각을 몇 개 넣으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0553",
@@ -286,7 +288,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 01"
+      "Day 01",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -296,7 +299,7 @@ window.WORDS_DATA = [
         "en_ko": "커다란 참나무 한 그루가 벤치 옆에 시원한 그늘을 만들어 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0318",
@@ -305,7 +308,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 01"
+      "Day 01",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -315,7 +319,7 @@ window.WORDS_DATA = [
         "en_ko": "사전 옆에 작은 메모장을 두세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_170",
@@ -564,7 +568,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 02"
+      "Day 02",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -574,7 +579,7 @@ window.WORDS_DATA = [
         "en_ko": "토끼는 소리를 잘 듣도록 도와주는 긴 귀를 가지고 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_405",
@@ -743,7 +748,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 02"
+      "Day 02",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -753,7 +759,7 @@ window.WORDS_DATA = [
         "en_ko": "오후에 짧은 낮잠을 자면 머리가 상쾌해질 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_102",
@@ -823,7 +829,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 03"
+      "Day 03",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -833,7 +840,7 @@ window.WORDS_DATA = [
         "en_ko": "들판에서 힘센 숫양 한 마리가 양 떼를 지켰다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_076",
@@ -1143,7 +1150,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 03"
+      "Day 03",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -1153,7 +1161,7 @@ window.WORDS_DATA = [
         "en_ko": "상어는 강력한 턱과 여러 줄의 날카로운 이빨을 가지고 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_050",
@@ -1582,7 +1590,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 04"
+      "Day 04",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -1592,7 +1601,7 @@ window.WORDS_DATA = [
         "en_ko": "은빛 제트기 한 대가 파란 하늘을 가로질러 흰 비행운을 남겼다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0591",
@@ -1681,7 +1690,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 05"
+      "Day 05",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -1691,7 +1701,7 @@ window.WORDS_DATA = [
         "en_ko": "부치기 전에 팬에 올리브유를 조금 두르세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0333",
@@ -1700,7 +1710,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 05"
+      "Day 05",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -1710,7 +1721,7 @@ window.WORDS_DATA = [
         "en_ko": "요리하기 전에 프라이팬에 기름을 조금 달구세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0936",
@@ -1719,7 +1730,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 05"
+      "Day 05",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -1729,7 +1741,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 모두 앞에서 말하기 전 약간의 불안감을 느꼈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1026",
@@ -1738,7 +1750,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 05"
+      "Day 05",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -1748,7 +1761,7 @@ window.WORDS_DATA = [
         "en_ko": "쥐가 들어오지 못하도록 음식은 밀폐 용기에 보관하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_01",
@@ -1998,7 +2011,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -2008,7 +2022,7 @@ window.WORDS_DATA = [
         "en_ko": "에세이를 인쇄하기 전에 프린터 잉크 잔량을 확인하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0561",
@@ -2077,7 +2091,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -2087,7 +2102,7 @@ window.WORDS_DATA = [
         "en_ko": "안에 들어오기 전에 현관 매트에 신발을 닦으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_161",
@@ -2156,7 +2171,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -2166,7 +2182,7 @@ window.WORDS_DATA = [
         "en_ko": "미국 액량 단위에서 1쿼트는 2파인트와 같다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_021",
@@ -2437,7 +2453,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 07"
+      "Day 07",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -2447,7 +2464,7 @@ window.WORDS_DATA = [
         "en_ko": "삼촌은 매일 아침 공원 둘레를 조깅하는 것을 좋아하신다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0579",
@@ -2537,7 +2554,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 07"
+      "Day 07",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -2547,7 +2565,7 @@ window.WORDS_DATA = [
         "en_ko": "각 학생이 칠판에 예문 하나를 적었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_110",
@@ -2576,7 +2594,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 07"
+      "Day 07",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -2586,7 +2605,7 @@ window.WORDS_DATA = [
         "en_ko": "해 뜰 녘에 어선들이 돌 선착장을 따라 정박했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_151",
@@ -2877,7 +2896,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -2887,7 +2907,7 @@ window.WORDS_DATA = [
         "en_ko": "명절 모임에는 멀고 가까운 친척들이 모여 그동안의 안부를 나눈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0650",
@@ -2896,7 +2916,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -2906,7 +2927,7 @@ window.WORDS_DATA = [
         "en_ko": "다리 근육을 스트레칭하면 달리기 후 쥐가 나는 것을 예방할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_283",
@@ -2935,7 +2956,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -2945,7 +2967,7 @@ window.WORDS_DATA = [
         "en_ko": "어부들은 아침에 항구 옆에서 그물을 수선한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_025",
@@ -2994,7 +3016,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -3004,7 +3027,7 @@ window.WORDS_DATA = [
         "en_ko": "동화 속에서 다정한 여왕이 가난한 사람들을 도왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1106",
@@ -3013,7 +3036,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -3023,7 +3047,7 @@ window.WORDS_DATA = [
         "en_ko": "학교 횡단보도 근처에 빨간 정지 표지판이 서 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_174",
@@ -3292,7 +3316,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 09"
+      "Day 09",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -3302,7 +3327,7 @@ window.WORDS_DATA = [
         "en_ko": "세종대왕은 모든 백성이 읽고 쓸 수 있도록 한글을 창제하셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_13",
@@ -3372,7 +3397,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 09"
+      "Day 09",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -3382,7 +3408,7 @@ window.WORDS_DATA = [
         "en_ko": "학생들은 모둠 포스터나 짧은 발표 중 하나를 선택할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0387",
@@ -3391,7 +3417,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 09"
+      "Day 09",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -3401,7 +3428,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 친근한 개의 머리를 살며시 토닥였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0949",
@@ -3651,7 +3678,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 10"
+      "Day 10",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -3661,7 +3689,7 @@ window.WORDS_DATA = [
         "en_ko": "여름에 등산할 때는 햇빛 가리개 모자를 쓰세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0424",
@@ -3770,7 +3798,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 10"
+      "Day 10",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -3780,7 +3809,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 규칙을 이해했다는 뜻으로 천천히 고개를 끄덕였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0228",
@@ -3789,7 +3818,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 10"
+      "Day 10",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -3799,7 +3829,7 @@ window.WORDS_DATA = [
         "en_ko": "광부들은 깊은 지하 암석층에서 철광석을 캐낸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_199",
@@ -3828,7 +3858,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 10"
+      "Day 10",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -3838,7 +3869,7 @@ window.WORDS_DATA = [
         "en_ko": "깊은 숨을 쉬면 연설 전 긴장감을 가라앉히는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_129",
@@ -4007,7 +4038,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 11"
+      "Day 11",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -4017,7 +4049,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 학예회 연극이 끝났을 때 크게 환호했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_411",
@@ -4106,7 +4138,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 11"
+      "Day 11",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -4116,7 +4149,7 @@ window.WORDS_DATA = [
         "en_ko": "그 보드게임에서는 해당 칸에 멈추면 감옥에 가게 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0593",
@@ -4125,7 +4158,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 11"
+      "Day 11",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -4135,7 +4169,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 바람 부는 가을 공원에서 알록달록한 종이연을 날렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_262",
@@ -4225,7 +4259,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 11"
+      "Day 11",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -4235,7 +4270,7 @@ window.WORDS_DATA = [
         "en_ko": "강아지가 내 신발 위에 작은 발을 올려놓았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0951",
@@ -4525,7 +4560,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -4535,7 +4571,7 @@ window.WORDS_DATA = [
         "en_ko": "편안한 청바지는 주말 도보 여행에 아주 좋다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0594",
@@ -4544,7 +4580,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -4554,7 +4591,7 @@ window.WORDS_DATA = [
         "en_ko": "찰과상을 예방하려면 스케이트보드를 탈 때 무릎 보호대를 착용하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_088",
@@ -4623,7 +4660,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -4633,7 +4671,7 @@ window.WORDS_DATA = [
         "en_ko": "올빼미는 어두워진 뒤 숲속에서 조용히 사냥한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_159",
@@ -4762,7 +4800,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -4772,7 +4811,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 2주 전에 그 과학관에 다녀왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_335",
@@ -4941,7 +4980,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 13"
+      "Day 13",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -4951,7 +4991,7 @@ window.WORDS_DATA = [
         "en_ko": "충전기를 뺄 때 케이블을 홱 잡아당기지 않도록 조심하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0595",
@@ -4980,7 +5020,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 13"
+      "Day 13",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -4990,7 +5031,7 @@ window.WORDS_DATA = [
         "en_ko": "잼이 신선하게 유지되도록 병뚜껑을 다시 단단히 닫으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0927",
@@ -5039,7 +5080,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 13"
+      "Day 13",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5049,7 +5091,7 @@ window.WORDS_DATA = [
         "en_ko": "할아버지께서는 항상 작은 과수원을 소유해 오셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0427",
@@ -5058,7 +5100,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 13"
+      "Day 13",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5068,7 +5111,7 @@ window.WORDS_DATA = [
         "en_ko": "문 옆 나무 못에 모자를 거세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0953",
@@ -5257,7 +5300,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 14"
+      "Day 14",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5267,7 +5311,7 @@ window.WORDS_DATA = [
         "en_ko": "화면을 볼 때는 30분마다 눈을 쉬게 해 주세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_413",
@@ -5357,7 +5401,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 14"
+      "Day 14",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5367,7 +5412,7 @@ window.WORDS_DATA = [
         "en_ko": "박물관은 유리 진열장 안에 희귀한 푸른 보석을 전시했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0596",
@@ -5376,7 +5421,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 14"
+      "Day 14",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5386,7 +5432,7 @@ window.WORDS_DATA = [
         "en_ko": "채소를 썰 때는 날카로운 부엌칼을 조심스럽게 사용하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0674",
@@ -5455,7 +5501,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 14"
+      "Day 14",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5465,7 +5512,7 @@ window.WORDS_DATA = [
         "en_ko": "옛 농가 이야기에서 힘센 황소가 무거운 짐을 끄는 것을 도왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0430",
@@ -5474,7 +5521,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 14"
+      "Day 14",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5484,7 +5532,7 @@ window.WORDS_DATA = [
         "en_ko": "최종 답안은 파란 펜으로 깔끔하게 적으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0955",
@@ -5673,7 +5721,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 15"
+      "Day 15",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5683,7 +5732,7 @@ window.WORDS_DATA = [
         "en_ko": "검독수리 한 마리가 바위 절벽 위를 높이 날아올랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_414",
@@ -5792,7 +5841,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 15"
+      "Day 15",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5802,7 +5852,7 @@ window.WORDS_DATA = [
         "en_ko": "그 이야기에서 용감한 기사가 성문을 지켰다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_135",
@@ -5851,7 +5901,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 15"
+      "Day 15",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5861,7 +5912,7 @@ window.WORDS_DATA = [
         "en_ko": "조용한 수녀님이 예배당 뒤편 허브 정원을 돌보셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0132",
@@ -5870,7 +5921,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 15"
+      "Day 15",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -5880,7 +5932,7 @@ window.WORDS_DATA = [
         "en_ko": "노 젓는 사람이 호수를 가로지르며 나무 노를 매끄럽게 당겼다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_179",
@@ -6009,7 +6061,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6019,7 +6072,7 @@ window.WORDS_DATA = [
         "en_ko": "우리의 주된 목표는 제시간에 프로젝트를 끝내는 것이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0550",
@@ -6068,7 +6121,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6078,7 +6132,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 집 개는 매일 오후 현관문 옆에서 반갑게 기다린다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0081",
@@ -6287,7 +6341,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6297,7 +6352,7 @@ window.WORDS_DATA = [
         "en_ko": "사막 오아시스 주변으로 푸른 야자수가 자랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0445",
@@ -6306,7 +6361,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6316,7 +6372,7 @@ window.WORDS_DATA = [
         "en_ko": "우리의 독서 목표는 주당 짧은 지문 다섯 편이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0962",
@@ -6325,7 +6381,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6335,7 +6392,7 @@ window.WORDS_DATA = [
         "en_ko": "오래전 작가들은 편지를 쓰기 위해 새 깃펜을 잉크에 찍었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_245",
@@ -6604,7 +6661,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 17"
+      "Day 17",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6614,7 +6672,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 반 전체를 미소 짓게 만드는 재치 있는 농담을 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0381",
@@ -6623,7 +6681,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 17"
+      "Day 17",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6633,7 +6692,7 @@ window.WORDS_DATA = [
         "en_ko": "헤드폰을 쓰기 전에 음량 조절기를 살며시 돌리세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_259",
@@ -6682,7 +6741,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 17"
+      "Day 17",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6692,7 +6752,7 @@ window.WORDS_DATA = [
         "en_ko": "볶은 견과류와 씨앗은 건강한 오후 간식이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0134",
@@ -6721,7 +6781,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 17"
+      "Day 17",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6731,7 +6792,7 @@ window.WORDS_DATA = [
         "en_ko": "반려동물을 돌보는 것은 매일의 책임을 가르친다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0963",
@@ -6740,7 +6801,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 17"
+      "Day 17",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6750,7 +6812,7 @@ window.WORDS_DATA = [
         "en_ko": "할머니께서는 겨울을 위해 따뜻한 조각보 이불을 만드셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_032",
@@ -6919,7 +6981,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 18"
+      "Day 18",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -6929,7 +6992,7 @@ window.WORDS_DATA = [
         "en_ko": "유용한 단축키를 쓰면 글을 훨씬 수월하게 다듬을 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_417",
@@ -7058,7 +7121,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 18"
+      "Day 18",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -7068,7 +7132,7 @@ window.WORDS_DATA = [
         "en_ko": "겨울에는 입술이 트지 않도록 립밤을 바르세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_131",
@@ -7318,7 +7382,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 19"
+      "Day 19",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -7328,7 +7393,7 @@ window.WORDS_DATA = [
         "en_ko": "연필로 직선을 그어 각 점을 연결하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0721",
@@ -7337,7 +7402,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 19"
+      "Day 19",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -7347,7 +7413,7 @@ window.WORDS_DATA = [
         "en_ko": "강장어가 차가운 물속을 미끄러지듯 헤엄쳐 지나갔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_418",
@@ -7457,7 +7523,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 19"
+      "Day 19",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -7467,7 +7534,7 @@ window.WORDS_DATA = [
         "en_ko": "소포가 안전하게 고정되도록 단단한 매듭을 묶으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_014",
@@ -7496,7 +7563,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 19"
+      "Day 19",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -7506,7 +7574,7 @@ window.WORDS_DATA = [
         "en_ko": "집에 들어가기 전에 장화에 묻은 진흙을 닦아 내세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0037",
@@ -7856,7 +7924,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 20"
+      "Day 20",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -7866,7 +7935,7 @@ window.WORDS_DATA = [
         "en_ko": "배심원단은 법정에서 모든 증거를 주의 깊게 경청했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0721",
@@ -7895,7 +7964,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 20"
+      "Day 20",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -7905,7 +7975,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 큰 도자기 머그잔에 따뜻한 코코아를 따랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0038",
@@ -7954,7 +8024,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 21"
+      "Day 21",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -7964,7 +8035,7 @@ window.WORDS_DATA = [
         "en_ko": "할머니께서는 가족을 위해 따뜻한 애플파이를 구우셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0967",
@@ -7993,7 +8064,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 21"
+      "Day 21",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8003,7 +8075,7 @@ window.WORDS_DATA = [
         "en_ko": "선박들은 짙은 안개 속에서 장애물을 포착하기 위해 레이더를 쓴다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_059",
@@ -8152,7 +8224,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 21"
+      "Day 21",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8162,7 +8235,7 @@ window.WORDS_DATA = [
         "en_ko": "자존심을 잠시 내려놓으면 피드백을 받아들이기가 더 쉽다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_420",
@@ -8331,7 +8404,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 21"
+      "Day 21",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8341,7 +8415,7 @@ window.WORDS_DATA = [
         "en_ko": "헛간 옆 진흙 속에서 분홍 돼지 한 마리가 기분 좋게 뒹굴었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0969",
@@ -8350,7 +8424,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 22"
+      "Day 22",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8360,7 +8435,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 수업 끝에 10문제짜리 어휘 퀴즈를 치렀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0985",
@@ -8369,7 +8444,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 22"
+      "Day 22",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8379,7 +8455,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 등교 전에 아침 라디오 뉴스 프로그램을 들었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_051",
@@ -8529,7 +8605,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 22"
+      "Day 22",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8539,7 +8616,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 실수로 문틀에 팔꿈치를 부딪쳤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_152",
@@ -8588,7 +8665,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 22"
+      "Day 22",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8598,7 +8676,7 @@ window.WORDS_DATA = [
         "en_ko": "참새들이 마당에서 나뭇가지 사이를 재빠르게 깡충깡충 뛰어다닌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0472",
@@ -8667,7 +8745,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 22"
+      "Day 22",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8677,7 +8756,7 @@ window.WORDS_DATA = [
         "en_ko": "그 박물관은 해군 역사의 모형 선박들을 전시한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0166",
@@ -8706,7 +8785,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 22"
+      "Day 22",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8716,7 +8796,7 @@ window.WORDS_DATA = [
         "en_ko": "안내문을 교실 게시판에 핀으로 깔끔하게 고정하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0970",
@@ -8745,7 +8825,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 23"
+      "Day 23",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8755,7 +8836,7 @@ window.WORDS_DATA = [
         "en_ko": "탐험가들은 튼튼한 나무 뗏목을 타고 잔잔한 강을 건넜다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_106",
@@ -8844,7 +8925,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 23"
+      "Day 23",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -8854,7 +8936,7 @@ window.WORDS_DATA = [
         "en_ko": "내일 상쾌하게 일어날 수 있도록 일찍 잠자리에 드세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0624",
@@ -9023,7 +9105,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 23"
+      "Day 23",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9033,7 +9116,7 @@ window.WORDS_DATA = [
         "en_ko": "가게 주인은 미소를 지으며 공손하게 안녕하세요, 부인이라고 인사했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0056",
@@ -9062,7 +9145,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 23"
+      "Day 23",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9072,7 +9156,7 @@ window.WORDS_DATA = [
         "en_ko": "튀긴 음식은 너무 빨리 먹으면 느끼하고 기름지게 느껴질 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_252",
@@ -9101,7 +9185,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 23"
+      "Day 23",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9111,7 +9196,7 @@ window.WORDS_DATA = [
         "en_ko": "출처를 인용할 때는 정확한 말을 인용하는 것을 잊지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0990",
@@ -9120,7 +9205,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 23"
+      "Day 23",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9130,7 +9216,7 @@ window.WORDS_DATA = [
         "en_ko": "깨끗한 걸레로 벤치의 먼지를 닦아 내세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_290",
@@ -9420,7 +9506,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 24"
+      "Day 24",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9430,7 +9517,7 @@ window.WORDS_DATA = [
         "en_ko": "책상에 한 시간 앉아 있은 뒤에는 목을 부드럽게 스트레칭하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0177",
@@ -9579,7 +9666,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 25"
+      "Day 25",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9589,7 +9677,7 @@ window.WORDS_DATA = [
         "en_ko": "부지런한 벌 한 마리가 밝은 노란 해바라기 위에 앉았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0625",
@@ -9738,7 +9826,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 25"
+      "Day 25",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9748,7 +9837,7 @@ window.WORDS_DATA = [
         "en_ko": "비행기가 잔잔한 푸른 만 위를 낮게 날았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0775",
@@ -9757,7 +9846,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 25"
+      "Day 25",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9767,7 +9857,7 @@ window.WORDS_DATA = [
         "en_ko": "호텔 직원이 수건을 교체하고 방을 정돈했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0074",
@@ -9796,7 +9886,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 25"
+      "Day 25",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9806,7 +9897,7 @@ window.WORDS_DATA = [
         "en_ko": "올리브 나무는 따뜻하고 햇볕이 잘 드는 기후에서 잘 자란다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_124",
@@ -9835,7 +9926,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 25"
+      "Day 25",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9845,7 +9937,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 낡은 골판지 상자의 너덜너덜한 가장자리를 손봤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_234",
@@ -9934,7 +10026,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 26"
+      "Day 26",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -9944,7 +10037,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 고양이는 따뜻하고 햇볕이 드는 창턱에서 낮잠 자는 것을 좋아한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_119",
@@ -10033,7 +10126,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 26"
+      "Day 26",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10043,7 +10137,7 @@ window.WORDS_DATA = [
         "en_ko": "조부모님은 우리가 찾아뵐 때마다 항상 따뜻하게 안아 주신다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0486",
@@ -10112,7 +10206,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 26"
+      "Day 26",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10122,7 +10217,7 @@ window.WORDS_DATA = [
         "en_ko": "새 한 마리가 참나무 높은 곳에 깔끔한 둥지를 지었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0179",
@@ -10171,7 +10266,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 26"
+      "Day 26",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10181,7 +10277,7 @@ window.WORDS_DATA = [
         "en_ko": "역사책에서 해안 마을들은 해적의 습격에 대비해 성벽을 쌓았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_083",
@@ -10390,7 +10486,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 27"
+      "Day 27",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10400,7 +10497,7 @@ window.WORDS_DATA = [
         "en_ko": "무당벌레는 해충을 잡아먹는 유익한 정원 곤충이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0603",
@@ -10449,7 +10546,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 27"
+      "Day 27",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10459,7 +10557,7 @@ window.WORDS_DATA = [
         "en_ko": "붐비는 복도에 소중한 노트를 방치하지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0180",
@@ -10488,7 +10586,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 27"
+      "Day 27",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10498,7 +10597,7 @@ window.WORDS_DATA = [
         "en_ko": "완두콩은 덩굴 위 초록색 꼬투리 안에서 자란다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0994",
@@ -10647,7 +10746,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 27"
+      "Day 27",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10657,7 +10757,7 @@ window.WORDS_DATA = [
         "en_ko": "중요한 시험 전에는 잠을 충분히 자도록 하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_424",
@@ -10706,7 +10806,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 27"
+      "Day 27",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10716,7 +10817,7 @@ window.WORDS_DATA = [
         "en_ko": "등산객들은 능선 근처의 작은 나무 오두막 안에서 쉬었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0489",
@@ -10745,7 +10846,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 28"
+      "Day 28",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10755,7 +10857,7 @@ window.WORDS_DATA = [
         "en_ko": "활기차게 걷기 위해 나가기 전에 신발 끈을 알맞게 묶으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0780",
@@ -10784,7 +10886,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 28"
+      "Day 28",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10794,7 +10897,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 여름 공부를 위해 새롭게 출간된 문제집을 샀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0183",
@@ -10843,7 +10946,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 28"
+      "Day 28",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -10853,7 +10957,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 비 오는 오후에 실내에 머물며 책을 읽었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_156",
@@ -11022,7 +11126,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 28"
+      "Day 28",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11032,7 +11137,7 @@ window.WORDS_DATA = [
         "en_ko": "비 오는 날에는 학교 체육관에서 실내 농구를 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0300",
@@ -11061,7 +11166,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 28"
+      "Day 28",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11071,7 +11177,7 @@ window.WORDS_DATA = [
         "en_ko": "비가 더 거세지기 전에 안으로 들어가자."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0605",
@@ -11140,7 +11246,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 29"
+      "Day 29",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11150,7 +11257,7 @@ window.WORDS_DATA = [
         "en_ko": "신선한 양파를 썰면 때때로 눈물이 난다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0670",
@@ -11159,7 +11266,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 29"
+      "Day 29",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11169,7 +11277,7 @@ window.WORDS_DATA = [
         "en_ko": "뚜껑을 덮은 냄비에서 수프를 약한 불로 은근히 끓이세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1000",
@@ -11358,7 +11466,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 29"
+      "Day 29",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11368,7 +11477,7 @@ window.WORDS_DATA = [
         "en_ko": "팀이 로그 출력을 확인하는 동안 작업이 잠시 멈췄다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0492",
@@ -11397,7 +11506,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 29"
+      "Day 29",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11407,7 +11517,7 @@ window.WORDS_DATA = [
         "en_ko": "내가 맨 위 선반에 닿는 동안 나무 사다리를 흔들리지 않게 잡아 줘."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0784",
@@ -11496,7 +11606,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 29"
+      "Day 29",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11506,7 +11617,7 @@ window.WORDS_DATA = [
         "en_ko": "마른 낙엽을 한곳에 모아 쌓으려면 정원 갈퀴를 사용하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_035",
@@ -11615,7 +11726,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 30"
+      "Day 30",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11625,7 +11737,7 @@ window.WORDS_DATA = [
         "en_ko": "스마트폰은 현대 시대에 사람들이 음악을 듣는 방식을 바꿨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_427",
@@ -11654,7 +11766,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 30"
+      "Day 30",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11664,7 +11777,7 @@ window.WORDS_DATA = [
         "en_ko": "친한 친구 무리가 매주 금요일 모퉁이에서 만났다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0304",
@@ -11673,7 +11786,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 30"
+      "Day 30",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11683,7 +11797,7 @@ window.WORDS_DATA = [
         "en_ko": "나무에 못을 박을 때는 망치를 조심스럽게 사용하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0504",
@@ -11812,7 +11926,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 30"
+      "Day 30",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11822,7 +11937,7 @@ window.WORDS_DATA = [
         "en_ko": "큰 경기를 앞두고 팬들이 활기찬 집회를 위해 모였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_225",
@@ -11971,7 +12086,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -11981,7 +12097,7 @@ window.WORDS_DATA = [
         "en_ko": "10분짜리 복습 시간이 저녁 식사와 취침 사이의 빈틈을 채워 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0313",
@@ -11990,7 +12106,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12000,7 +12117,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 뒷줄에서 연사의 목소리를 거의 들을 수 없었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0511",
@@ -12029,7 +12146,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12039,7 +12157,7 @@ window.WORDS_DATA = [
         "en_ko": "색인 파일을 너무 늦게 갱신하면 메인 앱 빌드보다 한발 늦어질 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0788",
@@ -12048,7 +12166,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12058,7 +12177,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 시내 쇼핑몰 안의 서점에서 만났다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0089",
@@ -12067,7 +12186,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12077,7 +12197,7 @@ window.WORDS_DATA = [
         "en_ko": "내 조카딸은 내년 봄에 중학교에 입학할 것이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0193",
@@ -12086,7 +12206,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12096,7 +12217,7 @@ window.WORDS_DATA = [
         "en_ko": "잘린 단풍나무 가지에서 달콤한 수액이 스며 나오기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_280",
@@ -12125,7 +12246,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12135,7 +12257,7 @@ window.WORDS_DATA = [
         "en_ko": "휠체어와 유모차가 완만한 경사로를 매끄럽게 이용할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_027",
@@ -12224,7 +12346,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12234,7 +12357,7 @@ window.WORDS_DATA = [
         "en_ko": "산속 댐은 비가 적은 계절을 대비해 물을 가두어 둔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0105",
@@ -12283,7 +12406,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12293,7 +12417,7 @@ window.WORDS_DATA = [
         "en_ko": "아빠는 폭풍이 오기 전에 차를 차고 안에 주차하셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0315",
@@ -12342,7 +12466,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 32"
+      "Day 32",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12352,7 +12477,7 @@ window.WORDS_DATA = [
         "en_ko": "야생 오리들이 잔잔한 호수 수면을 헤엄쳐 건넜다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0796",
@@ -12361,7 +12486,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 32"
+      "Day 32",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12371,7 +12497,7 @@ window.WORDS_DATA = [
         "en_ko": "말이 아침 산들바람 속에서 길고 어두운 갈기를 흔들었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0091",
@@ -12420,7 +12546,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 32"
+      "Day 32",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12430,7 +12557,7 @@ window.WORDS_DATA = [
         "en_ko": "너와 상관없는 사적인 일에 캐묻지 마라."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1009",
@@ -12439,7 +12566,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 32"
+      "Day 32",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12449,7 +12577,7 @@ window.WORDS_DATA = [
         "en_ko": "산악 목장의 넓은 풀밭에서 말들이 풀을 뜯었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_090",
@@ -12538,7 +12666,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 32"
+      "Day 32",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12548,7 +12677,7 @@ window.WORDS_DATA = [
         "en_ko": "아침 비가 내린 뒤 흙이 축축하게 느껴졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0107",
@@ -12597,7 +12726,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 32"
+      "Day 32",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12607,7 +12737,7 @@ window.WORDS_DATA = [
         "en_ko": "수프에 깊은 향을 내기 위해 다진 마늘을 넣으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0319",
@@ -12656,7 +12786,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 32"
+      "Day 32",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12666,7 +12797,7 @@ window.WORDS_DATA = [
         "en_ko": "하얀 어린 양 한 마리가 목초지를 가로질러 어미를 따라갔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0800",
@@ -12715,7 +12846,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 33"
+      "Day 33",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12725,7 +12857,7 @@ window.WORDS_DATA = [
         "en_ko": "달은 지구를 중심으로 일정한 궤도를 그리며 공전한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0887",
@@ -12734,7 +12866,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 33"
+      "Day 33",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12744,7 +12877,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 오래된 거리를 걷다 아늑한 펍을 지나쳤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1012",
@@ -12913,7 +13046,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 33"
+      "Day 33",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -12923,7 +13057,7 @@ window.WORDS_DATA = [
         "en_ko": "단거리 달리기 주자들은 전력 질주를 마친 직후 숨을 헐떡이곤 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0321",
@@ -12992,7 +13126,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 33"
+      "Day 33",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13002,7 +13137,7 @@ window.WORDS_DATA = [
         "en_ko": "붉은 단풍잎은 10월의 산악 공원을 눈부시게 아름답게 만든다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0098",
@@ -13171,7 +13306,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 34"
+      "Day 34",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13181,7 +13317,7 @@ window.WORDS_DATA = [
         "en_ko": "빨간 경고 표지판은 운전자에게 전방의 위험을 알린다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0115",
@@ -13350,7 +13486,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 34"
+      "Day 34",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13360,7 +13497,7 @@ window.WORDS_DATA = [
         "en_ko": "가을에는 양배추의 바깥쪽 잎에 서리가 자주 맺힌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_133",
@@ -13516,7 +13653,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 35"
+      "Day 35",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13526,7 +13664,7 @@ window.WORDS_DATA = [
         "en_ko": "시험 전날 밤에는 요약 노트를 차분하게 복습하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_432",
@@ -13555,7 +13693,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 35"
+      "Day 35",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13565,7 +13704,7 @@ window.WORDS_DATA = [
         "en_ko": "긴 등산 끝에 그는 피곤하고 수척해 보였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0114",
@@ -13574,7 +13713,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 35"
+      "Day 35",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13584,7 +13724,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 수레들이 부두에서 시장 가판대까지 신선한 상자들을 실어 날랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0614",
@@ -13653,7 +13793,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 35"
+      "Day 35",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13663,7 +13804,7 @@ window.WORDS_DATA = [
         "en_ko": "그 정원은 중앙에 깔끔한 타원형 화단이 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0312",
@@ -13792,7 +13933,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 35"
+      "Day 35",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13802,7 +13944,7 @@ window.WORDS_DATA = [
         "en_ko": "강풍이 불 때 그 좁은 다리를 감히 건너는 등산객은 드물었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0120",
@@ -13811,7 +13953,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 35"
+      "Day 35",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13821,7 +13964,7 @@ window.WORDS_DATA = [
         "en_ko": "그 박물관은 월요일을 제외하고 매일 문을 연다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0182",
@@ -13830,7 +13973,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 35"
+      "Day 35",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13840,7 +13984,7 @@ window.WORDS_DATA = [
         "en_ko": "짙은 아침 안개가 강 위의 다리를 뒤덮었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0229",
@@ -13929,7 +14073,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 36"
+      "Day 36",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13939,7 +14084,7 @@ window.WORDS_DATA = [
         "en_ko": "기온이 따뜻해지면 새들은 봄에 북쪽으로 날아간다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0273",
@@ -13948,7 +14093,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 36"
+      "Day 36",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -13958,7 +14104,7 @@ window.WORDS_DATA = [
         "en_ko": "빵을 굽기 전에 오븐을 10분간 예열하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0314",
@@ -14088,7 +14234,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 36"
+      "Day 36",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14098,7 +14245,7 @@ window.WORDS_DATA = [
         "en_ko": "초인종이 울리자 고양이가 소파 밑으로 쏙 들어갔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0126",
@@ -14107,7 +14254,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 36"
+      "Day 36",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14117,7 +14265,7 @@ window.WORDS_DATA = [
         "en_ko": "가장 가까운 비상구 쪽으로 초록색 표지판을 따라가세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_433",
@@ -14166,7 +14314,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 36"
+      "Day 36",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14176,7 +14325,7 @@ window.WORDS_DATA = [
         "en_ko": "매 한 마리가 풀숲의 움직임을 살피며 탁 트인 들판 위를 높이 선회했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0621",
@@ -14225,7 +14374,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 36"
+      "Day 36",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14235,7 +14385,7 @@ window.WORDS_DATA = [
         "en_ko": "차가운 겨울 공기 때문에 내 코끝이 빨개졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0307",
@@ -14244,7 +14394,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 36"
+      "Day 36",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14254,7 +14405,7 @@ window.WORDS_DATA = [
         "en_ko": "자전거 소유주가 교문 근처에 자전거를 단단히 잠갔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0317",
@@ -14263,7 +14414,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 36"
+      "Day 36",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14273,7 +14425,7 @@ window.WORDS_DATA = [
         "en_ko": "두 동아리는 책을 나누어 보자는 우호적인 협정을 맺었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1024",
@@ -14382,7 +14534,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 37"
+      "Day 37",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14392,7 +14545,7 @@ window.WORDS_DATA = [
         "en_ko": "비가 내리기 시작하자마자 우리는 현관 처마 밑으로 달려 들어갔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0127",
@@ -14441,7 +14594,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 37"
+      "Day 37",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14451,7 +14605,7 @@ window.WORDS_DATA = [
         "en_ko": "유전자는 어떤 형질을 만들어 내는 데 관여하는 정보를 담고 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0325",
@@ -14460,7 +14614,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 37"
+      "Day 37",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14470,7 +14625,7 @@ window.WORDS_DATA = [
         "en_ko": "빙판길은 겨울철 운전자들에게 심각한 위험 요소이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0623",
@@ -14519,7 +14674,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 37"
+      "Day 37",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14529,7 +14685,7 @@ window.WORDS_DATA = [
         "en_ko": "문법 시간에 우리는 명사가 사람이나 장소를 나타내는 법을 배웠다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0321",
@@ -14538,7 +14694,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 37"
+      "Day 37",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14548,7 +14705,7 @@ window.WORDS_DATA = [
         "en_ko": "우물에서 양철 양동이로 물을 길어 오세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1027",
@@ -14557,7 +14714,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 37"
+      "Day 37",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14567,7 +14725,7 @@ window.WORDS_DATA = [
         "en_ko": "학생 버스 요금 비율은 성인 요금보다 낮다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_080",
@@ -14596,7 +14754,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 37"
+      "Day 37",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14606,7 +14765,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 오른팔에 공책 한 무더기를 끼고 날랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0571",
@@ -14655,7 +14814,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 37"
+      "Day 37",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14665,7 +14825,7 @@ window.WORDS_DATA = [
         "en_ko": "시작부터 긴 단어 목록 때문에 기죽지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0129",
@@ -14674,7 +14834,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 38"
+      "Day 38",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14684,7 +14845,7 @@ window.WORDS_DATA = [
         "en_ko": "박물관은 특별 강연을 위해 역사 전문가를 초청했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_435",
@@ -14713,7 +14874,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 38"
+      "Day 38",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14723,7 +14885,7 @@ window.WORDS_DATA = [
         "en_ko": "조용한 저녁에 읽기에 추리물은 내가 가장 좋아하는 장르다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0119",
@@ -14732,7 +14894,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 38"
+      "Day 38",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14742,7 +14905,7 @@ window.WORDS_DATA = [
         "en_ko": "해가 더 높이 떠오를 때까지 강 위로 은은한 아침 안개가 걸려 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0625",
@@ -14791,7 +14954,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 38"
+      "Day 38",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14801,7 +14965,7 @@ window.WORDS_DATA = [
         "en_ko": "나는 주말 동안 짧은 모험 소설 한 권을 다 읽었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0322",
@@ -14810,7 +14974,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 38"
+      "Day 38",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14820,7 +14985,7 @@ window.WORDS_DATA = [
         "en_ko": "냉찜질과 휴식은 염좌 뒤 가벼운 통증을 덜어 주는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1030",
@@ -14829,7 +14994,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 38"
+      "Day 38",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -14839,7 +15005,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 동아리에서 남학생과 여학생의 비율은 거의 같다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_116",
@@ -15028,7 +15194,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 38"
+      "Day 38",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15038,7 +15205,7 @@ window.WORDS_DATA = [
         "en_ko": "이웃들은 새벽부터 눈을 치운 지역 봉사자들을 칭송했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0813",
@@ -15067,7 +15234,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 39"
+      "Day 39",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15077,7 +15245,7 @@ window.WORDS_DATA = [
         "en_ko": "겨울 산책 동안 찬 공기 때문에 손가락이 얼얼하게 마비된 듯했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0327",
@@ -15086,7 +15254,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 39"
+      "Day 39",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15096,7 +15265,7 @@ window.WORDS_DATA = [
         "en_ko": "오후 산책을 위해 깨끗한 양말 한 켤레를 챙기세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1037",
@@ -15105,7 +15274,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 39"
+      "Day 39",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15115,7 +15285,7 @@ window.WORDS_DATA = [
         "en_ko": "평론가들은 그 책에 담긴 명확한 설명을 열광적으로 칭찬했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_293",
@@ -15264,7 +15434,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 39"
+      "Day 39",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15274,7 +15445,7 @@ window.WORDS_DATA = [
         "en_ko": "균형 잡힌 식사와 규칙적인 운동은 건강을 지켜 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0626",
@@ -15323,7 +15494,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 39"
+      "Day 39",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15333,7 +15505,7 @@ window.WORDS_DATA = [
         "en_ko": "이 가벼운 나일론 바람막이는 짐에 넣기 쉽다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0328",
@@ -15342,7 +15514,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 39"
+      "Day 39",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15352,7 +15525,7 @@ window.WORDS_DATA = [
         "en_ko": "내 학습 친구와 나는 매주 금요일 서로 퀴즈를 낸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1038",
@@ -15361,7 +15534,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 39"
+      "Day 39",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15371,7 +15545,7 @@ window.WORDS_DATA = [
         "en_ko": "커다란 검은 큰까마귀 한 마리가 돌담 위에 앉았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_249",
@@ -15500,7 +15674,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 40"
+      "Day 40",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15510,7 +15685,7 @@ window.WORDS_DATA = [
         "en_ko": "비누로 손을 씻으면 세균을 멀리하는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0331",
@@ -15599,7 +15774,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 40"
+      "Day 40",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15609,7 +15785,7 @@ window.WORDS_DATA = [
         "en_ko": "양봉 농가는 지역 벌통에서 바로 채취한 가공하지 않은 생꿀을 판다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_18",
@@ -15819,7 +15995,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 40"
+      "Day 40",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15829,7 +16006,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 손바닥 위에 매끄러운 조약돌 하나를 올려놓았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1040",
@@ -15838,7 +16015,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 40"
+      "Day 40",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15848,7 +16026,7 @@ window.WORDS_DATA = [
         "en_ko": "아침 햇살의 밝은 광선이 교실을 환하게 비췄다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_223",
@@ -15937,7 +16115,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 41"
+      "Day 41",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15947,7 +16126,7 @@ window.WORDS_DATA = [
         "en_ko": "그 이야기에서 용감한 영웅은 죽음을 두려워하지 않았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_15",
@@ -15977,7 +16156,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 41"
+      "Day 41",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -15987,7 +16167,7 @@ window.WORDS_DATA = [
         "en_ko": "아이들은 모닥불 둘레에 앉아 재미있는 유령 이야기를 들려주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0334",
@@ -16016,7 +16196,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 41"
+      "Day 41",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16026,7 +16207,7 @@ window.WORDS_DATA = [
         "en_ko": "잔디밭에 새로 심은 잔디를 밟지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0821",
@@ -16035,7 +16216,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 41"
+      "Day 41",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16045,7 +16227,7 @@ window.WORDS_DATA = [
         "en_ko": "선원들은 나무 돛대 높이 흰 돛을 올렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0334",
@@ -16054,7 +16236,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 41"
+      "Day 41",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16064,7 +16247,7 @@ window.WORDS_DATA = [
         "en_ko": "자이언트 판다는 매일 여러 시간 동안 대나무를 먹는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1041",
@@ -16073,7 +16256,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 41"
+      "Day 41",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16083,7 +16267,7 @@ window.WORDS_DATA = [
         "en_ko": "날카로운 면도기는 항상 조심해서 다루세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_082",
@@ -16292,7 +16476,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 42"
+      "Day 42",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16302,7 +16487,7 @@ window.WORDS_DATA = [
         "en_ko": "나무 판자 한 장이 벽의 작은 구멍을 덮었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1042",
@@ -16391,7 +16576,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 42"
+      "Day 42",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16401,7 +16587,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 빚을 일찍 갚아 두면 매달 가계 관리가 한결 편해진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_439",
@@ -16410,7 +16596,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 42"
+      "Day 42",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16420,7 +16607,7 @@ window.WORDS_DATA = [
         "en_ko": "붉은 여우 한 마리가 눈 덮인 오솔길을 재빠르게 가로질러 달렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0010",
@@ -16429,7 +16616,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 42"
+      "Day 42",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16439,7 +16627,7 @@ window.WORDS_DATA = [
         "en_ko": "오래된 액자 가장자리를 금박으로 꾸미는 데 금박지가 쓰였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0336",
@@ -16508,7 +16696,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 42"
+      "Day 42",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16518,7 +16707,7 @@ window.WORDS_DATA = [
         "en_ko": "일정이 갑자기 바뀔 때 침착함을 유지하면 당황함을 막을 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1043",
@@ -16527,7 +16716,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 42"
+      "Day 42",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16537,7 +16727,7 @@ window.WORDS_DATA = [
         "en_ko": "식물은 빛을 향해 자라면서 햇빛에 반응한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0535",
@@ -16606,7 +16796,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 42"
+      "Day 42",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16616,7 +16807,7 @@ window.WORDS_DATA = [
         "en_ko": "승객들은 신선한 공기를 쐬려고 탁 트인 갑판으로 나왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_440",
@@ -16705,7 +16896,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 43"
+      "Day 43",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16715,7 +16907,7 @@ window.WORDS_DATA = [
         "en_ko": "매일 수학 문제를 연습하면 속도와 정확성이 길러진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0338",
@@ -16724,7 +16916,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 43"
+      "Day 43",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16734,7 +16927,7 @@ window.WORDS_DATA = [
         "en_ko": "개는 마당을 가로질러 달린 뒤 헐떡이기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1049",
@@ -16743,7 +16936,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 43"
+      "Day 43",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16753,7 +16947,7 @@ window.WORDS_DATA = [
         "en_ko": "지금 연습 퀴즈를 시작할 준비가 되었니?"
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0536",
@@ -16822,7 +17016,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 43"
+      "Day 43",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16832,7 +17027,7 @@ window.WORDS_DATA = [
         "en_ko": "묵묵히 돕는 행동이 팀에 가장 깊은 흔적을 남기는 경우가 많다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_085",
@@ -16921,7 +17116,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 43"
+      "Day 43",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16931,7 +17127,7 @@ window.WORDS_DATA = [
         "en_ko": "시장은 도시 공원을 확충하기 위한 새 계획을 발표했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0350",
@@ -16940,7 +17136,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 43"
+      "Day 43",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -16950,7 +17147,7 @@ window.WORDS_DATA = [
         "en_ko": "정원에 물을 주지 않으면 뜨거운 여름바람이 흙을 바싹 마르게 할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1050",
@@ -17039,7 +17236,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 44"
+      "Day 44",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17049,7 +17247,7 @@ window.WORDS_DATA = [
         "en_ko": "모든 줄을 확인한 뒤 우리는 그 초안이 충분하다고 판단했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_113",
@@ -17078,7 +17276,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 44"
+      "Day 44",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17088,7 +17287,7 @@ window.WORDS_DATA = [
         "en_ko": "눈이 피로해지지 않도록 독서용 안경을 쓰세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0340",
@@ -17137,7 +17336,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 44"
+      "Day 44",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17147,7 +17347,7 @@ window.WORDS_DATA = [
         "en_ko": "균형 잡힌 식사에는 채소, 단백질, 곡물이 포함된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0354",
@@ -17156,7 +17356,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 44"
+      "Day 44",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17166,7 +17367,7 @@ window.WORDS_DATA = [
         "en_ko": "역 근처 작은 공원에서 만나자."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1055",
@@ -17175,7 +17376,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 44"
+      "Day 44",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17185,7 +17387,7 @@ window.WORDS_DATA = [
         "en_ko": "판타지 소설은 종종 마법의 영역을 배경으로 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0538",
@@ -17254,7 +17456,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 44"
+      "Day 44",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17264,7 +17467,7 @@ window.WORDS_DATA = [
         "en_ko": "관객들은 오케스트라의 연주에 깊이 감동했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_072",
@@ -17293,7 +17496,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 44"
+      "Day 44",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17303,7 +17507,7 @@ window.WORDS_DATA = [
         "en_ko": "출시 빌드가 첫 시도에 통과하자 팀원들은 순수한 환희를 느꼈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0341",
@@ -17372,7 +17576,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 44"
+      "Day 44",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17382,7 +17587,7 @@ window.WORDS_DATA = [
         "en_ko": "역사를 공부하면 과거로부터 교훈을 얻는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1056",
@@ -17531,7 +17736,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 45"
+      "Day 45",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17541,7 +17747,7 @@ window.WORDS_DATA = [
         "en_ko": "성수기 시간대에 서버 대기열이 밀리면 병목이 풀릴 때까지 그야말로 난장판이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0643",
@@ -17590,7 +17796,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 45"
+      "Day 45",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17600,7 +17807,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 저녁 식사로 통밀 파스타를 신선한 토마토소스와 함께 삶았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1057",
@@ -17609,7 +17816,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 45"
+      "Day 45",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17619,7 +17827,7 @@ window.WORDS_DATA = [
         "en_ko": "정원사들은 묘목장에서 어린나무를 정성껏 기른다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0752",
@@ -17628,7 +17836,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 45"
+      "Day 45",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17638,7 +17847,7 @@ window.WORDS_DATA = [
         "en_ko": "민지는 매일 오후 연습한 끝에 우리 철자 팀의 에이스가 되었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_342",
@@ -17747,7 +17956,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 45"
+      "Day 45",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17757,7 +17967,7 @@ window.WORDS_DATA = [
         "en_ko": "민트나 바질 같은 생허브는 간단한 음식에도 산뜻한 향을 더해 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0644",
@@ -17786,7 +17996,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 45"
+      "Day 45",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17796,7 +18007,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 지역 수영 대회에서 은메달을 땄다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0383",
@@ -17805,7 +18016,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 45"
+      "Day 45",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17815,7 +18027,7 @@ window.WORDS_DATA = [
         "en_ko": "종이 띠를 붙이려면 밀가루 풀을 조금 사용하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1062",
@@ -17824,7 +18036,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 46"
+      "Day 46",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17834,7 +18047,7 @@ window.WORDS_DATA = [
         "en_ko": "전설 속에서 젊은 반항아가 가혹한 통치자에게 맞섰다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0071",
@@ -17843,7 +18056,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 46"
+      "Day 46",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -17853,7 +18067,7 @@ window.WORDS_DATA = [
         "en_ko": "휴식과 가벼운 스트레칭은 가벼운 근육통을 덜어 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0579",
@@ -18022,7 +18236,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 46"
+      "Day 46",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18032,7 +18247,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 낡은 배낭에 작은 천 조각을 덧대어 꿰맸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1104",
@@ -18061,7 +18276,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 46"
+      "Day 46",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18071,7 +18287,7 @@ window.WORDS_DATA = [
         "en_ko": "레몬즙에는 천연 구연산이 들어 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0580",
@@ -18120,7 +18336,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 46"
+      "Day 46",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18130,7 +18347,7 @@ window.WORDS_DATA = [
         "en_ko": "부드러운 금속 케이스 모서리에 아주 작은 움푹 패인 자국이 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0212",
@@ -18179,7 +18396,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 46"
+      "Day 46",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18189,7 +18407,7 @@ window.WORDS_DATA = [
         "en_ko": "가족을 구조한 모든 소방관이 영웅으로 칭송받았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0651",
@@ -18238,7 +18456,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 47"
+      "Day 47",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18248,7 +18467,7 @@ window.WORDS_DATA = [
         "en_ko": "답이 타당한지 확인하려면 잠시 멈춰 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1114",
@@ -18257,7 +18476,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 47"
+      "Day 47",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18267,7 +18487,7 @@ window.WORDS_DATA = [
         "en_ko": "습지 가장자리를 따라 키 큰 갈대가 살랑이며 흔들렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0758",
@@ -18276,7 +18496,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 47"
+      "Day 47",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18286,7 +18507,7 @@ window.WORDS_DATA = [
         "en_ko": "계곡의 단풍은 10월 셋째 주쯤 절정에 이른다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_204",
@@ -18336,7 +18557,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 47"
+      "Day 47",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18346,7 +18568,7 @@ window.WORDS_DATA = [
         "en_ko": "제목만 훑어보는 것보다 기사 전문을 읽는 것이 더 깊이를 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_444",
@@ -18375,7 +18597,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 47"
+      "Day 47",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18385,7 +18608,7 @@ window.WORDS_DATA = [
         "en_ko": "주자들은 계주에서 우승한 영광을 함께 나누었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0351",
@@ -18414,7 +18637,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 47"
+      "Day 47",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18424,7 +18648,7 @@ window.WORDS_DATA = [
         "en_ko": "구운 생선 위에 신선한 레몬즙을 짜 넣으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0856",
@@ -18453,7 +18677,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 47"
+      "Day 47",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18463,7 +18688,7 @@ window.WORDS_DATA = [
         "en_ko": "작업자들이 강변을 따라 새 자전거 도로를 포장했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1115",
@@ -18472,7 +18697,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 47"
+      "Day 47",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18482,7 +18708,7 @@ window.WORDS_DATA = [
         "en_ko": "알록달록한 물고기들이 따뜻한 바다의 산호초 주변을 헤엄친다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0080",
@@ -18491,7 +18717,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 47"
+      "Day 47",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18501,7 +18728,7 @@ window.WORDS_DATA = [
         "en_ko": "그 가족 농장은 완만한 언덕 50에이커를 아우른다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0581",
@@ -18590,7 +18817,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 47"
+      "Day 47",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18600,7 +18828,7 @@ window.WORDS_DATA = [
         "en_ko": "눈사람을 만들 때는 따뜻한 겨울 장갑을 끼세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0355",
@@ -18649,7 +18877,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 48"
+      "Day 48",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18659,7 +18888,7 @@ window.WORDS_DATA = [
         "en_ko": "더운 날에는 차가운 달콤한 멜론 조각이 상쾌하다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0406",
@@ -18668,7 +18897,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 48"
+      "Day 48",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18678,7 +18908,7 @@ window.WORDS_DATA = [
         "en_ko": "체스에서 졸은 한 번에 한 칸씩 앞으로 나아갈 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1116",
@@ -18687,7 +18917,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 48"
+      "Day 48",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18697,7 +18928,7 @@ window.WORDS_DATA = [
         "en_ko": "어부는 낚싯줄을 릴에 다시 깔끔하게 감았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0793",
@@ -18706,7 +18937,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 48"
+      "Day 48",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18716,7 +18948,7 @@ window.WORDS_DATA = [
         "en_ko": "10분 늦어진 버스를 두고 일던 소동도 다음 버스가 들어오자 가라앉았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_344",
@@ -18765,7 +18997,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 48"
+      "Day 48",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18775,7 +19008,7 @@ window.WORDS_DATA = [
         "en_ko": "산책로 옆 잔디 위에 아침 이슬이 반짝였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0217",
@@ -18784,7 +19017,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 48"
+      "Day 48",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18794,7 +19028,7 @@ window.WORDS_DATA = [
         "en_ko": "북극여우는 겨울 동안 두꺼운 흰색 털이 자란다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0252",
@@ -18843,7 +19077,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 48"
+      "Day 48",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18853,7 +19088,7 @@ window.WORDS_DATA = [
         "en_ko": "식탁보를 사기 전에 탁자의 정확한 길이를 재어 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0860",
@@ -18882,7 +19117,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 48"
+      "Day 48",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18892,7 +19128,7 @@ window.WORDS_DATA = [
         "en_ko": "수표에 수취인의 이름을 명확하게 적으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1117",
@@ -18921,7 +19157,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 48"
+      "Day 48",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18931,7 +19168,7 @@ window.WORDS_DATA = [
         "en_ko": "그 마을은 큰 폭풍 뒤에 의료 지원을 보냈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_345",
@@ -18980,7 +19217,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 48"
+      "Day 48",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -18990,7 +19228,7 @@ window.WORDS_DATA = [
         "en_ko": "오븐의 둥근 다이얼을 돌려 온도를 맞추세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0135",
@@ -18999,7 +19237,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19009,7 +19248,7 @@ window.WORDS_DATA = [
         "en_ko": "토끼와 거북이는 유명한 이솝 우화이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0253",
@@ -19058,7 +19297,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19068,7 +19308,7 @@ window.WORDS_DATA = [
         "en_ko": "선명한 사진을 찍으려면 부드러운 천으로 카메라 렌즈를 닦으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0867",
@@ -19097,7 +19337,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19107,7 +19348,7 @@ window.WORDS_DATA = [
         "en_ko": "자연 속 조용한 산책은 평화로움을 가져다준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1160",
@@ -19116,7 +19357,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19126,7 +19368,7 @@ window.WORDS_DATA = [
         "en_ko": "역사 단원은 그 왕의 평화로운 통치 기간을 다루었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0833",
@@ -19135,7 +19377,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19145,7 +19388,7 @@ window.WORDS_DATA = [
         "en_ko": "어두운 방에서 밝은 화면을 오래 보면 눈이 뻐근하고 아플 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_176",
@@ -19214,7 +19457,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19224,7 +19468,7 @@ window.WORDS_DATA = [
         "en_ko": "밝은 잉크는 몇 달간 직사광선에 두면 바랠 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0027",
@@ -19233,7 +19477,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19243,7 +19488,7 @@ window.WORDS_DATA = [
         "en_ko": "비슷한 앱이 넘쳐나는 과잉 공급 속에서는 작은 1인 개발자가 돋보이기가 더 어렵다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0157",
@@ -19252,7 +19497,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19262,7 +19508,7 @@ window.WORDS_DATA = [
         "en_ko": "간단한 사실 확인만 해도 온라인 거짓 소문은 몇 분 만에 드러난다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0663",
@@ -19311,7 +19557,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19321,7 +19568,7 @@ window.WORDS_DATA = [
         "en_ko": "달콤한 복숭아는 한여름이 제철이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1161",
@@ -19330,7 +19577,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19340,7 +19588,7 @@ window.WORDS_DATA = [
         "en_ko": "명확한 규칙은 쉬는 시간에 시끄러운 놀이를 통제하는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0194",
@@ -19349,7 +19597,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 49"
+      "Day 49",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19359,7 +19608,7 @@ window.WORDS_DATA = [
         "en_ko": "프로젝트가 갑자기 어려움에 처할 때 믿음직한 협력자가 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0582",
@@ -19408,7 +19657,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 50"
+      "Day 50",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19418,7 +19668,7 @@ window.WORDS_DATA = [
         "en_ko": "채소와 단백질이 어우러진 균형 잡힌 식단은 기력을 고르게 유지해 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0137",
@@ -19447,7 +19697,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 50"
+      "Day 50",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19457,7 +19708,7 @@ window.WORDS_DATA = [
         "en_ko": "끝내지 못한 일은 시작하기 전까지 집중력을 자꾸 갉아먹을 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0364",
@@ -19466,7 +19717,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 50"
+      "Day 50",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19476,7 +19728,7 @@ window.WORDS_DATA = [
         "en_ko": "전 세계 우표를 수집하는 것은 교육적인 취미이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0664",
@@ -19525,7 +19777,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 50"
+      "Day 50",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19535,7 +19788,7 @@ window.WORDS_DATA = [
         "en_ko": "해가 떠오를 무렵 우리는 언덕 정상에 올랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1176",
@@ -19544,7 +19797,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 50"
+      "Day 50",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19554,7 +19808,7 @@ window.WORDS_DATA = [
         "en_ko": "네 명의 주자가 학교 계주 경기를 위해 팀을 이루었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0254",
@@ -19563,7 +19817,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 50"
+      "Day 50",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19573,7 +19828,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 개미 한 마리가 빵 부스러기를 둥지로 날랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_346",
@@ -19622,7 +19877,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 50"
+      "Day 50",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19632,7 +19888,7 @@ window.WORDS_DATA = [
         "en_ko": "방 구석에 어둑한 스탠드 불빛이 켜져 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0138",
@@ -19741,7 +19997,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 50"
+      "Day 50",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19751,7 +20008,7 @@ window.WORDS_DATA = [
         "en_ko": "아삭한 배와 사과가 과일 바구니에 담겨 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1185",
@@ -19760,7 +20017,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 50"
+      "Day 50",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19770,7 +20028,7 @@ window.WORDS_DATA = [
         "en_ko": "그 박물관은 고대 도기와 역사적 유물을 전시한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0527",
@@ -19839,7 +20097,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 51"
+      "Day 51",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19849,7 +20108,7 @@ window.WORDS_DATA = [
         "en_ko": "산책 후 시장 근처 조용한 국숫집에서 식사를 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0139",
@@ -19918,7 +20177,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 51"
+      "Day 51",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19928,7 +20188,7 @@ window.WORDS_DATA = [
         "en_ko": "약속을 반복해서 어기는 거짓말쟁이를 믿는 사람은 아무도 없다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0874",
@@ -19957,7 +20217,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 51"
+      "Day 51",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -19967,7 +20228,7 @@ window.WORDS_DATA = [
         "en_ko": "보석함 안에는 작은 흰 진주 하나가 들어 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1194",
@@ -19996,7 +20257,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 51"
+      "Day 51",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20006,7 +20268,7 @@ window.WORDS_DATA = [
         "en_ko": "그 야생동물 책은 대형 유인원이 도구를 쓰는 법을 설명했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "v7",
@@ -20056,7 +20318,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 51"
+      "Day 51",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20066,7 +20329,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 가족은 매일 저녁 7시에 함께 저녁 식사를 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0982",
@@ -20075,7 +20338,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 51"
+      "Day 51",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20085,7 +20349,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 오래된 지도에서 잘못된 지름길을 알아챘다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0257",
@@ -20094,7 +20358,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 51"
+      "Day 51",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20104,7 +20369,7 @@ window.WORDS_DATA = [
         "en_ko": "할아버지는 주말마다 친구분들과 골프 치는 것을 즐기신다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0374",
@@ -20173,7 +20438,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 52"
+      "Day 52",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20183,7 +20449,7 @@ window.WORDS_DATA = [
         "en_ko": "오르막길을 달릴 때는 자전거 페달을 매끄럽게 밟으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_094",
@@ -20212,7 +20478,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 52"
+      "Day 52",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20222,7 +20489,7 @@ window.WORDS_DATA = [
         "en_ko": "짧은 이야기는 가벼운 읽기 수업에 알맞은 선택이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0583",
@@ -20271,7 +20538,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 52"
+      "Day 52",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20281,7 +20549,7 @@ window.WORDS_DATA = [
         "en_ko": "그림을 그리기 전에 붓을 물에 살짝 적시세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0984",
@@ -20290,7 +20558,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 52"
+      "Day 52",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20300,7 +20569,7 @@ window.WORDS_DATA = [
         "en_ko": "묵묵히 쌓은 믿음 덕분에 그녀는 독자들 사이에서 이름을 알렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0258",
@@ -20349,7 +20618,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 52"
+      "Day 52",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20359,7 +20629,7 @@ window.WORDS_DATA = [
         "en_ko": "로켓의 매끄러운 이륙 순간 관중들이 크게 환호했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0876",
@@ -20388,7 +20658,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 52"
+      "Day 52",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20398,7 +20669,7 @@ window.WORDS_DATA = [
         "en_ko": "아이들은 강아지를 보려고 울타리 틈으로 살짝 엿보았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0320",
@@ -20407,7 +20678,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 52"
+      "Day 52",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20417,7 +20689,7 @@ window.WORDS_DATA = [
         "en_ko": "무지개가 젖은 하늘을 가로질러 밝은 호를 그렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0584",
@@ -20526,7 +20798,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 52"
+      "Day 52",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20536,7 +20809,7 @@ window.WORDS_DATA = [
         "en_ko": "교실 문 근처 나무 갈고리에 외투를 거세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0679",
@@ -20585,7 +20858,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20595,7 +20869,7 @@ window.WORDS_DATA = [
         "en_ko": "조각이 부서지지 않도록 잘 익은 오렌지 껍질을 조심스럽게 벗기세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0321",
@@ -20604,7 +20878,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20614,7 +20889,7 @@ window.WORDS_DATA = [
         "en_ko": "햇빛이 오래된 다리의 돌 아치를 통과해 비쳤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0585",
@@ -20663,7 +20938,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20673,7 +20949,7 @@ window.WORDS_DATA = [
         "en_ko": "프로젝트 파일 백업본을 별도 디스크에 저장해 두세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0147",
@@ -20702,7 +20978,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20712,7 +20989,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 저녁 학교 음악회에 가벼운 드레스를 입고 갔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0382",
@@ -20761,7 +21038,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20771,7 +21049,7 @@ window.WORDS_DATA = [
         "en_ko": "알루미늄은 자전거와 비행기에 쓰이는 가벼운 금속이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0425",
@@ -20780,7 +21058,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20790,7 +21069,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 버스가 오는지 보려고 모퉁이 너머를 빼꼼히 살폈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0333",
@@ -20799,7 +21078,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20809,7 +21089,7 @@ window.WORDS_DATA = [
         "en_ko": "사막 근처의 메마른 땅에서는 자라는 식물이 거의 없다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_348",
@@ -20858,7 +21138,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20868,7 +21149,7 @@ window.WORDS_DATA = [
         "en_ko": "도로 옆 얕은 도랑이 빗물을 빼낸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0996",
@@ -20877,7 +21158,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20887,7 +21169,7 @@ window.WORDS_DATA = [
         "en_ko": "그 이야기에서 여행자의 운명은 갈림길에서 바뀌었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0037",
@@ -20896,7 +21178,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20906,7 +21189,7 @@ window.WORDS_DATA = [
         "en_ko": "나가기 전에 간단한 간식과 물 한 병을 챙겨 드세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0385",
@@ -20915,7 +21198,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 53"
+      "Day 53",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -20925,7 +21209,7 @@ window.WORDS_DATA = [
         "en_ko": "갈색 말 한 마리가 푸른 목초지를 우아하게 속보로 달렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0686",
@@ -20994,7 +21278,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 54"
+      "Day 54",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21004,7 +21289,7 @@ window.WORDS_DATA = [
         "en_ko": "떠나기 전에 물로 모닥불 재를 식혔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_349",
@@ -21013,7 +21298,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 54"
+      "Day 54",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21023,7 +21309,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 오래된 책들을 골판지 상자에 담았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0651",
@@ -21112,7 +21398,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 54"
+      "Day 54",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21122,7 +21409,7 @@ window.WORDS_DATA = [
         "en_ko": "저녁에는 정원 호스를 사용해 화단에 물을 주세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0689",
@@ -21131,7 +21418,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 54"
+      "Day 54",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21141,7 +21429,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 발목을 삔 뒤 약간 절뚝거리기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0884",
@@ -21190,7 +21478,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 54"
+      "Day 54",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21200,7 +21489,7 @@ window.WORDS_DATA = [
         "en_ko": "물은 수소 원자와 산소 원자로 이루어져 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0586",
@@ -21209,7 +21498,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 54"
+      "Day 54",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21219,7 +21509,7 @@ window.WORDS_DATA = [
         "en_ko": "키 큰 소년이 선생님이 상자 나르는 것을 도와드렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0652",
@@ -21348,7 +21638,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21358,7 +21649,7 @@ window.WORDS_DATA = [
         "en_ko": "대부분의 나라는 미터법을 사용해 거리를 측정한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0431",
@@ -21367,7 +21658,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21377,7 +21669,7 @@ window.WORDS_DATA = [
         "en_ko": "법학 수업에서는 형벌 규정과 사회의 공정성에 대해 논의한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0480",
@@ -21386,7 +21678,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21396,7 +21689,7 @@ window.WORDS_DATA = [
         "en_ko": "지구는 극에서 극을 잇는 가상의 축을 중심으로 자전한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0587",
@@ -21445,7 +21738,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21455,7 +21749,7 @@ window.WORDS_DATA = [
         "en_ko": "유리 돔을 통과한 햇살이 박물관 바닥으로 쏟아져 내렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1000",
@@ -21464,7 +21758,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21474,7 +21769,7 @@ window.WORDS_DATA = [
         "en_ko": "가족들이 함께 모여 푸짐한 명절 음식을 나누었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0043",
@@ -21483,7 +21778,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21493,7 +21789,7 @@ window.WORDS_DATA = [
         "en_ko": "그 조리법은 밀가루 200그램을 필요로 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0388",
@@ -21542,7 +21838,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21552,7 +21849,7 @@ window.WORDS_DATA = [
         "en_ko": "식물원 한가운데에 조용한 연못이 자리 잡고 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0440",
@@ -21561,7 +21858,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21571,7 +21869,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 동전 하나를 아끼는 것도 더 큰 목표를 향한 좋은 출발이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0588",
@@ -21600,7 +21898,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21610,7 +21909,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 1분도 안 되어 영리하게 퍼즐을 풀었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0621",
@@ -21619,7 +21918,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21629,7 +21929,7 @@ window.WORDS_DATA = [
         "en_ko": "머리 위 먹구름이 꼈어도 오후 산행이 망친 것은 아니었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1001",
@@ -21638,7 +21938,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21648,7 +21949,7 @@ window.WORDS_DATA = [
         "en_ko": "오후 한나절에 연습 세트 다섯 개를 모두 끝낸 것은 꽤 멋진 성취였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0272",
@@ -21677,7 +21978,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21687,7 +21989,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 가족은 휴가 동안 조용한 바닷가 호텔에서 묵었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0693",
@@ -21696,7 +21998,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 55"
+      "Day 55",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21706,7 +22009,7 @@ window.WORDS_DATA = [
         "en_ko": "수컷 사자 한 마리가 아카시아 나무 그늘 아래에서 쉬고 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0892",
@@ -21795,7 +22098,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 56"
+      "Day 56",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21805,7 +22109,7 @@ window.WORDS_DATA = [
         "en_ko": "병 라벨에 적힌 정확한 복용량을 항상 따르세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1004",
@@ -21814,7 +22118,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 56"
+      "Day 56",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21824,7 +22129,7 @@ window.WORDS_DATA = [
         "en_ko": "은행에서 작은 이체 수수료를 부과하는지 확인해 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0275",
@@ -21853,7 +22158,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 56"
+      "Day 56",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21863,7 +22169,7 @@ window.WORDS_DATA = [
         "en_ko": "호수 전체를 걸어서 한 바퀴 도는 데 약 한 시간이 걸린다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0695",
@@ -21872,7 +22178,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 56"
+      "Day 56",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21882,7 +22189,7 @@ window.WORDS_DATA = [
         "en_ko": "물은 모든 생명체에게 가장 필수적인 액체이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0893",
@@ -21911,7 +22218,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 56"
+      "Day 56",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -21921,7 +22229,7 @@ window.WORDS_DATA = [
         "en_ko": "뱃사람들은 한때 현대식 지도 없이 실제 위험에 직면했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_209",
@@ -21990,7 +22298,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 56"
+      "Day 56",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22000,7 +22309,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 나무 정원 울타리를 밝은 흰색으로 칠했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0277",
@@ -22029,7 +22338,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 56"
+      "Day 56",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22039,7 +22349,7 @@ window.WORDS_DATA = [
         "en_ko": "급행열차는 매시간 정각 일정으로 중앙역을 출발한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0696",
@@ -22088,7 +22398,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 56"
+      "Day 56",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22098,7 +22409,7 @@ window.WORDS_DATA = [
         "en_ko": "정원사들은 작물에서 해충을 떼어 놓기 위해 안전한 방법을 쓴다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_144",
@@ -22147,7 +22458,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 57"
+      "Day 57",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22157,7 +22469,7 @@ window.WORDS_DATA = [
         "en_ko": "철자가 의심스러울 때는 믿을 만한 사전을 확인하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1016",
@@ -22166,7 +22478,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 57"
+      "Day 57",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22176,7 +22489,7 @@ window.WORDS_DATA = [
         "en_ko": "책상에서 내 여분 충전기 좀 가져다줄래?"
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0278",
@@ -22225,7 +22538,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 57"
+      "Day 57",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22235,7 +22549,7 @@ window.WORDS_DATA = [
         "en_ko": "무더운 여름날에는 물을 적어도 1리터 이상 마시세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0897",
@@ -22244,7 +22558,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 57"
+      "Day 57",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22254,7 +22569,7 @@ window.WORDS_DATA = [
         "en_ko": "가장 가까운 기차역은 마을에서 북쪽으로 2마일 떨어져 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0499",
@@ -22263,7 +22578,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 57"
+      "Day 57",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22273,7 +22589,7 @@ window.WORDS_DATA = [
         "en_ko": "연약한 분홍빛 꽃잎 하나가 정원 벤치 위로 떨어졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0589",
@@ -22322,7 +22638,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 57"
+      "Day 57",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22332,7 +22649,7 @@ window.WORDS_DATA = [
         "en_ko": "빵 모양을 잡기 전에 밀가루 반죽을 30분 동안 두세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1017",
@@ -22341,7 +22658,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 57"
+      "Day 57",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22351,7 +22669,7 @@ window.WORDS_DATA = [
         "en_ko": "두 이웃 사이의 오랜 반목은 솔직한 대화 한마디로 끝났다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0279",
@@ -22400,7 +22718,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 57"
+      "Day 57",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22410,7 +22729,7 @@ window.WORDS_DATA = [
         "en_ko": "쓰레기는 분리수거함에 넣어 주세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0900",
@@ -22499,7 +22818,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 57"
+      "Day 57",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22509,7 +22829,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 점심 식사 후 소파에서 20분간 깜빡 졸았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0157",
@@ -22578,7 +22898,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 58"
+      "Day 58",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22588,7 +22909,7 @@ window.WORDS_DATA = [
         "en_ko": "간은 혈액에서 해로운 물질을 걸러내는 역할을 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0902",
@@ -22617,7 +22938,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 58"
+      "Day 58",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22627,7 +22949,7 @@ window.WORDS_DATA = [
         "en_ko": "프로젝트 계획은 명확하고 꾸준한 단계로 진행된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0591",
@@ -22796,7 +23118,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 58"
+      "Day 58",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22806,7 +23129,7 @@ window.WORDS_DATA = [
         "en_ko": "전화를 들어 명확한 메시지를 남기세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_096",
@@ -22855,7 +23178,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 58"
+      "Day 58",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22865,7 +23189,7 @@ window.WORDS_DATA = [
         "en_ko": "음량을 조절하려면 슬라이더를 왼쪽이나 오른쪽으로 드래그하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0160",
@@ -22974,7 +23298,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 59"
+      "Day 59",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -22984,7 +23309,7 @@ window.WORDS_DATA = [
         "en_ko": "그 구절이 어떻게 쓰이는지 보려면 문맥 속에서 찾아보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0592",
@@ -23013,7 +23338,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 59"
+      "Day 59",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23023,7 +23349,7 @@ window.WORDS_DATA = [
         "en_ko": "웃긴 광대가 축제에서 알록달록한 공 다섯 개로 저글링을 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0646",
@@ -23032,7 +23358,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 59"
+      "Day 59",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23042,7 +23369,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 수업 중에 의자 등받이에 얇은 스웨터를 걸쳐 두었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0162",
@@ -23111,7 +23438,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 59"
+      "Day 59",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23121,7 +23449,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 빵집에서 따뜻한 통밀빵 한 덩어리를 샀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0911",
@@ -23150,7 +23478,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 59"
+      "Day 59",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23160,7 +23489,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 매일 30분씩 피아노로 음계를 연습한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_044",
@@ -23209,7 +23538,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 59"
+      "Day 59",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23219,7 +23549,7 @@ window.WORDS_DATA = [
         "en_ko": "매주 월요일 아침마다 출근이나 등교를 두려워하고 싶은 사람은 없다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1024",
@@ -23228,7 +23558,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 59"
+      "Day 59",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23238,7 +23569,7 @@ window.WORDS_DATA = [
         "en_ko": "오물이 밑창에 굳어 버리지 않도록 장화를 바로 씻으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0285",
@@ -23267,7 +23598,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 59"
+      "Day 59",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23277,7 +23609,7 @@ window.WORDS_DATA = [
         "en_ko": "200명이 넘는 학생들이 과학 박람회에 참석했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0710",
@@ -23386,7 +23718,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 60"
+      "Day 60",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23396,7 +23729,7 @@ window.WORDS_DATA = [
         "en_ko": "녹는 얼음에서 물이 천천히 뚝뚝 떨어지기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0163",
@@ -23425,7 +23758,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 60"
+      "Day 60",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23435,7 +23769,7 @@ window.WORDS_DATA = [
         "en_ko": "버그가 모두 사라질 때까지 빌드를 계속 다듬으려면 조용한 투지가 필요하다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0408",
@@ -23504,7 +23838,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 60"
+      "Day 60",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23514,7 +23849,7 @@ window.WORDS_DATA = [
         "en_ko": "긴 지문을 한 번에 한 조각씩 나누세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0593",
@@ -23563,7 +23898,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 60"
+      "Day 60",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23573,7 +23909,7 @@ window.WORDS_DATA = [
         "en_ko": "물이 없자 햇볕 아래서 초록 잎들이 축 처지기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_421",
@@ -23582,7 +23918,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 60"
+      "Day 60",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23592,7 +23929,7 @@ window.WORDS_DATA = [
         "en_ko": "학생들은 모든 독해 지문에서 핵심 아이디어를 찾으려고 노력한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0286",
@@ -23681,7 +24018,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 60"
+      "Day 60",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23691,7 +24029,7 @@ window.WORDS_DATA = [
         "en_ko": "해 질 녘에 어선들이 나무 부두를 따라 정박했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0594",
@@ -23740,7 +24078,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 61"
+      "Day 61",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23750,7 +24089,7 @@ window.WORDS_DATA = [
         "en_ko": "바깥의 큰 차량 소음이 잔잔한 어쿠스틱 노래 소리를 거의 묻히게 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_298",
@@ -23919,7 +24258,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 61"
+      "Day 61",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23929,7 +24269,7 @@ window.WORDS_DATA = [
         "en_ko": "약사는 처방받은 약을 안전하게 복용하는 법을 설명해 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_423",
@@ -23938,7 +24278,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 61"
+      "Day 61",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -23948,7 +24289,7 @@ window.WORDS_DATA = [
         "en_ko": "반짝이는 반딧불이 한 마리가 여름 시냇물 위를 날아다녔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0289",
@@ -24037,7 +24378,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 61"
+      "Day 61",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24047,7 +24389,7 @@ window.WORDS_DATA = [
         "en_ko": "끝낸 학습지들을 책상 위에 깔끔한 더미로 쌓으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_111",
@@ -24096,7 +24438,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 62"
+      "Day 62",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24106,7 +24449,7 @@ window.WORDS_DATA = [
         "en_ko": "이 도구는 학습과 복습 양쪽에서 이중의 역할을 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0169",
@@ -24155,7 +24498,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 62"
+      "Day 62",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24165,7 +24509,7 @@ window.WORDS_DATA = [
         "en_ko": "합창단은 아침 예배가 시작될 때 익숙한 찬송가를 불렀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0720",
@@ -24214,7 +24558,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 62"
+      "Day 62",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24224,7 +24569,7 @@ window.WORDS_DATA = [
         "en_ko": "지시된 대로 충분한 물과 함께 알약을 복용하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0596",
@@ -24273,7 +24618,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 62"
+      "Day 62",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24283,7 +24629,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 도서관 책은 금요일 오후까지 반납해야 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0170",
@@ -24332,7 +24678,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 62"
+      "Day 62",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24342,7 +24689,7 @@ window.WORDS_DATA = [
         "en_ko": "화려한 과대광고보다 매일 쓸 때 얼마나 버티는지 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0722",
@@ -24391,7 +24738,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 62"
+      "Day 62",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24401,7 +24749,7 @@ window.WORDS_DATA = [
         "en_ko": "조종사는 이륙 전에 비행 계기들을 점검했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0597",
@@ -24450,7 +24798,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 62"
+      "Day 62",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24460,7 +24809,7 @@ window.WORDS_DATA = [
         "en_ko": "옛이야기에서 두 맞수는 결투로 다툼을 끝내곤 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0172",
@@ -24489,7 +24838,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 63"
+      "Day 63",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24499,7 +24849,7 @@ window.WORDS_DATA = [
         "en_ko": "낯선 사람이 다가오자 경비견이 으르렁거리기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_300",
@@ -24508,7 +24858,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 63"
+      "Day 63",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24518,7 +24869,7 @@ window.WORDS_DATA = [
         "en_ko": "10쪽에 있는 지도를 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0941",
@@ -24547,7 +24898,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 63"
+      "Day 63",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24557,7 +24909,7 @@ window.WORDS_DATA = [
         "en_ko": "수업 시간에 친구를 장난으로 꼬집지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0598",
@@ -24606,7 +24958,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 63"
+      "Day 63",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24616,7 +24969,7 @@ window.WORDS_DATA = [
         "en_ko": "그 옛이야기에는 바닷가에 사는 공작이 등장한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1036",
@@ -24625,7 +24978,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 63"
+      "Day 63",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24635,7 +24989,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 매일 저녁 식사 뒤 정해진 시간에 공부한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0292",
@@ -24684,7 +25038,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 63"
+      "Day 63",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24694,7 +25049,7 @@ window.WORDS_DATA = [
         "en_ko": "용돈을 저축하면 어린 학생들에게 현명한 습관을 길러 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0541",
@@ -24703,7 +25058,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 63"
+      "Day 63",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24713,7 +25069,7 @@ window.WORDS_DATA = [
         "en_ko": "산길을 따라 키 큰 소나무에서 신선한 향기가 났다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0599",
@@ -24783,7 +25139,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 63"
+      "Day 63",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24793,7 +25150,7 @@ window.WORDS_DATA = [
         "en_ko": "켜져 있는 촛불을 자리를 비운 채 방치하지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0294",
@@ -24842,7 +25199,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 63"
+      "Day 63",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24852,7 +25210,7 @@ window.WORDS_DATA = [
         "en_ko": "수도사는 매일 이른 아침 돌마당을 쓸었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0543",
@@ -24861,7 +25219,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 63"
+      "Day 63",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24871,7 +25230,7 @@ window.WORDS_DATA = [
         "en_ko": "4월에 공원 길을 따라 분홍빛 벚꽃이 피었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0600",
@@ -24920,7 +25279,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 64"
+      "Day 64",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24930,7 +25290,7 @@ window.WORDS_DATA = [
         "en_ko": "오래 달리기 전에 준비 운동을 건너뛰는 것은 어리석은 행동이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1039",
@@ -24939,7 +25299,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 64"
+      "Day 64",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -24949,7 +25310,7 @@ window.WORDS_DATA = [
         "en_ko": "집의 햇볕 드는 측면을 따라 작은 정원 길이 나 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0297",
@@ -25018,7 +25379,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 64"
+      "Day 64",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25028,7 +25390,7 @@ window.WORDS_DATA = [
         "en_ko": "깨끗한 금속 파이프를 통해 물이 매끄럽게 흐른다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_143",
@@ -25077,7 +25439,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 64"
+      "Day 64",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25087,7 +25450,7 @@ window.WORDS_DATA = [
         "en_ko": "정원 가지치기 잔여물을 빗물 배수구에 절대 버리지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1040",
@@ -25096,7 +25459,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 64"
+      "Day 64",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25106,7 +25470,7 @@ window.WORDS_DATA = [
         "en_ko": "새들이 날갯짓을 하며 나뭇가지에서 날아올랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0298",
@@ -25115,7 +25479,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 64"
+      "Day 64",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25125,7 +25490,7 @@ window.WORDS_DATA = [
         "en_ko": "달린 직후에 찬물을 꿀꺽꿀꺽 급히 마시지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0732",
@@ -25174,7 +25539,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 64"
+      "Day 64",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25184,7 +25550,7 @@ window.WORDS_DATA = [
         "en_ko": "체리 씨는 냅킨 위에 조심스럽게 뱉어 내세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0601",
@@ -25233,7 +25599,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 64"
+      "Day 64",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25243,7 +25610,7 @@ window.WORDS_DATA = [
         "en_ko": "모래 언덕을 따라 자란 풀이 흙을 제자리에 붙잡아 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1041",
@@ -25252,7 +25619,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 64"
+      "Day 64",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25262,7 +25630,7 @@ window.WORDS_DATA = [
         "en_ko": "바람이 갑자기 확 불자 모닥불 잔불이 일었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0082",
@@ -25271,7 +25639,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25281,7 +25650,7 @@ window.WORDS_DATA = [
         "en_ko": "갑작스러운 돌풍이 불어 현관문이 활짝 열렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0733",
@@ -25290,7 +25659,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25300,7 +25670,7 @@ window.WORDS_DATA = [
         "en_ko": "경비원들이 도둑들이 약탈하지 못하도록 박물관을 지켰다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0960",
@@ -25329,7 +25699,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25339,7 +25710,7 @@ window.WORDS_DATA = [
         "en_ko": "가수는 목소리의 음높이를 매끄럽게 조절했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0602",
@@ -25388,7 +25759,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25398,7 +25770,7 @@ window.WORDS_DATA = [
         "en_ko": "마을에 땅거미가 내리자 가로등이 하나둘 켜졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1042",
@@ -25407,7 +25779,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25417,7 +25790,7 @@ window.WORDS_DATA = [
         "en_ko": "번개 불빛이 잠깐 번쩍이며 먹구름을 밝혔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0083",
@@ -25426,7 +25799,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25436,7 +25810,7 @@ window.WORDS_DATA = [
         "en_ko": "전체 일괄 처리를 돌리기 전에 그 경로를 한 번 더 확인하라는 직감이 들었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0734",
@@ -25485,7 +25859,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25495,7 +25870,7 @@ window.WORDS_DATA = [
         "en_ko": "빗속에서 떨고 있는 길 잃은 강아지를 보며 그녀는 연민을 느꼈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0603",
@@ -25564,7 +25939,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25574,7 +25950,7 @@ window.WORDS_DATA = [
         "en_ko": "보온병에서 따뜻한 차를 따라 두 잔에 나누어 담았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0735",
@@ -25583,7 +25959,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25593,7 +25970,7 @@ window.WORDS_DATA = [
         "en_ko": "배달 화물트럭이 이른 아침 시장에 신선한 농산물을 실어 날랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0969",
@@ -25602,7 +25979,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25612,7 +25990,7 @@ window.WORDS_DATA = [
         "en_ko": "시냇가 옆 축축한 돌 위에 부드러운 초록빛 이끼가 자랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0553",
@@ -25621,7 +25999,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 65"
+      "Day 65",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25631,7 +26010,7 @@ window.WORDS_DATA = [
         "en_ko": "바퀴가 중심축을 기준으로 매끄럽게 돈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0604",
@@ -25680,7 +26059,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 66"
+      "Day 66",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25690,7 +26070,7 @@ window.WORDS_DATA = [
         "en_ko": "식물에서 얻은 천연 염료는 옷감에 은은한 색감을 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1046",
@@ -25699,7 +26079,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 66"
+      "Day 66",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25709,7 +26090,7 @@ window.WORDS_DATA = [
         "en_ko": "실제 스마트폰으로 테스트해 보니 작은 화면 배치 결함을 잡아냈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0736",
@@ -25818,7 +26199,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 66"
+      "Day 66",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25828,7 +26210,7 @@ window.WORDS_DATA = [
         "en_ko": "벼룩이 생기지 않도록 강아지 담요를 정기적으로 세탁하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0737",
@@ -25877,7 +26259,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 66"
+      "Day 66",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25887,7 +26270,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 체육 수업 전에 머리를 깔끔하게 땋았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_350",
@@ -25956,7 +26339,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 66"
+      "Day 66",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -25966,7 +26350,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 오늘 직접 해본 과학 실험에서 많은 것을 배웠다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0977",
@@ -25995,7 +26379,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 66"
+      "Day 66",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26005,7 +26390,7 @@ window.WORDS_DATA = [
         "en_ko": "작업자들이 좁은 도랑 위에 튼튼한 나무 널빤지를 놓았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_201",
@@ -26054,7 +26439,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 67"
+      "Day 67",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26064,7 +26450,7 @@ window.WORDS_DATA = [
         "en_ko": "어선 한 무리가 동틀 녘에 바다로 나갔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0741",
@@ -26113,7 +26499,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 67"
+      "Day 67",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26123,7 +26510,7 @@ window.WORDS_DATA = [
         "en_ko": "햇볕이 드는 창턱 위 작은 화분 식물에 물을 주세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0606",
@@ -26172,7 +26559,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 67"
+      "Day 67",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26182,7 +26570,7 @@ window.WORDS_DATA = [
         "en_ko": "그 복숭아는 보송보송한 껍질 아래 달콤한 노란 과육을 품고 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0742",
@@ -26191,7 +26579,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 67"
+      "Day 67",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26201,7 +26590,7 @@ window.WORDS_DATA = [
         "en_ko": "주자가 결승선을 통과하자 관중이 큰 소리로 환호했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0980",
@@ -26230,7 +26619,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 67"
+      "Day 67",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26240,7 +26630,7 @@ window.WORDS_DATA = [
         "en_ko": "따뜻한 롤빵을 깨끗한 도자기 접시에 담으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0607",
@@ -26409,7 +26799,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 67"
+      "Day 67",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26419,7 +26810,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 외투를 의자 위에 휙 던지고 자리에 앉았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0745",
@@ -26468,7 +26859,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 68"
+      "Day 68",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26478,7 +26870,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 모두가 공원을 깨끗이 유지해 달라고 진심으로 간청했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0609",
@@ -26527,7 +26919,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 68"
+      "Day 68",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26537,7 +26930,7 @@ window.WORDS_DATA = [
         "en_ko": "그 이야기는 가벼운 분위기이지만 치근덕거림이나 과장된 드라마는 없다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0747",
@@ -26566,7 +26959,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 68"
+      "Day 68",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26576,7 +26970,7 @@ window.WORDS_DATA = [
         "en_ko": "입을 다문 채 음식을 꼭꼭 씹어 드세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0579",
@@ -26685,7 +27079,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 68"
+      "Day 68",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26695,7 +27090,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 금요일 밤에 감동적인 모험 영화를 보았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0581",
@@ -26724,7 +27119,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 68"
+      "Day 68",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26734,7 +27130,7 @@ window.WORDS_DATA = [
         "en_ko": "자원봉사자들은 공원 입구에서 초록색 배지를 달았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0673",
@@ -26763,7 +27159,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 68"
+      "Day 68",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26773,7 +27170,7 @@ window.WORDS_DATA = [
         "en_ko": "반죽을 밀기 전에 조리대에 밀가루를 살짝 뿌리세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0750",
@@ -26802,7 +27199,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 68"
+      "Day 68",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26812,7 +27210,7 @@ window.WORDS_DATA = [
         "en_ko": "햇볕이 뜨거워지기 전 이른 아침에 앞마당 잔디를 깎았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0582",
@@ -26841,7 +27239,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 69"
+      "Day 69",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26851,7 +27250,7 @@ window.WORDS_DATA = [
         "en_ko": "그 가족은 친척의 보석금을 내기 위해 돈을 모았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0674",
@@ -26860,7 +27259,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 69"
+      "Day 69",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26870,7 +27270,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 퀴즈에서 모든 단어를 정확하게 철자했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0180",
@@ -26959,7 +27359,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 69"
+      "Day 69",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -26969,7 +27370,7 @@ window.WORDS_DATA = [
         "en_ko": "낚시꾼은 바늘에 신선한 미끼를 끼웠다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_160",
@@ -26998,7 +27399,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 69"
+      "Day 69",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27008,7 +27410,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 학교 밴드에서 맑은 플루트 선율을 연주한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0755",
@@ -27037,7 +27439,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 69"
+      "Day 69",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27047,7 +27450,7 @@ window.WORDS_DATA = [
         "en_ko": "튼튼한 노새 한 마리가 가파른 바윗길을 따라 물자를 날랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0588",
@@ -27056,7 +27459,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 69"
+      "Day 69",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27066,7 +27470,7 @@ window.WORDS_DATA = [
         "en_ko": "이웃들이 어려운 곤경에 처한 그 가족을 도왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0501",
@@ -27115,7 +27519,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 69"
+      "Day 69",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27125,7 +27530,7 @@ window.WORDS_DATA = [
         "en_ko": "밀려오는 파도 가장자리를 따라 하얀 거품이 일었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0756",
@@ -27174,7 +27579,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 69"
+      "Day 69",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27184,7 +27590,7 @@ window.WORDS_DATA = [
         "en_ko": "그 이야기의 줄거리는 두 친구가 수수께끼를 푸는 과정을 따라간다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0502",
@@ -27193,7 +27599,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 69"
+      "Day 69",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27203,7 +27610,7 @@ window.WORDS_DATA = [
         "en_ko": "작업자들이 건초 꾸러미 하나를 농장 수레에 실었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0676",
@@ -27232,7 +27639,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27242,7 +27650,7 @@ window.WORDS_DATA = [
         "en_ko": "그 이야기에서 과거의 적수였던 둘이 힘을 합쳐 강을 건넜다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0758",
@@ -27251,7 +27659,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27261,7 +27670,7 @@ window.WORDS_DATA = [
         "en_ko": "깊은 호흡은 폐를 신선한 산소로 채워 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0996",
@@ -27270,7 +27679,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27280,7 +27690,7 @@ window.WORDS_DATA = [
         "en_ko": "운동 전에 스트레칭을 하면 근육 긴장을 예방할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0590",
@@ -27289,7 +27699,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27299,7 +27710,7 @@ window.WORDS_DATA = [
         "en_ko": "농부들은 작물을 심기 전 봄에 밭을 간다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0508",
@@ -27308,7 +27719,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27318,7 +27730,7 @@ window.WORDS_DATA = [
         "en_ko": "시는 일요일마다 그 좁은 공원 길에서 차량 통행을 금지했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_372",
@@ -27427,7 +27839,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27437,7 +27850,7 @@ window.WORDS_DATA = [
         "en_ko": "모기는 여름 캠핑 여행의 가장 큰 골칫거리다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_194",
@@ -27466,7 +27879,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27476,7 +27890,7 @@ window.WORDS_DATA = [
         "en_ko": "따뜻한 빵이 부드럽게 유지되도록 은박지로 감싸세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0436",
@@ -27485,7 +27899,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27495,7 +27910,7 @@ window.WORDS_DATA = [
         "en_ko": "잘 쓰지 않는 메뉴 경로에는 경계 사례 버그가 숨어 있는 경우가 많다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0029",
@@ -27524,7 +27939,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27534,7 +27950,7 @@ window.WORDS_DATA = [
         "en_ko": "스탠드를 닦기 전에 벽에서 플러그를 뽑으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0513",
@@ -27583,7 +27999,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27593,7 +28010,7 @@ window.WORDS_DATA = [
         "en_ko": "단어가 쉬워 보인다고 복습을 건너뛰며 스스로를 속이지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0034",
@@ -27602,7 +28019,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 70"
+      "Day 70",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27612,7 +28030,7 @@ window.WORDS_DATA = [
         "en_ko": "모든 문화에는 자연을 설명하는 전통 신화가 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0593",
@@ -27621,7 +28039,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27631,7 +28050,7 @@ window.WORDS_DATA = [
         "en_ko": "잘 익은 자두는 늦여름에 달콤하고 과즙이 많다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0520",
@@ -27640,7 +28059,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27650,7 +28070,7 @@ window.WORDS_DATA = [
         "en_ko": "학생들은 아침 쉬는 시간에 그래놀라 바를 하나씩 받았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0679",
@@ -27699,7 +28119,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27709,7 +28130,7 @@ window.WORDS_DATA = [
         "en_ko": "건축가들은 벽이 곧은지 확인하기 위해 수직추 선을 사용한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0525",
@@ -27778,7 +28199,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27788,7 +28210,7 @@ window.WORDS_DATA = [
         "en_ko": "이야기 속에서 밝은 깃털 장식이 기사의 투구를 장식했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0529",
@@ -27797,7 +28219,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27807,7 +28230,7 @@ window.WORDS_DATA = [
         "en_ko": "넓은 바지선이 강을 따라 화물을 천천히 실어 날랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0681",
@@ -27856,7 +28279,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27866,7 +28290,7 @@ window.WORDS_DATA = [
         "en_ko": "통통한 참새 한 마리가 햇볕 드는 정원 담장을 따라 깡충 뛰었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0530",
@@ -27915,7 +28339,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27925,7 +28350,7 @@ window.WORDS_DATA = [
         "en_ko": "오늘부터 앞으로 우리는 매일 밤 노트를 복습할 것이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0597",
@@ -27954,7 +28379,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27964,7 +28390,7 @@ window.WORDS_DATA = [
         "en_ko": "농부는 빨간 헛간 안에 트랙터와 건초를 보관한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_374",
@@ -27973,7 +28399,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -27983,7 +28410,7 @@ window.WORDS_DATA = [
         "en_ko": "얼룩무늬 소 한 마리가 푸른 들판에서 평화롭게 풀을 뜯고 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1107",
@@ -27992,7 +28419,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28002,7 +28430,7 @@ window.WORDS_DATA = [
         "en_ko": "막힌 배수구에서 불쾌한 냄새가 올라왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0599",
@@ -28011,7 +28439,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28021,7 +28450,7 @@ window.WORDS_DATA = [
         "en_ko": "소리 내어 읽기의 큰 장점은 발음이 좋아진다는 것이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0540",
@@ -28030,7 +28459,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28040,7 +28470,7 @@ window.WORDS_DATA = [
         "en_ko": "어휘의 탄탄한 기초는 읽기를 훨씬 더 매끄럽게 만든다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_375",
@@ -28069,7 +28499,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28079,7 +28510,7 @@ window.WORDS_DATA = [
         "en_ko": "추운 밤이 지나자 어린 식물이 연약해 보였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0600",
@@ -28108,7 +28539,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28118,7 +28550,7 @@ window.WORDS_DATA = [
         "en_ko": "해 질 녘에 작은 갈색 박쥐 한 마리가 동굴 밖으로 날아 나왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0682",
@@ -28167,7 +28599,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28177,7 +28610,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 수업 시간에 가을 낙엽에 관한 짧은 시 한 편을 읽었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0548",
@@ -28186,7 +28619,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28196,7 +28630,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 오늘 아침 쿠키 한 판을 새로 구웠다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0683",
@@ -28225,7 +28659,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28235,7 +28670,7 @@ window.WORDS_DATA = [
         "en_ko": "무엇이 잘됐고 무엇이 안 됐는지 솔직하게 이야기해 보자."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0604",
@@ -28244,7 +28679,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28254,7 +28690,7 @@ window.WORDS_DATA = [
         "en_ko": "그 시인은 강과 언덕에 관한 부드러운 시구를 썼다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0549",
@@ -28303,7 +28739,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28313,7 +28750,7 @@ window.WORDS_DATA = [
         "en_ko": "온라인 사기를 피하려면 발신자 주소를 꼼꼼히 확인하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0607",
@@ -28322,7 +28759,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28332,7 +28770,7 @@ window.WORDS_DATA = [
         "en_ko": "읽으면서 각 문단의 핵심 요점을 적어 두세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0553",
@@ -28341,7 +28779,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28351,7 +28790,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 돛단배들이 잔잔한 푸른 만 위를 평화롭게 떠다녔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0685",
@@ -28380,7 +28819,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28390,7 +28830,7 @@ window.WORDS_DATA = [
         "en_ko": "내 오래된 재킷 소매 끝이 닳아 해지기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0608",
@@ -28419,7 +28859,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28429,7 +28870,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 팔찌 줄에 알록달록한 구슬들을 꿰었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0686",
@@ -28458,7 +28899,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28468,7 +28910,7 @@ window.WORDS_DATA = [
         "en_ko": "5월 한가운데에 기이한 우박 폭풍이 계곡을 덮쳤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0610",
@@ -28477,7 +28919,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28487,7 +28930,7 @@ window.WORDS_DATA = [
         "en_ko": "말하기 전에 깊은 숨을 쉬면 침착함을 유지하는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0556",
@@ -28496,7 +28939,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28506,7 +28950,7 @@ window.WORDS_DATA = [
         "en_ko": "새는 씨앗을 집어 들기 위해 날카로운 부리를 사용했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0687",
@@ -28555,7 +28999,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28565,7 +29010,7 @@ window.WORDS_DATA = [
         "en_ko": "수분을 확인하려면 손가락으로 흙을 살며시 찔러 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0557",
@@ -28574,7 +29019,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28584,7 +29030,7 @@ window.WORDS_DATA = [
         "en_ko": "아침 햇살 한 줄기가 책상을 가로질러 비쳤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0688",
@@ -28613,7 +29059,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28623,7 +29070,7 @@ window.WORDS_DATA = [
         "en_ko": "신선한 우유는 냉장고 중간 선반에 보관하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0614",
@@ -28652,7 +29099,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28662,7 +29110,7 @@ window.WORDS_DATA = [
         "en_ko": "수프를 끓이기 전에 말린 콩을 하룻밤 물에 불렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0689",
@@ -28691,7 +29139,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28701,7 +29150,7 @@ window.WORDS_DATA = [
         "en_ko": "쌀쌀한 아침에 하얀 서리가 잔디를 덮었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0615",
@@ -28710,7 +29159,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28720,7 +29170,7 @@ window.WORDS_DATA = [
         "en_ko": "키 큰 나무 기둥이 학교 깃발을 지탱했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0560",
@@ -28729,7 +29179,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 73"
+      "Day 73",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28739,7 +29190,7 @@ window.WORDS_DATA = [
         "en_ko": "야생 짐승 한 마리가 높은 풀숲 사이를 조용히 배회했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0690",
@@ -28869,7 +29320,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28879,7 +29331,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 반은 영화를 고르기 위해 간단한 투표를 진행했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0568",
@@ -28888,7 +29340,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28898,7 +29351,7 @@ window.WORDS_DATA = [
         "en_ko": "어린 소년이 공원에 조금만 더 머무르게 해 달라고 간청했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_376",
@@ -28927,7 +29380,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28937,7 +29391,7 @@ window.WORDS_DATA = [
         "en_ko": "하이브리드차는 혼잡한 시내 교통에서 연료를 훨씬 적게 사용한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0629",
@@ -28946,7 +29400,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28956,7 +29411,7 @@ window.WORDS_DATA = [
         "en_ko": "늦여름에 잠자리들이 조용한 연못 위를 맴돌았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0576",
@@ -28965,7 +29420,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -28975,7 +29431,7 @@ window.WORDS_DATA = [
         "en_ko": "모든 살아 있는 생명체는 생존을 위해 깨끗한 물에 의존한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0692",
@@ -29004,7 +29460,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29014,7 +29471,7 @@ window.WORDS_DATA = [
         "en_ko": "실내에 가스가 쌓이지 않도록 환풍기를 계속 가동하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0631",
@@ -29023,7 +29480,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29033,7 +29491,7 @@ window.WORDS_DATA = [
         "en_ko": "아이들이 농장에서 온순한 조랑말을 빗겨 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0593",
@@ -29042,7 +29500,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29052,7 +29511,7 @@ window.WORDS_DATA = [
         "en_ko": "그 배는 부두 근처에서 안전한 정박지를 찾았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0693",
@@ -29081,7 +29540,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29091,7 +29551,7 @@ window.WORDS_DATA = [
         "en_ko": "학교는 새 운동 장비를 사기 위해 소규모 기금을 마련했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0632",
@@ -29100,7 +29560,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29110,7 +29571,7 @@ window.WORDS_DATA = [
         "en_ko": "더운 여름날 우리는 야외 수영장에서 수영했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0596",
@@ -29119,7 +29580,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 74"
+      "Day 74",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29129,7 +29591,7 @@ window.WORDS_DATA = [
         "en_ko": "오늘 저녁 6시 전에 비가 올 거라고 내기할게."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0694",
@@ -29178,7 +29640,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29188,7 +29651,7 @@ window.WORDS_DATA = [
         "en_ko": "따뜻한 냄비 안에서 팝콘이 툭툭 소리를 내며 튀기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0603",
@@ -29197,7 +29660,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29207,7 +29671,7 @@ window.WORDS_DATA = [
         "en_ko": "공정한 사실을 활용하면 보고서의 편견을 줄이는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0695",
@@ -29236,7 +29700,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29246,7 +29711,7 @@ window.WORDS_DATA = [
         "en_ko": "그 이야기는 옛 민담과 현대 도시 배경을 한데 어우른다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0635",
@@ -29255,7 +29720,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29265,7 +29731,7 @@ window.WORDS_DATA = [
         "en_ko": "역사 수업에서는 교황의 그 도시 방문을 언급했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0604",
@@ -29274,7 +29740,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29284,7 +29751,7 @@ window.WORDS_DATA = [
         "en_ko": "편향된 보도는 한쪽 입장에 반하는 사실을 빠뜨린다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_377",
@@ -29313,7 +29780,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29323,7 +29791,7 @@ window.WORDS_DATA = [
         "en_ko": "탁자에 물 조금 쏟은 일로 호들갑 떨지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0640",
@@ -29332,7 +29800,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29342,7 +29811,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 현관에 앉아 여름비를 들었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0606",
@@ -29351,7 +29820,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29361,7 +29831,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 온라인에서 그 빈티지 시계에 50달러를 입찰하기로 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_378",
@@ -29370,7 +29840,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29380,7 +29851,7 @@ window.WORDS_DATA = [
         "en_ko": "따뜻한 허브차 한 잔 마실래?"
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0641",
@@ -29389,7 +29860,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29399,7 +29871,7 @@ window.WORDS_DATA = [
         "en_ko": "식물은 작은 기공을 통해 공기와 수분을 흡수한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0610",
@@ -29408,7 +29880,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29418,7 +29891,7 @@ window.WORDS_DATA = [
         "en_ko": "빈 캔은 파란색 재활용 통에 넣으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0696",
@@ -29447,7 +29920,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29457,7 +29931,7 @@ window.WORDS_DATA = [
         "en_ko": "신선한 허브를 곁들인 구운 돼지고기가 소풍에서 인기가 많았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0611",
@@ -29506,7 +29980,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29516,7 +29991,7 @@ window.WORDS_DATA = [
         "en_ko": "화물선들이 이른 아침 분주한 항구에 도착했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0622",
@@ -29525,7 +30000,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 75"
+      "Day 75",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29535,7 +30011,7 @@ window.WORDS_DATA = [
         "en_ko": "조용한 숲길을 따라 하얀 자작나무들이 높이 서 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0697",
@@ -29584,7 +30060,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29594,7 +30071,7 @@ window.WORDS_DATA = [
         "en_ko": "맛을 살리기 위해 레몬즙을 조금 더하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0698",
@@ -29623,7 +30100,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29633,7 +30111,7 @@ window.WORDS_DATA = [
         "en_ko": "학생들이 학급 게시판에 독후감을 게시했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0634",
@@ -29642,7 +30120,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29652,7 +30131,7 @@ window.WORDS_DATA = [
         "en_ko": "과일을 자른 뒤에는 칼날을 조심스럽게 물기 없이 닦으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0699",
@@ -29681,7 +30160,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29691,7 +30171,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 작은 동전들을 지퍼가 달린 주머니에 보관했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0635",
@@ -29740,7 +30220,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29750,7 +30231,7 @@ window.WORDS_DATA = [
         "en_ko": "영국에서 파운드는 화폐 단위이자 무게 단위이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0636",
@@ -29839,7 +30320,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29849,7 +30331,7 @@ window.WORDS_DATA = [
         "en_ko": "비가 세차게 내려서 우리는 택시를 타고 집에 갔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0690",
@@ -29878,7 +30360,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29888,7 +30371,7 @@ window.WORDS_DATA = [
         "en_ko": "열린 문으로 찬바람이 갑자기 휙 불어 들어왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0816",
@@ -29897,7 +30380,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29907,7 +30391,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 수업 뒤에 따뜻한 차를 마시려고 작은 카페에 들렀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0691",
@@ -29916,7 +30400,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29926,7 +30411,7 @@ window.WORDS_DATA = [
         "en_ko": "사람들은 새해에 안전과 평화를 기원하며 기도하곤 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0639",
@@ -29935,7 +30420,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29945,7 +30431,7 @@ window.WORDS_DATA = [
         "en_ko": "소방관들은 작은 불길을 끄기 위해 빠르게 움직였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0836",
@@ -29954,7 +30440,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -29964,7 +30451,7 @@ window.WORDS_DATA = [
         "en_ko": "할아버지께서는 나무 지팡이를 짚고 천천히 걸으셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0693",
@@ -29993,7 +30480,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30003,7 +30491,7 @@ window.WORDS_DATA = [
         "en_ko": "어두운 면 셔츠에는 표백제를 붓지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0848",
@@ -30012,7 +30500,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30022,7 +30511,7 @@ window.WORDS_DATA = [
         "en_ko": "해안을 따라 있는 바위 곶에 파도가 부딪쳤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0738",
@@ -30071,7 +30560,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30081,7 +30571,7 @@ window.WORDS_DATA = [
         "en_ko": "답을 고르기 전에 각 문장을 주의 깊게 읽으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0754",
@@ -30090,7 +30580,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30100,7 +30591,7 @@ window.WORDS_DATA = [
         "en_ko": "부엉이는 밤에 작은 들쥐를 주된 먹이로 사냥한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0642",
@@ -30109,7 +30600,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30119,7 +30611,7 @@ window.WORDS_DATA = [
         "en_ko": "상처에서 피가 나기 시작하면 바로 닦아 내세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_074",
@@ -30148,7 +30640,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30158,7 +30651,7 @@ window.WORDS_DATA = [
         "en_ko": "새 사전을 사기 전에 가격을 비교해 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0644",
@@ -30207,7 +30700,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30217,7 +30711,7 @@ window.WORDS_DATA = [
         "en_ko": "장미 가시에 손가락을 찔리지 않도록 조심하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0645",
@@ -30226,7 +30720,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30236,7 +30731,7 @@ window.WORDS_DATA = [
         "en_ko": "야외 나들이에 잔잔한 날씨가 찾아와 축복받은 기분이었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0876",
@@ -30245,7 +30740,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30255,7 +30751,7 @@ window.WORDS_DATA = [
         "en_ko": "이 길거리 음식 노점은 신용카드는 안 되고 현금만 받는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0758",
@@ -30264,7 +30760,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30274,7 +30771,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 매달 독서 목표를 완수한 것에 조용한 자부심을 느꼈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0650",
@@ -30323,7 +30820,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 77"
+      "Day 77",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30333,7 +30831,7 @@ window.WORDS_DATA = [
         "en_ko": "마을 사제가 아침 예배 뒤 이웃들에게 인사했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0651",
@@ -30342,7 +30840,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30352,7 +30851,7 @@ window.WORDS_DATA = [
         "en_ko": "눈 오는 밤 따뜻한 난로 옆에 앉아 있는 것은 더없는 행복이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0901",
@@ -30421,7 +30920,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30431,7 +30931,7 @@ window.WORDS_DATA = [
         "en_ko": "모든 살아 있는 식물과 동물은 작은 세포로 이루어져 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0764",
@@ -30440,7 +30940,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30450,7 +30951,7 @@ window.WORDS_DATA = [
         "en_ko": "이야기 속에서 어린 왕자는 진실을 찾기 위해 탐구 여행을 떠났다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0656",
@@ -30459,7 +30960,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30469,7 +30971,7 @@ window.WORDS_DATA = [
         "en_ko": "금발 머리의 어린 소년이 강아지에게 손을 흔들었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0933",
@@ -30478,7 +30980,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30488,7 +30991,7 @@ window.WORDS_DATA = [
         "en_ko": "오래 걷는 동안 새 신발이 그의 뒤꿈치를 쓸리게 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0768",
@@ -30537,7 +31040,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30547,7 +31051,7 @@ window.WORDS_DATA = [
         "en_ko": "명확한 점검표는 여행 전 혼란을 막아 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0771",
@@ -30576,7 +31080,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30586,7 +31091,7 @@ window.WORDS_DATA = [
         "en_ko": "내 공책 모퉁이에 작은 잉크 얼룩이 묻어 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0950",
@@ -30595,7 +31100,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30605,7 +31111,7 @@ window.WORDS_DATA = [
         "en_ko": "그 작은 마을은 봄 아침에 조용한 매력을 지닌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0778",
@@ -30614,7 +31120,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30624,7 +31131,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 학교 글짓기 대회에서 도서상을 받았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0663",
@@ -30673,7 +31180,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30683,7 +31191,7 @@ window.WORDS_DATA = [
         "en_ko": "숙련된 토론자는 답하기 전에 주의 깊게 듣는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0665",
@@ -30712,7 +31220,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30722,7 +31231,7 @@ window.WORDS_DATA = [
         "en_ko": "두 추측 사이에는 큰 차이가 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0783",
@@ -30811,7 +31320,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 79"
+      "Day 79",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30821,7 +31331,7 @@ window.WORDS_DATA = [
         "en_ko": "모두가 생일 축하 노래를 불러 주자 그는 얼굴을 붉히기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0959",
@@ -30930,7 +31440,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 79"
+      "Day 79",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30940,7 +31451,7 @@ window.WORDS_DATA = [
         "en_ko": "등산객들은 낮은 계곡을 따라 있는 젖은 늪을 피했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0963",
@@ -30949,7 +31460,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 79"
+      "Day 79",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30959,7 +31471,7 @@ window.WORDS_DATA = [
         "en_ko": "요리사는 음식을 내놓기 전에 육수 맛을 보았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0834",
@@ -30968,7 +31480,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 79"
+      "Day 79",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -30978,7 +31491,7 @@ window.WORDS_DATA = [
         "en_ko": "풀이 과정을 확인하면 네 답이 맞다는 명확한 증거가 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0674",
@@ -31007,7 +31520,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 79"
+      "Day 79",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31017,7 +31531,7 @@ window.WORDS_DATA = [
         "en_ko": "삼키기 전에 음식을 천천히 씹어 드세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0835",
@@ -31046,7 +31560,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 79"
+      "Day 79",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31056,7 +31571,7 @@ window.WORDS_DATA = [
         "en_ko": "헐거운 볼트를 렌치로 조심스럽게 조이세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0970",
@@ -31085,7 +31600,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 79"
+      "Day 79",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31095,7 +31611,7 @@ window.WORDS_DATA = [
         "en_ko": "산문 글쓰기는 운율 대신 일상적인 문장을 사용한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0678",
@@ -31104,7 +31620,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 79"
+      "Day 79",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31114,7 +31631,7 @@ window.WORDS_DATA = [
         "en_ko": "역사박물관에는 옛 포탄과 폭탄 모형이 전시되어 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0974",
@@ -31123,7 +31640,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31133,7 +31651,7 @@ window.WORDS_DATA = [
         "en_ko": "공기 중의 상쾌한 냉기가 가을이 왔음을 알려 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0869",
@@ -31162,7 +31680,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31172,7 +31691,7 @@ window.WORDS_DATA = [
         "en_ko": "공유된 목표는 팀원들 사이에 강한 유대감을 만든다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0976",
@@ -31181,7 +31700,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31191,7 +31711,7 @@ window.WORDS_DATA = [
         "en_ko": "은은한 차임벨 소리가 타이머가 끝났음을 알려 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0877",
@@ -31220,7 +31740,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31230,7 +31751,7 @@ window.WORDS_DATA = [
         "en_ko": "지난봄에는 자전거 판매에 호황이 일었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0978",
@@ -31239,7 +31760,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31249,7 +31771,7 @@ window.WORDS_DATA = [
         "en_ko": "해가 뜨자마자 나무들 사이에서 작은 새들이 짹짹거렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0879",
@@ -31258,7 +31780,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31268,7 +31791,7 @@ window.WORDS_DATA = [
         "en_ko": "합창단은 행사 중에 차분한 시편 노래를 불렀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0688",
@@ -31317,7 +31840,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31327,7 +31851,7 @@ window.WORDS_DATA = [
         "en_ko": "바람이 한 모금 불어 민들레 씨앗을 날려 보냈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0689",
@@ -31336,7 +31860,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31346,7 +31871,7 @@ window.WORDS_DATA = [
         "en_ko": "학생들은 학교 행사에서 도서 교환 부스를 차렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0981",
@@ -31355,7 +31880,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31365,7 +31891,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 학교 합창단은 겨울 음악회에서 두 곡을 불렀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0898",
@@ -31374,7 +31900,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31384,7 +31911,7 @@ window.WORDS_DATA = [
         "en_ko": "달린 직후 맥박이 더 빨라지는 것을 느낄 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0691",
@@ -31433,7 +31960,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31443,7 +31971,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 펌프가 정원 물탱크로 물을 끌어올린다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0701",
@@ -31452,7 +31980,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31462,7 +31991,7 @@ window.WORDS_DATA = [
         "en_ko": "두껍게 쌓인 눈 때문에 소나무의 큰 가지가 아래로 휘었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0984",
@@ -31531,7 +32060,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31541,7 +32071,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 어쿠스틱 기타로 부드러운 화음을 튕겼다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0909",
@@ -31570,7 +32100,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31580,7 +32111,7 @@ window.WORDS_DATA = [
         "en_ko": "비가 한바탕 내린 뒤 해가 다시 나왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0988",
@@ -31589,7 +32120,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31599,7 +32131,7 @@ window.WORDS_DATA = [
         "en_ko": "나는 앉아서 책을 읽기 전에 오후 집안일을 끝낸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0910",
@@ -31608,7 +32140,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31618,7 +32151,7 @@ window.WORDS_DATA = [
         "en_ko": "눈의 동공은 밝은 햇빛 아래에서 더 작아진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0710",
@@ -31627,7 +32160,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31637,7 +32171,7 @@ window.WORDS_DATA = [
         "en_ko": "연주자들이 곡을 마친 뒤 관객에게 인사하며 허리를 숙였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0994",
@@ -31646,7 +32180,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31656,7 +32191,7 @@ window.WORDS_DATA = [
         "en_ko": "긴 장을 한 번에 한 덩어리씩 나누어 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0912",
@@ -31665,7 +32200,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31675,7 +32211,7 @@ window.WORDS_DATA = [
         "en_ko": "장난꾸러기 강아지가 러그 위에서 꼬리를 쫓아다녔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0715",
@@ -31764,7 +32300,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31774,7 +32311,7 @@ window.WORDS_DATA = [
         "en_ko": "썰물 때 우리는 젖은 모래 속에서 조개를 캤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0922",
@@ -31783,7 +32320,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31793,7 +32331,7 @@ window.WORDS_DATA = [
         "en_ko": "고양이는 귀 뒤를 쓰다듬자 부드럽게 가르랑거리기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0719",
@@ -31802,7 +32340,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31812,7 +32351,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 여동생의 긴 머리를 땋아 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1017",
@@ -31821,7 +32360,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31831,7 +32371,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 나무판자들을 고정하기 위해 쇠 죔쇠를 사용했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0923",
@@ -31840,7 +32380,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31850,7 +32391,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 도서관 카드를 지갑 안에 안전하게 보관했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0720",
@@ -31859,7 +32400,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31869,7 +32411,7 @@ window.WORDS_DATA = [
         "en_ko": "횡단보도에 다가갈 때는 브레이크를 부드럽게 밟으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1018",
@@ -31878,7 +32420,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31888,7 +32431,7 @@ window.WORDS_DATA = [
         "en_ko": "그 일족에 관한 이야기들이 여러 해 동안 전해졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0927",
@@ -31897,7 +32440,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31907,7 +32451,7 @@ window.WORDS_DATA = [
         "en_ko": "모둠 게임을 시작하기 전에 공책을 치우세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0721",
@@ -31916,7 +32460,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31926,7 +32471,7 @@ window.WORDS_DATA = [
         "en_ko": "그 운동화 브랜드는 쿠션이 좋은 밑창으로 알려져 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1022",
@@ -31975,7 +32520,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -31985,7 +32531,7 @@ window.WORDS_DATA = [
         "en_ko": "학교 밴드 앞줄에는 반짝이는 금관악기들이 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1023",
@@ -32034,7 +32580,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32044,7 +32591,7 @@ window.WORDS_DATA = [
         "en_ko": "숨을 깊이 들이마시고 어깨의 힘을 빼세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1028",
@@ -32053,7 +32600,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32063,7 +32611,7 @@ window.WORDS_DATA = [
         "en_ko": "계약서에 서명하기 전에 모든 조항을 읽어 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0735",
@@ -32092,7 +32640,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32102,7 +32651,7 @@ window.WORDS_DATA = [
         "en_ko": "디자이너는 고객이 원하는 바를 주의 깊게 들었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0739",
@@ -32151,7 +32700,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32161,7 +32711,7 @@ window.WORDS_DATA = [
         "en_ko": "그 이야기는 청렴한 관리가 뇌물을 거절한 과정을 보여 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1041",
@@ -32170,7 +32720,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32180,7 +32731,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 바다 파도에 관한 짧은 영상 클립을 보았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0742",
@@ -32189,7 +32740,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32199,7 +32751,7 @@ window.WORDS_DATA = [
         "en_ko": "신부는 흰 꽃으로 만든 작은 꽃다발을 들고 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1042",
@@ -32208,7 +32760,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32218,7 +32771,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 서늘한 바람 속에서 어깨에 어두운 망토를 둘렀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0753",
@@ -32227,7 +32780,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32237,7 +32791,7 @@ window.WORDS_DATA = [
         "en_ko": "넓은 모자 챙은 햇빛이 얼굴에 닿지 않게 막아 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1044",
@@ -32266,7 +32820,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32276,7 +32831,7 @@ window.WORDS_DATA = [
         "en_ko": "그 팀은 경기 승리를 목전에 두고 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1045",
@@ -32285,7 +32840,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32295,7 +32851,7 @@ window.WORDS_DATA = [
         "en_ko": "그 과학 기사는 복제 생물이 어떻게 연구되는지 설명했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0755",
@@ -32344,7 +32900,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32354,7 +32911,7 @@ window.WORDS_DATA = [
         "en_ko": "할머니께서 외투에 은색 브로치를 다셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1052",
@@ -32363,7 +32920,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32373,7 +32931,7 @@ window.WORDS_DATA = [
         "en_ko": "첫 번째 단서가 우리를 알맞은 쪽으로 이끌었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0765",
@@ -32402,7 +32960,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32412,7 +32971,7 @@ window.WORDS_DATA = [
         "en_ko": "정원 돌 옆에 노란 꽃 한 무더기가 자라났다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0766",
@@ -32421,7 +32980,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32431,7 +32991,7 @@ window.WORDS_DATA = [
         "en_ko": "개울의 매끄러운 돌 위로 맑은 물이 흘렀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1057",
@@ -32440,7 +33000,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32450,7 +33011,7 @@ window.WORDS_DATA = [
         "en_ko": "석탄은 한때 산간 마을의 주요 연료원이었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0768",
@@ -32459,7 +33020,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32469,7 +33031,7 @@ window.WORDS_DATA = [
         "en_ko": "달리기를 마친 뒤 그는 이마의 땀을 닦았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1061",
@@ -32498,7 +33060,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32508,7 +33071,7 @@ window.WORDS_DATA = [
         "en_ko": "그 작은 공책은 단 몇 달러밖에 하지 않는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1066",
@@ -32517,7 +33080,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32527,7 +33091,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 오늘 밤 저녁으로 구운 대구와 감자를 먹었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0775",
@@ -32536,7 +33100,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32546,7 +33111,7 @@ window.WORDS_DATA = [
         "en_ko": "초봄에 나뭇가지에 초록색 새싹이 돋아났다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1074",
@@ -32555,7 +33120,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32565,7 +33131,7 @@ window.WORDS_DATA = [
         "en_ko": "초록색 정원용 호스가 울타리 옆에 반듯하게 감겨 놓여 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0780",
@@ -32574,7 +33140,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32584,7 +33151,7 @@ window.WORDS_DATA = [
         "en_ko": "나는 앱 코드에서 작은 오류를 찾아 고쳤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0664",
@@ -32633,7 +33200,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32643,7 +33211,7 @@ window.WORDS_DATA = [
         "en_ko": "입구 근처 젖은 바닥에 교통안전 콘이 놓여 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0784",
@@ -32652,7 +33220,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 83"
+      "Day 83",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32662,7 +33231,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 공부 시간의 대부분은 독해와 어휘에 쓰인다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_370",
@@ -32671,7 +33240,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32681,7 +33251,7 @@ window.WORDS_DATA = [
         "en_ko": "10월의 선선한 날은 등산하기에 딱 좋다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0791",
@@ -32690,7 +33260,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32700,7 +33271,7 @@ window.WORDS_DATA = [
         "en_ko": "밝은 색 부표가 수로 입구 근처에 떠 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0155",
@@ -32749,7 +33320,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32759,7 +33331,7 @@ window.WORDS_DATA = [
         "en_ko": "충전선이 엉키지 않도록 깔끔하게 말아 두세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_321",
@@ -32768,7 +33340,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32778,7 +33351,7 @@ window.WORDS_DATA = [
         "en_ko": "사람들이 버스정류장에 질서 있게 줄을 섰다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0162",
@@ -32807,7 +33380,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32817,7 +33391,7 @@ window.WORDS_DATA = [
         "en_ko": "도서관 정원에는 그 작가의 석고 흉상이 서 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0163",
@@ -32826,7 +33400,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32836,7 +33411,7 @@ window.WORDS_DATA = [
         "en_ko": "코르크 마개를 살며시 뽑아 쟁반에 놓으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0807",
@@ -32865,7 +33440,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32875,7 +33451,7 @@ window.WORDS_DATA = [
         "en_ko": "의료 지원단이 등산로 근처에 응급 처치 텐트를 차렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0186",
@@ -32884,7 +33460,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32894,7 +33471,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 거실 소파에 앉아 그날 있었던 일을 이야기했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_exp_0677",
@@ -32903,7 +33480,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32913,7 +33491,7 @@ window.WORDS_DATA = [
         "en_ko": "시골 공기는 맑고 평화롭게 느껴진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0203",
@@ -32942,7 +33520,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32952,7 +33531,7 @@ window.WORDS_DATA = [
         "en_ko": "밤새 벼락치기하는 것은 꾸준한 복습만큼 효과가 나지 않는 경우가 많다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0206",
@@ -32961,7 +33540,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32971,7 +33551,7 @@ window.WORDS_DATA = [
         "en_ko": "걷고 난 뒤 다리에 쥐가 나면 종아리를 부드럽게 늘려 주세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0207",
@@ -32980,7 +33560,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -32990,7 +33571,7 @@ window.WORDS_DATA = [
         "en_ko": "높은 기중기가 공사 현장에서 철골 보를 들어 올렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0209",
@@ -32999,7 +33580,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33009,7 +33591,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 튼튼한 나무 상자 안에 무거운 공구들을 담았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0211",
@@ -33018,7 +33600,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33028,7 +33611,7 @@ window.WORDS_DATA = [
         "en_ko": "더위 속에서 오래 걸은 뒤 우리는 시원한 물이 간절했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0212",
@@ -33037,7 +33620,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33047,7 +33631,7 @@ window.WORDS_DATA = [
         "en_ko": "안개가 낀 젖은 고속도로를 따라 차들이 서행해야 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0213",
@@ -33056,7 +33640,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33066,7 +33651,7 @@ window.WORDS_DATA = [
         "en_ko": "퍼즐 열풍이 한 달 내내 학교를 휩쓸었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0215",
@@ -33075,7 +33660,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33085,7 +33671,7 @@ window.WORDS_DATA = [
         "en_ko": "누군가 밟자 오래된 나무 바닥판이 삐걱거렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0224",
@@ -33094,7 +33680,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33104,7 +33691,7 @@ window.WORDS_DATA = [
         "en_ko": "솔직함은 우리 팀이 지키려 애쓰는 기본 신조이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0225",
@@ -33113,7 +33700,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33123,7 +33711,7 @@ window.WORDS_DATA = [
         "en_ko": "산골 개울에서는 맑은 물이 매끄러운 자갈 위로 흐른다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0226",
@@ -33132,7 +33720,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33142,7 +33731,7 @@ window.WORDS_DATA = [
         "en_ko": "해가 지자 서늘한 저녁 공기가 스며들었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0227",
@@ -33151,7 +33740,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33161,7 +33751,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 해가 지기 직전 언덕 정상에 올랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0242",
@@ -33170,7 +33760,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33180,7 +33771,7 @@ window.WORDS_DATA = [
         "en_ko": "해 질 녘이 되자 연못 근처에서 개구리들이 개굴개굴 울기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_12",
@@ -33210,7 +33801,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33220,7 +33812,7 @@ window.WORDS_DATA = [
         "en_ko": "식탁 위의 빵 부스러기를 작은 접시로 쓸어 내세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0257",
@@ -33229,7 +33821,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33239,7 +33832,7 @@ window.WORDS_DATA = [
         "en_ko": "그 빵은 바삭한 껍질과 부드러운 속살을 가지고 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0260",
@@ -33248,7 +33841,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33258,7 +33852,7 @@ window.WORDS_DATA = [
         "en_ko": "곰 새끼는 시냇가 근처에서 어미 곁을 떠나지 않았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0261",
@@ -33267,7 +33861,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33277,7 +33872,7 @@ window.WORDS_DATA = [
         "en_ko": "차가운 물이 담긴 컵에 얼음 두 조각을 넣으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0263",
@@ -33286,7 +33881,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33296,7 +33892,7 @@ window.WORDS_DATA = [
         "en_ko": "은은한 알림음이 쉬는 시간이 끝났다는 신호를 알려 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0266",
@@ -33305,7 +33901,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33315,7 +33912,7 @@ window.WORDS_DATA = [
         "en_ko": "그 책은 외딴 마을에서 작은 집단이 커진 과정을 살펴본다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0275",
@@ -33324,7 +33921,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33334,7 +33932,7 @@ window.WORDS_DATA = [
         "en_ko": "타이머를 맞춰 두면 밤에 끝없이 화면을 넘기는 습관을 억제할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0276",
@@ -33343,7 +33941,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33353,7 +33952,7 @@ window.WORDS_DATA = [
         "en_ko": "휴식과 따뜻한 물은 가벼운 목 칼칼함을 가라앉히는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0278",
@@ -33362,7 +33961,8 @@ window.WORDS_DATA = [
     "level": 1,
     "tags": [
       "중등 필수",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33372,7 +33972,7 @@ window.WORDS_DATA = [
         "en_ko": "수증기 때문에 종이 가장자리가 위로 말렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0286",
@@ -33674,7 +34274,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 01"
+      "Day 01",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33684,7 +34285,7 @@ window.WORDS_DATA = [
         "en_ko": "이 세탁기는 물과 전기를 아주 적게 사용한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0040",
@@ -33924,7 +34525,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 02"
+      "Day 02",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33934,7 +34536,7 @@ window.WORDS_DATA = [
         "en_ko": "그 지역 동아리는 동네 가족들의 든든한 지지를 얻었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0814",
@@ -33943,7 +34545,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 02"
+      "Day 02",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -33953,7 +34556,7 @@ window.WORDS_DATA = [
         "en_ko": "충전 케이블을 벽면 콘센트에 조심스럽게 꽂으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0031",
@@ -34118,7 +34721,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 02"
+      "Day 02",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -34128,7 +34732,7 @@ window.WORDS_DATA = [
         "en_ko": "집주인은 물이 새는 주방 수도꼭지를 바로 수리해 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0439",
@@ -34234,7 +34838,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 03"
+      "Day 03",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -34244,7 +34849,7 @@ window.WORDS_DATA = [
         "en_ko": "사회 수업에서는 인종 평등이 시간이 지나며 어떻게 발전했는지 논의한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_316",
@@ -34349,7 +34954,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 03"
+      "Day 03",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -34359,7 +34965,7 @@ window.WORDS_DATA = [
         "en_ko": "중요한 파일은 다른 폴더에 백업 사본을 두세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0815",
@@ -34387,7 +34993,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 03"
+      "Day 03",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -34397,7 +35004,7 @@ window.WORDS_DATA = [
         "en_ko": "모든 무용수가 동작이 매끄러워질 때까지 안무를 연습했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0700",
@@ -34425,8 +35032,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 03",
-      "중고등 필수"
+      "Day 03"
     ],
     "meanings": [
       {
@@ -34436,7 +35042,7 @@ window.WORDS_DATA = [
         "en_ko": "실제 폰에서 테스트하는 것은 앱의 실질적인 한 측면을 점검하는 일이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0224",
@@ -34445,7 +35051,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 03"
+      "Day 03",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -34455,7 +35062,7 @@ window.WORDS_DATA = [
         "en_ko": "밝은 해바라기들이 정원 가장자리를 따라 피어났다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0091",
@@ -34543,7 +35150,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 03"
+      "Day 03",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -34553,7 +35161,7 @@ window.WORDS_DATA = [
         "en_ko": "매일 연습하는 것이 새 언어를 배우는 가장 좋은 방법이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0766",
@@ -34780,7 +35388,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 04"
+      "Day 04",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -34790,7 +35399,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 축구 경기 도중 무릎을 심하게 다쳤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0819",
@@ -34877,8 +35486,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 04",
-      "중고등 필수"
+      "Day 04"
     ],
     "meanings": [
       {
@@ -34888,7 +35496,7 @@ window.WORDS_DATA = [
         "en_ko": "중급형 스마트폰에서 테스트해 보며 앱의 부드러움을 가늠한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0305",
@@ -34897,7 +35505,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 04"
+      "Day 04",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -34907,7 +35516,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 교실 햄스터는 쳇바퀴 위에서 달리는 것을 아주 좋아한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0448",
@@ -34995,7 +35604,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 05"
+      "Day 05",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35005,7 +35615,7 @@ window.WORDS_DATA = [
         "en_ko": "자석은 작은 강철 클립을 쉽게 끌어당긴다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0047",
@@ -35238,7 +35848,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 05"
+      "Day 05",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35248,7 +35859,7 @@ window.WORDS_DATA = [
         "en_ko": "많은 선생님이 학생들이 성장하도록 돕는 것이 자신의 소명이라고 느낀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0298",
@@ -35333,7 +35944,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 05"
+      "Day 05",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35343,7 +35955,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 지갑과 열쇠를 핸드백 안에 안전하게 보관했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "v11",
@@ -35393,7 +36005,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35403,7 +36016,7 @@ window.WORDS_DATA = [
         "en_ko": "전설 속에서 젊은 왕은 왕국 전체를 통일했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0618",
@@ -35412,7 +36025,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35422,7 +36036,7 @@ window.WORDS_DATA = [
         "en_ko": "노트북 덮개를 닫기 전에 작업 내용을 저장하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0777",
@@ -35431,7 +36045,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35441,7 +36056,7 @@ window.WORDS_DATA = [
         "en_ko": "편지가 왔는지 정문 옆 빨간 우편함을 확인해 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0050",
@@ -35490,7 +36105,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35500,7 +36116,7 @@ window.WORDS_DATA = [
         "en_ko": "발목을 삐면 며칠 동안 고통스러울 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0945",
@@ -35509,7 +36125,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35519,7 +36136,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀가 처음 말을 꺼냈을 때 목소리가 살짝 떨리기 시작했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0980",
@@ -35625,7 +36242,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35635,7 +36253,7 @@ window.WORDS_DATA = [
         "en_ko": "공항 수하물 찾는 곳에서 짐을 찾아가세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_271",
@@ -35840,7 +36458,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 07"
+      "Day 07",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35850,7 +36469,7 @@ window.WORDS_DATA = [
         "en_ko": "친절한 우체부 아저씨가 소포를 배달하며 손을 흔들어 주셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0053",
@@ -35919,7 +36538,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 07"
+      "Day 07",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -35929,7 +36549,7 @@ window.WORDS_DATA = [
         "en_ko": "굽이진 길에서 뒷좌석에 타면 멀미로 속이 메스꺼울 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0981",
@@ -36073,7 +36693,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 07"
+      "Day 07",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36083,7 +36704,7 @@ window.WORDS_DATA = [
         "en_ko": "그들의 막내딸은 올해 중학교에 입학했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0751",
@@ -36112,7 +36733,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 07"
+      "Day 07",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36122,7 +36744,7 @@ window.WORDS_DATA = [
         "en_ko": "축제의 개막을 알리며 트럼펫이 경쾌한 팡파르를 울렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0238",
@@ -36171,8 +36793,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 08",
-      "중고등 필수"
+      "Day 08"
     ],
     "meanings": [
       {
@@ -36182,7 +36803,7 @@ window.WORDS_DATA = [
         "en_ko": "안전 점검을 건너뛰면 나중에 피할 수 있는 문제를 떠안을 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0574",
@@ -36230,7 +36851,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36240,7 +36862,7 @@ window.WORDS_DATA = [
         "en_ko": "최근 날씨가 유난히 따뜻했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_06",
@@ -36290,7 +36912,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36300,7 +36923,7 @@ window.WORDS_DATA = [
         "en_ko": "간단한 퀴즈 전에 걱정에 사로잡히지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0326",
@@ -36329,7 +36952,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36339,7 +36963,7 @@ window.WORDS_DATA = [
         "en_ko": "모둠 여행을 계획할 때 아주 작은 세부 사항으로 트집 잡지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0986",
@@ -36445,7 +37069,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36455,7 +37080,7 @@ window.WORDS_DATA = [
         "en_ko": "가수는 잔잔한 발라드로 공연을 마무리했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0828",
@@ -36464,7 +37089,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36474,7 +37100,7 @@ window.WORDS_DATA = [
         "en_ko": "학생들은 수업 사이에 푸른 캠퍼스를 가로질러 걸었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0038",
@@ -36543,7 +37169,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 08"
+      "Day 08",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36553,7 +37180,7 @@ window.WORDS_DATA = [
         "en_ko": "따뜻한 생강차는 겨울철 차가워진 목을 진정시키는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0310",
@@ -36582,7 +37209,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 09"
+      "Day 09",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36592,7 +37220,7 @@ window.WORDS_DATA = [
         "en_ko": "폭우 때문에 우리는 실내에서 보드게임을 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0372",
@@ -36620,7 +37248,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 09"
+      "Day 09",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36630,7 +37259,7 @@ window.WORDS_DATA = [
         "en_ko": "다양한 책을 읽으면 전반적인 지식이 넓어진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0624",
@@ -36834,7 +37463,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 09"
+      "Day 09",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36844,7 +37474,7 @@ window.WORDS_DATA = [
         "en_ko": "코치가 부재중일 때 주장이 준비 운동을 이끌었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0504",
@@ -36872,7 +37502,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 09"
+      "Day 09",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36882,7 +37513,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 배들이 좁은 운하를 따라 물자를 실어 날랐다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0307",
@@ -36949,7 +37580,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 10"
+      "Day 10",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36959,7 +37591,7 @@ window.WORDS_DATA = [
         "en_ko": "키 큰 기린 한 마리가 아카시아 나무의 높은 잎에 닿았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0312",
@@ -36988,7 +37620,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 10"
+      "Day 10",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -36998,7 +37631,7 @@ window.WORDS_DATA = [
         "en_ko": "잠든 유아가 아기 침대에서 평화롭게 미소 지었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0576",
@@ -37242,7 +37875,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 10"
+      "Day 10",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -37252,7 +37886,7 @@ window.WORDS_DATA = [
         "en_ko": "공원 축제에서 아이들이 밝은 색 풍선을 들고 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0831",
@@ -37456,7 +38090,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 11"
+      "Day 11",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -37466,7 +38101,7 @@ window.WORDS_DATA = [
         "en_ko": "고래는 물고기가 아니라 온혈 해양 포유류이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0064",
@@ -37629,7 +38264,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 11"
+      "Day 11",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -37639,7 +38275,7 @@ window.WORDS_DATA = [
         "en_ko": "학생마다 접은 투표용지를 투표함에 넣었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0833",
@@ -37707,7 +38343,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 11"
+      "Day 11",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -37717,7 +38354,7 @@ window.WORDS_DATA = [
         "en_ko": "아버지는 공원에서 나에게 자전거 타는 법을 가르쳐 주셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0017",
@@ -37745,7 +38382,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -37755,7 +38393,7 @@ window.WORDS_DATA = [
         "en_ko": "농부들은 매년 가을 풍성한 벼 수확을 기념한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0491",
@@ -37784,7 +38422,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -37794,7 +38433,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 은목걸이를 벨벳 보석함에 보관한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0377",
@@ -37822,7 +38461,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -37832,7 +38472,7 @@ window.WORDS_DATA = [
         "en_ko": "변호사는 의뢰인에게 법적 권리를 명확하게 설명해 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0791",
@@ -37880,7 +38520,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -37890,7 +38531,7 @@ window.WORDS_DATA = [
         "en_ko": "반 친구들이 말할 때 끼어들어 기분을 상하게 하지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0339",
@@ -38075,7 +38716,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -38085,7 +38727,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 숲길을 따라 걷다가 어치 깃털 하나를 발견했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0254",
@@ -38094,7 +38736,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -38104,7 +38747,7 @@ window.WORDS_DATA = [
         "en_ko": "축구공이 나무 골대를 맞고 튕겨 나왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0322",
@@ -38172,7 +38815,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 13"
+      "Day 13",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -38182,7 +38826,7 @@ window.WORDS_DATA = [
         "en_ko": "이 신선한 사과 한 봉지는 무게가 약 2킬로그램이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0638",
@@ -38290,7 +38934,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 13"
+      "Day 13",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -38300,7 +38945,7 @@ window.WORDS_DATA = [
         "en_ko": "과정을 마친 사람은 누구나 다음 단계 자격이 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m1_500_327",
@@ -38465,7 +39110,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 13"
+      "Day 13",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -38475,7 +39121,7 @@ window.WORDS_DATA = [
         "en_ko": "그리스 신화에서 아테나는 지혜의 여신이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0112",
@@ -38585,7 +39231,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 14"
+      "Day 14",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -38595,7 +39242,7 @@ window.WORDS_DATA = [
         "en_ko": "환경을 보호하는 것은 인류의 미래를 위해 필수적이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0072",
@@ -38919,7 +39566,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 기본",
       "Day 15",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -38930,7 +39576,7 @@ window.WORDS_DATA = [
         "en_ko": "함께 나누는 식사와 가족 나들이는 세대를 잇는 유대감을 단단하게 한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0645",
@@ -39096,7 +39742,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 15"
+      "Day 15",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -39106,7 +39753,7 @@ window.WORDS_DATA = [
         "en_ko": "공용 장비의 남용을 막기 위해 규칙이 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0511",
@@ -39115,7 +39762,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 15"
+      "Day 15",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -39125,7 +39773,7 @@ window.WORDS_DATA = [
         "en_ko": "민담에는 영리한 여행자들이 산적들을 따돌리는 이야기가 자주 나온다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0840",
@@ -39252,7 +39900,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 15"
+      "Day 15",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -39262,7 +39911,7 @@ window.WORDS_DATA = [
         "en_ko": "비가 오기 시작해서 우리는 대신 박물관에 갔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0577",
@@ -39291,7 +39940,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -39301,7 +39951,7 @@ window.WORDS_DATA = [
         "en_ko": "그는 행사 전에 갈색 가죽 구두를 닦았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0799",
@@ -39389,7 +40039,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -39399,7 +40050,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 동아리는 3개월마다 분기별 잡지를 발행한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1001",
@@ -39486,7 +40137,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -39496,7 +40148,7 @@ window.WORDS_DATA = [
         "en_ko": "학생들은 학교 식당에서 점심을 샀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0335",
@@ -39584,7 +40236,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -39594,7 +40247,7 @@ window.WORDS_DATA = [
         "en_ko": "물을 마시고 휴식을 취하니 두통이 가라앉는 데 도움이 되었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0512",
@@ -39780,7 +40433,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 17"
+      "Day 17",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -39790,7 +40444,7 @@ window.WORDS_DATA = [
         "en_ko": "정겨운 억양은 말로 하는 영어에 따뜻함을 더해 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0517",
@@ -39799,7 +40453,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 17"
+      "Day 17",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -39809,7 +40464,7 @@ window.WORDS_DATA = [
         "en_ko": "학교 축제 무대 위에 밝은 현수막이 걸려 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0843",
@@ -39818,7 +40473,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 17"
+      "Day 17",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -39828,7 +40484,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 넓은 캔버스 위에 파란 하늘을 그렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0337",
@@ -39992,8 +40648,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 17",
-      "중고등 필수"
+      "Day 17"
     ],
     "meanings": [
       {
@@ -40003,7 +40658,7 @@ window.WORDS_DATA = [
         "en_ko": "사회자는 학급 토론 중에 중립적인 태도를 유지해야 한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0188",
@@ -40633,8 +41288,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 19",
-      "중고등 필수"
+      "Day 19"
     ],
     "meanings": [
       {
@@ -40644,7 +41298,7 @@ window.WORDS_DATA = [
         "en_ko": "집중형 학습 앱은 핵심 기능 하나를 깔끔하게 해냄으로써 자기 자리를 찾는다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0194",
@@ -40653,8 +41307,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 19",
-      "중고등 필수"
+      "Day 19"
     ],
     "meanings": [
       {
@@ -40664,7 +41317,7 @@ window.WORDS_DATA = [
         "en_ko": "반투명 유리라도 불투명한 면이 있어 속이 선명히 보이지 않는다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0357",
@@ -43077,8 +43730,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 25",
-      "중고등 필수"
+      "Day 25"
     ],
     "meanings": [
       {
@@ -43088,7 +43740,7 @@ window.WORDS_DATA = [
         "en_ko": "어떤 소프트웨어 프로젝트도 작은 버그로부터 완전히 자유롭지는 않다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0427",
@@ -43388,8 +44040,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 26",
-      "중고등 필수"
+      "Day 26"
     ],
     "meanings": [
       {
@@ -43399,7 +44050,7 @@ window.WORDS_DATA = [
         "en_ko": "수면이 부족하면 기억력이 떨어지고 문제 해결 속도도 느려진다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0718",
@@ -43698,8 +44349,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 27",
-      "중고등 필수"
+      "Day 27"
     ],
     "meanings": [
       {
@@ -43709,7 +44359,7 @@ window.WORDS_DATA = [
         "en_ko": "엄격한 규칙은 불필요한 마찰을 만들지 않을 때 가장 잘 작동한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0725",
@@ -43758,8 +44408,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 27",
-      "중고등 필수"
+      "Day 27"
     ],
     "meanings": [
       {
@@ -43769,7 +44418,7 @@ window.WORDS_DATA = [
         "en_ko": "비슷한 단어를 문맥 속에서 함께 보면 그들 사이의 미묘한 뉘앙스를 느낄 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0225",
@@ -44012,8 +44661,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 28",
-      "중고등 필수"
+      "Day 28"
     ],
     "meanings": [
       {
@@ -44023,7 +44671,7 @@ window.WORDS_DATA = [
         "en_ko": "갑작스러운 충동 때문에 그는 필요도 없는 공책을 한 권 더 샀다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0727",
@@ -44960,8 +45608,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 30",
-      "중고등 필수"
+      "Day 30"
     ],
     "meanings": [
       {
@@ -44971,7 +45618,7 @@ window.WORDS_DATA = [
         "en_ko": "수면 부족은 피로를 유발하고 집중력을 떨어뜨릴 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0744",
@@ -45273,8 +45920,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 31",
-      "중고등 필수"
+      "Day 31"
     ],
     "meanings": [
       {
@@ -45284,7 +45930,7 @@ window.WORDS_DATA = [
         "en_ko": "가끔 달콤한 간식을 즐기며 기분을 내는 것은 괜찮다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0431",
@@ -45351,8 +45997,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 31",
-      "중고등 필수"
+      "Day 31"
     ],
     "meanings": [
       {
@@ -45362,7 +46007,7 @@ window.WORDS_DATA = [
         "en_ko": "철저한 준비는 시험에서 더 나은 결과로 이어진다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0389",
@@ -45371,8 +46016,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 31",
-      "중고등 필수"
+      "Day 31"
     ],
     "meanings": [
       {
@@ -45382,7 +46026,7 @@ window.WORDS_DATA = [
         "en_ko": "발명가들은 새 설계를 보호하기 위해 특허를 출원한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_1068",
@@ -46631,8 +47275,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 34",
-      "중고등 필수"
+      "Day 34"
     ],
     "meanings": [
       {
@@ -46642,7 +47285,7 @@ window.WORDS_DATA = [
         "en_ko": "지역 후원자가 마을 도서관에 새 책들을 기증했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_1078",
@@ -46849,8 +47492,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 35",
-      "중고등 필수"
+      "Day 35"
     ],
     "meanings": [
       {
@@ -46860,7 +47502,7 @@ window.WORDS_DATA = [
         "en_ko": "잡지 못한 버그는 앱을 여는 순간 사용자에게 답답함을 안겨 줄 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0761",
@@ -48059,8 +48701,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 38",
-      "중고등 필수"
+      "Day 38"
     ],
     "meanings": [
       {
@@ -48070,7 +48711,7 @@ window.WORDS_DATA = [
         "en_ko": "저장 공간이 부족하면 앱 업데이트가 매끄럽게 진행되는 것을 방해할 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0287",
@@ -48080,7 +48721,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 기본",
       "Day 38",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -48091,7 +48731,7 @@ window.WORDS_DATA = [
         "en_ko": "호기심은 아이들이 탐구하는 방식을 이끄는 타고난 불씨다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0390",
@@ -48691,8 +49331,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 40",
-      "중고등 필수"
+      "Day 40"
     ],
     "meanings": [
       {
@@ -48702,7 +49341,7 @@ window.WORDS_DATA = [
         "en_ko": "저사양 폰에서 테스트하기 전까지는 잠재된 버그가 드러나지 않았다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0533",
@@ -49611,7 +50250,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 42"
+      "Day 42",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -49621,7 +50261,7 @@ window.WORDS_DATA = [
         "en_ko": "급행버스는 보통 10분마다 그 정류장에 도착한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0263",
@@ -50428,8 +51068,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 44",
-      "중고등 필수"
+      "Day 44"
     ],
     "meanings": [
       {
@@ -50439,7 +51078,7 @@ window.WORDS_DATA = [
         "en_ko": "실제 파일을 손보기 전에 원본 백업은 온전히 남겨 두세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0401",
@@ -50487,8 +51126,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 44",
-      "중고등 필수"
+      "Day 44"
     ],
     "meanings": [
       {
@@ -50498,7 +51136,7 @@ window.WORDS_DATA = [
         "en_ko": "한랭 전선과 함께 날씨에 주목할 만한 변화가 찾아왔다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0270",
@@ -50803,8 +51441,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 45",
-      "중고등 필수"
+      "Day 45"
     ],
     "meanings": [
       {
@@ -50814,7 +51451,7 @@ window.WORDS_DATA = [
         "en_ko": "규칙을 단순하게 유지하자는 데 전체 모임의 분명한 지지가 있었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0447",
@@ -51583,7 +52220,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 기본",
       "Day 47",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -51594,7 +52230,7 @@ window.WORDS_DATA = [
         "en_ko": "좋은 도구는 매일의 일과를 잘 활용해 진도가 자연스럽게 쌓이게 만든다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0321",
@@ -52185,7 +52821,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 기본",
       "Day 48",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -52196,7 +52831,7 @@ window.WORDS_DATA = [
         "en_ko": "누군가의 조용한 공부를 방해하지 않도록 살며시 노크하세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0409",
@@ -52205,8 +52840,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 49",
-      "중고등 필수"
+      "Day 49"
     ],
     "meanings": [
       {
@@ -52216,7 +52850,7 @@ window.WORDS_DATA = [
         "en_ko": "습관의 맥만 잇는다면 바쁜 날에는 스스로에게 너그러워도 괜찮다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0954",
@@ -52538,8 +53172,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 49",
-      "중고등 필수"
+      "Day 49"
     ],
     "meanings": [
       {
@@ -52549,7 +53182,7 @@ window.WORDS_DATA = [
         "en_ko": "인내심과 꾸준한 일과는 집에서 탄탄한 학습 습관을 길러 준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0147",
@@ -52792,8 +53425,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 50",
-      "중고등 필수"
+      "Day 50"
     ],
     "meanings": [
       {
@@ -52803,7 +53435,7 @@ window.WORDS_DATA = [
         "en_ko": "공유 설정을 바꿀 때 서둘러 짠 코드는 망가지기 쉽다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0962",
@@ -52851,8 +53483,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 50",
-      "중고등 필수"
+      "Day 50"
     ],
     "meanings": [
       {
@@ -52862,7 +53493,7 @@ window.WORDS_DATA = [
         "en_ko": "쓰러진 나뭇가지는 길 위의 작은 장애물이었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0472",
@@ -53028,6 +53659,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 기본",
       "Day 51",
+      "중고등 필수",
       "중등 실력"
     ],
     "meanings": [
@@ -53038,7 +53670,7 @@ window.WORDS_DATA = [
         "en_ko": "독해력은 매일 연습하면서 점차 향상된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0122",
@@ -53124,8 +53756,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 51",
-      "중고등 필수"
+      "Day 51"
     ],
     "meanings": [
       {
@@ -53135,7 +53766,7 @@ window.WORDS_DATA = [
         "en_ko": "폭풍이 지난 뒤 쓰러진 나뭇가지들이 좁은 길을 막았다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0476",
@@ -53144,8 +53775,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 51",
-      "중고등 필수"
+      "Day 51"
     ],
     "meanings": [
       {
@@ -53155,7 +53785,7 @@ window.WORDS_DATA = [
         "en_ko": "까다로운 문법 규칙은 처음에 초보자를 당혹스럽게 할 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_1174",
@@ -53343,7 +53973,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 기본",
       "Day 51",
-      "중고등 필수",
       "중등 기초"
     ],
     "meanings": [
@@ -53354,7 +53983,7 @@ window.WORDS_DATA = [
         "en_ko": "지역 섬 주민들이 항구 축제에 방문객들을 환영했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0668",
@@ -53791,8 +54420,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 53",
-      "중고등 필수"
+      "Day 53"
     ],
     "meanings": [
       {
@@ -53802,7 +54430,7 @@ window.WORDS_DATA = [
         "en_ko": "각 과목에는 고유한 핵심 용어와 영역이 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0689",
@@ -55715,8 +56343,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 58",
-      "중고등 필수"
+      "Day 58"
     ],
     "meanings": [
       {
@@ -55726,7 +56353,7 @@ window.WORDS_DATA = [
         "en_ko": "바닥에 떨어진 연필 좀 집어 줄래?"
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_1016",
@@ -56124,8 +56751,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 59",
-      "중고등 필수"
+      "Day 59"
     ],
     "meanings": [
       {
@@ -56135,7 +56761,7 @@ window.WORDS_DATA = [
         "en_ko": "전통 음악은 우리 문화유산의 중요한 부분이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0428",
@@ -57062,8 +57688,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 61",
-      "중고등 필수"
+      "Day 61"
     ],
     "meanings": [
       {
@@ -57073,7 +57698,7 @@ window.WORDS_DATA = [
         "en_ko": "책을 읽으려 할 때 주변 소음이 집중을 방해할 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0740",
@@ -57123,8 +57748,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 61",
-      "중고등 필수"
+      "Day 61"
     ],
     "meanings": [
       {
@@ -57134,7 +57758,7 @@ window.WORDS_DATA = [
         "en_ko": "아침은 내가 영어를 공부하기에 최적의 시간이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0533",
@@ -57687,8 +58311,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 63",
-      "중고등 필수"
+      "Day 63"
     ],
     "meanings": [
       {
@@ -57698,7 +58321,7 @@ window.WORDS_DATA = [
         "en_ko": "부모님께서 몇 시에 집에 돌아오시니?"
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0662",
@@ -58197,8 +58820,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 64",
-      "중고등 필수"
+      "Day 64"
     ],
     "meanings": [
       {
@@ -58208,7 +58830,7 @@ window.WORDS_DATA = [
         "en_ko": "빠른 추측을 곧 증거로 여기는 것은 흔한 논리적 오류다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0371",
@@ -58430,7 +59052,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 64"
+      "Day 64",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -58440,7 +59063,7 @@ window.WORDS_DATA = [
         "en_ko": "솔직히 말해서, 나는 문제집 가져오는 것을 정말 깜빡했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0454",
@@ -60725,8 +61348,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 70",
-      "중고등 필수"
+      "Day 70"
     ],
     "meanings": [
       {
@@ -60736,7 +61358,7 @@ window.WORDS_DATA = [
         "en_ko": "간단한 그림은 새로운 과학 개념을 설명하는 데 도움이 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0322",
@@ -61021,7 +61643,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 기본",
       "Day 71",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -61032,7 +61653,7 @@ window.WORDS_DATA = [
         "en_ko": "차분한 팀원이 작업 순서를 두고 생긴 의견 차이를 매끄럽게 조율했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0271",
@@ -62568,8 +63189,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 75",
-      "중고등 필수"
+      "Day 75"
     ],
     "meanings": [
       {
@@ -62579,7 +63199,7 @@ window.WORDS_DATA = [
         "en_ko": "인내심 있는 멘토는 흔히 빠지는 함정을 짚어 주어 몇 달 치 시행착오를 덜어 준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0605",
@@ -62841,8 +63461,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 76",
-      "중고등 필수"
+      "Day 76"
     ],
     "meanings": [
       {
@@ -62852,7 +63471,7 @@ window.WORDS_DATA = [
         "en_ko": "군립 도서관은 지역 주민에게 전자책을 무료로 대출해 준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0049",
@@ -62881,8 +63500,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 76",
-      "중고등 필수"
+      "Day 76"
     ],
     "meanings": [
       {
@@ -62892,7 +63510,7 @@ window.WORDS_DATA = [
         "en_ko": "법인 실체는 고유한 명칭과 별도의 계좌 기록을 갖는다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_1045",
@@ -63996,8 +64614,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 79",
-      "중고등 필수"
+      "Day 79"
     ],
     "meanings": [
       {
@@ -64007,7 +64624,7 @@ window.WORDS_DATA = [
         "en_ko": "그 이야기가 무엇을 뜻하는지 곰곰이 생각해 볼 조용한 시간을 가지세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_1169",
@@ -64429,8 +65046,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 80",
-      "중고등 필수"
+      "Day 80"
     ],
     "meanings": [
       {
@@ -64440,7 +65056,7 @@ window.WORDS_DATA = [
         "en_ko": "저장장치가 고장 나도 미리 백업해 두면 큰일을 막을 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0411",
@@ -64469,7 +65085,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 기본",
       "Day 80",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -64480,7 +65095,7 @@ window.WORDS_DATA = [
         "en_ko": "좋은 공부의 본질은 핵심 생각을 자기 말로 이해하는 것이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_1076",
@@ -64783,8 +65398,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 81",
-      "중고등 필수"
+      "Day 81"
     ],
     "meanings": [
       {
@@ -64794,7 +65408,7 @@ window.WORDS_DATA = [
         "en_ko": "그 서평가는 소설의 명쾌하고 생동감 있는 대화를 호평했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0418",
@@ -67055,8 +67669,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 86",
-      "중고등 필수"
+      "Day 86"
     ],
     "meanings": [
       {
@@ -67066,7 +67679,7 @@ window.WORDS_DATA = [
         "en_ko": "공정한 경쟁은 단일 기업이 독점을 차지하는 것을 막아 준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0937",
@@ -67309,8 +67922,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 87",
-      "중고등 필수"
+      "Day 87"
     ],
     "meanings": [
       {
@@ -67320,7 +67932,7 @@ window.WORDS_DATA = [
         "en_ko": "로그를 일찍 확인하면 진짜 원인을 짚어 내는 데 도움이 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0932",
@@ -67349,6 +67961,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 기본",
       "Day 87",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -67359,7 +67972,7 @@ window.WORDS_DATA = [
         "en_ko": "시내 중심가 큰길을 따라 버스가 자주 다닌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0570",
@@ -68883,7 +69496,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 91"
+      "Day 91",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -68893,7 +69507,7 @@ window.WORDS_DATA = [
         "en_ko": "6에 7을 곱하면 42가 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0788",
@@ -69098,8 +69712,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 92",
-      "중고등 필수"
+      "Day 92"
     ],
     "meanings": [
       {
@@ -69109,7 +69722,7 @@ window.WORDS_DATA = [
         "en_ko": "가격과 품질 사이에서 결정하는 일은 흔한 딜레마다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0591",
@@ -70644,7 +71257,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 96"
+      "Day 96",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -70654,7 +71268,7 @@ window.WORDS_DATA = [
         "en_ko": "모둠 회의 시간을 확정할 수 있도록 신속히 답장해 주세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0722",
@@ -71503,8 +72117,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 98",
-      "중고등 필수"
+      "Day 98"
     ],
     "meanings": [
       {
@@ -71514,7 +72127,7 @@ window.WORDS_DATA = [
         "en_ko": "적어 둔 규칙을 확인하자 점수 시비가 금방 정리되었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0864",
@@ -72691,8 +73304,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 101",
-      "중고등 필수"
+      "Day 101"
     ],
     "meanings": [
       {
@@ -72702,7 +73314,7 @@ window.WORDS_DATA = [
         "en_ko": "그 가게는 여러 나라에서 온 다양한 간식을 취급한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0906",
@@ -73922,8 +74534,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 104",
-      "중고등 필수"
+      "Day 104"
     ],
     "meanings": [
       {
@@ -73933,7 +74544,7 @@ window.WORDS_DATA = [
         "en_ko": "저녁 먹기 전에 장난감을 정리하세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h1_exp_0175",
@@ -74890,8 +75501,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 106",
-      "중고등 필수"
+      "Day 106"
     ],
     "meanings": [
       {
@@ -74901,7 +75511,7 @@ window.WORDS_DATA = [
         "en_ko": "대기 질은 도시 주민들의 주요 관심사가 되었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0802",
@@ -75596,8 +76206,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 108",
-      "중고등 필수"
+      "Day 108"
     ],
     "meanings": [
       {
@@ -75607,7 +76216,7 @@ window.WORDS_DATA = [
         "en_ko": "두 작업이 같은 시간대를 겹치면 일정 충돌이 생긴다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0647",
@@ -76378,8 +76987,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 110",
-      "중고등 필수"
+      "Day 110"
     ],
     "meanings": [
       {
@@ -76389,7 +76997,7 @@ window.WORDS_DATA = [
         "en_ko": "좋은 공부 습관은 세월이 흐르며 영구적인 이점을 가져다준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0934",
@@ -76613,8 +77221,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 111",
-      "중고등 필수"
+      "Day 111"
     ],
     "meanings": [
       {
@@ -76624,7 +77231,7 @@ window.WORDS_DATA = [
         "en_ko": "매일 연습하며 끈기 있게 해내면 유창함이 따라올 것이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h1_exp_0290",
@@ -76774,8 +77381,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 111",
-      "중고등 필수"
+      "Day 111"
     ],
     "meanings": [
       {
@@ -76785,7 +77391,7 @@ window.WORDS_DATA = [
         "en_ko": "일정이 바뀔 경우를 대비해 내 연락처를 가까이에 두세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0485",
@@ -76950,8 +77556,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 112",
-      "중고등 필수"
+      "Day 112"
     ],
     "meanings": [
       {
@@ -76961,7 +77566,7 @@ window.WORDS_DATA = [
         "en_ko": "학습 자료의 내용을 주제별로 알기 쉽고 정돈되게 구성하세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0490",
@@ -77009,8 +77614,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 112",
-      "중고등 필수"
+      "Day 112"
     ],
     "meanings": [
       {
@@ -77020,7 +77624,7 @@ window.WORDS_DATA = [
         "en_ko": "열 개 학교 학생들이 주말 과학 경시대회에 참가했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0863",
@@ -77067,8 +77671,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 112",
-      "중고등 필수"
+      "Day 112"
     ],
     "meanings": [
       {
@@ -77078,7 +77681,7 @@ window.WORDS_DATA = [
         "en_ko": "단어만 따로 외우기보다 문맥 속에서 뜻을 짐작하는 편이 더 낫다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0864",
@@ -77182,8 +77785,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 112",
-      "중고등 필수"
+      "Day 112"
     ],
     "meanings": [
       {
@@ -77193,7 +77795,7 @@ window.WORDS_DATA = [
         "en_ko": "서명하기 전에 임대 계약서를 꼼꼼히 읽으세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0519",
@@ -77240,8 +77842,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 112",
-      "중고등 필수"
+      "Day 112"
     ],
     "meanings": [
       {
@@ -77251,7 +77852,7 @@ window.WORDS_DATA = [
         "en_ko": "차가운 파란 벽이 따뜻한 조명과 선명한 대조를 이루었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0880",
@@ -78000,8 +78601,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 114",
-      "중고등 필수"
+      "Day 114"
     ],
     "meanings": [
       {
@@ -78011,7 +78611,7 @@ window.WORDS_DATA = [
         "en_ko": "학생회는 학교 축제를 기획하려고 목요일에 모였다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0570",
@@ -78175,8 +78775,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 115",
-      "중고등 필수"
+      "Day 115"
     ],
     "meanings": [
       {
@@ -78186,7 +78785,7 @@ window.WORDS_DATA = [
         "en_ko": "차례를 기다리는 동안 안내 계산대 근처에 서 있었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0908",
@@ -78775,7 +79374,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 116"
+      "Day 116",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -78785,7 +79385,7 @@ window.WORDS_DATA = [
         "en_ko": "지금 바로 시작하면 어쩌면 일찍 끝낼 수도 있을 것이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0472",
@@ -79084,8 +79684,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 117",
-      "중고등 필수"
+      "Day 117"
     ],
     "meanings": [
       {
@@ -79095,7 +79694,7 @@ window.WORDS_DATA = [
         "en_ko": "함께 식사를 나누는 것은 일상 문화의 따뜻한 부분이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0681",
@@ -79878,7 +80477,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 119"
+      "Day 119",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -79888,7 +80488,7 @@ window.WORDS_DATA = [
         "en_ko": "오늘 오후에는 아마 비가 올 테니 우산을 챙기세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0784",
@@ -80015,8 +80615,7 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 120",
-      "중고등 필수"
+      "Day 120"
     ],
     "meanings": [
       {
@@ -80026,7 +80625,7 @@ window.WORDS_DATA = [
         "en_ko": "학교 규칙은 복도 안에서 뛰는 것을 금지한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0824",
@@ -80113,7 +80712,8 @@ window.WORDS_DATA = [
     "level": 2,
     "tags": [
       "고등 기본",
-      "Day 120"
+      "Day 120",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -80123,7 +80723,7 @@ window.WORDS_DATA = [
         "en_ko": "선을 제대로 잴 수 있도록 자를 곧게 잡으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0843",
@@ -80583,7 +81183,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 01"
+      "Day 01",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -80593,7 +81194,7 @@ window.WORDS_DATA = [
         "en_ko": "도서관은 우리 학교에서 약 1킬로미터 떨어져 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0382",
@@ -80622,6 +81223,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 01",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -80632,7 +81234,7 @@ window.WORDS_DATA = [
         "en_ko": "작업자들은 안전을 위해 중장비 기계류를 정기적으로 점검한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0039",
@@ -80641,7 +81243,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 01"
+      "Day 01",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -80651,7 +81254,7 @@ window.WORDS_DATA = [
         "en_ko": "민담 속 이름 없는 영웅이 마을 사람들을 도왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0135",
@@ -80896,7 +81499,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 02"
+      "Day 02",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -80906,7 +81510,7 @@ window.WORDS_DATA = [
         "en_ko": "뒤로 걸을 때는 넘어지지 않도록 조심하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0822",
@@ -81383,6 +81987,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 03",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -81393,7 +81998,7 @@ window.WORDS_DATA = [
         "en_ko": "학급 투표 전에 각 후보가 명확한 계획을 밝혔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0317",
@@ -81659,7 +82264,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 04"
+      "Day 04",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -81669,7 +82275,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 시골길에서 오래되고 허물어져 가는 헛간 하나를 지나쳤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1175",
@@ -81815,7 +82421,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 04"
+      "Day 04",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -81825,7 +82432,7 @@ window.WORDS_DATA = [
         "en_ko": "고대 로마인들은 제국 밖의 사람들을 야만인이라고 불렀다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0838",
@@ -82011,8 +82618,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 05",
-      "중고등 필수"
+      "Day 05"
     ],
     "meanings": [
       {
@@ -82022,7 +82628,7 @@ window.WORDS_DATA = [
         "en_ko": "틈새 도구에서 먼저 쓰인 기능들이 나중에는 주류로 자리 잡는 경우가 많다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0048",
@@ -82093,8 +82699,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 05",
-      "중고등 필수"
+      "Day 05"
     ],
     "meanings": [
       {
@@ -82104,7 +82709,7 @@ window.WORDS_DATA = [
         "en_ko": "막연한 느낌보다 간단한 횟수로 진척을 숫자로 나타내는 편이 도움이 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_1032",
@@ -82268,7 +82873,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 05"
+      "Day 05",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -82278,7 +82884,7 @@ window.WORDS_DATA = [
         "en_ko": "기압계는 기상 관측자가 기압 변화를 추적하도록 돕는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0860",
@@ -82368,7 +82974,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -82378,7 +82985,7 @@ window.WORDS_DATA = [
         "en_ko": "도서관은 일반적으로 이른 아침에 더 조용하다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0598",
@@ -82407,8 +83014,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 06",
-      "중고등 필수"
+      "Day 06"
     ],
     "meanings": [
       {
@@ -82418,7 +83024,7 @@ window.WORDS_DATA = [
         "en_ko": "메시지 확인을 멈추고 15분 동안 짧은 독해 지문에 온전히 몰두해 보세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0370",
@@ -82682,7 +83288,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -82692,7 +83299,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 어려운 수학을 쉬운 말로 설명하는 능력이 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0538",
@@ -82701,7 +83308,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 06"
+      "Day 06",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -82711,7 +83319,7 @@ window.WORDS_DATA = [
         "en_ko": "작업자들은 수리 지점 주변에 바리케이드를 설치했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0862",
@@ -82837,7 +83445,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 07"
+      "Day 07",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -82847,7 +83456,7 @@ window.WORDS_DATA = [
         "en_ko": "모든 이민자는 새로운 터전에 고유한 문화적 전통을 가져온다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0374",
@@ -83268,8 +83877,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 08",
-      "중고등 필수"
+      "Day 08"
     ],
     "meanings": [
       {
@@ -83279,7 +83887,7 @@ window.WORDS_DATA = [
         "en_ko": "먹구름과 선선한 돌풍은 비가 곧 내릴 것임을 알렸다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0361",
@@ -83289,7 +83897,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 08",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -83300,7 +83907,7 @@ window.WORDS_DATA = [
         "en_ko": "백업을 건너뛰면 몇 주 동안 공들인 수정 작업이 위태로워질 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0628",
@@ -83429,6 +84036,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 08",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -83439,7 +84047,7 @@ window.WORDS_DATA = [
         "en_ko": "나뭇잎은 약한 바람에도 반응하는 것처럼 보일 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1193",
@@ -83566,7 +84174,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 09"
+      "Day 09",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -83576,7 +84185,7 @@ window.WORDS_DATA = [
         "en_ko": "두 휴대전화는 다르게 생겼지만 작동 방식은 기본적으로 같다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0865",
@@ -83963,7 +84572,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 10"
+      "Day 10",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -83973,7 +84583,7 @@ window.WORDS_DATA = [
         "en_ko": "버스가 빨간 신호등 앞에서 갑자기 멈춰 섰다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0546",
@@ -84002,6 +84612,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 10",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -84012,7 +84623,7 @@ window.WORDS_DATA = [
         "en_ko": "봄 축제 기간 동안 거리에는 음악과 행렬이 가득했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0342",
@@ -84139,8 +84750,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 10",
-      "중고등 필수"
+      "Day 10"
     ],
     "meanings": [
       {
@@ -84150,7 +84760,7 @@ window.WORDS_DATA = [
         "en_ko": "사법부가 정해진 법률에 따라 그 사건을 검토한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0653",
@@ -84201,8 +84811,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 10",
-      "중고등 필수"
+      "Day 10"
     ],
     "meanings": [
       {
@@ -84212,7 +84821,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 점검을 소홀히 하면 나중에 더 큰 골칫거리가 생길 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0680",
@@ -84221,8 +84830,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 10",
-      "중고등 필수"
+      "Day 10"
     ],
     "meanings": [
       {
@@ -84232,7 +84840,7 @@ window.WORDS_DATA = [
         "en_ko": "디지털 지도가 자리 잡으면서 옛 종이 지도는 대부분 쓰임이 줄어들었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0791",
@@ -84803,7 +85411,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 12"
+      "Day 12",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -84813,7 +85422,7 @@ window.WORDS_DATA = [
         "en_ko": "학기 초에 우리는 명확한 목표를 세웠다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0868",
@@ -84937,8 +85546,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 12",
-      "중고등 필수"
+      "Day 12"
     ],
     "meanings": [
       {
@@ -84948,7 +85556,7 @@ window.WORDS_DATA = [
         "en_ko": "회의를 짧고 핵심 위주로 진행하자는 암묵적 합의가 있었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0368",
@@ -84977,8 +85585,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 12",
-      "중고등 필수"
+      "Day 12"
     ],
     "meanings": [
       {
@@ -84988,7 +85595,7 @@ window.WORDS_DATA = [
         "en_ko": "자동화는 혼자 일하는 개발자에게 시간 면에서 큰 지렛대 역할을 한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0458",
@@ -84997,8 +85604,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 12",
-      "중고등 필수"
+      "Day 12"
     ],
     "meanings": [
       {
@@ -85008,7 +85614,7 @@ window.WORDS_DATA = [
         "en_ko": "피로는 흔히 반응 속도가 느려지는 모습으로 먼저 나타난다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0069",
@@ -85018,6 +85624,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 12",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -85028,7 +85635,7 @@ window.WORDS_DATA = [
         "en_ko": "양측은 행사의 공정한 일정을 협상하기 위해 만났다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0153",
@@ -85196,6 +85803,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 13",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -85206,7 +85814,7 @@ window.WORDS_DATA = [
         "en_ko": "봄이 되자 그 계곡에는 들꽃이 풍부하게 피어 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0582",
@@ -85294,7 +85902,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 13"
+      "Day 13",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -85304,7 +85913,7 @@ window.WORDS_DATA = [
         "en_ko": "가을 문화 축제 기간 동안 등불이 강을 환하게 밝혔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1199",
@@ -85626,6 +86235,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 14",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -85636,7 +86246,7 @@ window.WORDS_DATA = [
         "en_ko": "구조대가 모든 부상자를 돕기 위해 빠르게 도착했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0366",
@@ -86234,7 +86844,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 15"
+      "Day 15",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -86244,7 +86855,7 @@ window.WORDS_DATA = [
         "en_ko": "부모의 격려는 집에서 꾸준한 공부 습관을 뒷받침한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1039",
@@ -86368,7 +86979,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -86378,7 +86990,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 매주 화요일 오후에 음악 학원에 다닌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0613",
@@ -86541,7 +87153,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 16"
+      "Day 16",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -86551,7 +87164,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 시험을 위해 열심히 공부했고, 남동생도 마찬가지로 그렇게 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0473",
@@ -86770,7 +87383,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 17"
+      "Day 17",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -86780,7 +87394,7 @@ window.WORDS_DATA = [
         "en_ko": "나는 유명한 과학자의 짧은 전기를 읽었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0891",
@@ -87029,7 +87643,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 17"
+      "Day 17",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -87039,7 +87654,7 @@ window.WORDS_DATA = [
         "en_ko": "옛 사진을 보니 그 여행이 떠올라 상기되었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0033",
@@ -87321,7 +87936,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 18"
+      "Day 18",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -87331,7 +87947,7 @@ window.WORDS_DATA = [
         "en_ko": "모든 관용구를 단어 하나하나 문자 그대로 번역하지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0474",
@@ -87378,7 +87994,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 18"
+      "Day 18",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -87388,7 +88005,7 @@ window.WORDS_DATA = [
         "en_ko": "시험 날짜는 공식 학교 일정을 확인하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0367",
@@ -87572,7 +88189,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 19"
+      "Day 19",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -87582,7 +88200,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 얼어붙은 산길을 조심스럽게 운전해 내려갔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0380",
@@ -87651,6 +88269,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 19",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -87661,7 +88280,7 @@ window.WORDS_DATA = [
         "en_ko": "지방 정부는 시내에 새로운 공공 도서관을 지었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0140",
@@ -88083,8 +88702,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 20",
-      "중고등 필수"
+      "Day 20"
     ],
     "meanings": [
       {
@@ -88094,7 +88712,7 @@ window.WORDS_DATA = [
         "en_ko": "나는 주말에 길게 몰아 하는 공부보다 짧고 꾸준한 일일 학습 쪽으로 마음이 기울인다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0703",
@@ -88103,7 +88721,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 20"
+      "Day 20",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -88113,7 +88732,7 @@ window.WORDS_DATA = [
         "en_ko": "고전 문학을 읽으면 시대를 초월한 이야기들을 접할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0476",
@@ -88160,8 +88779,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 20",
-      "중고등 필수"
+      "Day 20"
     ],
     "meanings": [
       {
@@ -88171,7 +88789,7 @@ window.WORDS_DATA = [
         "en_ko": "폭풍이 몰아치기 전 지평선 위로 험악한 먹구름이 잔뜩 쌓였다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0646",
@@ -88474,7 +89092,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 21"
+      "Day 21",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -88484,7 +89103,7 @@ window.WORDS_DATA = [
         "en_ko": "신입생 세 명을 포함해 열 명의 학생이 동아리에 가입했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0424",
@@ -88704,7 +89323,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 22"
+      "Day 22",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -88714,7 +89334,7 @@ window.WORDS_DATA = [
         "en_ko": "풀이를 다시 확인하면 시험의 정확성이 높아진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0671",
@@ -88962,6 +89582,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 22",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -88972,7 +89593,7 @@ window.WORDS_DATA = [
         "en_ko": "열정적인 독자들은 종종 친구들과 책 추천을 나눈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1110",
@@ -88981,7 +89602,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 22"
+      "Day 22",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -88991,7 +89613,7 @@ window.WORDS_DATA = [
         "en_ko": "등산로가 폐쇄되었을 때 우리는 산책 경로의 방향을 바꿔야 했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0062",
@@ -89660,7 +90282,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 24"
+      "Day 24",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -89670,7 +90293,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 자신의 주장을 명확하고 논리적으로 설명했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0832",
@@ -89679,7 +90302,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 24"
+      "Day 24",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -89689,7 +90313,7 @@ window.WORDS_DATA = [
         "en_ko": "자신의 실수를 인정하는 것은 진정한 성숙함의 표시이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0648",
@@ -89874,6 +90498,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 25",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -89884,7 +90509,7 @@ window.WORDS_DATA = [
         "en_ko": "낮은 돌담이 정원의 경계선을 표시한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0927",
@@ -89893,7 +90518,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 25"
+      "Day 25",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -89903,7 +90529,7 @@ window.WORDS_DATA = [
         "en_ko": "학생들은 졸업식에 참석하려고 강당에 모였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0421",
@@ -90269,7 +90895,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 26"
+      "Day 26",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -90279,7 +90906,7 @@ window.WORDS_DATA = [
         "en_ko": "집에 도착하자마자 내가 꼭 전화할게."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0422",
@@ -90385,8 +91012,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 26",
-      "중고등 필수"
+      "Day 26"
     ],
     "meanings": [
       {
@@ -90396,7 +91022,7 @@ window.WORDS_DATA = [
         "en_ko": "가만히 있으려는 관성 때문에 시작하는 순간이 가장 어렵다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0430",
@@ -90424,7 +91050,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 26"
+      "Day 26",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -90434,7 +91061,7 @@ window.WORDS_DATA = [
         "en_ko": "생각 없이 단어를 베끼기만 하는 것은 무의미한 공부 습관이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0650",
@@ -90595,7 +91222,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 27"
+      "Day 27",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -90605,7 +91233,7 @@ window.WORDS_DATA = [
         "en_ko": "그 새 연주회장은 맑은 음향 효과로 유명하다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0529",
@@ -90634,7 +91262,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 27"
+      "Day 27",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -90644,7 +91273,7 @@ window.WORDS_DATA = [
         "en_ko": "대학 총장님께서 개회식에서 말씀하셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0424",
@@ -90772,6 +91401,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 27",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -90782,7 +91412,7 @@ window.WORDS_DATA = [
         "en_ko": "학생들은 화학 실험실 안에서 보안경을 착용했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0846",
@@ -90791,7 +91421,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 27"
+      "Day 27",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -90801,7 +91432,7 @@ window.WORDS_DATA = [
         "en_ko": "숙련된 정비공이 한 시간 만에 자동차 브레이크를 고쳤다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0111",
@@ -90850,6 +91481,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 27",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -90860,7 +91492,7 @@ window.WORDS_DATA = [
         "en_ko": "국경일에는 애국적인 노래가 자주 불린다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1147",
@@ -90870,6 +91502,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 27",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -90880,7 +91513,7 @@ window.WORDS_DATA = [
         "en_ko": "지역 음식은 종종 지역 기후와 수확물을 반영한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_13",
@@ -91173,7 +91806,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 28"
+      "Day 28",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -91183,7 +91817,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀의 읽기 유창성에서 눈에 띄는 향상이 있었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0210",
@@ -91328,7 +91962,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 28",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -91339,7 +91972,7 @@ window.WORDS_DATA = [
         "en_ko": "영리한 아이디어 덕분에 팀은 그 문제의 돌파구를 찾았다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h1_exp_0946",
@@ -91349,6 +91982,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 29",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -91359,7 +91993,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 가족 캠핑에서 뜨거운 숯불에 돼지고기를 구워 먹었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0448",
@@ -91545,8 +92179,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 29",
-      "중고등 필수"
+      "Day 29"
     ],
     "meanings": [
       {
@@ -91556,7 +92189,7 @@ window.WORDS_DATA = [
         "en_ko": "문제가 어려워 보일 때 낙관주의는 계속 시도하도록 돕는다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0404",
@@ -91744,8 +92377,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 30",
-      "중고등 필수"
+      "Day 30"
     ],
     "meanings": [
       {
@@ -91755,7 +92387,7 @@ window.WORDS_DATA = [
         "en_ko": "새 앱을 출시하려면 꾸준한 노력과 시도가 필요하다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_1114",
@@ -91765,7 +92397,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 30",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -91776,7 +92407,7 @@ window.WORDS_DATA = [
         "en_ko": "깨진 유리 조각을 작은 파편 하나까지 조심스럽게 쓸어 담았다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0053",
@@ -91824,8 +92455,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 30",
-      "중고등 필수"
+      "Day 30"
     ],
     "meanings": [
       {
@@ -91835,7 +92465,7 @@ window.WORDS_DATA = [
         "en_ko": "모든 소프트웨어 수정에는 작은 부작용이 따를 위험이 내재되어 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0403",
@@ -91882,8 +92512,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 30",
-      "중고등 필수"
+      "Day 30"
     ],
     "meanings": [
       {
@@ -91893,7 +92522,7 @@ window.WORDS_DATA = [
         "en_ko": "새 도구의 신기함은 내 하루 일과에 맞지 않으면 금방 식어 버린다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0213",
@@ -91921,7 +92550,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 30"
+      "Day 30",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -91931,7 +92561,7 @@ window.WORDS_DATA = [
         "en_ko": "평화로운 정원은 주말에 사람들이 휴식을 취하도록 돕는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1155",
@@ -92019,7 +92649,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 30"
+      "Day 30",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -92029,7 +92660,7 @@ window.WORDS_DATA = [
         "en_ko": "적극적으로 참여하는 학생들은 수업을 훨씬 더 오래 기억한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0743",
@@ -92154,7 +92785,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -92164,7 +92796,7 @@ window.WORDS_DATA = [
         "en_ko": "습도가 높으면 여름날이 훨씬 더 덥게 느껴진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0280",
@@ -92253,7 +92885,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 31"
+      "Day 31",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -92263,7 +92896,7 @@ window.WORDS_DATA = [
         "en_ko": "노트를 정리하면 복습 시간을 최적화하는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0823",
@@ -92370,6 +93003,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 31",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -92380,7 +93014,7 @@ window.WORDS_DATA = [
         "en_ko": "그 지역 사회 활동가는 매주 토요일 동네 청소 활동을 주관했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0750",
@@ -92390,6 +93024,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 31",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -92400,7 +93035,7 @@ window.WORDS_DATA = [
         "en_ko": "배터리를 아끼려면 화면 밝기를 낮추세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0966",
@@ -92467,8 +93102,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 31",
-      "중고등 필수"
+      "Day 31"
     ],
     "meanings": [
       {
@@ -92478,7 +93112,7 @@ window.WORDS_DATA = [
         "en_ko": "명확한 하루 틀은 공부와 휴식의 균형을 잡아 준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0059",
@@ -92526,8 +93160,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 32",
-      "중고등 필수"
+      "Day 32"
     ],
     "meanings": [
       {
@@ -92537,7 +93170,7 @@ window.WORDS_DATA = [
         "en_ko": "주변 소음이 너무 크면 깊이 있게 읽는 집중력을 저해할 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0405",
@@ -92603,7 +93236,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 32"
+      "Day 32",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -92613,7 +93247,7 @@ window.WORDS_DATA = [
         "en_ko": "그 학습 모임 참석은 필수 사항이 아니라 선택 사항이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0422",
@@ -92622,8 +93256,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 32",
-      "중고등 필수"
+      "Day 32"
     ],
     "meanings": [
       {
@@ -92633,7 +93266,7 @@ window.WORDS_DATA = [
         "en_ko": "보행자들은 표시된 횡단보도로 길을 건너야 한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_1170",
@@ -92721,7 +93354,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 32"
+      "Day 32",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -92731,7 +93365,7 @@ window.WORDS_DATA = [
         "en_ko": "그 수학 시험은 사실 내가 예상했던 것보다 훨씬 쉬웠다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0751",
@@ -92741,6 +93375,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 32",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -92751,7 +93386,7 @@ window.WORDS_DATA = [
         "en_ko": "모두가 그녀의 피아노 연주가 지닌 뛰어남에 감탄했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0977",
@@ -92878,6 +93513,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 32",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -92888,7 +93524,7 @@ window.WORDS_DATA = [
         "en_ko": "그 과제는 처음에는 어려워 보였지만 곧 명확해졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0406",
@@ -93111,7 +93747,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 33"
+      "Day 33",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -93121,7 +93758,7 @@ window.WORDS_DATA = [
         "en_ko": "옛이야기들은 흔히 용기와 정직, 기사도 정신을 칭송한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0469",
@@ -93268,6 +93905,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 33",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -93278,7 +93916,7 @@ window.WORDS_DATA = [
         "en_ko": "도서관 회원 자격을 갖추면 한 번에 최대 다섯 권까지 책을 빌릴 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0124",
@@ -93287,7 +93925,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 33"
+      "Day 33",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -93297,7 +93936,7 @@ window.WORDS_DATA = [
         "en_ko": "한국 남해안 앞바다에는 수많은 섬이 자리 잡고 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0709",
@@ -93523,7 +94162,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 34",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -93534,7 +94172,7 @@ window.WORDS_DATA = [
         "en_ko": "여럿이 한 파일을 편집할 때 역할을 분명히 하면 마찰이 줄어든다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0066",
@@ -93878,6 +94516,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 35",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -93888,7 +94527,7 @@ window.WORDS_DATA = [
         "en_ko": "정직과 친절은 시간이 지나도 우정을 튼튼하게 유지해 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0070",
@@ -93935,7 +94574,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 35"
+      "Day 35",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -93945,7 +94585,7 @@ window.WORDS_DATA = [
         "en_ko": "우리가 다가가자 자동문이 즉시 열렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0417",
@@ -94131,6 +94771,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 36",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -94141,7 +94782,7 @@ window.WORDS_DATA = [
         "en_ko": "화면을 보는 데 너무 많은 시간을 쓰면 게임 중독으로 이어질 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0787",
@@ -94150,7 +94791,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 36"
+      "Day 36",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -94160,7 +94802,7 @@ window.WORDS_DATA = [
         "en_ko": "다음 주 시험 일정을 확인하려면 학교 게시판을 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0997",
@@ -95755,8 +96397,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 40",
-      "중고등 필수"
+      "Day 40"
     ],
     "meanings": [
       {
@@ -95766,7 +96407,7 @@ window.WORDS_DATA = [
         "en_ko": "첫 번째 전체 어휘 세트를 마무리한 것은 큰 이정표였다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0055",
@@ -96485,8 +97126,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 42",
-      "중고등 필수"
+      "Day 42"
     ],
     "meanings": [
       {
@@ -96496,7 +97136,7 @@ window.WORDS_DATA = [
         "en_ko": "입문 강좌에서는 초급 학습자가 고급 학습자보다 수가 많은 경우가 많다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0849",
@@ -96741,8 +97381,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 42",
-      "중고등 필수"
+      "Day 42"
     ],
     "meanings": [
       {
@@ -96752,7 +97391,7 @@ window.WORDS_DATA = [
         "en_ko": "완전한 수정이 준비될 때까지 쓸 임시 우회 방안을 마련해 두었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0635",
@@ -96996,8 +97635,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 43",
-      "중고등 필수"
+      "Day 43"
     ],
     "meanings": [
       {
@@ -97007,7 +97645,7 @@ window.WORDS_DATA = [
         "en_ko": "정직한 시험 데이터를 쓰는 것은 연구의 윤리적 기준이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_1160",
@@ -97055,8 +97693,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 43",
-      "중고등 필수"
+      "Day 43"
     ],
     "meanings": [
       {
@@ -97066,7 +97703,7 @@ window.WORDS_DATA = [
         "en_ko": "명확한 역할 분담은 경직된 위계질서 없이 팀이 일하도록 돕는다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0523",
@@ -97096,8 +97733,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 43",
-      "중고등 필수"
+      "Day 43"
     ],
     "meanings": [
       {
@@ -97107,7 +97743,7 @@ window.WORDS_DATA = [
         "en_ko": "수익성이 좋아 보이는 부업도 제값을 하려면 실제 시간과 꾸준한 관리가 필요하다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0529",
@@ -97728,8 +98364,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 45",
-      "중고등 필수"
+      "Day 45"
     ],
     "meanings": [
       {
@@ -97739,7 +98374,7 @@ window.WORDS_DATA = [
         "en_ko": "종합적인 점검은 속도, 화면 구성, 배터리 사용량을 함께 살펴본다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0527",
@@ -98181,8 +98816,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 46",
-      "중고등 필수"
+      "Day 46"
     ],
     "meanings": [
       {
@@ -98192,7 +98826,7 @@ window.WORDS_DATA = [
         "en_ko": "끈질긴 연습은 흔들리던 문법을 시간이 지나며 믿음직한 실력으로 바꿔 준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_1156",
@@ -98946,8 +99580,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 48",
-      "중고등 필수"
+      "Day 48"
     ],
     "meanings": [
       {
@@ -98957,7 +99590,7 @@ window.WORDS_DATA = [
         "en_ko": "청정 에너지를 둘러싼 사회적 논의가 훨씬 넓어졌다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0114",
@@ -99435,7 +100068,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 49",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -99446,7 +100078,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 물 절약에 관해 설득력 있는 연설을 했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_1034",
@@ -100587,8 +101219,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 52",
-      "중고등 필수"
+      "Day 52"
     ],
     "meanings": [
       {
@@ -100598,7 +101229,7 @@ window.WORDS_DATA = [
         "en_ko": "배포하기 전에 실제 휴대전화에서 세운 가설을 검증해 보았다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0544",
@@ -102328,8 +102959,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 56",
-      "중고등 필수"
+      "Day 56"
     ],
     "meanings": [
       {
@@ -102339,7 +102969,7 @@ window.WORDS_DATA = [
         "en_ko": "오로라는 극지방 하늘에서 볼 수 있는 자연 현상이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_1037",
@@ -102525,8 +103155,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 57",
-      "중고등 필수"
+      "Day 57"
     ],
     "meanings": [
       {
@@ -102536,7 +103165,7 @@ window.WORDS_DATA = [
         "en_ko": "수업을 세 단원 연속으로 끝내자 공부 리듬에 제대로 탄력이 붙었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0652",
@@ -102762,8 +103391,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 58",
-      "중고등 필수"
+      "Day 58"
     ],
     "meanings": [
       {
@@ -102773,7 +103401,7 @@ window.WORDS_DATA = [
         "en_ko": "공적 자금을 쓰는 방식을 두고 집단마다 다른 이념을 가질 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0947",
@@ -103055,8 +103683,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 58",
-      "중고등 필수"
+      "Day 58"
     ],
     "meanings": [
       {
@@ -103066,7 +103693,7 @@ window.WORDS_DATA = [
         "en_ko": "그 오래된 요새는 한때 지나가는 뱃사람들 사이에 악명이 높았다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0286",
@@ -103253,7 +103880,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 59",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -103264,7 +103890,7 @@ window.WORDS_DATA = [
         "en_ko": "프레임이 빠질 때 빠른 반복 화면을 보면 매끄럽게 움직이는 듯한 착각이 들 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0567",
@@ -103846,8 +104472,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 60",
-      "중고등 필수"
+      "Day 60"
     ],
     "meanings": [
       {
@@ -103857,7 +104482,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 개는 아침 산책길의 충직한 동반자이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0647",
@@ -104162,8 +104787,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 61",
-      "중고등 필수"
+      "Day 61"
     ],
     "meanings": [
       {
@@ -104173,7 +104797,7 @@ window.WORDS_DATA = [
         "en_ko": "깨끗한 물과 백신은 전 세계 영아 사망률을 낮추는 데 도움이 되었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0292",
@@ -104339,6 +104963,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 62",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -104349,7 +104974,7 @@ window.WORDS_DATA = [
         "en_ko": "큰 목표를 위해 돈을 모을 때는 하찮은 지출을 피하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0602",
@@ -104987,6 +105612,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 63",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -104997,7 +105623,7 @@ window.WORDS_DATA = [
         "en_ko": "깔끔하고 실용적인 메뉴는 어떤 앱이든 쓰기 쉽게 만든다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0203",
@@ -105378,6 +106004,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 64",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -105388,7 +106015,7 @@ window.WORDS_DATA = [
         "en_ko": "주말에 길게 벼락치기하는 것보다 매일 짧게 복습하는 것이 더 효과적이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0445",
@@ -105533,7 +106160,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 65",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -105544,7 +106170,7 @@ window.WORDS_DATA = [
         "en_ko": "안전벨트를 매는 것은 도로 안전 규칙을 준수하는 것이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0315",
@@ -105554,6 +106180,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 65",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -105564,7 +106191,7 @@ window.WORDS_DATA = [
         "en_ko": "원재료가 부실하다면 화려한 포장 라벨은 현혹적일 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0726",
@@ -105926,8 +106553,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 66",
-      "중고등 필수"
+      "Day 66"
     ],
     "meanings": [
       {
@@ -105937,7 +106563,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 부품 하나하나가 그 기기에서 역할을 한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0330",
@@ -106497,8 +107123,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 67",
-      "중고등 필수"
+      "Day 67"
     ],
     "meanings": [
       {
@@ -106508,7 +107133,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀의 포부는 유용한 모바일 앱을 만드는 것이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h1_exp_1180",
@@ -106558,6 +107183,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 67",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -106568,7 +107194,7 @@ window.WORDS_DATA = [
         "en_ko": "불필요한 메뉴를 없애자 화면의 어수선함이 사라졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0225",
@@ -106597,7 +107223,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 67",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -106608,7 +107233,7 @@ window.WORDS_DATA = [
         "en_ko": "센서 오작동 때문에 라인에서 잘못된 경보가 울렸다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0769",
@@ -106773,7 +107398,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 68",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -106784,7 +107408,7 @@ window.WORDS_DATA = [
         "en_ko": "명확한 주간 목표는 습관을 이어 가는 데 유익한 동기가 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0453",
@@ -106909,8 +107533,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 68",
-      "중고등 필수"
+      "Day 68"
     ],
     "meanings": [
       {
@@ -106920,7 +107543,7 @@ window.WORDS_DATA = [
         "en_ko": "그 공지는 일정 변경에 관한 핵심 세부 사항을 알려 주었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0350",
@@ -106969,7 +107592,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 68",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -106980,7 +107602,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 오류를 기록해 두면 실제 사용에서 문제가 얼마나 자주 발생하는지 추적할 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0457",
@@ -107127,6 +107749,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 69",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -107137,7 +107760,7 @@ window.WORDS_DATA = [
         "en_ko": "시험이 끝날 때까지는 확정적인 답이 없다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0763",
@@ -107167,7 +107790,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 69",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -107178,7 +107800,7 @@ window.WORDS_DATA = [
         "en_ko": "포괄적인 점검표에는 매일의 습관과 주간 복습이 함께 들어간다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0792",
@@ -107327,6 +107949,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 69",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -107337,7 +107960,7 @@ window.WORDS_DATA = [
         "en_ko": "비포장도로는 폭우가 내린 뒤 빠르게 망가질 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0764",
@@ -107386,8 +108009,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 69",
-      "중고등 필수"
+      "Day 69"
     ],
     "meanings": [
       {
@@ -107397,7 +108019,7 @@ window.WORDS_DATA = [
         "en_ko": "그 손질은 로딩 시간에 아주 미미한 차이만 냈기 때문에 단순하게 두었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0676",
@@ -107526,6 +108148,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 70",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -107536,7 +108159,7 @@ window.WORDS_DATA = [
         "en_ko": "따뜻한 공기는 젖은 물질의 수분을 빼내며 건조시킨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0770",
@@ -107546,6 +108169,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 70",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -107556,7 +108180,7 @@ window.WORDS_DATA = [
         "en_ko": "역에서 작별 인사를 나눈 것은 감정이 북받치는 순간이었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0456",
@@ -108116,7 +108740,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 71"
+      "Day 71",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -108126,7 +108751,7 @@ window.WORDS_DATA = [
         "en_ko": "깨지기 쉬운 유리 조각들은 깨끗하고 마른 손으로 다루세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0795",
@@ -108331,6 +108956,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 72",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -108341,7 +108967,7 @@ window.WORDS_DATA = [
         "en_ko": "활기찬 아침 산책을 하고 나면 기운이 난다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0248",
@@ -108484,8 +109110,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 72",
-      "중고등 필수"
+      "Day 72"
     ],
     "meanings": [
       {
@@ -108495,7 +109120,7 @@ window.WORDS_DATA = [
         "en_ko": "팀은 최종 배포 절차에 대해 의견 일치를 이루었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0370",
@@ -108504,7 +109129,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 72"
+      "Day 72",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -108514,7 +109140,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 강변을 걸으며 아주 즐거운 오후를 보냈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0580",
@@ -109547,8 +110173,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 75",
-      "중고등 필수"
+      "Day 75"
     ],
     "meanings": [
       {
@@ -109558,7 +110183,7 @@ window.WORDS_DATA = [
         "en_ko": "회색빛 비 오는 날에는 때때로 조용한 우울감이 밀려온다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0696",
@@ -109708,7 +110333,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 75",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -109719,7 +110343,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 지역 사업체를 운영하려면 매일 세심한 계획이 필요하다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0268",
@@ -109729,7 +110353,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 75",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -109740,7 +110363,7 @@ window.WORDS_DATA = [
         "en_ko": "좋은 독해는 막연한 추측보다 신중한 추론에 기댄다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0504",
@@ -109867,8 +110490,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 76",
-      "중고등 필수"
+      "Day 76"
     ],
     "meanings": [
       {
@@ -109878,7 +110500,7 @@ window.WORDS_DATA = [
         "en_ko": "촉박한 시간 제약 때문에 슬라이드를 짧게 줄여야 했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0395",
@@ -109887,7 +110509,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 76"
+      "Day 76",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -109897,7 +110520,7 @@ window.WORDS_DATA = [
         "en_ko": "믿음직한 동료는 매일 제시간에 나타난다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0823",
@@ -109946,7 +110569,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 76",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -109957,7 +110579,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 가게들은 손님 눈에 잘 띄도록 앞쪽에 계절 상품을 진열한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0701",
@@ -110062,8 +110684,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 76",
-      "중고등 필수"
+      "Day 76"
     ],
     "meanings": [
       {
@@ -110073,7 +110694,7 @@ window.WORDS_DATA = [
         "en_ko": "세무 상담가가 신고 절차를 알기 쉬운 말로 설명해 주었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0396",
@@ -110203,6 +110824,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 76",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -110213,7 +110835,7 @@ window.WORDS_DATA = [
         "en_ko": "새 수학 문제집은 비교적 따라가기가 쉽다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0093",
@@ -110260,8 +110882,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 77",
-      "중고등 필수"
+      "Day 77"
     ],
     "meanings": [
       {
@@ -110271,7 +110892,7 @@ window.WORDS_DATA = [
         "en_ko": "명확한 가격과 솔직한 기능 설명은 소비자의 현명한 선택을 돕는다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0399",
@@ -110301,7 +110922,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 77",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -110312,7 +110932,7 @@ window.WORDS_DATA = [
         "en_ko": "소규모 사업가는 한 번에 여러 역할을 겸하는 경우가 많다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0277",
@@ -110381,8 +111001,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 77",
-      "중고등 필수"
+      "Day 77"
     ],
     "meanings": [
       {
@@ -110392,7 +111011,7 @@ window.WORDS_DATA = [
         "en_ko": "유익한 습관은 일주일 전체에 좋은 선례를 만들 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_1175",
@@ -110697,7 +111316,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 78"
+      "Day 78",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -110707,7 +111327,7 @@ window.WORDS_DATA = [
         "en_ko": "여유 공간이 넉넉한 깔끔한 화면 구성을 마음속에 그렸다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0283",
@@ -110717,7 +111337,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 78",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -110728,7 +111347,7 @@ window.WORDS_DATA = [
         "en_ko": "오타를 일찍 잡아내기 위해 소량 점검을 시작했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0517",
@@ -110757,7 +111376,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 78",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -110768,7 +111386,7 @@ window.WORDS_DATA = [
         "en_ko": "낙관적인 전망은 어려움 속에서도 흔들리지 않도록 돕는다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0699",
@@ -110857,8 +111475,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 78",
-      "중고등 필수"
+      "Day 78"
     ],
     "meanings": [
       {
@@ -110868,7 +111485,7 @@ window.WORDS_DATA = [
         "en_ko": "짧은 휴식 뒤에 다음 세트를 계속 복습할 것이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0408",
@@ -110897,8 +111514,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 78",
-      "중고등 필수"
+      "Day 78"
     ],
     "meanings": [
       {
@@ -110908,7 +111524,7 @@ window.WORDS_DATA = [
         "en_ko": "손 씻기는 계절성 독감 유행의 확산을 늦추는 데 도움이 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0478",
@@ -111291,8 +111907,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 79",
-      "중고등 필수"
+      "Day 79"
     ],
     "meanings": [
       {
@@ -111302,7 +111917,7 @@ window.WORDS_DATA = [
         "en_ko": "일과 휴식의 균형을 맞추면 평형을 유지하는 데 도움이 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0285",
@@ -111370,8 +111985,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 79",
-      "중고등 필수"
+      "Day 79"
     ],
     "meanings": [
       {
@@ -111381,7 +111995,7 @@ window.WORDS_DATA = [
         "en_ko": "자연에서 포식자는 살아남기 위해 사냥한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_1193",
@@ -111448,7 +112062,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -111458,7 +112073,7 @@ window.WORDS_DATA = [
         "en_ko": "내 예상과 달리 그 길은 평탄하고 쉬웠다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0416",
@@ -111604,8 +112219,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 80",
-      "중고등 필수"
+      "Day 80"
     ],
     "meanings": [
       {
@@ -111615,7 +112229,7 @@ window.WORDS_DATA = [
         "en_ko": "실제 이야기를 읽으면 낯선 곳이나 사람에 대한 좁은 고정관념을 깨는 데 도움이 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h1_exp_0269",
@@ -111685,7 +112299,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -111695,7 +112310,7 @@ window.WORDS_DATA = [
         "en_ko": "1마일은 약 1.6킬로미터에 해당한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0622",
@@ -111744,7 +112359,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 80"
+      "Day 80",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -111754,7 +112370,7 @@ window.WORDS_DATA = [
         "en_ko": "그 도서관은 한 세기 전 원래 작은 마을 회관이었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0719",
@@ -111841,7 +112457,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 81"
+      "Day 81",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -111851,7 +112468,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 단어 카드를 빠르게 분류할 방법을 궁리해 냈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0420",
@@ -111861,6 +112478,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 81",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -111871,7 +112489,7 @@ window.WORDS_DATA = [
         "en_ko": "학교는 조용한 홀을 학습 구역으로 지정했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0853",
@@ -112063,6 +112681,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 81",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -112073,7 +112692,7 @@ window.WORDS_DATA = [
         "en_ko": "그들은 막차를 타려고 필사적으로 뛰었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "v26",
@@ -112183,6 +112802,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 81",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -112193,7 +112813,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀의 읽기 속도는 한 학기 동안 놀랍게도 현저히 향상되었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0134",
@@ -112472,7 +113092,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 82"
+      "Day 82",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -112482,7 +113103,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 그 여행이 두 시간 정도 걸릴 것으로 어림잡았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0502",
@@ -112710,8 +113331,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 83",
-      "중고등 필수"
+      "Day 83"
     ],
     "meanings": [
       {
@@ -112721,7 +113341,7 @@ window.WORDS_DATA = [
         "en_ko": "업데이트를 배포할 때 실제 기기로 미리 테스트하면 뜻밖의 문제를 줄일 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0739",
@@ -112870,6 +113490,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 83",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -112880,7 +113501,7 @@ window.WORDS_DATA = [
         "en_ko": "인도에 고인 물웅덩이는 따뜻한 햇볕에 금세 마른다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0503",
@@ -113240,6 +113861,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 84",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -113250,7 +113872,7 @@ window.WORDS_DATA = [
         "en_ko": "강풍과 우박이 이른 과수 작물에 큰 피해를 입혔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0883",
@@ -113279,7 +113901,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 84",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -113290,7 +113911,7 @@ window.WORDS_DATA = [
         "en_ko": "명확한 오류 안내는 유용한 앱을 이루는 필수 요소다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0560",
@@ -113337,7 +113958,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 84"
+      "Day 84",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -113347,7 +113969,7 @@ window.WORDS_DATA = [
         "en_ko": "이 온라인 강좌는 주로 초보자를 위해 설계되었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1092",
@@ -113611,7 +114233,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 85"
+      "Day 85",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -113621,7 +114244,7 @@ window.WORDS_DATA = [
         "en_ko": "가로등이 꺼지자 무수한 별들이 나타났다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0569",
@@ -113651,7 +114274,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 85",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -113662,7 +114284,7 @@ window.WORDS_DATA = [
         "en_ko": "문제를 과장하지 말고 실제로 일어난 일만 말하세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0513",
@@ -114002,8 +114624,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 86",
-      "중고등 필수"
+      "Day 86"
     ],
     "meanings": [
       {
@@ -114013,7 +114634,7 @@ window.WORDS_DATA = [
         "en_ko": "건강보험에 치과 보장 범위가 포함되는지 확인해 보세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0570",
@@ -114202,8 +114823,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 87",
-      "중고등 필수"
+      "Day 87"
     ],
     "meanings": [
       {
@@ -114213,7 +114833,7 @@ window.WORDS_DATA = [
         "en_ko": "친구들에게 나만의 창작물을 보여 주는 일은 보람차다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m2_exp_0057",
@@ -114438,6 +115058,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 87",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -114448,7 +115069,7 @@ window.WORDS_DATA = [
         "en_ko": "복도의 과도한 소음 때문에 집중하기 어려웠다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0329",
@@ -114457,8 +115078,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 87",
-      "중고등 필수"
+      "Day 87"
     ],
     "meanings": [
       {
@@ -114468,7 +115088,7 @@ window.WORDS_DATA = [
         "en_ko": "조별 토론이 격해지자 선생님이 중재하러 나서셨다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0583",
@@ -114849,7 +115469,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 88",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -114860,7 +115479,7 @@ window.WORDS_DATA = [
         "en_ko": "진열장 안의 정교한 시계 태엽 무늬가 모두의 시선을 사로잡았다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0587",
@@ -114870,7 +115489,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 88",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -114881,7 +115499,7 @@ window.WORDS_DATA = [
         "en_ko": "시내버스는 조용한 주택가 골목과 도심 시장을 이어 준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0295",
@@ -115028,6 +115646,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 89",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -115038,7 +115657,7 @@ window.WORDS_DATA = [
         "en_ko": "그 동아리는 폐쇄적이지 않아서 6학년이라면 누구나 가입할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0335",
@@ -115048,7 +115667,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 89",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -115059,7 +115677,7 @@ window.WORDS_DATA = [
         "en_ko": "호기심은 아이들이 배우는 방식에 본질적으로 내재된 요소다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0589",
@@ -115184,8 +115802,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 89",
-      "중고등 필수"
+      "Day 89"
     ],
     "meanings": [
       {
@@ -115195,7 +115812,7 @@ window.WORDS_DATA = [
         "en_ko": "안전은 모든 장비 점검에서 첫 번째 기준이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0491",
@@ -115245,7 +115862,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 89",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -115256,7 +115872,7 @@ window.WORDS_DATA = [
         "en_ko": "현장에서 쌓은 경험은 무언가 어긋났을 때 감을 잡는 직관을 길러 준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0595",
@@ -115400,7 +116016,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 90",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -115411,7 +116026,7 @@ window.WORDS_DATA = [
         "en_ko": "양쪽 입장을 함께 살펴보면 단순한 이야기에도 깊이가 생긴다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0912",
@@ -115441,7 +116056,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 90",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -115452,7 +116066,7 @@ window.WORDS_DATA = [
         "en_ko": "직관적인 화면 구성이면 처음 쓰는 사람도 헤매지 않고 핵심 버튼을 찾을 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0032",
@@ -115541,8 +116155,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 90",
-      "중고등 필수"
+      "Day 90"
     ],
     "meanings": [
       {
@@ -115552,7 +116165,7 @@ window.WORDS_DATA = [
         "en_ko": "지속 가능한 공부 속도는 일 년 내내 무리 없이 이어 갈 수 있는 페이스다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h1_exp_0324",
@@ -116054,6 +116667,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 91",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -116064,7 +116678,7 @@ window.WORDS_DATA = [
         "en_ko": "부모님은 평일 밤 자정이 넘도록 안 자고 깨어 있는 것을 못마땅해하신다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0920",
@@ -116170,8 +116784,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 92",
-      "중고등 필수"
+      "Day 92"
     ],
     "meanings": [
       {
@@ -116181,7 +116794,7 @@ window.WORDS_DATA = [
         "en_ko": "전통 축제는 마을의 문화적 관습을 살아 있게 한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0518",
@@ -116191,6 +116804,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 92",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -116201,7 +116815,7 @@ window.WORDS_DATA = [
         "en_ko": "초안을 백업하지 않으면 처참한 결과가 생길 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0923",
@@ -116308,7 +116922,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 92"
+      "Day 92",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -116318,7 +116933,7 @@ window.WORDS_DATA = [
         "en_ko": "긴 산책길에 크고 무거운 가방을 들면 금세 지친다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0523",
@@ -116444,8 +117059,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 92",
-      "중고등 필수"
+      "Day 92"
     ],
     "meanings": [
       {
@@ -116455,7 +117069,7 @@ window.WORDS_DATA = [
         "en_ko": "여행자들은 공항에서 현지 통화로 환전한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0525",
@@ -116562,8 +117176,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 93",
-      "중고등 필수"
+      "Day 93"
     ],
     "meanings": [
       {
@@ -116573,7 +117186,7 @@ window.WORDS_DATA = [
         "en_ko": "그 프로젝트는 현재 최종 테스트 단계에 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0526",
@@ -116700,6 +117313,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 93",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -116710,7 +117324,7 @@ window.WORDS_DATA = [
         "en_ko": "책상 뒤쪽을 청소하기 전에 전원 코드를 뽑으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0933",
@@ -116799,8 +117413,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 93",
-      "중고등 필수"
+      "Day 93"
     ],
     "meanings": [
       {
@@ -116810,7 +117423,7 @@ window.WORDS_DATA = [
         "en_ko": "누군가 새로운 아이디어를 낼 때 냉소적으로 반응하지 않도록 하세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h2_exp_0528",
@@ -116936,6 +117549,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 94",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -116946,7 +117560,7 @@ window.WORDS_DATA = [
         "en_ko": "어려운 단원 하나 때문에 계속 읽는 것을 포기하지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0939",
@@ -117154,6 +117768,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 94",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -117164,7 +117779,7 @@ window.WORDS_DATA = [
         "en_ko": "그 팀은 10분 만에 세 골을 넣으며 폭발적인 출발을 보였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0842",
@@ -117232,6 +117847,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 94",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -117242,7 +117858,7 @@ window.WORDS_DATA = [
         "en_ko": "두꺼운 외투가 눈밭에서 그의 윤곽을 감춰 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0949",
@@ -117333,6 +117949,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 95",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -117343,7 +117960,7 @@ window.WORDS_DATA = [
         "en_ko": "상한 음식을 통에 내버려 두면 역겨운 냄새가 난다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0950",
@@ -117532,6 +118149,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 95",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -117542,7 +118160,7 @@ window.WORDS_DATA = [
         "en_ko": "다회용 컵을 쓰면 일회용 쓰레기를 줄일 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0954",
@@ -117552,6 +118170,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 95",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -117562,7 +118181,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 업데이트된 단어 목록을 폭넓게 점검했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0860",
@@ -117751,8 +118370,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 96",
-      "중고등 필수"
+      "Day 96"
     ],
     "meanings": [
       {
@@ -117762,7 +118380,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 사치스럽게 하기보다 축하 자리를 소박하게 열었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0862",
@@ -118066,6 +118684,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 96",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -118076,7 +118695,7 @@ window.WORDS_DATA = [
         "en_ko": "자원봉사자들이 공원 입구 근처에서 인쇄된 지도를 나눠 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0882",
@@ -118145,6 +118764,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 97",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -118155,7 +118775,7 @@ window.WORDS_DATA = [
         "en_ko": "계기판에 갑자기 경고등이 켜지면 마음이 철렁하고 불안할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0892",
@@ -118226,8 +118846,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 97",
-      "중고등 필수"
+      "Day 97"
     ],
     "meanings": [
       {
@@ -118237,7 +118856,7 @@ window.WORDS_DATA = [
         "en_ko": "여러 주제의 글을 읽으면 어휘 폭을 넓힐 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_1000",
@@ -118382,8 +119001,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 97",
-      "중고등 필수"
+      "Day 97"
     ],
     "meanings": [
       {
@@ -118393,7 +119011,7 @@ window.WORDS_DATA = [
         "en_ko": "짧은 문장과 긴 문장을 섞어 쓰면 글 읽기에 다채로움이 더해진다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0903",
@@ -118564,7 +119182,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 98"
+      "Day 98",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -118574,7 +119193,7 @@ window.WORDS_DATA = [
         "en_ko": "공들여 작업한 모둠 과제를 고의로 망칠 사람은 아무도 없다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0450",
@@ -118623,7 +119242,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 98"
+      "Day 98",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -118633,7 +119253,7 @@ window.WORDS_DATA = [
         "en_ko": "국내선 항공편은 보통 이륙 30분 전에 탑승을 시작한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0778",
@@ -119011,6 +119631,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 99",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -119021,7 +119642,7 @@ window.WORDS_DATA = [
         "en_ko": "바로 옆 문장에서 같은 단어를 중복해서 쓰지 않도록 하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0789",
@@ -119148,8 +119769,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 99",
-      "중고등 필수"
+      "Day 99"
     ],
     "meanings": [
       {
@@ -119159,7 +119779,7 @@ window.WORDS_DATA = [
         "en_ko": "화면 크기와 글꼴 배율은 UI 화면 구성의 핵심 기준이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h1_exp_0011",
@@ -120249,7 +120869,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 102",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -120260,7 +120879,7 @@ window.WORDS_DATA = [
         "en_ko": "건조한 지역에서 깨끗한 물은 귀중한 자원이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0828",
@@ -120962,7 +121581,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 104",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -120973,7 +121591,7 @@ window.WORDS_DATA = [
         "en_ko": "문제의 복잡성을 잘게 나누면 시작하기가 쉬워진다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0847",
@@ -121022,7 +121640,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 104",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121033,7 +121650,7 @@ window.WORDS_DATA = [
         "en_ko": "규칙을 너무 많이 추가하면 단순한 게임만 복잡해질 뿐이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0848",
@@ -121316,7 +121933,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 105",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121327,7 +121943,7 @@ window.WORDS_DATA = [
         "en_ko": "짧은 절충 끝에 양측 모두 그 계획에 동의했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0856",
@@ -121494,7 +122110,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 105",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121505,7 +122120,7 @@ window.WORDS_DATA = [
         "en_ko": "숙제에 집중할 수 있도록 TV를 끄세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0486",
@@ -121515,7 +122130,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 105",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121526,7 +122140,7 @@ window.WORDS_DATA = [
         "en_ko": "역사책을 읽으면 사건을 새로운 관점에서 바라볼 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h1_exp_0093",
@@ -121556,7 +122170,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 105",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121567,7 +122180,7 @@ window.WORDS_DATA = [
         "en_ko": "아이들은 시간에 대해 매우 단순한 개념을 갖는 경우가 많다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0496",
@@ -121577,7 +122190,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 105",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121588,7 +122200,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 좌절 한 번 때문에 비관적이 되지 마세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0774",
@@ -121699,7 +122311,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 106",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121710,7 +122321,7 @@ window.WORDS_DATA = [
         "en_ko": "지역 자선 활동 기금으로 동네 학교들에 새 독서 공간이 마련되었다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h1_exp_0098",
@@ -121741,7 +122352,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 106",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121752,7 +122362,7 @@ window.WORDS_DATA = [
         "en_ko": "결론을 쓰기 전에 핵심 사실들을 먼저 요약하세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0507",
@@ -121800,6 +122410,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 106",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121810,7 +122421,7 @@ window.WORDS_DATA = [
         "en_ko": "시험 결과는 그 수정이 통했다는 결정적인 증거를 보여 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0875",
@@ -121858,7 +122469,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 106",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121869,7 +122479,7 @@ window.WORDS_DATA = [
         "en_ko": "장거리 운전 전에는 배터리 상태를 점검하세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0514",
@@ -121975,7 +122585,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 106",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -121986,7 +122595,7 @@ window.WORDS_DATA = [
         "en_ko": "교사들은 연례 학회에서 모여 아이디어를 나눴다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0517",
@@ -122093,7 +122702,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 107",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -122104,7 +122712,7 @@ window.WORDS_DATA = [
         "en_ko": "발표 전에 소리 내어 연습하면 자신감이 생긴다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0882",
@@ -122273,7 +122881,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 107",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -122284,7 +122891,7 @@ window.WORDS_DATA = [
         "en_ko": "파일 이름에 날짜를 명확히 적으면 나중에 헷갈리지 않는다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0896",
@@ -122511,6 +123118,7 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 108",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -122521,7 +123129,7 @@ window.WORDS_DATA = [
         "en_ko": "책상에 앉아 있을 때 자신의 자세를 의식하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0904",
@@ -122627,7 +123235,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 108",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -122638,7 +123245,7 @@ window.WORDS_DATA = [
         "en_ko": "잠을 거르면 다음 날 집중력에 뚜렷한 결과가 따른다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0912",
@@ -122647,8 +123254,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 108",
-      "중고등 필수"
+      "Day 108"
     ],
     "meanings": [
       {
@@ -122658,7 +123264,7 @@ window.WORDS_DATA = [
         "en_ko": "거친 댓글 한마디가 차분하게 시작된 글타래를 양극단으로 갈라 놓을 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0794",
@@ -122687,7 +123293,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 108",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -122698,7 +123303,7 @@ window.WORDS_DATA = [
         "en_ko": "폭우가 쏟아졌고, 그 결과 야외 행사는 실내로 옮겨졌다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0621",
@@ -123002,7 +123607,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 109"
+      "Day 109",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -123012,7 +123618,7 @@ window.WORDS_DATA = [
         "en_ko": "코치는 팀의 꾸준한 노력에 긍정적으로 반응했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0137",
@@ -123043,7 +123649,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 109",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -123054,7 +123659,7 @@ window.WORDS_DATA = [
         "en_ko": "배터리 소모량을 줄이면 외출할 때 휴대전화를 더 오래 쓸 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0658",
@@ -123163,7 +123768,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 109",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -123174,7 +123778,7 @@ window.WORDS_DATA = [
         "en_ko": "화면을 바꾸기 전에 다음 단계를 곰곰이 생각해 보았다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0674",
@@ -123281,7 +123885,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 110"
+      "Day 110",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -123291,7 +123896,7 @@ window.WORDS_DATA = [
         "en_ko": "계속되는 연습은 새 표현을 자연스럽게 느끼게 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0687",
@@ -123456,8 +124061,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 110",
-      "중고등 필수"
+      "Day 110"
     ],
     "meanings": [
       {
@@ -123467,7 +124071,7 @@ window.WORDS_DATA = [
         "en_ko": "새 교복 규정은 활발한 찬반 논란을 불러일으켰다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0936",
@@ -123634,7 +124238,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 110",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -123645,7 +124248,7 @@ window.WORDS_DATA = [
         "en_ko": "사회적 관습상 사람들은 지나칠 때 서로 인사를 나눈다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0702",
@@ -123776,7 +124379,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 111",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -123787,7 +124389,7 @@ window.WORDS_DATA = [
         "en_ko": "새 도서관은 이전 건물보다 훨씬 크다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0820",
@@ -123816,7 +124418,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 111",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -123827,7 +124428,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 일상 습관을 단순하게 유지하는 일에 대해 차분한 확신을 담아 말했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0708",
@@ -124120,8 +124721,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 112",
-      "중고등 필수"
+      "Day 112"
     ],
     "meanings": [
       {
@@ -124131,7 +124731,7 @@ window.WORDS_DATA = [
         "en_ko": "수면 시간은 낮 시간대 에너지 수준과 상관관계가 있는 경우가 많다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0714",
@@ -124238,7 +124838,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 112",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -124249,7 +124848,7 @@ window.WORDS_DATA = [
         "en_ko": "엄격한 규정은 공적 자금의 부패를 막는 데 도움이 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0953",
@@ -124297,7 +124896,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 112"
+      "Day 112",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -124307,7 +124907,7 @@ window.WORDS_DATA = [
         "en_ko": "짧은 스트레칭은 앉아 있어서 굳은 어깨를 풀어 주는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0729",
@@ -124357,7 +124957,6 @@ window.WORDS_DATA = [
     "tags": [
       "고등 심화",
       "Day 112",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -124368,7 +124967,7 @@ window.WORDS_DATA = [
         "en_ko": "주간조에는 야간조에 바로 대응하는 맞교대 근무자가 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0957",
@@ -124416,7 +125015,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 112"
+      "Day 112",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -124426,7 +125026,7 @@ window.WORDS_DATA = [
         "en_ko": "가게 직원들은 모든 질문에 공손하게 답했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0736",
@@ -124495,7 +125095,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 113"
+      "Day 113",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -124505,7 +125106,7 @@ window.WORDS_DATA = [
         "en_ko": "도로가 젖어 있는 걸 보니 오늘 아침 일찍 비가 왔을 것이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0851",
@@ -124712,8 +125313,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 113",
-      "중고등 필수"
+      "Day 113"
     ],
     "meanings": [
       {
@@ -124723,7 +125323,7 @@ window.WORDS_DATA = [
         "en_ko": "타당한 비판은 초안 단계에서 약점을 일찍 찾아내는 데 도움이 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0753",
@@ -124732,7 +125332,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 113"
+      "Day 113",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -124742,7 +125343,7 @@ window.WORDS_DATA = [
         "en_ko": "앞서 말씀드린 대로 내일은 공책을 가져오세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0192",
@@ -124945,8 +125546,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 114",
-      "중고등 필수"
+      "Day 114"
     ],
     "meanings": [
       {
@@ -124956,7 +125556,7 @@ window.WORDS_DATA = [
         "en_ko": "하루 30분씩 독서하면 시간이 쌓여 큰 결실을 맺는다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0813",
@@ -125060,8 +125660,7 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 114",
-      "중고등 필수"
+      "Day 114"
     ],
     "meanings": [
       {
@@ -125071,7 +125670,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 학교 교육과정에는 과학과 코딩 기초가 포함된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0981",
@@ -125119,7 +125718,8 @@ window.WORDS_DATA = [
     "level": 3,
     "tags": [
       "고등 심화",
-      "Day 114"
+      "Day 114",
+      "중고등 필수"
     ],
     "meanings": [
       {
@@ -125129,7 +125729,7 @@ window.WORDS_DATA = [
         "en_ko": "많은 사무실에서 아침에 동료에게 인사하는 것은 관례다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0817",
@@ -127639,6 +128239,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 01",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -127649,7 +128250,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 마을의 그 돌다리는 19세기까지 거슬러 올라간다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0702",
@@ -127722,6 +128323,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 01",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -127732,7 +128334,7 @@ window.WORDS_DATA = [
         "en_ko": "은은한 색감과 명확한 여백이 어우러지면 읽기 편한 조화로운 화면이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0601",
@@ -127763,7 +128365,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 01",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -127774,7 +128375,7 @@ window.WORDS_DATA = [
         "en_ko": "지방 법원과 지역 기관은 각자의 구역에 대해 명확한 관할권을 가진다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0624",
@@ -127845,6 +128446,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 01",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -127855,7 +128457,7 @@ window.WORDS_DATA = [
         "en_ko": "국적이 어디니? 나는 대한민국 출신이야."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0670",
@@ -127905,6 +128507,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 01",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -127915,7 +128518,7 @@ window.WORDS_DATA = [
         "en_ko": "대회에 신청하기 전에 자격 요건을 확인하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1013",
@@ -128130,6 +128733,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 02",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128140,7 +128744,7 @@ window.WORDS_DATA = [
         "en_ko": "동아리는 새 학기를 맞아 규칙을 명확히 공표했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0705",
@@ -128233,6 +128837,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 02",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128243,7 +128848,7 @@ window.WORDS_DATA = [
         "en_ko": "양쪽이 서로 다른 가치에서 출발하면 이념적인 논쟁이 길어질 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0373",
@@ -128313,6 +128918,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 02",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128323,7 +128929,7 @@ window.WORDS_DATA = [
         "en_ko": "그 자연주의자는 개울가를 따라 새소리와 식물 서식지를 현장 노트에 기록했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0671",
@@ -128414,6 +129020,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 03",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128424,7 +129031,7 @@ window.WORDS_DATA = [
         "en_ko": "깨끗한 물과 알맞은 위생 시설은 모든 동네의 공중보건을 지킨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0686",
@@ -128596,6 +129203,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 03",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128606,7 +129214,7 @@ window.WORDS_DATA = [
         "en_ko": "그 과학관에는 아이들을 위한 재미있고 교육적인 전시가 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0993",
@@ -128616,6 +129224,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 03",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128626,7 +129235,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 오래된 지도와 여행 기록에 오래전부터 매료되어 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0593",
@@ -128656,6 +129265,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 03",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128666,7 +129276,7 @@ window.WORDS_DATA = [
         "en_ko": "잠시 망설이던 그녀는 테스트 버튼을 누르고 로그가 돌아가는 모습을 지켜보았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0190",
@@ -128696,6 +129306,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 03",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128706,7 +129317,7 @@ window.WORDS_DATA = [
         "en_ko": "관리되지 않은 옛 코드는 시간이 지나며 조용한 짐이 될 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0443",
@@ -128756,6 +129367,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 03",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128766,7 +129378,7 @@ window.WORDS_DATA = [
         "en_ko": "현장 설비 구역에 들어갈 때는 안전 장비를 착용하는 것이 의무다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0795",
@@ -128936,6 +129548,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 04",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128946,7 +129559,7 @@ window.WORDS_DATA = [
         "en_ko": "현지 안내원들은 해안을 따라 이어져 온 토착 전통에 뿌리를 둔 이야기를 들려주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0616",
@@ -128956,7 +129569,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 04",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -128967,7 +129579,7 @@ window.WORDS_DATA = [
         "en_ko": "습지를 보호하는 것은 지역의 생물 다양성을 유지하는 데 필수적이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0540",
@@ -129037,6 +129649,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 04",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -129047,7 +129660,7 @@ window.WORDS_DATA = [
         "en_ko": "모듈형 화면 구성을 쓰면 새 화면을 추가할 때 더 유연하게 대응할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0020",
@@ -129159,6 +129772,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 04",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -129169,7 +129783,7 @@ window.WORDS_DATA = [
         "en_ko": "사회자는 토론 내내 엄격한 중립성을 지켰다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0673",
@@ -129199,6 +129813,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 05",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -129209,7 +129824,7 @@ window.WORDS_DATA = [
         "en_ko": "좋은 평가는 공정함을 지키며 익숙한 선택에 치우치지 않는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1010",
@@ -129603,6 +130218,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 06",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -129613,7 +130229,7 @@ window.WORDS_DATA = [
         "en_ko": "이어폰을 끼고 걷느라 그는 지나가는 자전거 종소리를 알아차리지 못했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0365",
@@ -129623,6 +130239,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 06",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -129633,7 +130250,7 @@ window.WORDS_DATA = [
         "en_ko": "능동적인 참여는 모둠 공부를 훨씬 더 활기차게 만든다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1012",
@@ -129904,7 +130521,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 06",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -129915,7 +130531,7 @@ window.WORDS_DATA = [
         "en_ko": "성향이 똑같은 모임은 빨리 합의하지만, 다양한 시각이 사각지대를 잡아낸다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0195",
@@ -130126,6 +130742,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 07",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -130136,7 +130753,7 @@ window.WORDS_DATA = [
         "en_ko": "여행기를 읽으면 집에 있으면서도 새 장소를 다녀온 듯한 대리 만족을 느낄 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0491",
@@ -130228,6 +130845,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 07",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -130238,7 +130856,7 @@ window.WORDS_DATA = [
         "en_ko": "비가 내리기 시작하자 우리는 대피소 쪽으로 필사적으로 뛰었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0736",
@@ -130248,6 +130866,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 07",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -130258,7 +130877,7 @@ window.WORDS_DATA = [
         "en_ko": "쓰지 않는 조명을 끄면 집에서 전기를 아낄 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1103",
@@ -130309,6 +130928,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 07",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -130319,7 +130939,7 @@ window.WORDS_DATA = [
         "en_ko": "휴식과 균형 잡힌 영양 섭취는 계절이 바뀔 때 튼튼한 면역력을 뒷받침한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0633",
@@ -130369,6 +130989,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 07",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -130379,7 +131000,7 @@ window.WORDS_DATA = [
         "en_ko": "논픽션을 읽으면 새 단어와 함께 실제 사실 지식도 얻을 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0684",
@@ -130752,6 +131373,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 08",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -130762,7 +131384,7 @@ window.WORDS_DATA = [
         "en_ko": "각 조류 종은 저마다 고유한 특이성을 지닌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1031",
@@ -131056,6 +131678,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 09",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -131066,7 +131689,7 @@ window.WORDS_DATA = [
         "en_ko": "숫자로 된 점수는 글로 된 메모와 함께 진척도를 분명히 보여 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0640",
@@ -131236,6 +131859,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 10",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -131246,7 +131870,7 @@ window.WORDS_DATA = [
         "en_ko": "과도한 관료제는 단순한 결정도 늦출 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_0945",
@@ -131297,6 +131921,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 10",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -131307,7 +131932,7 @@ window.WORDS_DATA = [
         "en_ko": "꼼꼼한 점검은 작은 오류를 없애는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_1153",
@@ -131337,7 +131962,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 10",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -131348,7 +131972,7 @@ window.WORDS_DATA = [
         "en_ko": "그 규칙이 어떻게 작동하는지 보려고 가상의 사례를 하나씩 짚어 보았다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0204",
@@ -131358,6 +131982,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 10",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -131368,7 +131993,7 @@ window.WORDS_DATA = [
         "en_ko": "감정이 없는 객관적인 오류 코드는 누구 탓을 하지 않고 무엇이 실패했는지만 알려 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0462",
@@ -131863,6 +132488,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 11",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -131873,7 +132499,7 @@ window.WORDS_DATA = [
         "en_ko": "최근 새 배터리 기술이 빠르게 발전해 왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0771",
@@ -132084,6 +132710,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 12",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -132094,7 +132721,7 @@ window.WORDS_DATA = [
         "en_ko": "부드러운 가속은 고속도로 합류를 더 안전하게 만든다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1004",
@@ -132104,6 +132731,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 12",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -132114,7 +132742,7 @@ window.WORDS_DATA = [
         "en_ko": "수학 시간에 우리는 바퀴의 둘레를 측정했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0478",
@@ -132165,6 +132793,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 12",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -132175,7 +132804,7 @@ window.WORDS_DATA = [
         "en_ko": "하룻밤에 단어 500개를 외우려는 건 비현실적이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0478",
@@ -132205,6 +132834,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 12",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -132215,7 +132845,7 @@ window.WORDS_DATA = [
         "en_ko": "일괄 수정을 시작하기 전에 백업 스크립트가 정상 작동하는지 확인하세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0842",
@@ -132326,6 +132956,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 12",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -132336,7 +132967,7 @@ window.WORDS_DATA = [
         "en_ko": "시작하기 부분만 먼저 읽으면 방대해 보이던 설명서도 훨씬 덜 부담스럽다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0738",
@@ -132346,6 +132977,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 12",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -132356,7 +132988,7 @@ window.WORDS_DATA = [
         "en_ko": "굵은 소제목은 핵심 생각을 두드러지게 해서 페이지를 빨리 훑어보게 돕는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1013",
@@ -132447,6 +133079,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 13",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -132457,7 +133090,7 @@ window.WORDS_DATA = [
         "en_ko": "수개월간의 밤샘 코딩이 마침내 작동하는 앱 하나로 구체화되었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "v17",
@@ -132772,6 +133405,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 13",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -132782,7 +133416,7 @@ window.WORDS_DATA = [
         "en_ko": "그 여행에 대한 내 기억과 회상은 여전히 생생하고 선명하다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0012",
@@ -132914,6 +133548,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 14",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -132924,7 +133559,7 @@ window.WORDS_DATA = [
         "en_ko": "초기 테스터들의 긍정적인 반응이 업데이트 추진에 큰 힘이 되었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0605",
@@ -133095,6 +133730,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 14",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133105,7 +133741,7 @@ window.WORDS_DATA = [
         "en_ko": "나는 실수로 휴대전화에서 그 사진을 삭제했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0547",
@@ -133155,6 +133791,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 14",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133165,7 +133802,7 @@ window.WORDS_DATA = [
         "en_ko": "주차 규칙을 공정하게 집행하면 거리가 막히지 않는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0606",
@@ -133236,6 +133873,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 15",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133246,7 +133884,7 @@ window.WORDS_DATA = [
         "en_ko": "밑변에서 꼭짓점까지 수직선을 그으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_1088",
@@ -133398,6 +134036,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 15",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133408,7 +134047,7 @@ window.WORDS_DATA = [
         "en_ko": "명암 대비를 높이자 다크 모드 화면이 한결 더 선명해졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0608",
@@ -133438,6 +134077,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 15",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133448,7 +134088,7 @@ window.WORDS_DATA = [
         "en_ko": "약물을 함께 복용하기 전에는 반드시 의사나 약사에게 먼저 물어보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0232",
@@ -133458,6 +134098,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 15",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133468,7 +134109,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 학교 독서 단체는 매주 금요일에 모인다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0853",
@@ -133598,6 +134239,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 15",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133608,7 +134250,7 @@ window.WORDS_DATA = [
         "en_ko": "우리 반은 긴밀한 협업 덕분에 그 포스터를 완성했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0514",
@@ -133678,6 +134320,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 16",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133688,7 +134331,7 @@ window.WORDS_DATA = [
         "en_ko": "5분 동안 조용히 마음을 가라앉히면 어지러운 생각이 정리된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0713",
@@ -133718,6 +134361,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 16",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133728,7 +134372,7 @@ window.WORDS_DATA = [
         "en_ko": "끈기는 작은 매일의 걸음을 오래가는 발전으로 바꾼다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1045",
@@ -133818,6 +134462,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 16",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133828,7 +134473,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 버스터미널 근처에 간소한 숙소를 예약했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1083",
@@ -133838,6 +134483,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 16",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -133848,7 +134494,7 @@ window.WORDS_DATA = [
         "en_ko": "선수들은 결승전에서 이기기 위해 다 함께 힘을 모았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0515",
@@ -134101,6 +134747,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 17",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -134111,7 +134758,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 발견이라도 적어 두면 머릿속에 오래 남는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0827",
@@ -134121,6 +134768,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 17",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -134131,7 +134779,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 과학과 역사책을 즐겨 읽는 열정적인 독자다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0611",
@@ -134341,6 +134989,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 17",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -134351,7 +135000,7 @@ window.WORDS_DATA = [
         "en_ko": "두 시간표 사이에 작은 차이가 있는 것을 발견했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0837",
@@ -134461,6 +135110,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 18",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -134471,7 +135121,7 @@ window.WORDS_DATA = [
         "en_ko": "근본 원인을 고쳐야 다음 업데이트 뒤에도 버그가 다시 나타나지 않는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0043",
@@ -134561,6 +135211,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 18",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -134571,7 +135222,7 @@ window.WORDS_DATA = [
         "en_ko": "명확한 의사소통은 조별 활동 중 실수를 막아 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0537",
@@ -134685,6 +135336,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 18",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -134695,7 +135347,7 @@ window.WORDS_DATA = [
         "en_ko": "모두가 매일의 루틴을 지키자 팀의 진척이 경이로울 만큼 빨라졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1054",
@@ -134947,6 +135599,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 19",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -134957,7 +135610,7 @@ window.WORDS_DATA = [
         "en_ko": "코드 중복을 없애면 앞으로 수정하기가 훨씬 수월해진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0048",
@@ -135049,6 +135702,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 19",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135059,7 +135713,7 @@ window.WORDS_DATA = [
         "en_ko": "함께한 긴 산책이 친구들 사이에 깊은 우정을 쌓아 주었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0546",
@@ -135069,6 +135723,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 19",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135079,7 +135734,7 @@ window.WORDS_DATA = [
         "en_ko": "지켜지지 않은 약속은 충성스러운 지지자들을 금세 실망시킬 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0892",
@@ -135169,6 +135824,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 19",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135179,7 +135835,7 @@ window.WORDS_DATA = [
         "en_ko": "우리의 토론은 공정성에 관한 철학적인 질문들로 이어졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1057",
@@ -135269,6 +135925,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 20",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135279,7 +135936,7 @@ window.WORDS_DATA = [
         "en_ko": "매일 적는 노트는 밀린 수업이 쌓이는 것을 막아 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1136",
@@ -135310,6 +135967,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 20",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135320,7 +135978,7 @@ window.WORDS_DATA = [
         "en_ko": "마른 흙은 손가락으로 비비면 먼지처럼 부서질 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0893",
@@ -135330,6 +135988,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 20",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135340,7 +135999,7 @@ window.WORDS_DATA = [
         "en_ko": "필기 내용을 꼼꼼히 살펴본 덕분에 오타 두 개를 잡아냈다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0616",
@@ -135370,6 +136029,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 20",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135380,7 +136040,7 @@ window.WORDS_DATA = [
         "en_ko": "현미경을 보면 맨눈으로는 보이지 않는 미세한 세포들이 드러난다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0721",
@@ -135591,7 +136251,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 20",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135602,7 +136261,7 @@ window.WORDS_DATA = [
         "en_ko": "명확한 예시 하나가 흔한 오해를 단번에 풀어 준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0737",
@@ -135712,6 +136371,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 21",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135722,7 +136382,7 @@ window.WORDS_DATA = [
         "en_ko": "나는 버스정류장에서 아는 사람에게 손을 흔들었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1142",
@@ -135773,6 +136433,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 21",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135783,7 +136444,7 @@ window.WORDS_DATA = [
         "en_ko": "방 안에서는 놀라움의 탄성이 터져 나왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0219",
@@ -135793,6 +136454,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 21",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135803,7 +136465,7 @@ window.WORDS_DATA = [
         "en_ko": "파일을 저장할 수 없던 원인은 저장 공간이 가득 찬 탓이었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0544",
@@ -135953,6 +136615,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 21",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135963,7 +136626,7 @@ window.WORDS_DATA = [
         "en_ko": "근로자들은 야간 근무에 대한 추가 보상을 받았다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0566",
@@ -135973,6 +136636,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 21",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -135983,7 +136647,7 @@ window.WORDS_DATA = [
         "en_ko": "차분한 기질은 압박감 속에서도 흔들리지 않게 돕는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0909",
@@ -135993,6 +136657,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 21",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136003,7 +136668,7 @@ window.WORDS_DATA = [
         "en_ko": "이 방은 오로지 조용한 독서를 위해서만 쓰인다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0220",
@@ -136013,7 +136678,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 21",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136024,7 +136688,7 @@ window.WORDS_DATA = [
         "en_ko": "핵심 설정을 찾기 어려운 메뉴에 숨기지 말고 메인 화면에 두세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0548",
@@ -136215,6 +136879,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 22",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136225,7 +136890,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀의 예상은 도서관에서의 조용한 오후였다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0221",
@@ -136235,7 +136900,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 22",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136246,7 +136910,7 @@ window.WORDS_DATA = [
         "en_ko": "부정확한 번역은 예문에 의지하는 학습자를 헷갈리게 할 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0549",
@@ -136619,6 +137283,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 23",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136629,7 +137294,7 @@ window.WORDS_DATA = [
         "en_ko": "교통 지연으로 우리 일정에 작은 차질이 생겼다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0574",
@@ -136659,6 +137324,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 23",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136669,7 +137335,7 @@ window.WORDS_DATA = [
         "en_ko": "선생님은 일상 속 예시 두 가지를 들어 명확히 설명해 주셨다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0223",
@@ -136699,6 +137365,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 23",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136709,7 +137376,7 @@ window.WORDS_DATA = [
         "en_ko": "늦은 밤 간식을 절제하면 잠을 더 깊이 자는 데 도움이 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0759",
@@ -136719,6 +137386,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 23",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136729,7 +137397,7 @@ window.WORDS_DATA = [
         "en_ko": "사소한 실수 때문에 탄탄한 전체 노력의 빛이 바랠 필요는 없다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0911",
@@ -136819,6 +137487,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 23",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136829,7 +137498,7 @@ window.WORDS_DATA = [
         "en_ko": "게다가 우리는 각 단원에 짧은 복습 노트를 더했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h1_exp_1176",
@@ -136839,6 +137508,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 23",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136849,7 +137519,7 @@ window.WORDS_DATA = [
         "en_ko": "짧은 기사를 매일 읽으면 탄탄한 독해력이 길러진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0580",
@@ -136859,6 +137529,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 24",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136869,7 +137540,7 @@ window.WORDS_DATA = [
         "en_ko": "추측하는 것과 아는 것 사이에는 뚜렷한 차이가 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0942",
@@ -136980,6 +137651,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 24",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -136990,7 +137662,7 @@ window.WORDS_DATA = [
         "en_ko": "명확한 사례 하나가 허술한 주장을 단단히 반박하게 만든다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0080",
@@ -137102,6 +137774,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 24",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137112,7 +137785,7 @@ window.WORDS_DATA = [
         "en_ko": "우주 탐사를 통해 먼 행성들의 선명한 사진이 전해졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0228",
@@ -137122,6 +137795,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 24",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137132,7 +137806,7 @@ window.WORDS_DATA = [
         "en_ko": "그 지름길을 찾은 건 다른 버그를 고치다 우연히 얻은 부수적인 수확이었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0559",
@@ -137202,6 +137876,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 24",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137212,7 +137887,7 @@ window.WORDS_DATA = [
         "en_ko": "토양을 되살리면 현지 식물이 자연스럽게 다시 자라난다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0084",
@@ -137262,6 +137937,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 25",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137272,7 +137948,7 @@ window.WORDS_DATA = [
         "en_ko": "공정한 심판은 접전을 판결하기 전에 양쪽의 이야기를 꼼꼼히 듣는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0552",
@@ -137523,6 +138199,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 25",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137533,7 +138210,7 @@ window.WORDS_DATA = [
         "en_ko": "휴대전화 알림을 끄면 공부할 때 큰 방해 요소 하나가 사라진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0963",
@@ -137543,6 +138220,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 25",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137553,7 +138231,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 한 학년 동안 영어 실력에서 놀라운 발전을 이루었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0230",
@@ -137563,7 +138241,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 25",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137574,7 +138251,7 @@ window.WORDS_DATA = [
         "en_ko": "나는 본 코드를 건드리기 전에 작은 변경부터 먼저 시험해 보려는 성향이 강하다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0568",
@@ -137584,6 +138261,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 25",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137594,7 +138272,7 @@ window.WORDS_DATA = [
         "en_ko": "수천 개에 이르는 학습 항목 전체를 끝내는 건 실로 엄청난 성과다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0637",
@@ -137745,7 +138423,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 26",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137756,7 +138433,7 @@ window.WORDS_DATA = [
         "en_ko": "구버전 플러그인은 새 빌드와 호환되지 않을 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0572",
@@ -137806,6 +138483,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 26",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137816,7 +138494,7 @@ window.WORDS_DATA = [
         "en_ko": "몇 주씩 복습을 건너뛰면 기억 떠올리기가 살짝 퇴보할 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0094",
@@ -137886,6 +138564,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 26",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137896,7 +138575,7 @@ window.WORDS_DATA = [
         "en_ko": "우리의 주말 여행은 맑은 날씨를 조건으로 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0593",
@@ -137906,6 +138585,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 26",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137916,7 +138596,7 @@ window.WORDS_DATA = [
         "en_ko": "공부방에 소음이 들리지 않도록 복도 문을 닫으세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0234",
@@ -137966,6 +138646,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 26",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -137976,7 +138657,7 @@ window.WORDS_DATA = [
         "en_ko": "내일은 화창한 날씨가 될 가능성이 높다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1070",
@@ -138046,6 +138727,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 26",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -138056,7 +138738,7 @@ window.WORDS_DATA = [
         "en_ko": "학교 행정 담당자가 새 시험 날짜를 공지했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0028",
@@ -138066,6 +138748,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 27",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -138076,7 +138759,7 @@ window.WORDS_DATA = [
         "en_ko": "계정 메모는 기밀로 유지하고 공개 화면에는 띄우지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0574",
@@ -138146,6 +138829,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 27",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -138156,7 +138840,7 @@ window.WORDS_DATA = [
         "en_ko": "그 작가의 노트는 그가 세상을 떠난 지 몇 년 뒤에 유고집으로 나왔다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1071",
@@ -138246,6 +138930,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 27",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -138256,7 +138941,7 @@ window.WORDS_DATA = [
         "en_ko": "비 오는 날 실내에만 갇혀 있으면 강아지가 좀이 쑤셔 한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0607",
@@ -138346,6 +139031,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 27",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -138356,7 +139042,7 @@ window.WORDS_DATA = [
         "en_ko": "규제 점검은 공유 플랫폼을 모두가 안심하고 쓸 수 있게 안전하고 믿음직하게 유지해 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0102",
@@ -138587,6 +139273,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 28",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -138597,7 +139284,7 @@ window.WORDS_DATA = [
         "en_ko": "주스에 물을 너무 많이 섞으면 본연의 상쾌한 맛이 흐려질 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h2_exp_0037",
@@ -138688,6 +139375,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 28",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -138698,7 +139386,7 @@ window.WORDS_DATA = [
         "en_ko": "백업 사본 없이 한곳에만 수정본을 남기는 건 위태로운 습관이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1074",
@@ -138809,6 +139497,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 28",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -138819,7 +139508,7 @@ window.WORDS_DATA = [
         "en_ko": "지하철을 탈 때는 오프라인 사전이 믿을 수 없을 만큼 편리하다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0939",
@@ -138829,6 +139518,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 28",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -138839,7 +139529,7 @@ window.WORDS_DATA = [
         "en_ko": "설비를 가동할 때는 언제나 속도보다 안전 점검이 우선이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1076",
@@ -138869,6 +139559,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 29",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -138879,7 +139570,7 @@ window.WORDS_DATA = [
         "en_ko": "눈을 쉬게 하려면 잠시 가만히 있는 한곳을 응시하지 말고 눈을 감아 보세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0306",
@@ -138990,6 +139681,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 29",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -139000,7 +139692,7 @@ window.WORDS_DATA = [
         "en_ko": "긍정적 강화는 수업에서 꾸준한 노력을 북돋운다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0113",
@@ -139070,6 +139762,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 29",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -139080,7 +139773,7 @@ window.WORDS_DATA = [
         "en_ko": "그녀는 복습을 절대 거르지 않는 성실한 학생이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m2_exp_0458",
@@ -139130,6 +139823,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 29",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -139140,7 +139834,7 @@ window.WORDS_DATA = [
         "en_ko": "신선한 공기와 가벼운 스트레칭은 한낮 오후에 기운을 되찾게 해 준다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0119",
@@ -139350,6 +140044,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 30",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -139360,7 +140055,7 @@ window.WORDS_DATA = [
         "en_ko": "우리는 강변 길을 따라 사흘 연속으로 걸었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0247",
@@ -139410,6 +140105,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 30",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -139420,7 +140116,7 @@ window.WORDS_DATA = [
         "en_ko": "신뢰와 친절은 시간이 지나면서 튼튼한 관계를 만든다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0121",
@@ -139771,7 +140467,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 31",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -139782,7 +140477,7 @@ window.WORDS_DATA = [
         "en_ko": "스크립트를 쓰면서 상당한 시간을 아꼈다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0251",
@@ -139792,6 +140487,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 31",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -139802,7 +140498,7 @@ window.WORDS_DATA = [
         "en_ko": "토착 풀들은 현지 기후에 잘 맞는다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "m3_exp_0711",
@@ -139833,6 +140529,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 31",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -139843,7 +140540,7 @@ window.WORDS_DATA = [
         "en_ko": "도구를 여러 번 시험해 보면 그 신뢰성을 알 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0130",
@@ -139934,7 +140631,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 31",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -139945,7 +140641,7 @@ window.WORDS_DATA = [
         "en_ko": "큰 스크립트를 돌리기 전에는 깔끔한 백업 사본이 꼭 필요하다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0950",
@@ -140197,7 +140893,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 32",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -140208,7 +140903,7 @@ window.WORDS_DATA = [
         "en_ko": "휴대전화를 고를 때 배터리 수명을 신중히 고려하세요."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0619",
@@ -140258,6 +140953,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 32",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -140268,7 +140964,7 @@ window.WORDS_DATA = [
         "en_ko": "하루마다 목표가 뚜렷해지도록 단어 목록을 다시 묶어 정리했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0139",
@@ -140338,6 +141034,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 32",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -140348,7 +141045,7 @@ window.WORDS_DATA = [
         "en_ko": "처음에는 속도보다 매일 연습하는 일관성이 더 중요하다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0259",
@@ -140399,7 +141096,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 32",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -140410,7 +141106,7 @@ window.WORDS_DATA = [
         "en_ko": "초기에 핵심 설정을 바꾸면 연결된 화면 전반에 여파가 미칠 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0144",
@@ -140501,7 +141197,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 33",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -140512,7 +141207,7 @@ window.WORDS_DATA = [
         "en_ko": "좋은 학습 도구에 다가가는 기회가 불평등 때문에 갈려서는 안 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0724",
@@ -140522,6 +141217,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 33",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -140532,7 +141228,7 @@ window.WORDS_DATA = [
         "en_ko": "작은 실수에 지나치게 몰두하면 속도가 느려질 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1096",
@@ -140908,7 +141604,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 34",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -140919,7 +141614,7 @@ window.WORDS_DATA = [
         "en_ko": "한 나라의 헌법은 기본 법질서와 권리를 정한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0264",
@@ -140949,6 +141644,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 34",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -140959,7 +141655,7 @@ window.WORDS_DATA = [
         "en_ko": "대다수의 학생이 공원 청소에 찬성표를 던졌다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1102",
@@ -141329,6 +142025,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 35",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -141339,7 +142036,7 @@ window.WORDS_DATA = [
         "en_ko": "물을 오염시킬 수 있으니 폐유를 배수구에 절대 붓지 마세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0270",
@@ -141509,6 +142206,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 35",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -141519,7 +142217,7 @@ window.WORDS_DATA = [
         "en_ko": "각 모둠이 프로젝트에 관해 5분간 발표를 진행했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1108",
@@ -141649,6 +142347,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 35",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -141659,7 +142358,7 @@ window.WORDS_DATA = [
         "en_ko": "자연 보존은 미래를 위해 숲과 야생 동물을 보호한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1109",
@@ -142032,6 +142731,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 36",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -142042,7 +142742,7 @@ window.WORDS_DATA = [
         "en_ko": "장거리 대륙 이동은 짧은 이동보다 더 많은 계획이 필요하다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0621",
@@ -142172,6 +142872,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 37",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -142182,7 +142883,7 @@ window.WORDS_DATA = [
         "en_ko": "네트워크가 끊길 때를 대비해 오프라인 백업 파일을 챙겨 두세요."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0281",
@@ -142336,7 +143037,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 37",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -142347,7 +143047,7 @@ window.WORDS_DATA = [
         "en_ko": "독서 세션을 시작하는 데 필요한 단계를 줄여 준 혁신적인 화면 구성이다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0651",
@@ -142619,7 +143319,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 38",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -142630,7 +143329,7 @@ window.WORDS_DATA = [
         "en_ko": "통찰력 있는 한마디는 문제의 진짜 원인을 곧장 짚어 준다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0963",
@@ -142740,7 +143439,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 38",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -142751,7 +143449,7 @@ window.WORDS_DATA = [
         "en_ko": "바쁘다고 말하면서 시간을 흘려보내는 것에는 모순이 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0294",
@@ -143162,7 +143860,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 39",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -143173,7 +143870,7 @@ window.WORDS_DATA = [
         "en_ko": "모든 구성원이 조별 프로젝트에 유익한 기여를 했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0298",
@@ -143203,6 +143900,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 39",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -143213,7 +143911,7 @@ window.WORDS_DATA = [
         "en_ko": "마을은 문화유산의 날을 맞아 공식 선언을 발표했다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1121",
@@ -143303,7 +144001,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 40",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -143314,7 +144011,7 @@ window.WORDS_DATA = [
         "en_ko": "급식 메뉴를 바꾸는 일은 찬반이 엇갈리는 논란거리였다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0300",
@@ -143344,6 +144041,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 40",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -143354,7 +144052,7 @@ window.WORDS_DATA = [
         "en_ko": "수천 개의 문장을 검수하는 데는 엄청난 인내가 들었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_1126",
@@ -143585,7 +144283,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 40",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -143596,7 +144293,7 @@ window.WORDS_DATA = [
         "en_ko": "다정한 대화는 사람들 사이에 신뢰를 쌓는 데 도움이 된다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0303",
@@ -143647,6 +144344,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 40",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -143657,7 +144355,7 @@ window.WORDS_DATA = [
         "en_ko": "짧은 문장 속에서 단어를 복습하면 기억력이 한층 더 좋아진다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0172",
@@ -143749,7 +144447,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 41",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -143760,7 +144457,7 @@ window.WORDS_DATA = [
         "en_ko": "제도적 규칙은 큰 학교들이 매일 운영되는 방식을 좌우한다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0975",
@@ -144151,6 +144848,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 42",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -144161,7 +144859,7 @@ window.WORDS_DATA = [
         "en_ko": "그 회사는 역 근처에 새 연구실을 열었다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0309",
@@ -144292,7 +144990,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 42",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -144303,7 +145000,7 @@ window.WORDS_DATA = [
         "en_ko": "연구진은 수면과 집중력 사이의 상관관계를 연구했다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_0313",
@@ -144456,7 +145153,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 42",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -144467,7 +145163,7 @@ window.WORDS_DATA = [
         "en_ko": "수정할 때마다 확인하면 데이터 파일의 온전함을 지킬 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "m3_exp_0833",
@@ -144639,6 +145335,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 43",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -144649,7 +145346,7 @@ window.WORDS_DATA = [
         "en_ko": "새로워진 화면 구성과 빠른 로딩 속도는 오래된 페이지에 활력을 불어넣을 수 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0182",
@@ -145004,6 +145701,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 44",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -145014,7 +145712,7 @@ window.WORDS_DATA = [
         "en_ko": "그 항구 도시는 활기차고 세계적인 분위기가 있다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0316",
@@ -145144,6 +145842,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 44",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -145154,7 +145853,7 @@ window.WORDS_DATA = [
         "en_ko": "정성스러운 토양 관리는 농장에서 건강한 작물 재배를 뒷받침한다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "h3_exp_0317",
@@ -145184,7 +145883,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 44",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -145195,7 +145893,7 @@ window.WORDS_DATA = [
         "en_ko": "그 이야기의 주인공은 매일의 선택 속에서 조용한 교훈을 얻는다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "h3_exp_1153",
@@ -145710,6 +146408,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 45",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -145720,7 +146419,7 @@ window.WORDS_DATA = [
         "en_ko": "목적이 뚜렷한 짧은 복습이 집중력 없이 길게 앉아 있는 시간보다 언제나 낫다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0387",
@@ -146170,6 +146869,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 47",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -146180,7 +146880,7 @@ window.WORDS_DATA = [
         "en_ko": "긴 단어 목록이 이제 막 시작하는 초보자를 위축시켜서는 안 된다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0396",
@@ -146653,6 +147353,7 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 48",
+      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -146663,7 +147364,7 @@ window.WORDS_DATA = [
         "en_ko": "초안이 끝나기도 전에 자잘한 오타 하나하나를 걱정하는 건 비합리적이다."
       }
     ],
-    "core": false
+    "core": true
   },
   {
     "id": "csat_exp_0409",
@@ -146773,7 +147474,6 @@ window.WORDS_DATA = [
     "tags": [
       "수능 1등급",
       "Day 48",
-      "중고등 필수",
       "수능 1등급 대비"
     ],
     "meanings": [
@@ -146784,7 +147484,7 @@ window.WORDS_DATA = [
         "en_ko": "백업 없이 원본 파일을 지우면 돌이킬 수 없는 손실이 생길 수 있다."
       }
     ],
-    "core": true
+    "core": false
   },
   {
     "id": "csat_exp_0412",
