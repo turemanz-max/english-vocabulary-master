@@ -1010,6 +1010,18 @@
       <div style="font-size:12px; color:var(--muted); margin-bottom:8px;">수동으로 완료 처리한 단어입니다. 언제든 복귀할 수 있습니다.</div>
       <div id="masteredListContainer"></div>
     </div>
+
+    <div class="panel" style="margin-top:12px;">
+      <div style="font-size:13px; font-weight:800; margin-bottom:6px;">💾 학습 데이터 백업 · 복원 (JSON)</div>
+      <div style="font-size:11px; color:var(--muted); margin-bottom:10px; line-height:1.45;">
+        기기 변경이나 앱 삭제 전 <strong>오답 · 내 단어장 · 완료 · 설정</strong>을 파일로 저장해 두고, 필요할 때 그대로 불러올 수 있습니다.
+      </div>
+      <div class="row" style="gap:6px;">
+        <button class="btn btn-primary btn-sm" style="flex:1;" onclick="exportBackupJson()">⬇️ 백업 내보내기</button>
+        <button class="btn btn-sm" style="flex:1;" onclick="document.getElementById('backupFileInput').click()">⬆️ 백업 가져오기</button>
+        <input type="file" id="backupFileInput" accept=".json,application/json" style="display:none;" onchange="importBackupJson(event)" />
+      </div>
+    </div>
   </section>
 </div>
 
@@ -5047,6 +5059,74 @@ function renderReviewList() {
         `).join("")
       : `<div class="panel" style="color:var(--muted); font-size:13px;">완료 체크한 단어가 없습니다.</div>`;
   }
+}
+
+function exportBackupJson() {
+  try {
+    saveStorage();
+    const data = {};
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith("vm_")) {
+        data[k] = localStorage.getItem(k);
+      }
+    }
+    const payload = {
+      app: "영단어온",
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      data: data
+    };
+    const jsonStr = JSON.stringify(payload, null, 2);
+    const blob = new Blob([jsonStr], { type: "application/json;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const d = new Date();
+    const ymd = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "vocab_backup_" + ymd + ".json";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    showToast("백업 파일을 내보냈습니다.");
+  } catch (e) {
+    showToast("백업 내보내기에 실패했습니다.");
+  }
+}
+
+function importBackupJson(event) {
+  const file = event && event.target && event.target.files ? event.target.files[0] : null;
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(ev) {
+    try {
+      const parsed = JSON.parse(String(ev.target.result || "{}"));
+      const kv = (parsed && parsed.data && typeof parsed.data === "object") ? parsed.data : parsed;
+      const keys = Object.keys(kv).filter(k => k.startsWith("vm_"));
+      if (!keys.length) {
+        showToast("올바른 영단어온 백업 파일이 아닙니다.");
+        return;
+      }
+      if (!confirm("현재 기기의 학습 기록과 설정을 백업 파일 내용으로 덮어쓰시겠습니까?")) {
+        return;
+      }
+      keys.forEach(k => {
+        if (typeof kv[k] === "string") {
+          localStorage.setItem(k, kv[k]);
+        } else {
+          localStorage.setItem(k, JSON.stringify(kv[k]));
+        }
+      });
+      showToast("복원이 완료되었습니다. 화면을 새로고침합니다.");
+      setTimeout(() => location.reload(), 600);
+    } catch (e) {
+      showToast("백업 파일을 읽는 중 오류가 발생했습니다.");
+    } finally {
+      if (event && event.target) event.target.value = "";
+    }
+  };
+  reader.readAsText(file, "utf-8");
 }
 
 const lvInitEl = document.getElementById("levelFilter");
