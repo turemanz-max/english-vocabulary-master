@@ -902,6 +902,32 @@
     word-break: keep-all;
     line-height: 1.3;
   }
+
+  .bookmark-btn-wrap {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+  }
+  .bookmark-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+  }
+  .bookmark-btn.saved {
+    color: var(--warn);
+    border-color: var(--warn);
+    background: rgba(251, 191, 36, 0.14);
+  }
 </style>
 </head>
 <body>
@@ -913,7 +939,7 @@
   </div>
   <div class="header-mode-group">
     <button class="mode-pill active-seq" id="modeSeqBtn" onclick="switchLearningMode('seq')">🧭자율학습</button>
-    <button class="mode-pill" id="modeForcedBtn" onclick="switchLearningMode('forced')">🎯미션학습</button>
+    <button class="mode-pill" id="modeForcedBtn" onclick="switchLearningMode('forced')">📝테스트</button>
   </div>
   <select id="levelFilter" class="level-select" onchange="onFilterChanged()">
     <option value="1" selected>중등필수 1,700</option>
@@ -942,31 +968,48 @@
 
   <section id="view-review" class="view">
     <div class="panel">
-      <h2 style="font-size:15px; margin-bottom:10px;">📊 학습 진도 & 오답 집중 관리</h2>
-      <div class="row" style="justify-content:space-between; text-align:center;">
-        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px;">
-          <div style="font-size:11px; color:var(--muted);">전체 단어</div>
-          <div id="statTotal" style="font-size:20px; font-weight:800;">0</div>
-        </div>
-        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px;">
-          <div style="font-size:11px; color:var(--accent);">완료(체크)</div>
-          <div id="statMastered" style="font-size:20px; font-weight:800; color:var(--accent);">0</div>
-        </div>
-        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px;">
-          <div style="font-size:11px; color:var(--danger);">오답 누적</div>
+      <h2 style="font-size:15px; margin-bottom:10px;">📊 오답 · 내 단어장 · 완료 관리</h2>
+      <div class="row" style="justify-content:space-between; text-align:center; gap:6px;">
+        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px; cursor:pointer;" onclick="setReviewSubTab('wrong')">
+          <div style="font-size:11px; color:var(--danger);">오답</div>
           <div id="statWrongTotal" style="font-size:20px; font-weight:800; color:var(--danger);">0</div>
         </div>
+        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px; cursor:pointer;" onclick="setReviewSubTab('bookmark')">
+          <div style="font-size:11px; color:var(--warn);">내 단어장</div>
+          <div id="statBookmarkTotal" style="font-size:20px; font-weight:800; color:var(--warn);">0</div>
+        </div>
+        <div style="flex:1; background:var(--bg); padding:10px; border-radius:10px; cursor:pointer;" onclick="setReviewSubTab('mastered')">
+          <div style="font-size:11px; color:var(--accent);">완료</div>
+          <div id="statMastered" style="font-size:20px; font-weight:800; color:var(--accent);">0</div>
+        </div>
       </div>
-      <div class="row" style="margin-top:10px;">
-        <button class="btn btn-danger" style="flex:1;" onclick="startWrongFocusSession()">🔥 오답률 높은 단어 집중 학습·퀴즈</button>
+      <div class="row" style="margin-top:10px; gap:6px;">
+        <button class="btn btn-sm" id="revTabWrong" style="flex:1;" onclick="setReviewSubTab('wrong')">🔥 오답</button>
+        <button class="btn btn-sm" id="revTabBookmark" style="flex:1;" onclick="setReviewSubTab('bookmark')">★ 내 단어장</button>
+        <button class="btn btn-sm" id="revTabMastered" style="flex:1;" onclick="setReviewSubTab('mastered')">✅ 완료</button>
       </div>
     </div>
 
-    <h3 style="font-size:13px; color:var(--danger); margin:12px 0 8px;">🔥 오답률이 높은 단어 순위 (틀린 횟수 누적)</h3>
-    <div id="wrongRankContainer"></div>
+    <div id="reviewWrongSection">
+      <div class="row" style="margin-bottom:8px; gap:6px;">
+        <button class="btn btn-danger btn-sm" style="flex:1;" onclick="startTestFromReview('wrong_focus')">📝 오답 테스트 시작</button>
+        <button class="btn btn-sm" onclick="clearAllWrongStats()">오답 기록 비우기</button>
+      </div>
+      <div id="wrongRankContainer"></div>
+    </div>
 
-    <h3 style="font-size:13px; color:var(--muted); margin:14px 0 8px;">✅ 완료 체크한 단어 (언제든 복귀 가능)</h3>
-    <div id="masteredListContainer"></div>
+    <div id="reviewBookmarkSection" style="display:none;">
+      <div class="row" style="margin-bottom:8px; gap:6px;">
+        <button class="btn btn-primary btn-sm" style="flex:1;" onclick="playBookmarkList()">🔊 단어장 듣기</button>
+        <button class="btn btn-warn btn-sm" style="flex:1;" onclick="startTestFromReview('bookmark_focus')">📝 단어장 테스트</button>
+      </div>
+      <div id="bookmarkListContainer"></div>
+    </div>
+
+    <div id="reviewMasteredSection" style="display:none;">
+      <div style="font-size:12px; color:var(--muted); margin-bottom:8px;">수동으로 완료 처리한 단어입니다. 언제든 복귀할 수 있습니다.</div>
+      <div id="masteredListContainer"></div>
+    </div>
   </section>
 </div>
 
@@ -1241,6 +1284,8 @@ let state = {
   seqRangeMode: loadStorage("vm_seq_range_mode", "day"), // "day" (오늘 20단어 구간) | "all" (전체 보기)
   seqDay: Number(loadStorage("vm_seq_day", 1)) || 1,
   masteredIds: loadStorage("vm_mastered", []),
+  bookmarkIds: loadStorage("vm_bookmarks", []),
+  reviewSubTab: "wrong",
   wrongStats: loadStorage("vm_wrong_stats", {}),
   forcedProgressByLevel: loadStorage("vm_forced_progress_by_level", {}),
   diagnostic: loadStorage("vm_diagnostic", {
@@ -1313,6 +1358,7 @@ function saveStorage() {
     localStorage.setItem("vm_seq_range_mode", JSON.stringify(state.seqRangeMode));
     localStorage.setItem("vm_seq_day", JSON.stringify(state.seqDay));
     localStorage.setItem("vm_mastered", JSON.stringify(state.masteredIds));
+    localStorage.setItem("vm_bookmarks", JSON.stringify(state.bookmarkIds));
     localStorage.setItem("vm_wrong_stats", JSON.stringify(state.wrongStats));
     localStorage.setItem("vm_forced_progress_by_level", JSON.stringify(state.forcedProgressByLevel));
     localStorage.setItem("vm_diagnostic", JSON.stringify(state.diagnostic));
@@ -1409,14 +1455,15 @@ function getWrongRateInfo(wordId) {
 }
 
 function getHighWrongWords() {
-  return WORDS_DATA
-    .filter(w => getWrongRateInfo(w.id).wrong > 0)
-    .sort((a, b) => {
-      const ia = getWrongRateInfo(a.id);
-      const ib = getWrongRateInfo(b.id);
-      if (ib.rate !== ia.rate) return ib.rate - ia.rate;
-      return ib.wrong - ia.wrong;
-    });
+  return WORDS_DATA.filter(w => {
+    if (state.masteredIds.includes(w.id)) return false;
+    const st = state.wrongStats && state.wrongStats[w.id];
+    return st && Number(st.wrong) > 0;
+  }).sort((a, b) => {
+    const wa = getWrongRateInfo(a.id);
+    const wb = getWrongRateInfo(b.id);
+    return (wb.rate - wa.rate) || (wb.wrong - wa.wrong);
+  });
 }
 
 
@@ -2381,7 +2428,7 @@ function switchLearningMode(mode) {
     state.activeWordId = "";
     try { applySpeakingHighlight(false); } catch (e1) {}
     try { stopDiagTimer(); } catch (e2) {}
-    forcedSession.stage = (state.diagnostic && state.diagnostic.done) ? "hub" : "diag_intro";
+    forcedSession.stage = "hub";
     if (forcedBox) forcedBox.style.display = "block";
     if (seqRangeBox) seqRangeBox.style.display = "none";
     if (vocabListBox) vocabListBox.style.display = "none";
@@ -2390,9 +2437,7 @@ function switchLearningMode(mode) {
     requestAnimationFrame(function() {
       try { renderForcedWorkspace(); } catch (e3) {}
     });
-    showToast(state.diagnostic && state.diagnostic.done
-      ? "미션학습모드: " + getLevelMeta(state.diagnostic.level).name
-      : "미션학습 시작 전, 어휘력 정밀 진단을 먼저 진행합니다");
+    showToast("테스트 모드: 범위를 선택해 4지선다 퀴즈를 시작하세요");
   } else {
     if (forcedBox) forcedBox.style.display = "none";
     if (seqRangeBox) seqRangeBox.style.display = "block";
@@ -2842,6 +2887,13 @@ function renderInteractiveExampleSentence(sentence, targetWord, isMasked) {
         return;
       }
       const masterEl = ev.target.closest("[data-action='master']");
+      const bmEl = ev.target.closest("[data-action='bookmark']");
+      if (bmEl && vc.contains(bmEl)) {
+        ev.stopPropagation();
+        const wid = bmEl.getAttribute("data-id") || "";
+        if (wid) toggleBookmark(wid);
+        return;
+      }
       if (masterEl && vc.contains(masterEl)) {
         ev.stopPropagation();
         const wid = masterEl.getAttribute("data-id") || "";
@@ -3097,9 +3149,10 @@ function startMixedQuiz(quizType) {
   let count = 20;
 
   if (quizType === "day") {
-    source = getWordsForPartAndDay(p, d);
-    title = `Part ${p} · ${d}일차 4지선다 체크 (영어↔뜻 · 오답 최대 2회 재출제)`;
-    count = 20;
+    source = getSeqWordsForCurrentDay();
+    if (!source.length) source = getWordsForPartAndDay(p, d);
+    title = `📝 오늘의 ${source.length}단어 테스트 (Day ${clampSeqDay()} · 오답 최대 2회 재출제)`;
+    count = source.length || 20;
   } else if (quizType === "mid3") {
     source = getWordsForPartRange(p, 1, 3);
     title = `Part ${p} 중간 관문 (1~3일차 누적 60단어 중 20문항 · 90% 통과)`;
@@ -3111,11 +3164,24 @@ function startMixedQuiz(quizType) {
   } else if (quizType === "wrong_focus") {
     source = getHighWrongWords();
     if (!source.length) {
-      showToast("아직 누적된 오답 단어가 없습니다.");
+      showToast("남아 있는 오답 단어가 없습니다.");
       return;
     }
-    title = `🔥 오답률 높은 단어 집중 체크 (${Math.min(20, source.length)}문항)`;
+    title = `🔥 오답 목록 4지선다 테스트 (${Math.min(20, source.length)}문항 · 오답 최대 2회 재출제)`;
     count = Math.min(20, source.length);
+  } else if (quizType === "bookmark_focus") {
+    const bIds = Array.isArray(state.bookmarkIds) ? state.bookmarkIds : [];
+    source = WORDS_DATA.filter(w => bIds.includes(w.id));
+    if (!source.length) {
+      showToast("내 단어장에 저장된 단어가 없습니다.");
+      return;
+    }
+    title = `★ 내 단어장 4지선다 테스트 (${Math.min(20, source.length)}문항 · 오답 최대 2회 재출제)`;
+    count = Math.min(20, source.length);
+  } else if (quizType === "day") {
+    source = getSeqWordsForCurrentDay();
+    title = `📝 오늘의 20단어 테스트 (Day ${clampSeqDay()} · 오답 최대 2회 재출제)`;
+    count = source.length || 20;
   }
 
   forcedSession.stage = "quiz";
@@ -3621,129 +3687,35 @@ function renderForcedWorkspace() {
     return;
   }
 
-  // Stage 0: 미션학습모드 허브 (Part 1~5, Day 1~5, AI 자동 브리핑, 3일차 중간 관문, 5일차 최종 관문)
-  const partTabsHtml = Array.from({ length: totalParts }, (_, idx) => idx + 1).map(num => {
-    const locked = num > fp.unlockedPart;
-    const isAct = num === p;
-    return `<button class="part-tab ${isAct ? "active" : ""} ${locked ? "locked" : ""}" onclick="selectForcedPart(${num})">
-      ${locked ? "🔒 " : ""}Part ${num}
-    </button>`;
-  }).join("");
-
-  const maxContinuousDays = Math.max(5, Math.ceil(getMissionWordsForCurrentLevel().length / 20));
-  const curOverallDay = (p - 1) * 5 + d;
-  const dayGridHtml = Array.from({ length: maxContinuousDays }, (_, idx) => idx + 1).map(oDay => {
-    const partOfDay = Math.floor((oDay - 1) / 5) + 1;
-    const dayInPart = ((oDay - 1) % 5) + 1;
-    const locked = !isDayUnlocked(partOfDay, dayInPart);
-    const isAct = oDay === curOverallDay;
-    const briefed = Boolean(fp.dayBriefed && fp.dayBriefed[String(oDay)]);
-    return `
-      <div class="day-node ${isAct ? "active" : ""} ${briefed ? "passed" : ""} ${locked ? "locked" : ""}" onclick="selectForcedOverallDay(${oDay})">
-        <div class="day-node-num">${locked ? "🔒" : `${oDay}일차`}</div>
-        <div class="day-node-st">${locked ? "관문후" : (briefed ? "완료" : "20단어")}</div>
-      </div>
-    `;
-  }).join("");
-
-  const previewRows = dayWords.map((w, i) => {
-    const wInfo = getWrongRateInfo(w.id);
-    return `
-      <div class="simple-row" style="padding:8px 10px;">
-        <div class="simple-left" style="width:42%;" onclick="speakOneShot('${w.word.replace(/'/g, "\\'")}', 'en-US')">
-          <span style="font-size:11px; color:var(--muted); margin-right:4px;">${i + 1}.</span>${w.word}
-        </div>
-        <div class="simple-right">
-          <div class="simple-meaning-line">${w.meanings.map(m => `(${m.pos}) ${m.ko}`).join(", ")}</div>
-        </div>
-        ${wInfo.wrong > 0 ? `<span class="tag wrong-tag">오답 ${wInfo.wrong}회</span>` : ""}
-      </div>
-    `;
-  }).join("");
-
-  const lvMeta = getLevelMeta(state.diagnostic ? state.diagnostic.level : 2);
-  const daysAway = getDaysSinceLastStudy();
-  const comebackHtml = daysAway >= 2 ? `
-    <div class="comeback-banner">
-      <div>
-        <div style="font-size:12px; font-weight:900; color:var(--danger);">👋 ${daysAway}일 만에 돌아오셨네요!</div>
-        <div style="font-size:11px; color:var(--sub-text);">오랜만이라 부담될 땐 어제 단어나 오답부터 1분 워밍업해 보세요.</div>
-      </div>
-      <button class="btn btn-danger btn-sm" onclick="${highWrongCount > 0 ? "startWrongFocusSession()" : "startYesterdayWarmup()"}">1분 복귀</button>
-    </div>
-  ` : "";
+  // 테스트 학습 허브: 오늘의 20단어 / 오답 목록 / 내 단어장 4지선다 테스트
+  const seqWords = getSeqWordsForCurrentDay();
+  const wrongWords = getHighWrongWords();
+  const bookmarkWords = WORDS_DATA.filter(w => (state.bookmarkIds || []).includes(w.id));
+  const curD = clampSeqDay();
 
   box.innerHTML = `
-    ${comebackHtml}
-    <div class="forced-hero">
-      <div class="forced-top-meta">
-        <span class="level-pill">${lvMeta.name}</span>
-        <span class="streak-chip">🔥 연속 ${state.habit && state.habit.streakDays ? state.habit.streakDays : 0}일</span>
+    <div class="panel" style="border-color:var(--primary); padding:16px;">
+      <div style="font-size:17px; font-weight:900; margin-bottom:6px;">📝 테스트 학습</div>
+      <div style="font-size:12px; color:var(--muted); margin-bottom:14px; line-height:1.5;">
+        <strong>영어 — 뜻 / 뜻 — 영어</strong> 4지선다 랜덤 출제 (자가판정 없음)<br/>
+        틀린 문제는 <strong>최대 2회 재출제</strong>되며, 오답 목록에서 직접 <strong>완료</strong> 처리할 수 있습니다.
       </div>
-      <div class="forced-title">[${getMissionLevelLabel(getActiveMissionLevel())}${state.coreOnly ? " · 핵심필수" : ""}] Part ${p} · ${overallDay}일차 (20단어)</div>
-      <div class="row" style="margin-top:10px; margin-bottom:0;">
-        <button class="btn btn-accent" style="width:100%; padding:13px; font-size:15px;" onclick="startFullAutoMission()">
-          🚀 오늘의 미션 시작 (${state.includeExampleCourse ? "예문 포함" : "단어 집중"} · 간격 ${(state.missionPauseSec || 1.5).toFixed(1)}초)
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <button class="btn btn-primary" style="width:100%; padding:14px; font-size:14px; font-weight:800;" onclick="startMixedQuiz('day')">
+          📝 오늘의 ${seqWords.length || 20}단어 테스트 (Day ${curD})
+        </button>
+        <button class="btn btn-danger" style="width:100%; padding:14px; font-size:14px; font-weight:800;" onclick="startMixedQuiz('wrong_focus')">
+          🔥 오답 목록 테스트 (${wrongWords.length}단어)
+        </button>
+        <button class="btn btn-warn" style="width:100%; padding:14px; font-size:14px; font-weight:800;" onclick="startMixedQuiz('bookmark_focus')">
+          ★ 내 단어장 테스트 (${bookmarkWords.length}단어)
         </button>
       </div>
     </div>
-
-    <div class="part-tabs">${partTabsHtml}</div>
-    <div class="day-grid">${dayGridHtml}</div>
-
-    <details class="clean-fold">
-      <summary><span>⚙️ 세부 옵션 · 보조 학습 기능</span><span>▾</span></summary>
-      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px; padding:8px 10px; background:var(--bg); border-radius:9px;">
-        <span style="font-size:12px; font-weight:800;">🎓 예문+해석 풀코스</span>
-        <button class="switch-btn ${state.includeExampleCourse ? "on" : ""}" onclick="toggleExampleCourse()">${state.includeExampleCourse ? "ON" : "OFF"}</button>
-      </div>
-      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px; padding:8px 10px; background:var(--bg); border-radius:9px;">
-        <span style="font-size:12px; font-weight:800;">⏱️ 다음 단어 간격</span>
-        <button class="btn btn-sm" onclick="cycleMissionPause()">${(state.missionPauseSec || 1.5).toFixed(1)}초 (변경)</button>
-      </div>
-      <div class="row" style="margin-bottom:6px;">
-        <button class="btn btn-primary btn-sm" style="flex:1;" onclick="touchStudyHabit(); startLectureBriefing()">🎬 브리핑만</button>
-        <button class="btn btn-sm" style="flex:1;" onclick="touchStudyHabit(); startMixedQuiz('day')">🧩 3종 체크만</button>
-      </div>
-      ${overallDay > 1 ? `<div class="row" style="margin-bottom:6px;"><button class="btn btn-warn btn-sm" style="width:100%;" onclick="startYesterdayWarmup()">⏪ 어제 단어(Day ${String(overallDay - 1).padStart(2, "0")}) 워밍업</button></div>` : ""}
-      ${lvMeta.code === 1 ? `
-        <div class="row" style="margin-bottom:6px;">
-          <button class="btn btn-sm" style="flex:1;" onclick="startSplitBriefing(1)">🔹 전반 1~10번</button>
-          <button class="btn btn-sm" style="flex:1;" onclick="startSplitBriefing(2)">🔹 후반 11~20번</button>
-        </div>
-      ` : ""}
-      <div class="row" style="margin-bottom:0;">
-        <button class="btn btn-sm" style="flex:1;" onclick="jumpToSeqForDay(${overallDay})">🧭 자율학습으로</button>
-        ${highWrongCount > 0 ? `<button class="btn btn-danger btn-sm" onclick="startWrongFocusSession()">🔥 오답 (${highWrongCount})</button>` : ""}
-        <button class="btn btn-sm" onclick="forcedSession.stage='diag_intro'; renderForcedWorkspace();">재진단</button>
-        <button class="btn btn-sm" onclick="resetCurrentLevelMissionProgress()">진도초기화</button>
-      </div>
-    </details>
-
-    <details class="clean-fold">
-      <summary><span>🚧 파트 관문 (중간 · 최종 90% 체크)</span><span>▾</span></summary>
-      <div class="gate-banner ${midPassed ? "passed" : ""}" style="margin-bottom:8px;">
-        <div>
-          <div style="font-size:12px; font-weight:900; color:${midPassed ? "var(--accent)" : "var(--warn)"};">
-            ${midPassed ? "✅ 3일차 중간 관문 통과" : "🚧 1~3일차 중간 관문 (60단어)"}
-          </div>
-        </div>
-        <button class="btn btn-sm ${midPassed ? "btn-accent" : "btn-warn"}" onclick="startMixedQuiz('mid3')">${midPassed ? "재점검" : "도전"}</button>
-      </div>
-      <div class="gate-banner ${finalPassed ? "passed" : ""}" style="margin-bottom:0;">
-        <div>
-          <div style="font-size:12px; font-weight:900; color:${finalPassed ? "var(--accent)" : "var(--warn)"};">
-            ${finalPassed ? `✅ Part ${p} 최종 관문 통과` : `🏁 5일차 최종 관문 (100단어)`}
-          </div>
-        </div>
-        <button class="btn btn-sm ${finalPassed ? "btn-accent" : "btn-warn"}" ${!midPassed ? "disabled style='opacity:0.45;'" : ""} onclick="startMixedQuiz('final5')">${finalPassed ? "재점검" : "도전"}</button>
-      </div>
-    </details>
-
-    <details class="clean-fold">
-      <summary><span>📋 오늘의 20단어 미리보기</span><span>▾</span></summary>
-      ${previewRows}
-    </details>
+    <div class="panel" style="font-size:12px; color:var(--sub-text); line-height:1.6;">
+      • <strong>수동 완료 안내:</strong> 테스트에서 틀린 단어는 <em>오답·완료 관리</em>의 <strong>오답</strong> 탭에 유지됩니다. 충분히 외웠다면 직접 <strong>✅ 완료</strong> 버튼을 눌러 목록에서 빼세요.<br/>
+      • <strong>내 단어장:</strong> 자율학습 목록의 <strong>☆</strong> 버튼을 눌러 따로 외울 단어를 저장할 수 있습니다.
+    </div>
   `;
   } catch (e) {
     box.innerHTML = `<div class="panel">미션학습 화면 초기화 중 오류가 발생했습니다. <button class="btn btn-sm btn-primary" onclick="forcedSession.stage='hub'; renderForcedWorkspace();">다시 시도</button></div>`;
@@ -4678,6 +4650,7 @@ function renderVocabList() {
         <div class="simple-row" id="card-${safeId}" data-action="play" data-id="${safeId}" style="cursor:pointer;">
           <div class="simple-left">${enHtml}</div>
           <div class="simple-right">${koHtml}</div>
+          <div class="bookmark-btn-wrap" data-action="bookmark" data-id="${safeId}" title="내 단어장 저장"><button type="button" class="bookmark-btn ${(state.bookmarkIds || []).includes(w.id) ? "saved" : ""}">${(state.bookmarkIds || []).includes(w.id) ? "★" : "☆"}</button></div>
           <div class="dict-btn-wrap" data-action="dict" data-word="${safeWord}" title="외부 사전 검색"><button type="button" class="dict-btn">🔍</button></div>
           <div class="done-check-wrap" data-action="master" data-id="${safeId}" title="완료 체크"><button type="button" class="done-check-btn ${isMastered ? "checked" : ""}">✓</button></div>
         </div>
@@ -4924,52 +4897,156 @@ function stopAudio() {
   }
 }
 
+function toggleBookmark(wordId) {
+  if (!Array.isArray(state.bookmarkIds)) state.bookmarkIds = [];
+  const idx = state.bookmarkIds.indexOf(wordId);
+  if (idx >= 0) {
+    state.bookmarkIds.splice(idx, 1);
+    showToast("내 단어장에서 제외했습니다.");
+  } else {
+    state.bookmarkIds.push(wordId);
+    showToast("★ 내 단어장에 저장했습니다.");
+  }
+  saveStorage();
+  renderVocabList();
+  renderReviewList();
+}
+
+function setReviewSubTab(tab) {
+  state.reviewSubTab = (tab === "bookmark" || tab === "mastered") ? tab : "wrong";
+  renderReviewList();
+}
+
+function markWrongWordDone(wordId) {
+  if (!state.masteredIds.includes(wordId)) {
+    state.masteredIds.push(wordId);
+  }
+  saveStorage();
+  renderVocabList();
+  renderReviewList();
+  showToast("✅ 완료 처리되어 오답 목록에서 제외되었습니다.");
+}
+
+function clearAllWrongStats() {
+  if (!Object.keys(state.wrongStats || {}).length) {
+    showToast("비울 오답 기록이 없습니다.");
+    return;
+  }
+  if (!confirm("오답 누적 기록을 모두 비우시겠습니까?")) return;
+  state.wrongStats = {};
+  saveStorage();
+  renderVocabList();
+  renderReviewList();
+  showToast("오답 기록을 모두 비웠습니다.");
+}
+
+function playBookmarkList() {
+  const bIds = Array.isArray(state.bookmarkIds) ? state.bookmarkIds : [];
+  const list = WORDS_DATA.filter(w => bIds.includes(w.id));
+  if (!list.length) {
+    showToast("내 단어장에 저장된 단어가 없습니다.");
+    return;
+  }
+  startWithList(list);
+}
+
+function startTestFromReview(quizType) {
+  switchTab("vocab", document.getElementById("tabVocabBtn"));
+  switchLearningMode("forced");
+  setTimeout(() => startMixedQuiz(quizType), 60);
+}
+
 function renderReviewList() {
-  const elTotal = document.getElementById("statTotal");
   const elMastered = document.getElementById("statMastered");
   const elWrongTotal = document.getElementById("statWrongTotal");
+  const elBookmarkTotal = document.getElementById("statBookmarkTotal");
   const highWrong = getHighWrongWords();
+  const bIds = Array.isArray(state.bookmarkIds) ? state.bookmarkIds : [];
+  const bookmarkWords = WORDS_DATA.filter(w => bIds.includes(w.id));
+  const masteredWords = WORDS_DATA.filter(w => state.masteredIds.includes(w.id));
 
-  if (elTotal) elTotal.textContent = String(WORDS_DATA.length);
-  if (elMastered) elMastered.textContent = String(state.masteredIds.length);
+  if (elMastered) elMastered.textContent = String(masteredWords.length);
   if (elWrongTotal) elWrongTotal.textContent = String(highWrong.length);
+  if (elBookmarkTotal) elBookmarkTotal.textContent = String(bookmarkWords.length);
+
+  const curTab = state.reviewSubTab || "wrong";
+  const secWrong = document.getElementById("reviewWrongSection");
+  const secBm = document.getElementById("reviewBookmarkSection");
+  const secMaster = document.getElementById("reviewMasteredSection");
+  if (secWrong) secWrong.style.display = curTab === "wrong" ? "block" : "none";
+  if (secBm) secBm.style.display = curTab === "bookmark" ? "block" : "none";
+  if (secMaster) secMaster.style.display = curTab === "mastered" ? "block" : "none";
+
+  const btnW = document.getElementById("revTabWrong");
+  const btnB = document.getElementById("revTabBookmark");
+  const btnM = document.getElementById("revTabMastered");
+  if (btnW) btnW.className = "btn btn-sm" + (curTab === "wrong" ? " btn-danger" : "");
+  if (btnB) btnB.className = "btn btn-sm" + (curTab === "bookmark" ? " btn-warn" : "");
+  if (btnM) btnM.className = "btn btn-sm" + (curTab === "mastered" ? " btn-accent" : "");
 
   const wrongContainer = document.getElementById("wrongRankContainer");
   if (wrongContainer) {
     wrongContainer.innerHTML = highWrong.length
-      ? highWrong.slice(0, 30).map(w => {
+      ? highWrong.map(w => {
           const info = getWrongRateInfo(w.id);
+          const isSaved = bIds.includes(w.id);
+          const escW = w.word.replace(/'/g, "\\'");
           return `
-            <div class="panel" style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; margin-bottom:8px;">
-              <div>
+            <div class="panel" style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; margin-bottom:8px; gap:8px;">
+              <div style="min-width:0;">
                 <strong>${w.word}</strong>
                 <span style="font-size:12px; color:var(--muted);"> (${w.meanings.map(m => m.ko).join(", ")})</span>
                 <div style="font-size:11px; color:var(--danger); font-weight:700; margin-top:2px;">오답률 ${info.rate}% (${info.wrong}회 오답 / ${info.attempts}회 시도)</div>
               </div>
-              <div style="display:flex; gap:5px; flex-shrink:0;">
-                <button class="btn btn-sm" onclick="openExternalDict('${w.word.replace(/'/g, "\\'")}', event)" title="외부 사전 검색">🔍</button>
-                <button class="btn btn-sm" onclick="speakOneShot('${w.word.replace(/'/g, "\\'")}', 'en-US')">🔊</button>
+              <div style="display:flex; gap:4px; flex-shrink:0;">
+                <button class="btn btn-sm" style="${isSaved ? "color:var(--warn); border-color:var(--warn);" : ""}" onclick="toggleBookmark('${w.id}')" title="내 단어장">${isSaved ? "★" : "☆"}</button>
+                <button class="btn btn-sm" onclick="speakOneShot('${escW}', 'en-US')">🔊</button>
+                <button class="btn btn-accent btn-sm" onclick="markWrongWordDone('${w.id}')">✅ 완료</button>
               </div>
             </div>
           `;
         }).join("")
-      : `<div class="panel" style="color:var(--muted); font-size:13px;">누적된 오답 단어가 없습니다. 미션학습모드에서 퀴즈를 풀면 오답률이 자동 기록됩니다.</div>`;
+      : `<div class="panel" style="color:var(--muted); font-size:13px;">남아 있는 오답 단어가 없습니다. 테스트에서 틀린 단어가 이곳에 모이며, 직접 완료 처리하면 제외됩니다.</div>`;
+  }
+
+  const bmContainer = document.getElementById("bookmarkListContainer");
+  if (bmContainer) {
+    bmContainer.innerHTML = bookmarkWords.length
+      ? bookmarkWords.map(w => {
+          const escW = w.word.replace(/'/g, "\\'");
+          const isDone = state.masteredIds.includes(w.id);
+          return `
+            <div class="panel" style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; margin-bottom:8px; gap:8px;">
+              <div style="min-width:0;">
+                <strong>${w.word}</strong>
+                <span style="font-size:12px; color:var(--muted);"> (${w.meanings.map(m => m.ko).join(", ")})</span>
+              </div>
+              <div style="display:flex; gap:4px; flex-shrink:0;">
+                <button class="btn btn-sm" onclick="openExternalDict('${escW}', event)">🔍</button>
+                <button class="btn btn-sm" onclick="speakOneShot('${escW}', 'en-US')">🔊</button>
+                <button class="btn btn-sm" style="color:var(--warn); border-color:var(--warn);" onclick="toggleBookmark('${w.id}')">해제</button>
+                ${!isDone ? `<button class="btn btn-accent btn-sm" onclick="markWrongWordDone('${w.id}')">✅</button>` : ""}
+              </div>
+            </div>
+          `;
+        }).join("")
+      : `<div class="panel" style="color:var(--muted); font-size:13px;">내 단어장이 비어 있습니다.<br/>자율학습 목록의 <strong>☆</strong> 버튼을 눌러 따로 외울 단어를 저장해 보세요.</div>`;
   }
 
   const listEl = document.getElementById("masteredListContainer");
-  if (!listEl) return;
-  const masteredWords = WORDS_DATA.filter(w => state.masteredIds.includes(w.id));
-  listEl.innerHTML = masteredWords.length
-    ? masteredWords.map(w => `
-        <div class="panel" style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; margin-bottom:8px;">
-          <div>
-            <strong>${w.word}</strong>
-            <span style="font-size:12px; color:var(--muted);"> (${w.meanings.map(m => "(" + m.pos + ") " + m.ko).join(", ")})</span>
+  if (listEl) {
+    listEl.innerHTML = masteredWords.length
+      ? masteredWords.map(w => `
+          <div class="panel" style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; margin-bottom:8px;">
+            <div>
+              <strong>${w.word}</strong>
+              <span style="font-size:12px; color:var(--muted);"> (${w.meanings.map(m => "(" + m.pos + ") " + m.ko).join(", ")})</span>
+            </div>
+            <button class="btn btn-sm" onclick="toggleMaster('${w.id}')">복귀</button>
           </div>
-          <button class="btn btn-sm" onclick="toggleMaster('${w.id}')">복귀</button>
-        </div>
-      `).join("")
-    : `<div class="panel" style="color:var(--muted); font-size:13px;">완료 체크한 단어가 없습니다.</div>`;
+        `).join("")
+      : `<div class="panel" style="color:var(--muted); font-size:13px;">완료 체크한 단어가 없습니다.</div>`;
+  }
 }
 
 const lvInitEl = document.getElementById("levelFilter");
