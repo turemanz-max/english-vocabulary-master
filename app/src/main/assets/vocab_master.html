@@ -3402,9 +3402,14 @@ function renderForcedWorkspace() {
             <button class="btn btn-sm" onclick="skipAutoMissionPhase()">2단계 ▶</button>
             <button class="btn btn-sm" onclick="stopAutoMission(); forcedSession.stage='hub'; renderForcedWorkspace();">종료</button>
           </div>
-          <div id="briefListScrollBox" style="position:relative; max-height:360px; overflow-y:auto; padding-right:2px;">${rowsHtml}</div>
+          <div id="briefListScrollBox" style="position:relative; max-height:460px; overflow-y:auto; -webkit-overflow-scrolling:touch; padding-right:2px;">${rowsHtml}</div>
         </div>
       `;
+      const sb = document.getElementById("briefListScrollBox");
+      const curRow = document.getElementById("briefRow_" + autoMission.idx);
+      if (sb && curRow) {
+        requestAnimationFrame(() => smoothScrollContainerTo(sb, curRow, 450));
+      }
       return;
     }
 
