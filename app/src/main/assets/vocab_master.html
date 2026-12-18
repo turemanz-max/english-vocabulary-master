@@ -617,11 +617,15 @@
     display: flex; justify-content: space-around; padding: 6px 0 10px; height: 58px;
   }
   .nav-btn {
+    flex: 1; min-width: 0;
     background: none; border: none; color: var(--muted);
-    font-size: 12px; font-weight: 700; display: flex; flex-direction: column;
-    align-items: center; gap: 3px; cursor: pointer; padding: 2px 16px;
+    font-size: 11px; font-weight: 700; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 3px; cursor: pointer;
+    padding: 2px 4px; white-space: nowrap;
   }
   .nav-btn.active { color: var(--primary); }
+  .nav-btn.active-bm { color: var(--warn); }
+  .nav-btn.active-done { color: var(--accent); }
   .nav-icon { font-size: 17px; }
 
   #toast {
@@ -1336,15 +1340,18 @@
   </div>
 </div>
 
-<div class="bottom-check-bar" id="bottomCheckBar">
-  <button type="button" class="bottom-check-btn" id="bottomBookmarkCheckBtn" onclick="toggleBottomCheckMode('bookmark')">★ 단어장 체크</button>
-  <button type="button" class="bottom-check-btn" id="bottomDoneCheckBtn" onclick="toggleBottomCheckMode('done')">✓ 완료 체크</button>
-</div>
-
 <nav class="bottom-nav">
   <button class="nav-btn active" id="tabVocabBtn" onclick="switchTab('vocab', this)">
     <span class="nav-icon">🔤</span>
     <span>영단어 학습</span>
+  </button>
+  <button type="button" class="nav-btn" id="bottomBookmarkCheckBtn" onclick="toggleBottomCheckMode('bookmark')">
+    <span class="nav-icon">★</span>
+    <span>단어장 체크</span>
+  </button>
+  <button type="button" class="nav-btn" id="bottomDoneCheckBtn" onclick="toggleBottomCheckMode('done')">
+    <span class="nav-icon">✓</span>
+    <span>완료 체크</span>
   </button>
   <button class="nav-btn" id="tabReviewBtn" onclick="switchTab('review', this)">
     <span class="nav-icon">📊</span>
@@ -5065,16 +5072,19 @@ function stopAudio() {
 }
 
 function syncBottomCheckBarUi() {
-  const bar = document.getElementById("bottomCheckBar");
   const bmBtn = document.getElementById("bottomBookmarkCheckBtn");
   const doneBtn = document.getElementById("bottomDoneCheckBtn");
   const viewVocab = document.getElementById("view-vocab");
   const isVocabActive = Boolean(viewVocab && viewVocab.classList.contains("active") && state.learningMode !== "forced");
 
-  if (bar) bar.style.display = isVocabActive ? "flex" : "none";
-  if (bmBtn) bmBtn.classList.toggle("active-bm", Boolean(state.bookmarkCheckMode));
-  if (doneBtn) doneBtn.classList.toggle("active-done", Boolean(state.doneCheckMode));
-  document.body.classList.toggle("check-mode-active", Boolean(isVocabActive && (state.bookmarkCheckMode || state.doneCheckMode)));
+  if (bmBtn) {
+    bmBtn.style.display = isVocabActive ? "flex" : "none";
+    bmBtn.classList.toggle("active-bm", Boolean(isVocabActive && state.bookmarkCheckMode));
+  }
+  if (doneBtn) {
+    doneBtn.style.display = isVocabActive ? "flex" : "none";
+    doneBtn.classList.toggle("active-done", Boolean(isVocabActive && state.doneCheckMode));
+  }
 }
 
 function toggleBottomCheckMode(mode) {
